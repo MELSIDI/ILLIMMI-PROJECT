@@ -49,6 +49,7 @@ corpus_exports/
 *.tar.gz
 corpus_illimmi_1000/courses/*/renders/*.png
 corpus_illimmi_1000/training_data/*.jsonl
+corpus_illimmi_1000/training_data/.pedagogy_sync_progress.json
 corpus_illimmi_1000/transcripts/raw/
 corpus_illimmi_1000/transcripts/processed/
 

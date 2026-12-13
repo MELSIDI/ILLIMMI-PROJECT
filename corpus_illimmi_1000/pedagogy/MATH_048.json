@@ -1,0 +1,28 @@
+{
+  "id": "MATH_048",
+  "title": "Méthode pas à pas : Comment résoudre un problème de Fonctions affines et droites du plan",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Fonctions",
+  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Méthode pas à pas : Comment résoudre un problème de Fonctions affines et droites du plan (Fonctions, Seconde).",
+  "language": "fr",
+  "source_type": "youtube_live",
+  "youtube_video_id": "cUdhxkaTqqk",
+  "youtube_url": "https://www.youtube.com/watch?v=cUdhxkaTqqk",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Representing a straight line in a frame of reference - Year 10",
+  "raw_word_count": 841,
+  "clean_word_count": 839,
+  "narration_pedagogique": "Bonjour. Dans ce cours tu vas apprendre à représenter une droite définie à partir de son équation ici dans cet exercice. On te donne trois droites chacune définie par son équation et l'objectif c'est de la tracer dans le repère ici bien première des choses qu'il faut rappeler c'est évident bien sûr. Mais rappelons quand même c'est que par deux points ne passe qu'une et une seule droite ça c'est connu depuis Euclide bon et bien ça veut dire quoi. Ça veut dire que finalement pour tracer nos droite j'aurais besoin que de deux points on peut le vérifier à l'aide d'un troisième point. Mais en tous les cas deux points suffisent pour tracer la droite nous on s'en contentera bien que je peux que te conseiller de temps en temps de le vérifier surtout si c'est dans pour un DM.\n\nPar exemple il faut prendre son temps et s'assurer que le résultat est juste. Alors pour D1 on nous dit y égal 2x plus 3 petit rappel si y est sous la forme AX plus B. Donc représentation d'une droite a c'est le coefficient directeur de la droite et B c'est son ordonnée à l'origine et bien B c'est son ordonnée à l'origine ça ça va nous donner très rapidement et quasi gratuitement un premier point. Car si 3 est l'ordonnée à l'origine de D1 et ça veut dire que la droite D1 intercepte l'axe des ordonnées en 3IS et voilà le premier point de la droite D reste à trouver un deuxiè point bien pour ça on pourrait utiliser le coefficient directeur.\n\nMais c'est pas ce qu'on va faire ici on va vraiment utiliser et bien l'expression de de la droite bien pour ça on va prendre une valeur de x on va la remplacer làdedans et on va trouver le Y qui correspond nécessairement ce X Y vérifie l'équation et. Donc ce point sera sur prons une valeur de x n'importe laquelle vraiment n'importe laquelle on prendre.\n\nPar exemple 4 x égal 4 y fait combien alors si x égal 4 ça va me faire bien l'écrire y est é= 2 x 4 plus 3. Je remplace 2 x 4 8 plus 3 11 ça veut dire que pour x égal 4 je trouve y égal 11 ou là. On sort de l'écran toi certainement de ta feuille c'est pas bon 4 on a pris une valeur qui est un petit peu trop grande. Alors on pourrait essayer de même avec x égal 2 y égal 2 x 2 plus 3 2 x 2 4 plus 3 7. Donc pour x égal 2 y égal 7 bon on empiète un petit peu là sur le texte ça nous plaît pas ça.\n\nC'est simplement pour te montrer qu'on peut prendre n'importe quelle valeur je vais en essayer une autre et c'est celle-ci que je vais garder je vais prendre un négatif X est é= à 2. Donc je partirai d'ici pour X est égal à - 2 et bien dans ce cas-là y est ég à 2 x - 2 plus 3 2 x. 2 moins 4 plus 3 moins 1 y égal -1 et bien ceci ça veut dire que le point de coordonné - 2 moins 1 appartient à la droite D1 ce point là se trouve sur la droite. Alors x 2 y voilà le deè point qui est sur on tout à l'URE que par de point pass une seule droite voilà on peut noter son nom.\n\nDonc on a tracé pass à la droiteite son équation est assez particulière y 4 pas de X finalement ça ne dépend pas de X ça veut dire. Que pour n'importe quel x j'ai toujours y égal 4 toujours pour x égal 3 bien j'ai y égal 4 pour x égal 2 et bien g y. Égal 4 allez pour x égal 4 bien j'ai aussi y égal 4 j'ai toujours y égal 4 et bien. Si j'ai toujours y égal 4 cela veut dire que la droite et la droite verticale pardon et la droite horizontale qui passe par le point d'ordonnée 4. Voilà la droite D de on peut noter pour la droite D3 et bien c'est un peu du même type.\n\nOn aura pas beaucoup de calcul à faire je je vous rassurant ici X est é= à 3 qu'est-ce que cela signifie cela signifie que quoi qu'il arrive. X est ég à 3 pour n'importe quelle valeur de y X sera toujours égal à 3 pour y égal 1. Par exemple j'aurais X qui sera égal à 3 mais pour y égal - 2 j'auris aussi x égal 3 et. Puis pour y égal 0 bien j'auris aussi x égal 3 et pour y égal 5 et ca on aura toujours x égal 3 et par là.\n\nOn en déduit que la droite des 3 est une droite verticale qui passe par le point d'abscisse 3 trçons voilà la droite des trois on marque également son n voilà cette séquence est terminée.",
+  "quality_checks": {
+    "no_raw_latex": true,
+    "no_markdown": true,
+    "no_creator_branding": true,
+    "no_youtube_noise": true,
+    "min_word_count_ok": true,
+    "has_paragraphs": true,
+    "passed": true,
+    "score": 1.0
+  },
+  "created_at": "2026-12-13T16:02:12+00:00"
+}

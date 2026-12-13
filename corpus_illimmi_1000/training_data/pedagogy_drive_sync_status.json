@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "dry_run": false,
+  "auth_ready": true,
+  "synced_at": "2026-12-13T16:21:32.497999+00:00",
+  "folder_name": "ILLIMMI_LoRA_Datasets",
+  "folder_id": "1CqHGmKvU6kWyN4fHSC33DPX_28U6cOhD",
+  "folder_url": "https://drive.google.com/drive/folders/1CqHGmKvU6kWyN4fHSC33DPX_28U6cOhD",
+  "total_files": 8,
+  "total_mb": 6.691,
+  "files": [
+    {
+      "filename": "certified_hc_exemplars_lora.jsonl",
+      "size_bytes": 1498820,
+      "size_mb": 1.429,
+      "sha256": "c5152817e957e366d857146340025c225c95ff71e9770fffd84d590ab9031cdc",
+      "action": "uploaded",
+      "gdrive_file_id": "1EIk5tkUtnjRrnPSXn9_91EyrBld2FiWJ",
+      "gdrive_download_url": "https://drive.google.com/uc?id=1EIk5tkUtnjRrnPSXn9_91EyrBld2FiWJ&export=download"
+    },
+    {
+      "filename": "illimmi_lora_combined.jsonl",
+      "size_bytes": 2127583,
+      "size_mb": 2.029,
+      "sha256": "6e5b0325b04588c5145c5b16f45c3ba48c7b9b269127ac838b9d4061511b59b0",
+      "action": "uploaded",
+      "gdrive_file_id": "1yo7kLrKg4uMTzzyPz3-tCeQ7ebCivqwe",
+      "gdrive_download_url": "https://drive.google.com/uc?id=1yo7kLrKg4uMTzzyPz3-tCeQ7ebCivqwe&export=download"
+    },
+    {
+      "filename": "illimmi_lora_combined_train.jsonl",
+      "size_bytes": 2002942,
+      "size_mb": 1.91,
+      "sha256": "b8594b8f1d05cef5b1fbb7e9c346929b93ae82332d39a813bebefd6ee4952044",
+      "action": "uploaded",
+      "gdrive_file_id": "1HtfAQ6lUiRqcJKhRqHfeII8PARCUXwLT",
+      "gdrive_download_url": "https://drive.google.com/uc?id=1HtfAQ6lUiRqcJKhRqHfeII8PARCUXwLT&export=download"
+    },
+    {
+      "filename": "illimmi_lora_combined_val.jsonl",
+      "size_bytes": 124641,
+      "size_mb": 0.119,
+      "sha256": "841078cb85eddf7745520840f52afb7d2c556f198e269518a4c3e4356f2408c6",
+      "action": "uploaded",
+      "gdrive_file_id": "1n0Kj3UlwjYkQfVKgSVc5MlUw1U-M-tmz",
+      "gdrive_download_url": "https://drive.google.com/uc?id=1n0Kj3UlwjYkQfVKgSVc5MlUw1U-M-tmz&export=download"
+    },
+    {
+      "filename": "pedagogy_1000_lora.jsonl",
+      "size_bytes": 628763,
+      "size_mb": 0.6,
+      "sha256": "0ca02b42410b53c0c675ff961ac9f97f5492541ffb4936413e410dda76236aee",
+      "action": "uploaded",
+      "gdrive_file_id": "1Htt8EOKe2kTt3VqtTY8tjjGhdCw9nT_0",
+      "gdrive_download_url": "https://drive.google.com/uc?id=1Htt8EOKe2kTt3VqtTY8tjjGhdCw9nT_0&export=download"
+    },
+    {
+      "filename": "pedagogy_1000_lora_train.jsonl",
+      "size_bytes": 574139,
+      "size_mb": 0.548,
+      "sha256": "fc840748c6f486ea5760cf607c35c03e55eb5d49295e610b38b52c994cb1dd7d",
+      "action": "uploaded",
+      "gdrive_file_id": "14bzxilnVBhnJJj0WhRtrSvSoJLFhsIP_",
+      "gdrive_download_url": "https://drive.google.com/uc?id=14bzxilnVBhnJJj0WhRtrSvSoJLFhsIP_&export=download"
+    },
+    {
+      "filename": "pedagogy_1000_lora_val.jsonl",
+      "size_bytes": 54624,
+      "size_mb": 0.052,
+      "sha256": "fdf74eb036d43bca1663e530c837e96b02451fd41df2b4ee902930cee702999c",
+      "action": "uploaded",
+      "gdrive_file_id": "1fp0zZVNPLSFwIuO0V39jCZ_zLznNci3I",
+      "gdrive_download_url": "https://drive.google.com/uc?id=1fp0zZVNPLSFwIuO0V39jCZ_zLznNci3I&export=download"
+    },
+    {
+      "filename": "pedagogy_dataset_manifest.json",
+      "size_bytes": 3972,
+      "size_mb": 0.004,
+      "sha256": "788c9f1e83edd832c5c7a41b88a5f221f14262e7df9d1e744c84dd4ba6cd83b7",
+      "action": "uploaded",
+      "gdrive_file_id": "1rphwMPF5dx_UBANyqNnWQBOO5G75DWiV",
+      "gdrive_download_url": "https://drive.google.com/uc?id=1rphwMPF5dx_UBANyqNnWQBOO5G75DWiV&export=download"
+    }
+  ]
+}

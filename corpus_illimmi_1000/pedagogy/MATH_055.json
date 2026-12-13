@@ -1,0 +1,28 @@
+{
+  "id": "MATH_055",
+  "title": "Problème type Bac : Résolution d'inéquations et tableaux de signes — Raisonnement en plusieurs étapes",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Problème type Bac : Résolution d'inéquations et tableaux de signes — Raisonnement en plusieurs étapes (Algèbre & Équations, Seconde).",
+  "language": "fr",
+  "source_type": "youtube_live",
+  "youtube_video_id": "Vitm29q8AEs",
+  "youtube_url": "https://www.youtube.com/watch?v=Vitm29q8AEs",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Solve a quotient inequality - Second",
+  "raw_word_count": 686,
+  "clean_word_count": 712,
+  "narration_pedagogique": "Bonjour. Dans ce cours tu vas apprendre à résoudre une inéquation en étudiant le signe d'un quotient voilà notre inéquation et. Donc elle est formée d'un quotient et pour trouver l'ensemble des X tel que ce quotient soit négatif et bien on va étudier le signe de ce quotient et les plus simple pour étudier le signe d'unquotient c'est de construire un tableau de signe voilà. Donc notre tableau de signe la ligne x la ligne de 2 - 6x on va étudier son signe la ligne de 3x - 2 on va étudier son signe et on obtiendra le signe du Coant en appliquant la règle des sign. Alors commençons déjà par savoir pour quelle valeur de x ces deux expression change de signe et pour ça on va chercher là où.\n\nElle s'annule 2 - 6x s'annulle pour bien - X est ég à - 2 c'est-à-dire X est égal à - 2/ - 6 autrement dit X est ég à 1/. Ensuite 3x - 2 3x - 2 s'annule pour 3x est ég à 2 c'est-à-dire pour X est ég à 2 sur 3 bien voilà on sait. Donc que 2 - 6x s'annule en s'annule pour X x égal 1 sur 3. Donc changera de signe en 1 sur 3 de la même manière 3x - 2 s'annule en 0. Donc changera de signe pardon 3x- 2 s'annule pour X égal 2 sur 3. Donc changera de signe en 2 sur 3 on va compléter donc les valeurs 1 sur 3 et 2 sur 3 toujours dans l'ordre croissant.\n\nDonc moins l'infini 1 sur 3 vient avant 2 sur 3 et la borne supérieure plus l'in voilà peut maintenant indiquer les zéos de chacune des C de ces deux expressions 2 - 6x est é= à 0 pour X égal 1 sur 3. Donc 2 - 6x est é= 0 pour X égal 1/ 3x - 2 est ég à 0 pour X égal 2/ 3x - 2 est é= à 0 pour X égal 2 sur 3. Mais là attention une petite subtilité 3x - 2 ne peut pas être égal à 0 en effet ça c'est une fraction si le dénominateur est nul ça veut dire qu'on divise par 0 c'est bien qu'en mathématique il est interdit de divis par.\n\nAinsi 3x- 2 ne peut pas être ég à 0 ainsi X ne peut pas être ég à 2/ c'est une valeur interdite dans la résolution de notre équation et pour cela. On va l'indiquer par une double barre et cette double barre signifie qu'il faudra exclure 2 ti3 de l'ensemble des solutions bien. Alors 3x - 2 on retrouve la double barre pour 2 sur 3 on va maintenant pouvoir étudier le signe les signe plutôt de chacune de ces deux expressions bien le coefficient devant le X est 6 qui est un nombre négatif on va. Donc commencer par plus ça s'annule ici ça devient 3 est un coefficient positif on va. Donc commencer par moins ici ça s'annule même si c'est interdit ça devient plus on fait le bilan de tout ça.\n\nAlors la valeur de tiers est interdite 1/ers donc va annuler le numérateur. Donc annulera le tout reste les signes plus par moins d'après les la règle des signes ça nous donne moins moins par moins ça. Nous donne plus et moins par plus ça nous donne qu'est-ce qui nous intéresse à l'énonc bien nous ce qui. Nous intéresse c'est de savoir qu c'est que le quoti ici est négatif quelle valeur de x est nétif les rép dans. Cette zone et dans cetterespondoi bien quirespond x compris dansintervalle moinini/ pour la prièreone 1/ est accepté puisque ici l'inégalité est large. Donc on peut obtenir 0 comme solution comme calcul de l'expression plutôt union union et bien cette zone là 2 Ti plus l'infini.\n\nMais là attention on a dit tout à l'heure que 2 Ti est une valeur interdite je l'exclu et. Donc j'ai ici un inter complètement ouvert on va noter tout ça s comme solution et bien voilà les solutions de notre inéquation c'est. Donc l'union de l'intervalle moins l'infini 1 sur 3 1/ inclus et 2 sur 3 plus l'infini 2/ x voilà cette séquence est terminée.",
+  "quality_checks": {
+    "no_raw_latex": true,
+    "no_markdown": true,
+    "no_creator_branding": true,
+    "no_youtube_noise": true,
+    "min_word_count_ok": true,
+    "has_paragraphs": true,
+    "passed": true,
+    "score": 1.0
+  },
+  "created_at": "2026-12-13T16:02:49+00:00"
+}

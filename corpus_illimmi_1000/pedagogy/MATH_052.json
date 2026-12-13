@@ -1,0 +1,28 @@
+{
+  "id": "MATH_052",
+  "title": "Méthode pas à pas : Comment résoudre un problème de Résolution d'inéquations et tableaux de signes",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Méthode pas à pas : Comment résoudre un problème de Résolution d'inéquations et tableaux de signes (Algèbre & Équations, Seconde).",
+  "language": "fr",
+  "source_type": "youtube_live",
+  "youtube_video_id": "EFgwA5f6-40",
+  "youtube_url": "https://www.youtube.com/watch?v=EFgwA5f6-40",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Solve a product equation (1) - Second",
+  "raw_word_count": 345,
+  "clean_word_count": 351,
+  "narration_pedagogique": "Bonjour dans cette séquence tu vas apprendre à résoudre une équation produit. Alors voilà l'équation produit qu'on souhaiterait résoudre ici 3x - 3 facteur 2x plus 5 égal 0 bon déjà qu'est-ce que c'est qu'une équation produit équation produit et bien c'est une équation la forme px facteur de qx ég à 0. Donc c'està-dire c'est le produit de deux expressions qui dépendent de X multiplie qui est égal à 0. Alors qui est égal à 0 ça c'est fondamental pour parler d'équation produit puisque l'équation produit va se résoudre de la manière suivante. On va dire que si tu as le produit de deux expressions on peut même dire de deux nombres c'est plus simple de deux nombres qui est égal à 0 et bien forcément.\n\nIl y en a au moins un des deux qui est égal à 0 et c'est pour ça que la propriété. Nous dit si px x qx égal 0 et bien soit on a px ég à 0 soit on a qx ég 0 ça. C'est très pratique parce que pour résoudre et bien cette équation on va être mené à résoudre deux petites équations 3x - 3 égal 0 ou 2x plus 5 égal 0 et là. Ici ce sont deux expressions du premier degré qui ne posent pas de problème au niveau de la résolution et bien on va y aller 3x - 3 égal 0 ça nous dit que 3x est ég à 3.\n\nCe qui signifie que X est ég à 3 sur 3 ou encore que X est ég à 1 pour la deè et bien 2x plus 5 est é= à 0 soit 2X est ég - 5 et. Donc X est ég à - 5 de c'est terminé on a nos deux solutions queon peut noter S comme solution entreacolade et bien nos deux solutions sont 1 et - 5 sur 2 par convention on met toujours le plus petit devant c'est-à-dire le nombre négatif ici. Donc - 5 sur 2 Suivi de 1 les solutions sont 5 sur 2 et 1 voilà cette séquence est terminée.",
+  "quality_checks": {
+    "no_raw_latex": true,
+    "no_markdown": true,
+    "no_creator_branding": true,
+    "no_youtube_noise": true,
+    "min_word_count_ok": true,
+    "has_paragraphs": true,
+    "passed": true,
+    "score": 1.0
+  },
+  "created_at": "2026-12-13T16:02:55+00:00"
+}

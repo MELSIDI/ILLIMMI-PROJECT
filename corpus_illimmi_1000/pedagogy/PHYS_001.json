@@ -1,0 +1,28 @@
+{
+  "id": "PHYS_001",
+  "title": "Mouvements, trajectoires et vitesse moyenne — Cours & Lois fondamentales",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Mouvements, trajectoires et vitesse moyenne — Cours & Lois fondamentales (Physique - Mécanique, Seconde).",
+  "language": "fr",
+  "source_type": "youtube_live",
+  "youtube_video_id": "StD-7cKF9SY",
+  "youtube_url": "https://www.youtube.com/watch?v=StD-7cKF9SY",
+  "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
+  "youtube_video_title": "👩‍🔬Describing Motion / Reference Frame / System / Trajectory / Velocity - PHYSICS - 10TH GRADE",
+  "raw_word_count": 540,
+  "clean_word_count": 539,
+  "narration_pedagogique": "Bonjour à tous et bienvenue aujourd'hui dans cette capsule où nous allons apprendre à décrire un mouvement à l'aide du modèle de la mécanique de newton commençons par. Nous placer dans le monde réel prenons un objet un carré qui se déplace et dont on veut étudier le mouvement je rappelle que vous avez vu au collège qu'il faut toujours définir le référentiel d'études. Car le mouvement peut être différent suivant le référentiel ici on étudie les mouvements par rapport à la terre. Donc on parle de référentiel terrestre pour étudier le mouvement de cet objet faisons une chronophotographie c'est à dire vous avez vu au collège des photos à intervalles de temps réguliers voilà ce que cela donne.\n\nAlors c'est un peu compliqué à étudier nous allons donc passer au modèle de la mécanique de newton pour simplifier tout cela dans ce modèle ont réduit l'objet que l'on appelle le système à un seul point c'est plus simple. Mais bien sûr nous perdons beaucoup d'informations sur le mouvement comme tout modèle. De plus quel point choisir ici nous avons trois points sur sept chronophotographie nous voyons que nous allons nous n'avons pas la même trajectoire suivant le point choisi une droite pour le rond bleu au milieu et. Puis une cour pour la croix rouge ou le carré vert nous allons. Donc prendre le rond bleu qui est le centre de l'objet c'est plus simple. Mais restons gardons bien en tête que nous perdons des informations sur le mouvement de l'objet en simplifiant l'objet en en un point.\n\nDonc le système c'est le carré que l' on modélise par un point la trajectoire de ce point et bien. C'est l'ensemble des positions prises par le point regardons ce que cela donne juste avec le rond bleu nous avons une trajectoire qui est une droite et. Nous avons une vitesse qui est constante puisque la distance entre les points ne varie pas vous avez déjà vu au collège que l'on parle. Alors de mouvement rectiligne uniforme pour ce point petit rappel de vocabulaire lorsque la vitesse diminue on a un vous m'en décélérer lorsque la vitesse augmente un mouvement accéléré et lorsque la vitesse est constante un mouvement uniforme un mouvement est aussi décrit par sa trajectoire.\n\nDonc petit rappel de vocabulaire si la trajectoire du point est une droite un cercle ou une courbe on a un mouvement qui est direct et lignes circulaires ou quelconque et bien sûr. On peut avoir des mouvements circulaires accélérer ou ou quelconque accélérer ou quelconque décéléré ou rectiligne d'exceller décéléré et c'est. Alors que devez-vous retenir dans cette capsule vous devez retenir que si l'on souhaite dans la réalité étudier le mouvement d'un objet eh bien nous allons utiliser le modèle de la mécanique de newton pour cela on choisit un référentiel on modélise le système par un point. Mais on est conscient que c'est un modèle donc on perd beaucoup d'informations sur le mouvement et suivant la forme de la trajectoire du point et l'évolution de la vitesse.\n\nOn peut décrire le mouvement bien sûr le modèle nous permet d'interpréter et de prévoir ce qui se passe dans la réalité voilà pour cette capsule et je vous dis à bientôt.",
+  "quality_checks": {
+    "no_raw_latex": true,
+    "no_markdown": true,
+    "no_creator_branding": true,
+    "no_youtube_noise": true,
+    "min_word_count_ok": true,
+    "has_paragraphs": true,
+    "passed": true,
+    "score": 1.0
+  },
+  "created_at": "2026-12-13T16:03:39+00:00"
+}

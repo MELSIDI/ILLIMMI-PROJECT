@@ -1,0 +1,28 @@
+{
+  "id": "MATH_053",
+  "title": "Exemple guidé et calcul détaillé : Résolution d'inéquations et tableaux de signes en pratique",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Exemple guidé et calcul détaillé : Résolution d'inéquations et tableaux de signes en pratique (Algèbre & Équations, Seconde).",
+  "language": "fr",
+  "source_type": "youtube_live",
+  "youtube_video_id": "qoNLr9NkvUE",
+  "youtube_url": "https://www.youtube.com/watch?v=qoNLr9NkvUE",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Solve a product inequality - Second",
+  "raw_word_count": 533,
+  "clean_word_count": 546,
+  "narration_pedagogique": "Bonjour. Dans ce cours, tu vas apprendre à résoudre une inéquation en étudiant le signe d'un produit. Voilà l'inéquation avec laquelle tu vas travailler. 3 - 6x facteur de x plus 2 supérieur strictement à 0. Donc il s'agit bien d'un produit. Et bien pour résoudre cette inéquation, le plus simple est de construire un tableau de signe pour cette expression là et d'extraire dans ce tableau de signe simplement les valeurs du x où c'est strictement positif.\n\nAlors, allons-y, construisons ce tableau de signe. Je vais passer un peu plus vite sur la façon de compléter un tableau de signe puisqu'il existe une vidéo qui explique en détail comment réaliser un tableau de signe. Donc, commençons par chercher les zéos de nos deux facteurs. 3 - 6x égal 0 - 6x é= - 3. Donc x est ég à - 3 sur - 6, c'est-à-dire les deux moins s'en vont, il reste 3 sur 6 ou tout simplement 1 sur 2.\n\nDonc on a déjà une valeur x égal 1 sur 2 qui figurera dans le tableau de signe. On l'écrit pas encore. La deè facteur x plus 2 est ég à 0 c'est-à-dire x est ég à - 2. Deè valeur x est ég. On les écrit toujours dans l'ordre croissant. Donc d'abord - 2 puis vient 12.\n\nVoilà. Donc on va placer maintenant les zéros de chacun de nos deux facteurs. Et bien - 6 est égal à 0 lorsque x est ég à 1 sur 2. 3x - 6 é= 0 pour x égal 1 sur 2. X plus 2 est é= 0 pour x égal - 2. X plus 2 est ég à 0 pour x égal - 2.\n\nDonc si celui-ci s'annule, le tout s'annule. Si celui-ci s'annule, le tout s'annule. Reste maintenant à placer les signes sur chacune des lignes. Bien. Ici, le coefficient devant le x est négatif. Donc je vais commencer par un plus.\n\nJe passe au zéro, je deviens moins. Ici, le coefficient devant le x, il n'est pas écrit. C'est donc 1, il est positif. Donc je commence par un moins, je m'annule, je deviens plus. Ensuite, on applique la règle des signes pour compléter la dernière ligne, celle qui va nous intéresser d'ailleurs. Plus par moins, moins, plus par plus, plus moins par plus moins.\n\nVoilà. Et bien moi ce que je cherche c'est les valeurs du x pour lesquelles l'expression est positive. Bien les valeurs du x pour lesquelles l'expression est positive se trouvent ici, c'est-à-dire entre - 2 et 1 sur 2. Autrement dit, l'ensemble des solutions de mon équation, c'est l'intervalle qui va de - 2 jusqu'à 1 sur 2. Puisque cette expression est positive, c'est ce que je cherche ici entre - 2 et 12. Reste à savoir au niveau des bornes, est-ce que je prends 2 par exemple?\n\nEst-ce que je vais accepter 2? Si j'accepte 2, ça veut dire que l'expression est nulle, elle est égale à éciune expression nulle. Je veux qu'elle soit strictement supérieure à zé, donc je l'exclus. De la même manière, 1 ramène une expression nulle; on nen veut pas, on l'ex. Et bien voilà l'ensemble des solutions de notre inéquation: c'est l'intervalle ouvert l'intervalle ouvert 2 point-virgule 1. Voilà, cette séquence est terminée.",
+  "quality_checks": {
+    "no_raw_latex": true,
+    "no_markdown": true,
+    "no_creator_branding": true,
+    "no_youtube_noise": true,
+    "min_word_count_ok": true,
+    "has_paragraphs": true,
+    "passed": true,
+    "score": 1.0
+  },
+  "created_at": "2026-12-13T16:02:43+00:00"
+}
