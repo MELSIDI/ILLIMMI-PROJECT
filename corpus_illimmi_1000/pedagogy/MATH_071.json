@@ -1,0 +1,120 @@
+{
+  "id": "MATH_071",
+  "title": "Colinéarité de vecteurs et déterminant — Cours fondamental et définitions",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Construire des vecteurs colinéaires à partir d'égalités vectorielles (v = -4u et u = 3w) en analysant direction, sens et norme, puis démontrer algébriquement par substitution que deux vecteurs v et w sont colinéaires (v = -12w).",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "62Uh6UKz-Wk",
+  "youtube_url": "https://www.youtube.com/watch?v=62Uh6UKz-Wk",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "EXERCISE: Demonstrate that two vectors are collinear - Second",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 435,
+    "concepts_cles": [
+      "Colinéarité de deux vecteurs",
+      "Relation v égale k fois u",
+      "Direction, sens et norme",
+      "Vecteurs de sens contraires",
+      "Substitution algébrique",
+      "Démonstration de colinéarité"
+    ],
+    "ton": "clair, rigoureux et encourageant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Construire des vecteurs colinéaires et prouver leur colinéarité",
+        "summary": "Présenter un vecteur u tracé librement sur la feuille et annoncer les trois étapes de l'exercice : construire v tel que v égale moins 4 u, construire w tel que u égale 3 w, puis démontrer que v et w sont colinéaires.",
+        "support_visuel_suggere": "draw arrow",
+        "concepts_cles": [
+          "Vecteur u de référence",
+          "Colinéarité"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Question 1 : Analyser et construire le vecteur v tel que v égale moins 4 u",
+        "summary": "Déduire de v égale moins 4 u les trois informations géométriques (même direction, sens contraire à cause du signe moins, norme quatre fois plus grande) et tracer v au tableau.",
+        "support_visuel_suggere": "draw arrow + draw line + mouse move",
+        "concepts_cles": [
+          "Même direction",
+          "Sens opposé",
+          "Norme multipliée par 4"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Définition formelle de la colinéarité et rôle du réel k",
+        "summary": "Formaliser que deux vecteurs non nuls sont colinéaires s'il existe un réel k tel que l'un soit égal à k fois l'autre, ce qui signifie géométriquement qu'ils ont la même direction, le signe de k dictant le sens et la valeur de k dictant le rapport de longueurs.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Définition v égale k fois u",
+          "Signe et valeur absolue de k"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Question 2 : Construire le vecteur w tel que u égale 3 w",
+        "summary": "Transformer u égale 3 w en w égale 1 tiers de u pour lire les trois caractéristiques de w (même direction, même sens car le coefficient est positif, longueur trois fois plus petite que u) et le tracer.",
+        "support_visuel_suggere": "draw arrow + draw line + mouse move",
+        "concepts_cles": [
+          "Isolation de w",
+          "Coefficient positif 1 tiers",
+          "Division de longueur par 3"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Question 3 : Démontrer algébriquement que v et w sont colinéaires",
+        "summary": "Observer sur le dessin que v et w ont la même direction, puis le prouver rigoureusement en remplaçant u par 3 w dans v égale moins 4 u pour obtenir v égale moins 12 w.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Conjecture graphique",
+          "Substitution u égale 3 w",
+          "Preuve v égale moins 12 w"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Inverser le rapport de longueur ou confondre sens et direction",
+        "summary": "Démonter deux confusions classiques : croire que u égale 3 w rend w trois fois plus grand que u, et penser que deux vecteurs de sens opposés ne sont pas colinéaires.",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Piège du rapport 3 versus 1 tiers",
+          "Distinction direction et sens"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Construire et prouver une colinéarité sans hésitation",
+        "summary": "Récapituler la lecture en trois critères (direction, sens, norme) et la méthode de preuve par substitution pour exhiber une relation du type v égale k fois w.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Trois critères d'un vecteur",
+          "Preuve par substitution"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 685,
+  "clean_word_count": 1049,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours d'entraînement. Aujourd'hui, tu vas apprendre à construire des vecteurs à partir d'égalités de colinéarité, puis à démontrer rigoureusement que deux vecteurs sont colinéaires. Pour démarrer, traçons un vecteur u quelconque sur notre tableau : sur ta propre feuille ou ton cahier, peu importe si ton vecteur u est orienté un peu différemment, la méthode de construction et la démonstration fonctionneront exactement de la même manière. Nous allons répondre à trois questions progressives.\n\nAttaquons tout de suite la première question concrète : construire un vecteur v tel que vecteur v égale moins 4 vecteur u. Avant de poser la règle sur le tableau, tirons de cette égalité les trois informations géométriques qui définissent complètement le vecteur v. Premier élément : comme l'égalité s'écrit sous la forme vecteur v égale un nombre k multiplié par le vecteur u, ici avec k égale moins 4, les vecteurs v et u sont colinéaires, ce qui signifie qu'ils ont exactement la même direction, autrement dit des droites supports parallèles. Deuxième élément : observons le signe du coefficient dans moins 4 vecteur u. Il y a un signe moins devant le 4 ! Les vecteurs v et u ont donc la même direction, mais ils ne sont pas dans le même sens : ils sont de sens opposés. Troisième élément : observons le nombre 4 lui-même, qui nous renseigne sur la norme, c'est-à-dire la longueur. La norme du vecteur v est quatre fois supérieure à la norme du vecteur u : dit plus simplement, le vecteur v est quatre fois plus grand que le vecteur u. Nous avons maintenant tout ce qu'il faut pour le construire ! Traçons sur le tableau une flèche parallèle au vecteur u, orientée dans le sens contraire, en reportant quatre fois la longueur du vecteur u bout à bout. Regarde notre résultat : voici le vecteur v, colinéaire à u, de sens opposé à u, et quatre fois plus long que u.\n\nFormalisons maintenant cette notion essentielle. Deux vecteurs non nuls u et v sont dits colinéaires lorsqu'il existe un nombre réel k tel que vecteur v égale k multiplié par vecteur u. Géométriquement, cela signifie exactement que les deux vecteurs ont la même direction. Le signe du réel k indique leur sens : si k est positif, ils ont le même sens ; si k est négatif, ils sont de sens contraires. Quant à la valeur numérique de k sans son signe, elle donne le rapport entre leurs longueurs.\n\nPassons à la deuxième question : construire un vecteur w tel que vecteur u égale 3 vecteur w. Attention ici, c'est le vecteur w que nous voulons construire à partir du vecteur u connu ! Exprimons donc w en fonction de u en divisant par 3 de chaque côté : puisque vecteur u égale 3 vecteur w, cela équivaut à écrire vecteur w égale 1 tiers du vecteur u. Analysons aussitôt les trois caractéristiques de notre vecteur w par rapport au vecteur u. Premièrement, w est égal à un nombre fois u, donc les vecteurs w et u sont colinéaires et ont la même direction. Deuxièmement, le coefficient 1 tiers est positif, donc cette fois-ci les deux vecteurs w et u sont dans le même sens. Troisièmement, la norme de w est trois fois plus petite que la norme de u : w mesure exactement un tiers de la longueur de u. Dessinons donc au tableau le vecteur w, parallèle à u, pointant dans le même sens que u, mais avec une longueur trois fois plus petite que celle de u. Notre vecteur w est parfaitement en place.\n\nNous arrivons maintenant à la troisième et dernière question : que peut-on dire des vecteurs v et w, et comment le démontrer ? Observons d'abord notre figure au tableau : cela saute aux yeux ! Les vecteurs v et w sont tous les deux parallèles au vecteur u, donc ils ont la même direction : ils semblent manifestement colinéaires. Mais en mathématiques, constater sur un dessin ne suffit pas : prouvons-le rigoureusement par le calcul ! C'est très rapide et très élégant en utilisant nos deux égalités de départ : nous savons d'une part que vecteur v égale moins 4 vecteur u, et d'autre part que vecteur u égale 3 vecteur w. Il suffit de remplacer le vecteur u par 3 vecteur w dans la première égalité ! Traçons une flèche de substitution au tableau : nous écrivons vecteur v égale moins 4 multiplié par 3 vecteur w. Calculons le produit des nombres : moins 4 multiplié par 3 donne moins 12. Nous obtenons ainsi vecteur v égale moins 12 vecteur w ! Cette écriture est exactement de la forme vecteur v égale k multiplié par vecteur w, avec k égale moins 12 : c'est la définition même de la colinéarité. Nous venons donc de démontrer avec une rigueur absolue que les vecteurs v et w sont colinéaires.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui piègent souvent les élèves en évaluation. Premièrement, devant l'égalité vecteur u égale 3 vecteur w, on pourrait croire que le vecteur w doit être trois fois plus long que le vecteur u parce que le chiffre 3 se trouve à côté de w, mais en réalité il faut trois vecteurs w pour égaler un seul vecteur u : donc w vaut un tiers de u et est trois fois plus petit que u ! Deuxièmement, devant vecteur v égale moins 4 vecteur u, on pourrait croire que le signe moins empêche les vecteurs d'être colinéaires parce qu'ils sont de sens contraires, mais en réalité la colinéarité ne porte que sur la direction : deux vecteurs parallèles de sens opposés restent parfaitement colinéaires.\n\nEn synthèse, pour maîtriser la colinéarité de deux vecteurs, retiens ce double réflexe. Pour construire un vecteur défini par une relation de colinéarité, isole le vecteur inconnu puis lis successivement les trois critères : direction parallèle, sens donné par le signe du coefficient, et longueur donnée par sa valeur numérique. Et pour démontrer que deux vecteurs sont colinéaires à partir d'un vecteur intermédiaire u, substitue l'une des égalités dans l'autre afin d'exhiber directement une relation de la forme vecteur v égale k multiplié par vecteur w. Bravo pour ton travail et à très bientôt pour la suite !",
+  "created_at": "2026-12-13T18:09:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:49+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (1049w vs 685w raw, v=-4u, u=3w -> w=(1/3)u, proof v=-12w, Whisper loop purged), 0 phonetic/LaTeX/Markdown/noise leaks, 9 visual anchors, 7-section layer1_plan (1/7 text), concrete Q1 before definition, explicit erreur_frequente."
+}

@@ -6,23 +6,113 @@
   "domain": "Algèbre & Équations",
   "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Méthode pas à pas : Comment résoudre un problème de Résolution d'inéquations et tableaux de signes (Algèbre & Équations, Seconde).",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
   "youtube_video_id": "EFgwA5f6-40",
   "youtube_url": "https://www.youtube.com/watch?v=EFgwA5f6-40",
   "youtube_channel": "Yvan Monka",
   "youtube_video_title": "Solve a product equation (1) - Second",
-  "raw_word_count": 345,
-  "clean_word_count": 351,
-  "narration_pedagogique": "Bonjour dans cette séquence tu vas apprendre à résoudre une équation produit. Alors voilà l'équation produit qu'on souhaiterait résoudre ici 3x - 3 facteur 2x plus 5 égal 0 bon déjà qu'est-ce que c'est qu'une équation produit équation produit et bien c'est une équation la forme px facteur de qx ég à 0. Donc c'està-dire c'est le produit de deux expressions qui dépendent de X multiplie qui est égal à 0. Alors qui est égal à 0 ça c'est fondamental pour parler d'équation produit puisque l'équation produit va se résoudre de la manière suivante. On va dire que si tu as le produit de deux expressions on peut même dire de deux nombres c'est plus simple de deux nombres qui est égal à 0 et bien forcément.\n\nIl y en a au moins un des deux qui est égal à 0 et c'est pour ça que la propriété. Nous dit si px x qx égal 0 et bien soit on a px ég à 0 soit on a qx ég 0 ça. C'est très pratique parce que pour résoudre et bien cette équation on va être mené à résoudre deux petites équations 3x - 3 égal 0 ou 2x plus 5 égal 0 et là. Ici ce sont deux expressions du premier degré qui ne posent pas de problème au niveau de la résolution et bien on va y aller 3x - 3 égal 0 ça nous dit que 3x est ég à 3.\n\nCe qui signifie que X est ég à 3 sur 3 ou encore que X est ég à 1 pour la deè et bien 2x plus 5 est é= à 0 soit 2X est ég - 5 et. Donc X est ég à - 5 de c'est terminé on a nos deux solutions queon peut noter S comme solution entreacolade et bien nos deux solutions sont 1 et - 5 sur 2 par convention on met toujours le plus petit devant c'est-à-dire le nombre négatif ici. Donc - 5 sur 2 Suivi de 1 les solutions sont 5 sur 2 et 1 voilà cette séquence est terminée.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 377,
+    "concepts_cles": [
+      "Équation produit nul",
+      "Facteurs du premier degré",
+      "Règle du produit nul",
+      "Équation du premier degré",
+      "Ensemble des solutions",
+      "Ordre croissant des solutions"
+    ],
+    "ton": "bienveillant, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Reconnaître une équation produit nul",
+        "summary": "Présentation de l'équation produit (3x - 3)(2x + 5) = 0 au tableau et mise en évidence visuelle des deux facteurs multipliés et du zéro à droite.",
+        "support_visuel_suggere": "draw arrow + draw polygone (encadrement visuel des deux facteurs et du zéro)",
+        "concepts_cles": [
+          "Équation produit nul",
+          "Facteurs"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Résolution d'une équation du premier degré",
+        "summary": "Rappel bref sur la manière d'isoler x dans une équation simple du premier degré et sur le rôle particulier du nombre zéro dans une multiplication.",
+        "support_visuel_suggere": "draw line + draw arrow (schéma d'isolement de l'inconnue x)",
+        "concepts_cles": [
+          "Équation du premier degré",
+          "Multiplication par zéro"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Quand le produit de deux nombres vaut zéro",
+        "summary": "Intuition numérique sur un produit de deux nombres égal à zéro avant toute généralisation, puis lien direct avec les deux facteurs 3x - 3 et 2x + 5.",
+        "support_visuel_suggere": "draw arrow + draw circle (diagramme de séparation en deux branches)",
+        "concepts_cles": [
+          "Produit de deux nombres nul",
+          "Facteur nul"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition et propriété du produit nul",
+        "summary": "Énoncé rigoureux d'une équation produit P(x) * Q(x) = 0 et de la propriété fondamentale : P(x) = 0 ou Q(x) = 0, en insistant sur la nécessité absolue d'avoir zéro dans le membre de droite.",
+        "support_visuel_suggere": "text (encadré formel de la définition et de la propriété en LaTeX)",
+        "concepts_cles": [
+          "Forme P(x) fois Q(x) égale 0",
+          "Propriété du produit nul"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas de la résolution",
+        "summary": "Résolution détaillée des deux équations 3x - 3 = 0 et 2x + 5 = 0 en deux colonnes parallèles, puis placement des solutions -5/2 et 1 sur une droite graduée pour les classer par ordre croissant.",
+        "support_visuel_suggere": "draw line + draw arrow (résolution en deux branches puis axe gradué ordonnant -5/2 et 1)",
+        "concepts_cles": [
+          "Résolution en deux branches",
+          "Ensemble S des solutions",
+          "Ordre croissant"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes à éviter en contrôle",
+        "summary": "Démontage des deux pièges classiques : développer l'expression au lieu d'utiliser la forme factorisée, et appliquer la règle lorsque le membre de droite est différent de zéro.",
+        "support_visuel_suggere": "draw line + draw arrow (comparaison visuelle entre membre de droite égal à 0 et différent de 0)",
+        "concepts_cles": [
+          "Piège du développement",
+          "Membre de droite non nul"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse et lien vers les tableaux de signes",
+        "summary": "Récapitulatif en trois réflexes de la méthode de résolution d'une équation produit nul et ouverture vers l'étude du signe d'un produit pour les inéquations.",
+        "support_visuel_suggere": "draw arrow + draw polygone (organigramme récapitulatif en 3 étapes)",
+        "concepts_cles": [
+          "Méthode complète",
+          "Transition vers les tableaux de signes"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:55+00:00"
+  "raw_word_count": 345,
+  "clean_word_count": 924,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à résoudre pas à pas une équation produit nul, une compétence absolument fondamentale en classe de seconde qui te servira ensuite pour construire tous tes tableaux de signes et résoudre tes inéquations.\n\nÉcrivons à gauche l'équation que nous souhaitons résoudre aujourd'hui : entre parenthèses 3 x moins 3, facteur de entre parenthèses 2 x plus 5, égale 0. Observons bien la structure de cette écriture. Encadrons à droite le premier bloc 3 x moins 3 et le second bloc 2 x plus 5 : ils sont multipliés entre eux, et tout ce produit est égal à 0.\n\nAvant de nous lancer dans la résolution, faisons un bref rappel de ce que tu sais déjà faire. Tu sais résoudre sans difficulté une équation simple du premier degré, où l'inconnue x apparaît à la puissance 1 : il suffit d'isoler x d'un côté du signe égal en ajoutant, soustrayant, multipliant ou divisant les deux membres par un même nombre non nul. Tu connais aussi une propriété très particulière du nombre zéro dans la multiplication : zéro multiplié par n'importe quel nombre donne toujours zéro.\n\nPartons justement d'un exemple concret tout simple avec deux nombres, avant d'énoncer la règle générale. Imagine que je pense à deux nombres et que je te dise simplement que leur produit est égal à 0. Par exemple, 0 fois 7 égale 0, ou bien moins 4 fois 0 égale 0. Est-il possible de multiplier deux nombres différents de zéro et d'obtenir 0 ? Jamais ! Si le produit de deux nombres vaut 0, alors forcément l'un au moins des deux nombres est égal à 0. Regarde maintenant notre équation concrète : 3 x moins 3 multiplié par 2 x plus 5 égale 0. Pour que ce produit de deux expressions dépendant de x soit égal à 0, il faut et il suffit que le premier facteur 3 x moins 3 soit égal à 0, ou que le second facteur 2 x plus 5 soit égal à 0.\n\nÉnonçons maintenant la définition et la propriété formelles à retenir. Une équation produit nul est une équation de la forme P de x facteur de Q de x égale 0, c'est-à-dire le produit de deux expressions dépendant de x qui est égal à 0. Retiens bien ce point crucial : avoir égale 0 à droite est absolument fondamental pour parler d'équation produit nul. La propriété du produit nul nous dit alors : si P de x fois Q de x égale 0, alors soit P de x égale 0, soit Q de x égale 0.\n\nCette propriété est extrêmement pratique, car elle transforme immédiatement notre équation produit en deux petites équations du premier degré très simples à résoudre. Traçons à droite deux flèches qui séparent notre équation en deux branches distinctes : à gauche 3 x moins 3 égale 0, ou à droite 2 x plus 5 égale 0.\n\nRésolvons d'abord la première équation : 3 x moins 3 égale 0. En ajoutant 3 de chaque côté, cela nous donne 3 x égale 3. Nous divisons ensuite chaque membre par 3, ce qui signifie que x est égal à 3 divisé par 3, ou encore tout simplement x égale 1. Voilà notre première solution.\n\nPassons à la seconde équation : 2 x plus 5 égale 0. En soustrayant 5 de chaque côté, nous obtenons 2 x égale moins 5. Nous divisons ensuite par 2, ce qui donne x égale moins 5 demis. Voilà notre seconde solution.\n\nC'est terminé pour les calculs, il ne reste plus qu'à rédiger proprement l'ensemble des solutions, que l'on note grand S comme solution, entre accolades. Nos deux solutions sont 1 et moins 5 demis. Traçons à droite un petit axe gradué et plaçons-y moins 5 demis, qui vaut moins 2 virgule 5, à gauche de 0, et le nombre 1 à droite de 0. Par convention en mathématiques, on écrit toujours les solutions de la plus petite à la plus grande, c'est-à-dire le nombre négatif devant ici : donc moins 5 demis point-virgule 1. L'ensemble des solutions est donc grand S égale accolade moins 5 demis point-virgule 1 accolade.\n\nPrenons un instant pour repérer deux erreurs fréquentes qui font perdre des points en contrôle. Premièrement, on pourrait croire que pour résoudre 3 x moins 3 facteur de 2 x plus 5 égale 0, il faut commencer par tout développer, mais en réalité c'est un piège redoutable : en développant, tu ferais apparaître du x au carré et tu te retrouverais bloqué face à une équation du second degré. Il faut au contraire garder précieusement la forme factorisée ! Deuxièmement, on pourrait croire que la règle du produit nul fonctionne même si le membre de droite vaut un autre nombre, par exemple 1 ou 5, mais en réalité c'est complètement faux : si le produit de deux nombres vaut 5, aucun des deux ne vaut forcément 5. La règle ne s'applique que lorsque le membre de droite est rigoureusement égal à 0.\n\nPour conclure ce cours, retenons trois réflexes simples et efficaces. Premièrement, vérifie que ton équation est bien un produit de facteurs égal à 0. Deuxièmement, applique la propriété du produit nul pour résoudre séparément chaque petite équation du premier degré. Troisièmement, présente l'ensemble des solutions grand S entre accolades en classant les valeurs par ordre croissant. Maîtriser cette recherche des valeurs qui annulent chaque facteur est exactement la première étape dont tu auras besoin dans le prochain cours pour dresser un tableau de signes et résoudre une inéquation produit.",
+  "created_at": "2026-12-13T17:55:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:07:53+00:00",
+  "certification_notes": "Certified Wave 1C: full teacher pedagogy preserved (924w vs 345w raw, product equation + ordered solution set), 0 phonetic/LaTeX/Markdown/noise leaks, 6 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

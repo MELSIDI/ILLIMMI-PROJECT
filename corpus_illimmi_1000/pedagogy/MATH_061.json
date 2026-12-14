@@ -1,0 +1,124 @@
+{
+  "id": "MATH_061",
+  "title": "Vecteurs du plan et translation — Cours fondamental et définitions",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Apprendre à lire graphiquement les coordonnées d'un vecteur dans un repère O I J en construisant un chemin à l'aide des vecteurs de base i et j, y compris avec des coordonnées négatives ou nulles.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "8PyiMHtp1fE",
+  "youtube_url": "https://www.youtube.com/watch?v=8PyiMHtp1fE",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Reading the coordinates of a vector - Second",
+  "layer1_plan": {
+    "subject": "Lecture graphique des coordonnées d'un vecteur dans un repère O I J",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 510,
+    "concepts_cles": [
+      "Coordonnées d'un vecteur",
+      "Repère O I J",
+      "Vecteurs de base i et j",
+      "Origine et extrémité d'un vecteur",
+      "Déplacement horizontal et vertical",
+      "Vecteur colinéaire à un axe"
+    ],
+    "ton": "pédagogique, concret, clair et progressif",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Lire les coordonnées de vecteurs dans un repère O I J",
+        "summary": "Présenter les trois vecteurs u, v et w placés dans un repère O I J et l'objectif de traduire chaque flèche en un couple de coordonnées.",
+        "support_visuel_suggere": "draw 2drep + draw arrow",
+        "concepts_cles": [
+          "Repère O I J",
+          "Vecteurs u, v et w",
+          "Traduction numérique d'un déplacement"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Construire le chemin du vecteur u",
+        "summary": "Partir de l'origine du vecteur u et enchaîner trois vecteurs i puis un vecteur j jusqu'à son extrémité pour lire ses coordonnées 3 et 1.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + draw path",
+        "concepts_cles": [
+          "Chemin de vecteurs i et j",
+          "Vecteur u de coordonnées 3 et 1",
+          "Alignement avec l'extrémité"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Méthode générale : Décomposition selon les vecteurs de base i et j",
+        "summary": "Formaliser la lecture des coordonnées (x ; y) d'un vecteur comme le nombre signé de vecteurs i à l'horizontale puis de vecteurs j à la verticale.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Vecteurs de base i et j",
+          "Abscisse et ordonnée d'un vecteur",
+          "Convention de signe"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Application avec une coordonnée négative : Le vecteur v",
+        "summary": "Tracer le chemin depuis l'origine du vecteur v en reculant d'un vecteur i (-1) puis en montant de deux vecteurs j (+2) pour lire (-1 ; 2).",
+        "support_visuel_suggere": "draw 2drep + draw arrow + draw path",
+        "concepts_cles": [
+          "Sens opposé au vecteur i",
+          "Coordonnée négative",
+          "Vecteur v de coordonnées -1 et 2"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Cas particulier colinéaire à l'axe vertical : Le vecteur w",
+        "summary": "Montrer que le vecteur w est colinéaire au vecteur j donc comporte zéro vecteur i et moins deux vecteurs j, donnant les coordonnées (0 ; -2).",
+        "support_visuel_suggere": "draw 2drep + draw arrow + mouse move",
+        "concepts_cles": [
+          "Colinéarité avec le vecteur j",
+          "Première coordonnée nulle",
+          "Vecteur w de coordonnées 0 et -2"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Sens de parcours et ordre des coordonnées",
+        "summary": "Signaler le piège de partir de la flèche au lieu de l'origine, ainsi que la confusion entre 0 en première ou en deuxième coordonnée.",
+        "support_visuel_suggere": "draw 2drep + mouse move",
+        "concepts_cles": [
+          "Inversion origine-extrémité",
+          "Erreur de signe",
+          "Ordre horizontal puis vertical"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Le réflexe en trois temps sur le quadrillage",
+        "summary": "Récapituler la méthode visuelle infaillible pour lire sans erreur les coordonnées de tout vecteur dans un repère.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Origine vers extrémité",
+          "Horizontal selon i",
+          "Vertical selon j"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 607,
+  "clean_word_count": 1223,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de géométrie de seconde. Aujourd'hui, tu vas apprendre à lire graphiquement les coordonnées d'un vecteur dans un repère. Traçons à droite un repère O I J muni de son quadrillage et de ses deux vecteurs de base : le vecteur i, qui correspond à un pas d'une unité vers la droite, et le vecteur j, qui correspond à un pas d'une unité vers le haut. Dans ce repère, nous disposons de trois vecteurs dessinés à différents endroits : le vecteur u, le vecteur v et le vecteur w. Notre mission est de lire avec précision les coordonnées de chacun de ces trois vecteurs.\n\nCommençons tout de suite par un exemple concret avec le premier vecteur, le vecteur u, pour bien ressentir la technique. Comment relier son point de départ, appelé son origine, à sa pointe de flèche, appelée son extrémité, en suivant uniquement les lignes du quadrillage ? Partons de l'origine du vecteur u et commençons par tracer des vecteurs i mis bout à bout vers la droite. Plaçons un premier vecteur i, puis un deuxième vecteur i, puis un troisième vecteur i, et là nous nous arrêtons ! Pourquoi s'arrêter exactement après trois vecteurs i ? Observons la figure : nous arrivons exactement à la même verticale que l'extrémité du vecteur u, il n'est donc pas nécessaire d'aller plus loin. Nous pouvons déjà noter 3 vecteurs i pour ce trajet horizontal. Continuons maintenant notre chemin à la verticale pour rejoindre la pointe du vecteur u à l'aide du vecteur j : dessinons un vecteur j vers le haut, et un seul suffit pour atteindre exactement l'extrémité du vecteur u ! Notre chemin complet est donc formé de 3 vecteurs i suivis de 1 vecteur j. En récupérant simplement ces deux nombres, nous lisons immédiatement les coordonnées du vecteur u : trois vecteurs i donnent 3 comme première coordonnée, et un vecteur j donne 1 comme deuxième coordonnée. Le vecteur u a donc pour coordonnées 3 et 1.\n\nPosons maintenant clairement la règle générale que nous venons de découvrir. Dans un repère O I J dirigé par les vecteurs de base i et j, lire les coordonnées d'un vecteur consiste à construire un chemin qui part toujours de l'origine du vecteur et qui rejoint son extrémité en mettant bout à bout des vecteurs i à l'horizontale, puis des vecteurs j à la verticale. La première coordonnée, que l'on appelle l'abscisse du vecteur, indique le nombre de vecteurs i utilisés : elle est positive si l'on avance vers la droite dans le sens du vecteur i, négative si l'on recule vers la gauche dans le sens opposé, et égale à 0 s'il n'y a aucun déplacement horizontal. La deuxième coordonnée, appelée l'ordonnée du vecteur, indique le nombre de vecteurs j utilisés : elle est positive si l'on monte dans le sens du vecteur j, négative si l'on descend dans le sens opposé, et égale à 0 s'il n'y a aucun déplacement vertical.\n\nAppliquons cette méthode au deuxième vecteur : le vecteur v. Regardons bien sa position dans notre repère O I J. Nous repartons de l'origine du vecteur v et nous voulons d'abord avancer horizontalement avec des vecteurs i pour nous aligner avec la pointe de sa flèche. Mais observons ce qui se passe si nous traçons un vecteur i vers la droite : nous partons du mauvais côté ! Nous nous éloignons de la flèche, nous n'avons donc aucune chance de nous aligner avec elle. L'idéal est évidemment de partir dans l'autre sens, vers la gauche. Et en mathématiques, nous en avons tout à fait le droit : pour indiquer ce changement de sens, nous construisons moins 1 vecteur i, autrement dit l'opposé du vecteur i. Traçons cette flèche d'une unité vers la gauche depuis l'origine du vecteur v. Nous voici maintenant parfaitement alignés à la verticale de l'extrémité du vecteur v ! Il ne reste plus qu'à remonter vers la pointe de la flèche à l'aide du vecteur j : plaçons un premier vecteur j vers le haut, puis un deuxième vecteur j vers le haut. Nous avons atteint l'extrémité du vecteur v grâce à 2 vecteurs j. Lisons alors ce que raconte notre chemin : nous avons commencé par faire moins 1 vecteur i, donc la première coordonnée vaut moins 1 ; puis nous avons fait 2 vecteurs j, donc la deuxième coordonnée vaut 2. Le vecteur v a donc pour coordonnées moins 1 et 2.\n\nPassons maintenant au troisième et dernier vecteur : le vecteur w, qui est un cas particulier très instructif. Pointons du regard l'origine du vecteur w sur le tableau. Si nous essayons de commencer par construire des vecteurs i vers la droite, nous voyons tout de suite que nous nous éloignons de plus en plus de l'extrémité du vecteur w. Et si nous essayons de partir vers la gauche avec moins un vecteur i, c'est exactement pareil : nous nous éloignons encore de l'extrémité ! Pourquoi cela arrive-t-il ? Tout simplement parce qu'ici il ne faut construire aucun vecteur i : le vecteur w est parfaitement vertical, il est colinéaire au vecteur j. Il n'y a donc aucun déplacement horizontal, c'est-à-dire 0 vecteur i. Même si un déplacement nul ne se trace pas, il est très utile de l'écrire mentalement pour bien comprendre que la première coordonnée du vecteur w est 0. Regardons maintenant le déplacement vertical pour rejoindre l'extrémité du vecteur w en partant de son origine. Dessinons les vecteurs j juste à côté du vecteur w pour bien les distinguer : nous devons descendre de deux unités. Attention, ces deux flèches sont orientées vers le bas, donc dans le sens opposé au vecteur j ! Autrement dit, nous avons ici moins 2 vecteurs j. Cela signifie immédiatement que la deuxième coordonnée du vecteur w est moins 2. Les coordonnées du vecteur w sont donc 0 et moins 2.\n\nAvant de conclure, arrêtons-nous sur deux erreurs très fréquentes en contrôle pour les éviter définitivement. Première erreur : on pourrait croire que l'on peut commencer son chemin indifféremment par la pointe de la flèche du vecteur pour revenir vers son origine. Mais en réalité, un vecteur est toujours orienté de son origine vers son extrémité : si tu parcours le chemin à l'envers, tu obtiens exactement les signes opposés et tes deux coordonnées deviennent fausses ! Deuxième piège classique, justement sur un vecteur vertical comme le vecteur w : on pourrait croire que la coordonnée nulle se place à la fin, et écrire moins 2 et 0 au lieu de 0 et moins 2. Mais en réalité, la première coordonnée correspond toujours au déplacement horizontal selon le vecteur i, et la seconde au déplacement vertical selon le vecteur j : un vecteur purement vertical a donc toujours 0 en première coordonnée.\n\nEn synthèse, garde toujours en tête ce réflexe simple en trois temps devant n'importe quel vecteur dans un repère O I J : pars systématiquement de son origine sans jamais inverser le sens, compte d'abord ton déplacement horizontal selon le vecteur i avec un plus vers la droite ou un moins vers la gauche, puis compte ton déplacement vertical selon le vecteur j avec un plus vers le haut ou un moins vers le bas. Tu obtiendras à chaque fois les coordonnées exactes de ton vecteur sans aucune hésitation.",
+  "created_at": "2026-12-13T17:46:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:57:04+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1223w vs 607w raw, u(3;1), v(-1;2), w(0;-2) in O I J), 0 phonetic/LaTeX/Markdown/unspaced-cluster/noise leaks, 16 visual anchors, 7-section layer1_plan (1/7 text), concrete example before rule, explicit erreur_frequente."
+}

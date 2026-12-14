@@ -6,23 +6,113 @@
   "domain": "Algèbre & Équations",
   "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Exemple guidé et calcul détaillé : Résolution d'inéquations et tableaux de signes en pratique (Algèbre & Équations, Seconde).",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
   "youtube_video_id": "qoNLr9NkvUE",
   "youtube_url": "https://www.youtube.com/watch?v=qoNLr9NkvUE",
   "youtube_channel": "Yvan Monka",
   "youtube_video_title": "Solve a product inequality - Second",
-  "raw_word_count": 533,
-  "clean_word_count": 546,
-  "narration_pedagogique": "Bonjour. Dans ce cours, tu vas apprendre à résoudre une inéquation en étudiant le signe d'un produit. Voilà l'inéquation avec laquelle tu vas travailler. 3 - 6x facteur de x plus 2 supérieur strictement à 0. Donc il s'agit bien d'un produit. Et bien pour résoudre cette inéquation, le plus simple est de construire un tableau de signe pour cette expression là et d'extraire dans ce tableau de signe simplement les valeurs du x où c'est strictement positif.\n\nAlors, allons-y, construisons ce tableau de signe. Je vais passer un peu plus vite sur la façon de compléter un tableau de signe puisqu'il existe une vidéo qui explique en détail comment réaliser un tableau de signe. Donc, commençons par chercher les zéos de nos deux facteurs. 3 - 6x égal 0 - 6x é= - 3. Donc x est ég à - 3 sur - 6, c'est-à-dire les deux moins s'en vont, il reste 3 sur 6 ou tout simplement 1 sur 2.\n\nDonc on a déjà une valeur x égal 1 sur 2 qui figurera dans le tableau de signe. On l'écrit pas encore. La deè facteur x plus 2 est ég à 0 c'est-à-dire x est ég à - 2. Deè valeur x est ég. On les écrit toujours dans l'ordre croissant. Donc d'abord - 2 puis vient 12.\n\nVoilà. Donc on va placer maintenant les zéros de chacun de nos deux facteurs. Et bien - 6 est égal à 0 lorsque x est ég à 1 sur 2. 3x - 6 é= 0 pour x égal 1 sur 2. X plus 2 est é= 0 pour x égal - 2. X plus 2 est ég à 0 pour x égal - 2.\n\nDonc si celui-ci s'annule, le tout s'annule. Si celui-ci s'annule, le tout s'annule. Reste maintenant à placer les signes sur chacune des lignes. Bien. Ici, le coefficient devant le x est négatif. Donc je vais commencer par un plus.\n\nJe passe au zéro, je deviens moins. Ici, le coefficient devant le x, il n'est pas écrit. C'est donc 1, il est positif. Donc je commence par un moins, je m'annule, je deviens plus. Ensuite, on applique la règle des signes pour compléter la dernière ligne, celle qui va nous intéresser d'ailleurs. Plus par moins, moins, plus par plus, plus moins par plus moins.\n\nVoilà. Et bien moi ce que je cherche c'est les valeurs du x pour lesquelles l'expression est positive. Bien les valeurs du x pour lesquelles l'expression est positive se trouvent ici, c'est-à-dire entre - 2 et 1 sur 2. Autrement dit, l'ensemble des solutions de mon équation, c'est l'intervalle qui va de - 2 jusqu'à 1 sur 2. Puisque cette expression est positive, c'est ce que je cherche ici entre - 2 et 12. Reste à savoir au niveau des bornes, est-ce que je prends 2 par exemple?\n\nEst-ce que je vais accepter 2? Si j'accepte 2, ça veut dire que l'expression est nulle, elle est égale à éciune expression nulle. Je veux qu'elle soit strictement supérieure à zé, donc je l'exclus. De la même manière, 1 ramène une expression nulle; on nen veut pas, on l'ex. Et bien voilà l'ensemble des solutions de notre inéquation: c'est l'intervalle ouvert l'intervalle ouvert 2 point-virgule 1. Voilà, cette séquence est terminée.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 641,
+    "concepts_cles": [
+      "Inéquation produit",
+      "Tableau de signes",
+      "Racines d'une fonction affine",
+      "Coefficient directeur",
+      "Règle des signes d'un produit",
+      "Intervalle ouvert et bornes exclues"
+    ],
+    "ton": "bienveillant, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Résoudre une inéquation produit par son signe",
+        "summary": "Présentation de l'inéquation produit (3 - 6x)(x + 2) > 0 et mise en évidence de l'objectif : trouver toutes les valeurs de x rendant ce produit strictement positif.",
+        "support_visuel_suggere": "draw arrow + draw polygone (mise en valeur des deux facteurs et du signe strictement supérieur à 0)",
+        "concepts_cles": [
+          "Inéquation produit",
+          "Signe strictement positif"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Signe d'une expression affine et règle des signes",
+        "summary": "Rappel rapide sur le signe d'une expression affine a x + b selon le signe du coefficient a devant x, et sur la règle des signes de la multiplication.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc (mini-représentation d'une droite croissante et d'une droite décroissante coupant l'axe des abscisses)",
+        "concepts_cles": [
+          "Signe d'une fonction affine",
+          "Règle des signes"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Tester quelques valeurs avant de dresser le tableau",
+        "summary": "Test numérique de x = 0 (produit positif, solution) et x = 1 (produit négatif, non solution) sur un axe gradué pour motiver l'usage du tableau de signes.",
+        "support_visuel_suggere": "draw line + draw circle (axe gradué plaçant les points tests x = 0 accepté et x = 1 rejeté)",
+        "concepts_cles": [
+          "Test de valeurs numériques",
+          "Motivation du tableau de signes"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Méthode générale : Structure d'un tableau de signes de produit",
+        "summary": "Présentation rigoureuse de la démarche complète : recherche des zéros de chaque facteur, classement par ordre croissant, remplissage des signes par ligne, puis synthèse sur la ligne du produit.",
+        "support_visuel_suggere": "text (récapitulatif structuré des étapes de la méthode du tableau de signes)",
+        "concepts_cles": [
+          "Méthode du tableau de signes",
+          "Ordre croissant des racines"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas : Calcul des zéros et tableau complet",
+        "summary": "Résolution de 3 - 6x = 0 (x = 1/2) et x + 2 = 0 (x = -2), construction progressive du tableau de signes, application de la règle des signes et lecture de l'intervalle solution ]-2 ; 1/2[.",
+        "support_visuel_suggere": "draw line + draw path + mouse move (construction complète du tableau de signes ligne par ligne et surlignage de la zone positive)",
+        "concepts_cles": [
+          "Zéros des facteurs",
+          "Règle des signes ligne par ligne",
+          "Lecture de l'ensemble solution"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Coefficient devant x et sens des crochets",
+        "summary": "Mise en garde explicite contre deux pièges classiques : confondre le 3 avec le coefficient de x dans 3 - 6x, et fermer les crochets en -2 ou 1/2 alors que l'inégalité est stricte.",
+        "support_visuel_suggere": "draw arrow + draw path (zoom sur les crochets ouverts en -2 et 1/2 sur un axe gradué et flèche sur le coefficient -6)",
+        "concepts_cles": [
+          "Coefficient négatif devant x",
+          "Inégalité stricte et bornes exclues"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse et réflexes d'examen",
+        "summary": "Bilan des cinq réflexes essentiels pour réussir toute inéquation produit sans erreur et ouverture vers les inéquations quotients.",
+        "support_visuel_suggere": "draw polygone + draw arrow (fiche réflexe visuelle en 5 points clés)",
+        "concepts_cles": [
+          "Réflexes de résolution",
+          "Ouverture vers les quotients"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:43+00:00"
+  "raw_word_count": 533,
+  "clean_word_count": 1571,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à résoudre une inéquation en étudiant le signe d'un produit grâce à un outil incontournable du lycée : le tableau de signes.\n\nÉcrivons à gauche l'inéquation avec laquelle nous allons travailler : entre parenthèses 3 moins 6 x, facteur de entre parenthèses x plus 2, strictement supérieur à 0. Regardons attentivement cette expression. Il s'agit bien d'un produit de deux facteurs du premier degré, et nous voulons savoir pour quelles valeurs réelles de x ce produit est strictement positif.\n\nPour réussir cette étude sereinement, rappelons deux prérequis essentiels. D'une part, pour une expression affine de la forme a x plus b, son signe change exactement à l'endroit où elle s'annule : si le coefficient a devant x est positif, l'expression est d'abord négative puis positive ; si le coefficient a devant x est négatif, la droite descend, donc l'expression est d'abord positive puis négative. Traçons à droite deux petits repères pour bien visualiser une droite qui monte et une droite qui descend en traversant l'axe des abscisses. D'autre part, souviens-toi de la règle des signes de la multiplication : plus par plus donne plus, moins par moins donne plus, et deux signes contraires donnent moins.\n\nAvant de dérouler la méthode générale, faisons un test concret avec deux valeurs simples de x pour bien sentir ce que nous cherchons. Traçons à droite un axe gradué horizontal. Si nous choisissons x égale 0, le premier facteur vaut 3 moins 6 fois 0, soit 3, qui est positif, et le second facteur vaut 0 plus 2, soit 2, qui est positif. Leur produit vaut 3 fois 2, c'est-à-dire 6, qui est bien strictement supérieur à 0 : donc 0 est une solution ! Marquons en vert le point d'abscisse 0 sur notre axe. Essayons maintenant x égale 1 : le premier facteur vaut 3 moins 6 fois 1, soit moins 3, qui est négatif, et le second vaut 1 plus 2, soit 3, qui est positif. Le produit vaut moins 9, qui est négatif : donc 1 n'est pas solution ! Marquons en rouge le point d'abscisse 1. Bien sûr, il existe une infinité de nombres réels, nous ne pouvons pas tous les tester un par un.\n\nPour trouver toutes les solutions d'un seul coup et avec une rigueur totale, la méthode la plus simple et la plus sûre consiste à construire le tableau de signes complet du produit, puis à y lire les intervalles où le produit est strictement positif. Voici la marche à suivre : on commence toujours par chercher les valeurs de x qui annulent chacun des deux facteurs ; on les range par ordre croissant sur la première ligne du tableau entre moins l'infini et plus l'infini ; on place les zéros puis les signes sur la ligne de chaque facteur ; enfin, on applique la règle des signes sur la dernière ligne pour obtenir le signe du produit et en extraire l'ensemble des solutions.\n\nAllons-y pas à pas et construisons ensemble le tableau de signes de notre expression 3 moins 6 x facteur de x plus 2.\n\nPremière étape : cherchons les zéros de nos deux facteurs. Commençons par le premier facteur : 3 moins 6 x égale 0. En retirant 3 de chaque côté, nous obtenons moins 6 x égale moins 3. Nous divisons alors par moins 6 : x est égal à moins 3 divisé par moins 6. Les deux signes moins se simplifient et s'en vont, il reste 3 sur 6, ou tout simplement un demi en divisant le numérateur et le dénominateur par 3. Nous avons donc déjà une première valeur, x égale un demi, qui figurera dans le tableau de signes. Mais attention : nous ne l'écrivons pas encore dans le tableau, car nous devons d'abord connaître la seconde valeur pour les ranger dans le bon ordre !\n\nCherchons maintenant le zéro du second facteur : x plus 2 égale 0, ce qui donne immédiatement x égale moins 2. Nous connaissons nos deux valeurs remarquables : un demi et moins 2.\n\nDessinons à droite le squelette de notre tableau de signes avec quatre lignes : la ligne de x qui va de moins l'infini à plus l'infini, la ligne du facteur 3 moins 6 x, la ligne du facteur x plus 2, et enfin la ligne du produit 3 moins 6 x facteur de x plus 2. Sur la première ligne, nous écrivons toujours les valeurs dans l'ordre croissant, de la plus petite à la plus grande : donc d'abord moins 2, puis un demi. Traçons deux traits verticaux sous moins 2 et sous un demi pour découper le tableau en trois colonnes.\n\nPlaçons maintenant les zéros de chacun de nos deux facteurs. Nous avons trouvé que 3 moins 6 x est égal à 0 lorsque x est égal à un demi : nous plaçons donc un zéro sur la ligne de 3 moins 6 x, exactement sous la valeur un demi. De même, x plus 2 est égal à 0 lorsque x est égal à moins 2 : nous plaçons donc un zéro sur la ligne de x plus 2, exactement sous moins 2. Descendons maintenant à la dernière ligne, celle du produit. Si le premier facteur s'annule, tout le produit s'annule ; et si le second facteur s'annule, tout le produit s'annule également ! Nous reportons donc un zéro sous moins 2 et un zéro sous un demi sur la ligne du produit.\n\nIl nous reste à placer les signes sur chacune des lignes. Observons d'abord la ligne de 3 moins 6 x. Ici, le coefficient devant le x est moins 6 : il est négatif. Je commence donc par un signe plus à gauche, encore un signe plus dans la deuxième case, puis je passe au zéro en un demi et je deviens moins à droite. Passons à la ligne de x plus 2. Ici, le coefficient devant le x n'est pas écrit : c'est donc 1, qui est positif. Je commence donc par un signe moins à gauche, je m'annule au zéro en moins 2, puis je deviens plus dans la deuxième case et plus dans la troisième case.\n\nAppliquons maintenant la règle des signes colonne par colonne pour compléter la dernière ligne, celle qui va nous donner la réponse ! Dans la première colonne, entre moins l'infini et moins 2 : plus par moins donne moins. Dans la colonne centrale, entre moins 2 et un demi : plus par plus donne plus. Dans la dernière colonne, entre un demi et plus l'infini : moins par plus donne moins.\n\nNotre tableau de signes est maintenant complet ! Surlignons en vert sur le tableau la zone qui répond à notre question. Que cherchons-nous ? Nous cherchons les valeurs de x pour lesquelles l'expression 3 moins 6 x facteur de x plus 2 est strictement positive. Regardons la dernière ligne du tableau : l'expression est positive dans la colonne centrale, c'est-à-dire entre moins 2 et un demi. Autrement dit, l'ensemble des solutions de notre inéquation est l'intervalle qui va de moins 2 jusqu'à un demi.\n\nMais attention, ne concluons pas trop vite ! Il reste une étape décisive : choisir le sens des crochets au niveau des bornes moins 2 et un demi. Est-ce que j'accepte moins 2 dans mes solutions ? Si je prends x égale moins 2, le produit est nul, il est égal à 0. Or notre inéquation demande que l'expression soit strictement supérieure à 0 : nous ne voulons pas d'une expression nulle, donc nous excluons moins 2 avec un crochet tourné vers l'extérieur. De la même manière, la valeur un demi donne une expression nulle : nous n'en voulons pas non plus, donc nous l'excluons aussi avec un crochet tourné vers l'extérieur. L'ensemble des solutions de notre inéquation est donc grand S égale l'intervalle ouvert moins 2 point-virgule un demi.\n\nPrenons un moment pour bien ancrer deux erreurs fréquentes classiques en devoir surveillé. Premièrement, face à une expression écrite dans l'ordre 3 moins 6 x, on pourrait croire que le coefficient est positif parce qu'on voit le nombre 3 en premier, mais en réalité le coefficient qui compte est toujours celui qui multiplie x, ici moins 6, qui est négatif ! Si tu te trompes de coefficient, tous les signes de la ligne sont inversés et ton résultat final est faux. Deuxièmement, une fois la zone positive repérée dans le tableau, on pourrait croire que l'on peut fermer automatiquement les crochets autour de moins 2 et un demi, mais en réalité le sens des crochets dépend toujours du symbole de l'inéquation : dès que l'inégalité est stricte, les valeurs qui annulent le produit doivent impérativement être exclues.\n\nRécapitulons nos cinq réflexes essentiels pour réussir n'importe quelle inéquation produit. Premièrement, vérifie que tu as bien un produit comparé à 0. Deuxièmement, calcule le zéro de chaque facteur en résolvant chaque équation du premier degré. Troisièmement, range toujours les zéros par ordre croissant sur la première ligne du tableau. Quatrièmement, détermine le signe de chaque facteur en regardant attentivement le coefficient devant x, puis applique la règle des signes sur la ligne du produit. Cinquièmement, lis la zone demandée et ajuste soigneusement les crochets selon que l'inégalité est stricte ou large. Dans le prochain cours, nous utiliserons exactement cette même puissance du tableau de signes pour maîtriser les inéquations quotients, avec une nouveauté capitale : les valeurs interdites !",
+  "created_at": "2026-12-13T17:58:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:07:54+00:00",
+  "certification_notes": "Certified Wave 1C: full teacher pedagogy preserved (1571w vs 533w raw, product inequality + strict open interval), 0 phonetic/LaTeX/Markdown/noise leaks, 13 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

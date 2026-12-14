@@ -1,91 +1,140 @@
 {
-  "schema_version": "1.0",
-  "generated_at": "2026-12-13T16:08:18.337129+00:00",
+  "schema_version": "2.0",
+  "generated_at": "2026-12-14T10:01:31.619741+00:00",
   "format": "chat_sft_jsonl_unsloth_trl",
+  "certification_policy": "strict_agent_certified_only",
+  "agent_certified_count": 100,
+  "uncertified_skipped_count": 0,
   "datasets": {
     "pedagogy_1000_lora": {
       "filename": "pedagogy_1000_lora.jsonl",
       "relative_path": "training_data/pedagogy_1000_lora.jsonl",
-      "record_count": 57,
-      "size_bytes": 628763,
-      "size_mb": 0.6,
-      "sha256": "0ca02b42410b53c0c675ff961ac9f97f5492541ffb4936413e410dda76236aee"
+      "record_count": 100,
+      "size_bytes": 1299527,
+      "size_mb": 1.239,
+      "sha256": "d14395813327020e34631e031dc936db7aeeca6c6a73d04482cbcd19ac7a68ac"
+    },
+    "pedagogy_layer1_planner_lora": {
+      "filename": "pedagogy_layer1_planner_lora.jsonl",
+      "relative_path": "training_data/pedagogy_layer1_planner_lora.jsonl",
+      "record_count": 55,
+      "size_bytes": 357606,
+      "size_mb": 0.341,
+      "sha256": "cc173b95826f110a356e131d4da622c34c5e882bf40a0ad54a997c24a54ae3a1"
     },
     "certified_hc_exemplars_lora": {
       "filename": "certified_hc_exemplars_lora.jsonl",
       "relative_path": "training_data/certified_hc_exemplars_lora.jsonl",
       "record_count": 45,
-      "size_bytes": 1498820,
-      "size_mb": 1.429,
-      "sha256": "c5152817e957e366d857146340025c225c95ff71e9770fffd84d590ab9031cdc"
+      "size_bytes": 1501610,
+      "size_mb": 1.432,
+      "sha256": "f287023264db285b014a78598d4e60602879d46b6fdd5a532f158fb4507e589c"
     },
     "illimmi_lora_combined": {
       "filename": "illimmi_lora_combined.jsonl",
       "relative_path": "training_data/illimmi_lora_combined.jsonl",
-      "record_count": 102,
-      "size_bytes": 2127583,
-      "size_mb": 2.029,
-      "sha256": "6e5b0325b04588c5145c5b16f45c3ba48c7b9b269127ac838b9d4061511b59b0"
+      "record_count": 200,
+      "size_bytes": 3158743,
+      "size_mb": 3.012,
+      "sha256": "ac2163c7f1a465f7dd740e141313faf261d0e83129140ff336ab905d5a61a5a9"
     },
     "illimmi_lora_combined_train": {
       "filename": "illimmi_lora_combined_train.jsonl",
       "relative_path": "training_data/illimmi_lora_combined_train.jsonl",
-      "record_count": 96,
-      "size_bytes": 2002942,
-      "size_mb": 1.91,
-      "sha256": "b8594b8f1d05cef5b1fbb7e9c346929b93ae82332d39a813bebefd6ee4952044"
+      "record_count": 188,
+      "size_bytes": 2992174,
+      "size_mb": 2.854,
+      "sha256": "e16bd5a5cddbd43ccd755263de10d71237de1b8cf9cac7cb5058b56e27edd509"
     },
     "illimmi_lora_combined_val": {
       "filename": "illimmi_lora_combined_val.jsonl",
       "relative_path": "training_data/illimmi_lora_combined_val.jsonl",
-      "record_count": 6,
-      "size_bytes": 124641,
-      "size_mb": 0.119,
-      "sha256": "841078cb85eddf7745520840f52afb7d2c556f198e269518a4c3e4356f2408c6"
+      "record_count": 12,
+      "size_bytes": 166569,
+      "size_mb": 0.159,
+      "sha256": "6bed96c7c178d667e2e59cb4ec339a9b4c35506c6eeb1a3116ca3be790c1c36f"
     },
     "pedagogy_1000_lora_train": {
       "filename": "pedagogy_1000_lora_train.jsonl",
       "relative_path": "training_data/pedagogy_1000_lora_train.jsonl",
-      "record_count": 53,
-      "size_bytes": 574139,
-      "size_mb": 0.548,
-      "sha256": "fc840748c6f486ea5760cf607c35c03e55eb5d49295e610b38b52c994cb1dd7d"
+      "record_count": 94,
+      "size_bytes": 1205137,
+      "size_mb": 1.149,
+      "sha256": "4af4832a98bf9b00a58806a19d8f3d51933c3e5eeadfff0d335ae6f39861e7c7"
     },
     "pedagogy_1000_lora_val": {
       "filename": "pedagogy_1000_lora_val.jsonl",
       "relative_path": "training_data/pedagogy_1000_lora_val.jsonl",
+      "record_count": 6,
+      "size_bytes": 94390,
+      "size_mb": 0.09,
+      "sha256": "2310132fd860c40faf8a0d2d6cb22ad4d45be62e4bed71f253bb0d0fe6e28d68"
+    },
+    "pedagogy_layer1_planner_lora_train": {
+      "filename": "pedagogy_layer1_planner_lora_train.jsonl",
+      "relative_path": "training_data/pedagogy_layer1_planner_lora_train.jsonl",
+      "record_count": 51,
+      "size_bytes": 332168,
+      "size_mb": 0.317,
+      "sha256": "4fce0c31c731ca664e76ee158d032095a8ef2a21fade3d0e5b69bdc1f73dba93"
+    },
+    "pedagogy_layer1_planner_lora_val": {
+      "filename": "pedagogy_layer1_planner_lora_val.jsonl",
+      "relative_path": "training_data/pedagogy_layer1_planner_lora_val.jsonl",
       "record_count": 4,
-      "size_bytes": 54624,
-      "size_mb": 0.052,
-      "sha256": "fdf74eb036d43bca1663e530c837e96b02451fd41df2b4ee902930cee702999c"
+      "size_bytes": 25438,
+      "size_mb": 0.024,
+      "sha256": "d3a76df95a1d238d810f3e4abde490bfec115355b412e8a7e89b6dd9717891ca"
     }
   },
   "pedagogy_stats": {
-    "total_candidates": 57,
-    "exported_count": 57,
+    "total_candidates": 100,
+    "agent_certified_count": 100,
+    "exported_count": 100,
+    "uncertified_skipped_count": 0,
+    "phonetic_rejected_count": 0,
     "rejected_count": 0,
     "fallback_from_courses_count": 0,
     "by_source_type": {
-      "certified_course": 45,
-      "youtube_live": 12
+      "agent_authored_from_youtube": 55,
+      "certified_course": 45
     },
     "by_subject": {
-      "Mathématiques": 55,
-      "Physique-Chimie": 2
+      "Français": 3,
+      "Mathématiques": 83,
+      "Physique-Chimie": 14
     },
     "by_level": {
-      "Seconde": 57
+      "Première Générale": 3,
+      "Seconde": 94,
+      "Terminale": 3
     },
     "by_language": {
-      "fr": 57
+      "fr": 100
     },
     "word_counts": {
-      "total_words": 92409,
-      "min_words": 351,
+      "total_words": 154790,
+      "min_words": 639,
       "max_words": 5850,
-      "avg_words": 1621.2,
-      "median_words": 1361
+      "avg_words": 1547.9,
+      "median_words": 1308.0
     }
+  },
+  "layer1_planner_stats": {
+    "exported_count": 55,
+    "skipped_count": 0,
+    "skipped_entries": [],
+    "by_subject": {
+      "Français": 3,
+      "Mathématiques": 38,
+      "Physique-Chimie": 14
+    },
+    "by_level": {
+      "Première Générale": 3,
+      "Seconde": 49,
+      "Terminale": 3
+    },
+    "avg_sections": 7.0
   },
   "hc_exemplars_stats": {
     "total_certified_courses": 45,
@@ -103,26 +152,37 @@
     "total_duration_seconds": 26177.6
   },
   "combined_stats": {
-    "total_records": 102,
-    "pedagogy_records": 57,
+    "total_records": 200,
+    "pedagogy_records": 100,
+    "layer1_planner_records": 55,
     "hc_exemplar_records": 45,
     "split": {
       "enabled": true,
       "val_ratio": 0.05,
       "seed": 42,
-      "combined_train_count": 96,
-      "combined_val_count": 6,
-      "pedagogy_train_count": 53,
-      "pedagogy_val_count": 4
+      "combined_train_count": 188,
+      "combined_val_count": 12,
+      "pedagogy_train_count": 94,
+      "pedagogy_val_count": 6,
+      "layer1_train_count": 51,
+      "layer1_val_count": 4
     }
   },
   "quality_audit": {
+    "strict_agent_certification_enforced": true,
+    "agent_certified_count": 100,
+    "uncertified_skipped_count": 0,
+    "phonetic_rejected_count": 0,
     "min_words_threshold": 80,
+    "zero_uncertified_exported": true,
     "zero_raw_latex_in_exported_oral": true,
     "zero_raw_markdown_in_exported_oral": true,
+    "zero_unspaced_geometry_in_exported_oral": true,
     "zero_creator_branding_in_exported_oral": true,
     "zero_youtube_noise_in_exported_oral": true,
     "all_records_valid_chat_sft": true,
+    "skipped_uncertified": [],
+    "phonetic_rejected_entries": [],
     "rejected_count": 0,
     "rejected_entries": []
   }

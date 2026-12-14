@@ -1,0 +1,123 @@
+{
+  "id": "MATH_074",
+  "title": "Correction d'exercice classique : Colinéarité de vecteurs et déterminant (Entraînement Lycée)",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Savoir calculer le déterminant de deux vecteurs donnés par leurs coordonnées pour déterminer rigoureusement s'ils sont colinéaires ou non.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "MeHOuwy81-8",
+  "youtube_url": "https://www.youtube.com/watch?v=MeHOuwy81-8",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Vérifier la colinéarité de vecteurs à l’aide du déterminant - Seconde",
+  "layer1_plan": {
+    "subject": "Vérifier la colinéarité de deux vecteurs à l'aide du déterminant",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 408,
+    "concepts_cles": [
+      "Déterminant de deux vecteurs",
+      "Écriture en colonnes entre barres verticales",
+      "Produit en croix x y' - y x'",
+      "Proportionnalité des coordonnées",
+      "Déterminant nul versus déterminant non nul"
+    ],
+    "ton": "pédagogique, précis, clair et structuré",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Tester la colinéarité de deux vecteurs sans tâtonner",
+        "summary": "Présenter deux couples de vecteurs u et v à étudier indépendamment et annoncer la simplicité redoutable de la méthode du déterminant.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Test de colinéarité",
+          "Méthode du déterminant",
+          "Deux cas contrastés"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Intuition concrète : Le lien caché avec la proportionnalité",
+        "summary": "Observer sur un couple simple de vecteurs proportionnels comment les produits en croix s'égalisent et donnent une différence nulle.",
+        "support_visuel_suggere": "draw arrow + step_solution",
+        "concepts_cles": [
+          "Coordonnées proportionnelles",
+          "Égalité des produits en croix",
+          "Différence nulle"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Définition et propriété du déterminant de deux vecteurs",
+        "summary": "Définir le déterminant de u(x ; y) et v(x' ; y') écrit en colonnes entre deux barres verticales, sa formule x y' - y x' et son équivalence avec la colinéarité quand il vaut 0.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Notation du déterminant",
+          "Formule x y' - y x'",
+          "Condition nécessaire et suffisante"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Premier cas : Vecteurs u(-6 ; 10) et v(9 ; -15)",
+        "summary": "Écrire les coordonnées en colonnes, calculer (-6) fois (-15) moins 10 fois 9 = 90 - 90 = 0 et conclure que u et v sont colinéaires.",
+        "support_visuel_suggere": "step_solution + draw arrow",
+        "concepts_cles": [
+          "Mise en colonnes",
+          "Produit en croix nul",
+          "Vecteurs colinéaires"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Deuxième cas : Vecteurs u(4 ; 9) et v(11 ; 23)",
+        "summary": "Écrire les coordonnées en colonnes, calculer 4 fois 23 moins 9 fois 11 = 92 - 99 = -7 différent de 0 et conclure que u et v ne sont pas colinéaires.",
+        "support_visuel_suggere": "step_solution + draw arrow + mouse move",
+        "concepts_cles": [
+          "Calcul 92 moins 99",
+          "Résultat -7 non nul",
+          "Vecteurs non colinéaires"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Additionner les diagonales ou confondre lignes et colonnes",
+        "summary": "Mettre en garde contre l'addition au lieu de la soustraction entre les deux diagonales et contre l'écriture des coordonnées en lignes au lieu de colonnes.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Signe moins entre diagonales",
+          "Disposition en colonnes",
+          "Gestion des signes négatifs"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Bilan des deux cas et réflexe d'examen",
+        "summary": "Comparer directement déterminant nul (colinéaires) et déterminant non nul (non colinéaires) pour ancrer le réflexe définitif.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Déterminant nul",
+          "Déterminant non nul",
+          "Conclusion immédiate"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 527,
+  "clean_word_count": 979,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours d'entraînement de géométrie de seconde. Aujourd'hui, nous allons apprendre à vérifier très facilement si deux vecteurs sont colinéaires à l'aide du déterminant. Nous allons traiter deux cas complètement indépendants : dans chaque cas, on nous donne deux vecteurs u et v définis par leurs coordonnées, et il s'agit de savoir s'ils sont colinéaires ou non.\n\nAvant de poser la formule officielle du déterminant, comprenons concrètement ce qui se cache derrière ce nom un peu impressionnant. En réalité, deux vecteurs sont colinéaires s'ils ont la même direction, ce qui correspond, en termes de coordonnées, au fait que leurs coordonnées sont proportionnelles. Prenons un petit exemple concret au tableau pour le sentir immédiatement : imagine un premier vecteur de coordonnées 2 et 1, et un second vecteur trois fois plus grand de coordonnées 6 et 3. Puisque leurs coordonnées forment un tableau de proportionnalité, les deux produits en croix sont égaux : 2 fois 3 donne 6, et 1 fois 6 donne aussi 6 ! Si l'on soustrait ces deux produits en croix, 6 moins 6 donne exactement 0. C'est exactement cette idée toute simple de produit en croix que le déterminant formalise pour fonctionner même lorsque le coefficient de proportionnalité n'est pas évident de tête !\n\nPosons maintenant la définition rigoureuse et la propriété clé du cours. Si nous avons un vecteur u de coordonnées x et y, et un vecteur v de coordonnées x prime et y prime, le déterminant des vecteurs u et v s'écrit en recopiant leurs coordonnées en colonnes entre deux barres verticales : la première colonne contient x en haut et y en bas, et la seconde colonne contient x prime en haut et y prime en bas. Pour calculer ce déterminant, on effectue la différence des deux produits en croix : la première diagonale x multiplié par y prime, moins la deuxième diagonale y multiplié par x prime. Pourquoi cet outil est-il si précieux ? Grâce à la propriété fondamentale suivante : deux vecteurs u et v sont colinéaires si et seulement si leur déterminant est nul, c'est-à-dire égal à 0. S'il vaut 0, ils sont colinéaires ; s'il est différent de 0, ils ne sont pas colinéaires. Il suffit donc de calculer un nombre et de regarder s'il vaut zéro !\n\nCommençons tout de suite par notre premier cas concret : le vecteur u a pour coordonnées moins 6 et 10, et le vecteur v a pour coordonnées 9 et moins 15. Préparons notre déterminant au tableau. Traçons deux barres verticales et recopions proprement les coordonnées en colonnes : dans la première colonne, moins 6 en haut et 10 en bas pour le vecteur u ; dans la seconde colonne, 9 en haut et moins 15 en bas pour le vecteur v. Traçons les deux flèches en croix pour ne jamais nous tromper de diagonale. Appliquons la formule x fois y prime moins y fois x prime : cela nous donne moins 6 multiplié par moins 15, moins 10 multiplié par 9. Effectuons calmement chaque multiplication. Pour la première, moins 6 fois moins 15 : moins par moins donne plus, et 6 fois 15 fait 90. Pour la deuxième, 10 fois 9 fait également 90. Nous obtenons ainsi 90 moins 90, ce qui donne exactement 0 ! Le déterminant des vecteurs u et v est égal à 0 : d'après la propriété du cours, nous en déduisons immédiatement que les vecteurs u et v sont colinéaires.\n\nAttaquons maintenant le deuxième cas : cette fois-ci, le vecteur u a pour coordonnées 4 et 9, et le vecteur v a pour coordonnées 11 et 23. Préparons à nouveau le déterminant au tableau en traçant les deux barres verticales et en plaçant les coordonnées en colonnes : 4 et 9 dans la première colonne pour le vecteur u, puis 11 et 23 dans la deuxième colonne pour le vecteur v. Appliquons la formule du déterminant en suivant les deux diagonales : sur la première diagonale, 4 multiplié par 23 ; moins, sur la deuxième diagonale, 9 multiplié par 11. Calculons chaque produit : 4 fois 23 fait 92, et 9 fois 11 fait 99. Effectuons la soustraction : 92 moins 99 donne moins 7. Regardons bien ce résultat : moins 7 est différent de 0 ! La condition de déterminant nul n'est donc pas vérifiée. Dans ce cas où le déterminant est différent de 0, nous concluons sans hésiter que les vecteurs u et v ne sont pas colinéaires.\n\nAvant de conclure, repérons deux erreurs très fréquentes qui font perdre des points sur un calcul pourtant très simple. Première erreur : lorsqu'on calcule le produit en croix entre les deux barres verticales, on pourrait croire qu'il faut additionner les deux diagonales ou oublier le signe moins entre les deux produits. Mais en réalité, le déterminant est toujours une différence : première diagonale moins deuxième diagonale ! Si tu additionnais dans le premier cas, tu trouverais 90 plus 90 égale 180 au lieu de 0, et ta conclusion serait complètement inversée. Deuxième piège classique : en recopiant les coordonnées entre les deux barres verticales, on pourrait croire qu'on peut écrire le vecteur u sur la première ligne et le vecteur v sur la deuxième ligne. Mais en réalité, par convention, chaque vecteur se place en colonne, abscisse en haut et ordonnée en bas : respecter toujours cette disposition en colonnes garantit que tu ne mélanges jamais x et y.\n\nEn synthèse, retiens le contraste parfaitement clair de nos deux exemples : premier cas, déterminant égal à 0, donc les vecteurs u et v sont colinéaires ; deuxième cas, déterminant égal à moins 7, donc non nul, alors les vecteurs u et v ne sont pas colinéaires. Grâce à cette écriture en colonnes et à ce simple produit en croix, vérifier la colinéarité de deux vecteurs devient un réflexe sûr et rapide.",
+  "created_at": "2026-12-13T18:08:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:50+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (979w vs 527w raw, determinant colinearity u(-6;10),v(9;-15)->0 & u(4;9),v(11;23)->-7), 0 phonetic/LaTeX/Markdown/noise leaks, 4+ visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
+}

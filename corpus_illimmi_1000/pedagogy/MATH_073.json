@@ -1,0 +1,122 @@
+{
+  "id": "MATH_073",
+  "title": "Exemple guidé et calcul détaillé : Colinéarité de vecteurs et déterminant en pratique",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Savoir démontrer que deux droites A B et C D sont parallèles en calculant les coordonnées des vecteurs A B et C D puis en établissant leur colinéarité par proportionnalité des coordonnées.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "hp8v6YAQQRI",
+  "youtube_url": "https://www.youtube.com/watch?v=hp8v6YAQQRI",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Appliquer le critère de colinéarité pour démontrer le parallélisme - Seconde",
+  "layer1_plan": {
+    "subject": "Démontrer le parallélisme de deux droites grâce à la colinéarité de deux vecteurs",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 430,
+    "concepts_cles": [
+      "Parallélisme de deux droites",
+      "Vecteurs colinéaires",
+      "Coordonnées des vecteurs A B et C D",
+      "Proportionnalité des coordonnées",
+      "Critère de colinéarité"
+    ],
+    "ton": "pédagogique, clair, dynamique et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Démontrer que deux droites sont parallèles avec les vecteurs",
+        "summary": "Présenter les quatre points A(-1 ; 1), B(3 ; 2), C(-2 ; -3) et D(6 ; -1) et l'objectif de démontrer que les droites A B et C D sont parallèles.",
+        "support_visuel_suggere": "draw 2drep + draw line",
+        "concepts_cles": [
+          "Droite A B et droite C D",
+          "Parallélisme en géométrie repérée",
+          "Méthode vectorielle"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Visualisation géométrique : Deux vecteurs sur des droites parallèles",
+        "summary": "Représenter deux droites parallèles A B et C D et tracer les vecteurs A B et C D dessus pour constater qu'ils partagent exactement la même direction.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Même direction",
+          "Longueurs ou sens différents possibles",
+          "Interprétation vectorielle du parallélisme"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Propriété : Parallélisme de droites et colinéarité des vecteurs",
+        "summary": "Énoncer que les droites A B et C D sont parallèles si et seulement si les vecteurs A B et C D sont colinéaires, ce qui se prouve par proportionnalité ou par déterminant nul.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Équivalence parallélisme-colinéarité",
+          "Proportionnalité des coordonnées",
+          "Produit en croix"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Calculer les coordonnées des vecteurs A B et C D",
+        "summary": "Calculer les coordonnées du vecteur A B = (4 ; 1) et du vecteur C D = (8 ; 2) en gérant soigneusement les doubles signes moins.",
+        "support_visuel_suggere": "step_solution + draw arrow",
+        "concepts_cles": [
+          "Calcul de vecteur A B",
+          "Calcul de vecteur C D",
+          "Gestion des nombres négatifs"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Observer la proportionnalité évidente et conclure",
+        "summary": "Repérer immédiatement que 4 fois 2 = 8 et 1 fois 2 = 2, donc vecteur C D = 2 fois vecteur A B, prouver la colinéarité et conclure que les droites sont parallèles.",
+        "support_visuel_suggere": "step_solution + draw arrow + draw line",
+        "concepts_cles": [
+          "Coefficient multiplicateur 2",
+          "Vecteur C D = 2 fois vecteur A B",
+          "Conclusion sur le parallélisme"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Doubles signes moins et confusion direction versus sens",
+        "summary": "Prévenir les erreurs de soustraction d'un nombre négatif (3 - (-1) = 4) et rappeler que deux vecteurs colinéaires n'ont pas besoin d'avoir la même longueur ni le même sens.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Soustraction d'un nombre négatif",
+          "Direction versus sens et norme"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Choisir la voie la plus rapide pour conclure",
+        "summary": "Récapituler la méthode de preuve du parallélisme et savoir reconnaître quand la proportionnalité directe est plus rapide que le déterminant.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Méthode complète",
+          "Proportionnalité rapide",
+          "Vérification par déterminant"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 527,
+  "clean_word_count": 1033,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de géométrie de seconde. Aujourd'hui, tu vas apprendre à utiliser la colinéarité des vecteurs pour démontrer que deux droites sont parallèles. Voici l'énoncé sur lequel nous allons travailler : dans un repère du plan, on nous donne quatre points avec leurs coordonnées : le point A de coordonnées moins 1 et 1, le point B de coordonnées 3 et 2, le point C de coordonnées moins 2 et moins 3, et le point D de coordonnées 6 et moins 1. Notre objectif est de démontrer rigoureusement que la droite A B et la droite C D sont parallèles.\n\nAvant de nous lancer dans les calculs, commençons concrètement par nous représenter géométriquement la situation pour bien comprendre la démarche. Traçons à droite deux droites qui semblent parallèles : la droite A B d'un côté, et la droite C D de l'autre. Comme l'énoncé nous demande de démontrer qu'elles sont parallèles, on peut effectivement s'attendre à ce qu'elles le soient ! Maintenant, demandons-nous ce que ce parallélisme signifie au niveau des vecteurs. Dessinons en couleur le vecteur A B sur la première droite, et le vecteur C D sur la seconde droite. Regardons attentivement ces deux flèches au tableau : puisqu'elles reposent sur deux droites parallèles, le vecteur A B et le vecteur C D ont forcément la même direction ! Remarque bien qu'ils n'ont pas forcément la même longueur, et ils pourraient même avoir des sens opposés si les points C et D avaient été placés dans l'autre ordre. Mais une chose est absolument certaine : ils ont la même direction.\n\nPosons maintenant la propriété formelle qui transforme notre problème géométrique en un calcul très simple. En mathématiques, deux vecteurs qui possèdent la même direction sont appelés des vecteurs colinéaires. Par conséquent, démontrer que la droite A B et la droite C D sont parallèles revient exactement à démontrer que le vecteur A B et le vecteur C D sont colinéaires ! Et comment prouve-t-on que deux vecteurs sont colinéaires lorsqu'on connaît leurs coordonnées ? On dispose de deux outils équivalents : soit montrer directement que leurs coordonnées sont proportionnelles, autrement dit que l'un est égal à un nombre k multiplié par l'autre, soit appliquer le critère de colinéarité en montrant que leur déterminant par produit en croix est égal à 0.\n\nPassons à la première étape de notre résolution : calculer les coordonnées du vecteur A B, puis celles du vecteur C D. Écrivons les formules à gauche du tableau. Pour le vecteur A B, on applique la formule classique arrivée moins départ : x indice B moins x indice A pour l'abscisse, et y indice B moins y indice A pour l'ordonnée. Remplaçons par les coordonnées de A, moins 1 et 1, et de B, 3 et 2. Pour l'abscisse, nous obtenons 3 moins moins 1, ce qui fait 3 plus 1, donc 4. Pour l'ordonnée, nous obtenons 2 moins 1, ce qui fait 1. Voilà pour le premier vecteur : le vecteur A B a pour coordonnées 4 et 1.\n\nCalculons exactement de la même manière les coordonnées du vecteur C D, en appliquant x indice D moins x indice C, puis y indice D moins y indice C, avec C de coordonnées moins 2 et moins 3, et D de coordonnées 6 et moins 1. Pour l'abscisse, nous écrivons 6 moins moins 2, ce qui fait 6 plus 2, donc 8. Pour l'ordonnée, nous écrivons moins 1 moins moins 3, ce qui fait moins 1 plus 3, donc 2. Voilà pour le second vecteur : le vecteur C D a pour coordonnées 8 et 2.\n\nArrivons à la deuxième étape : démontrer que le vecteur A B de coordonnées 4 et 1 et le vecteur C D de coordonnées 8 et 2 sont colinéaires. Regardons ces deux couples de coordonnées côte à côte au tableau : 4 et 1 d'un côté, 8 et 2 de l'autre ! Bien sûr, nous pourrions appliquer le critère de colinéarité en calculant le produit en croix 4 fois 2 moins 1 fois 8, ce qui donne bien 8 moins 8 égale 0. Mais ici, la proportionnalité saute tellement aux yeux qu'on peut conclure encore plus vite ! Observons les nombres : 4 fois 2 donne 8, et 1 fois 2 donne 2 ! Les coordonnées du vecteur C D sont exactement le double des coordonnées du vecteur A B, autrement dit le vecteur C D est égal à 2 fois le vecteur A B. Écrivons simplement cette égalité au tableau : les coordonnées des deux vecteurs sont proportionnelles, donc les vecteurs A B et C D sont colinéaires. On en déduit immédiatement que la droite A B et la droite C D sont parallèles !\n\nAvant de conclure, attardons-nous sur deux erreurs classiques à éviter absolument en évaluation. Première erreur : face à des coordonnées négatives comme dans le calcul 3 moins moins 1 ou moins 1 moins moins 3, on pourrait croire qu'un seul signe moins suffit et écrire 3 moins 1 égale 2 ou moins 1 moins 3 égale moins 4. Mais en réalité, soustraire un nombre négatif revient toujours à ajouter son opposé : 3 moins moins 1 vaut bien 3 plus 1 égale 4, et moins 1 moins moins 3 vaut moins 1 plus 3 égale 2 ! Deuxième piège conceptuel : on pourrait croire que pour être colinéaires, deux vecteurs doivent avoir la même longueur et pointer dans le même sens. Mais en réalité, la colinéarité exige uniquement la même direction : ici le vecteur C D est deux fois plus long que le vecteur A B, et même s'il était orienté en sens inverse avec un coefficient moins 2, les deux droites resteraient parfaitement parallèles.\n\nPour résumer en synthèse, retiens cette démarche fluide pour prouver que deux droites A B et C D sont parallèles : calcule soigneusement les coordonnées des vecteurs A B et C D en surveillant les signes moins, observe d'abord si une proportionnalité simple saute aux yeux comme ici avec le facteur 2, sinon dégaine le produit en croix du critère de colinéarité, puis conclus en deux temps : les vecteurs sont colinéaires, donc les droites sont parallèles.",
+  "created_at": "2026-12-13T18:08:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:50+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (1033w vs 527w raw, parallelism of droite A B & droite C D via C D = 2 A B), 100% spaced geometry, 6 visual anchors, 7-section layer1_plan (1/7 text), concrete visualization before property, explicit erreur_frequente."
+}

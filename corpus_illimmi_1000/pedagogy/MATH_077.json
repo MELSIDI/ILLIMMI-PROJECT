@@ -1,0 +1,121 @@
+{
+  "id": "MATH_077",
+  "title": "Colinéarité de vecteurs, déterminant et applications géométriques (alignement et parallélisme)",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Maîtriser la définition de la colinéarité de deux vecteurs, calculer un déterminant en coordonnées, utiliser la colinéarité pour démontrer l'alignement de trois points ou le parallélisme de deux droites, et résoudre un problème à paramètre.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "G_U0XmYsRPo",
+  "youtube_url": "https://www.youtube.com/watch?v=G_U0XmYsRPo",
+  "youtube_channel": "Maths Academy",
+  "youtube_video_title": "Colinéarité de Vecteurs — Maths Lycée Seconde | Déterminant et Applications",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 622,
+    "concepts_cles": [
+      "Colinéarité de deux vecteurs",
+      "Déterminant de deux vecteurs",
+      "Alignement de trois points",
+      "Parallélisme de deux droites",
+      "Équation à paramètre m",
+      "Aire d'un triangle et déterminant"
+    ],
+    "ton": "clair, rigoureux et dynamique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi la colinéarité est une clé de la géométrie",
+        "summary": "Présentation du rôle fondamental de la colinéarité pour tester en quelques calculs l'alignement de trois points et le parallélisme de deux droites.",
+        "support_visuel_suggere": "draw arrow + draw line (deux vecteurs de même direction illustrant parallélisme et alignement)",
+        "concepts_cles": [
+          "Colinéarité",
+          "Alignement et parallélisme"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Coordonnées d'un vecteur à partir de deux points",
+        "summary": "Rappel bref du calcul des coordonnées du vecteur A B à partir des points A et B (arrivée moins départ) et de la multiplication d'un vecteur par un réel k.",
+        "support_visuel_suggere": "draw 2drep + draw arrow (repère cartésien affichant deux points A et B et la flèche du vecteur A B)",
+        "concepts_cles": [
+          "Coordonnées d'un vecteur",
+          "Produit d'un vecteur par un réel"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Les vecteurs u(3 ; 2) et v(6 ; 4) dans le plan",
+        "summary": "Observation graphique et calculatoire des vecteurs u(3 ; 2) et v(6 ; 4) où v = 2 u, avant d'introduire formellement le critère du déterminant.",
+        "support_visuel_suggere": "draw 2drep + draw arrow (tracé des deux vecteurs u(3 ; 2) et v(6 ; 4) montrant que v est deux fois plus long dans la même direction)",
+        "concepts_cles": [
+          "Vecteurs proportionnels",
+          "Même direction"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition de la colinéarité et critère du déterminant",
+        "summary": "Énoncé rigoureux de la colinéarité (v = k u), de la formule du déterminant x indice u fois y indice v moins y indice u fois x indice v, et des deux critères géométriques.",
+        "support_visuel_suggere": "text (encadré formel de la définition, de la formule du déterminant et des deux théorèmes géométriques)",
+        "concepts_cles": [
+          "Définition v égale k u",
+          "Critère du déterminant nul"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Trois applications pas à pas : Colinéarité, alignement et parallélisme",
+        "summary": "Résolution complète des trois exemples : déterminant de u(3 ; 2) et v(6 ; 4), alignement de A(1 ; 2), B(3 ; 5), C(7 ; 11), et détermination du paramètre m = 4 pour que les droites A B et C D soient parallèles.",
+        "support_visuel_suggere": "draw 2drep + draw line + draw arrow (alignement des points A, B, C puis droites parallèles A B et C D pour m = 4 avec produit en croix du déterminant)",
+        "concepts_cles": [
+          "Calcul de déterminant",
+          "Test d'alignement A, B, C",
+          "Parallélisme des droites A B et C D",
+          "Résolution de 16 - 4m = 0"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes et astuce géométrique de l'aire du triangle",
+        "summary": "Mise en garde sur le produit en croix, l'ordre de soustraction et les parenthèses autour de m - 2, suivie de l'astuce reliant le déterminant à l'aire du triangle A B C.",
+        "support_visuel_suggere": "draw polygone + draw arrow (triangle A B C non aplati d'aire |det|/2 comparé au triangle aplati d'aire 0 quand les points sont alignés)",
+        "concepts_cles": [
+          "Piège du produit en croix",
+          "Parenthèses dans le déterminant",
+          "Aire du triangle et déterminant"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les trois résultats essentiels à retenir",
+        "summary": "Récapitulatif en trois points clés : formule du déterminant, condition d'alignement de trois points et condition de parallélisme de deux droites.",
+        "support_visuel_suggere": "draw polygone + draw arrow (fiche récapitulative visuelle des 3 critères de colinéarité)",
+        "concepts_cles": [
+          "Déterminant nul",
+          "Alignement",
+          "Parallélisme"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 512,
+  "clean_word_count": 1523,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de géométrie. La colinéarité de deux vecteurs est une notion absolument clé au lycée : elle permet de savoir immédiatement si deux vecteurs ont la même direction, et par conséquent de démontrer en quelques lignes si trois points sont alignés ou si deux droites sont parallèles.\n\nAvant de démarrer, rappelons deux prérequis indispensables. Dans un repère du plan, pour calculer les coordonnées du vecteur A B à partir de deux points A et B, on fait toujours les coordonnées du point d'arrivée moins celles du point de départ : x indice B moins x indice A en abscisse, et y indice B moins y indice A en ordonnée. De plus, multiplier un vecteur par un nombre réel k revient simplement à multiplier chacune de ses deux coordonnées par ce même nombre k.\n\nPartons d'un premier exemple concret avant de formaliser le critère général. Considérons le vecteur u de coordonnées 3 et 2, et le vecteur v de coordonnées 6 et 4. Traçons à droite un repère cartésien et dessinons ces deux vecteurs u et v. Observe attentivement leurs coordonnées et leurs flèches sur le dessin : 6, c'est 2 fois 3, et 4, c'est 2 fois 2 ! Autrement dit, le vecteur v est égal à 2 fois le vecteur u. Graphiquement, tu vois tout de suite que les deux vecteurs ont exactement la même direction : le vecteur v est simplement deux fois plus long que le vecteur u, tout en gardant la même direction. C'est précisément cela que l'on appelle deux vecteurs colinéaires !\n\nPosons maintenant la définition rigoureuse et l'outil de calcul ultra efficace qui l'accompagne. Deux vecteurs u et v sont colinéaires lorsque l'un est un multiple de l'autre, autrement dit lorsqu'il existe un nombre réel k tel que le vecteur v soit égal à k fois le vecteur u. En pratique, lorsque les coordonnées ne sont pas évidentes à comparer de tête, on utilise le critère du déterminant. Pour un vecteur u de coordonnées x indice u et y indice u, et un vecteur v de coordonnées x indice v et y indice v, le déterminant de u et v est le nombre obtenu par le produit en croix : x indice u fois y indice v, moins y indice u fois x indice v. Et la propriété fondamentale est la suivante : deux vecteurs u et v sont colinéaires si et seulement si leur déterminant est égal à 0 ! Grâce à ce critère, trois points A, B et C sont alignés si et seulement si les vecteurs A B et A C sont colinéaires, et deux droites A B et C D sont parallèles si et seulement si leurs vecteurs directeurs A B et C D sont colinéaires.\n\nAppliquons maintenant ce critère du déterminant pas à pas sur trois exemples concrets de difficulté progressive !\n\nReprenons d'abord notre premier exemple : le vecteur u de coordonnées 3 et 2, et le vecteur v de coordonnées 6 et 4. Écrivons à gauche leurs coordonnées en colonnes côte à côte et traçons les deux flèches en croix pour calculer le déterminant de u et v : nous calculons 3 fois 4, moins 2 fois 6. Cela donne 12 moins 12, ce qui est égal à 0 ! Le déterminant vaut 0, donc les vecteurs u et v sont bien colinéaires, ce qui confirme exactement notre observation graphique vecteur v égale 2 fois vecteur u.\n\nPassons au deuxième exemple, un grand classique sur l'alignement de points. On nous donne trois points dans un repère : le point A de coordonnées 1 et 2, le point B de coordonnées 3 et 5, et le point C de coordonnées 7 et 11. La question est : les points A, B et C sont-ils alignés ?\n\nPour montrer que trois points sont alignés, la méthode est toujours la même : on vérifie si les vecteurs A B et A C, qui ont le point A en commun, sont colinéaires. Commençons par calculer les coordonnées du vecteur A B : en abscisse, 3 moins 1 égale 2 ; en ordonnée, 5 moins 2 égale 3. Le vecteur A B a donc pour coordonnées 2 et 3. Calculons ensuite les coordonnées du vecteur A C : en abscisse, 7 moins 1 égale 6 ; en ordonnée, 11 moins 2 égale 9. Le vecteur A C a donc pour coordonnées 6 et 9.\n\nCalculons maintenant le déterminant du vecteur A B et du vecteur A C à l'aide du produit en croix : 2 fois 9, moins 3 fois 6. Cela donne 18 moins 18, soit 0 ! Le déterminant est nul, donc les vecteurs A B et A C sont colinéaires. Comme ils possèdent le point A en commun, les points A, B et C sont rigoureusement alignés ! Plaçons à droite ces trois points dans le repère : tu vois qu'une seule droite passe exactement par A, B et C.\n\nAttaquons maintenant le troisième exemple, un exercice type devoir surveillé avec un paramètre m. On nous donne quatre points : A de coordonnées 1 et 2, B de coordonnées 3 et m, C de coordonnées 0 et 1, et D de coordonnées 4 et 5. La question est : pour quelle valeur du réel m les droites A B et C D sont-elles parallèles ?\n\nRaisonnons clairement : deux droites parallèles signifient que leurs vecteurs directeurs, ici le vecteur A B et le vecteur C D, doivent être colinéaires. Il faut donc que le déterminant du vecteur A B et du vecteur C D soit égal à 0 !\n\nCalculons les coordonnées de nos deux vecteurs. Pour le vecteur A B : en abscisse, 3 moins 1 donne 2 ; en ordonnée, m moins 2 reste m moins 2. Le vecteur A B a donc pour coordonnées 2 et m moins 2. Pour le vecteur C D : en abscisse, 4 moins 0 donne 4 ; en ordonnée, 5 moins 1 donne 4. Le vecteur C D a donc pour coordonnées 4 et 4.\n\nCalculons maintenant le déterminant du vecteur A B et du vecteur C D : cela vaut 2 fois 4, moins entre parenthèses m moins 2, le tout multiplié par 4. Développons très soigneusement cette expression : 2 fois 4 donne 8, puis moins 4 multiplié par entre parenthèses m moins 2 donne moins 4 m plus 8 ! En regroupant 8 plus 8, nous obtenons 16 moins 4 m. Pour que les droites soient parallèles, nous posons ce déterminant égal à 0 : 16 moins 4 m égale 0, donc 4 m égale 16, soit m égale 16 divisé par 4, c'est-à-dire m égale 4 ! Vérifions rapidement : pour m égale 4, le vecteur A B a pour coordonnées 2 et 2, qui est bien la moitié du vecteur C D de coordonnées 4 et 4. Conclusion : les droites A B et C D sont parallèles pour m égale 4.\n\nPrenons un instant pour lever une erreur fréquente et découvrir une astuce géométrique formidable. Premièrement, face à la formule du déterminant, on pourrait croire que l'on peut multiplier les abscisses entre elles moins les ordonnées entre elles, ou encore oublier les parenthèses autour de m moins 2, mais en réalité le déterminant est toujours un produit en croix, x indice u fois y indice v moins y indice u fois x indice v, et toute expression composée comme m moins 2 doit impérativement être mise entre parenthèses pour ne pas rater le signe plus 8 ! Certains élèves se demandent aussi si inverser l'ordre de la soustraction dans le déterminant change le résultat : cela change simplement le signe du nombre obtenu, ce qui ne change pas le fait qu'il soit nul ou non, mais il faut absolument respecter l'ordre standard dès que l'on utilise sa valeur.\n\nEt voici une astuce géométrique très utile à connaître pour le lycée : dessinons à droite un triangle A B C. La valeur absolue du déterminant du vecteur A B et du vecteur A C, divisée par 2, donne exactement l'aire du triangle A B C formé par les trois points ! Si le déterminant n'est pas nul, l'aire est strictement positive, ce qui signifie que le triangle n'est pas aplati et donc que les trois points A, B et C ne sont pas alignés. À l'inverse, si le déterminant vaut 0, l'aire du triangle vaut 0 : le triangle est complètement aplati sur une seule droite, donc les trois points sont alignés !\n\nRécapitulons les trois points essentiels à retenir de ce cours. Premièrement, le déterminant de deux vecteurs u et v vaut x indice u fois y indice v moins y indice u fois x indice v ; s'il est nul, les vecteurs sont colinéaires. Deuxièmement, trois points A, B et C sont alignés si et seulement si les vecteurs A B et A C sont colinéaires. Troisièmement, deux droites A B et C D sont parallèles si et seulement si leurs vecteurs directeurs A B et C D sont colinéaires. En appliquant ces trois réflexes, la géométrie vectorielle devient limpide !",
+  "created_at": "2026-12-13T19:10:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:50+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (1523w vs 512w raw, 3 examples incl. m=4 + triangle area |det|/2, branding purged), 100% spaced geometry, 6+ visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
+}

@@ -1,0 +1,122 @@
+{
+  "id": "MATH_083",
+  "title": "Calculer les quartiles Q indice 1, Q indice 3 et l'écart interquartile d'une série statistique",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Statistiques & Probabilités",
+  "pedagogical_target": "Comprendre la notion de quartiles par rapport à la médiane, calculer les rangs correspondant à 25 pour cent et 75 pour cent d'un effectif total, lire Q indice 1 et Q indice 3 dans un tableau d'effectifs par effectifs cumulés, et calculer puis interpréter l'écart interquartile.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "IjsDK0ODwlw",
+  "youtube_url": "https://www.youtube.com/watch?v=IjsDK0ODwlw",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Calculating the interquartile range - Second",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Statistiques & Probabilités",
+    "duration_target": 696,
+    "concepts_cles": [
+      "Médiane et quartiles",
+      "Premier quartile Q indice 1",
+      "Troisième quartile Q indice 3",
+      "Effectif total et effectifs cumulés croissants",
+      "Rang supérieur entier",
+      "Écart interquartile",
+      "Dispersion centrale à 50 pour cent"
+    ],
+    "ton": "bienveillant, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Analyser les buts de la Coupe du monde 2010",
+        "summary": "Présentation du tableau d'effectifs des buts par match de la Coupe du monde 2010 et annonce de l'objectif : calculer les quartiles et l'écart interquartile.",
+        "support_visuel_suggere": "draw line + draw polygone (tableau d'effectifs des buts par match 0, 1, 2, 3... avec leurs effectifs 7, 17, 13, 14...)",
+        "concepts_cles": [
+          "Série statistique ordonnée",
+          "Tableau d'effectifs"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Rappel de la médiane qui coupe en deux moitiés",
+        "summary": "Rappel visuel de la médiane sur un segment représentant la série ordonnée, partageant les valeurs en 50 pour cent avant et 50 pour cent après.",
+        "support_visuel_suggere": "draw line + draw arrow (segment horizontal coupé en son milieu à 50 pour cent par la médiane)",
+        "concepts_cles": [
+          "Médiane",
+          "Partage à 50 pour cent"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Découper la série en quatre quarts égaux",
+        "summary": "Découpage concret du segment statistique en quatre quarts de 25 pour cent pour situer visuellement Q indice 1, la médiane et Q indice 3 avant d'énoncer les définitions formelles.",
+        "support_visuel_suggere": "draw line + draw path + draw arrow (segment découpé en 4 quarts : 0, 25 pour cent en Q indice 1, 50 pour cent en médiane, 75 pour cent en Q indice 3, 100 pour cent)",
+        "concepts_cles": [
+          "Découpage en quatre quarts",
+          "Position de Q indice 1 et Q indice 3"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définitions formelles des quartiles et de l'écart interquartile",
+        "summary": "Énoncé rigoureux de Q indice 1 (au moins 25 pour cent), Q indice 3 (au moins 75 pour cent), de la règle de l'entier supérieur en cas de rang décimal, et de l'écart interquartile Q indice 3 moins Q indice 1.",
+        "support_visuel_suggere": "text (encadré formel des définitions de Q indice 1, Q indice 3 et de l'écart interquartile)",
+        "concepts_cles": [
+          "Définition à au moins 25 et 75 pour cent",
+          "Règle du rang entier supérieur",
+          "Écart interquartile"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Résolution complète sur les 66 matchs : Q indice 1, Q indice 3 et écart",
+        "summary": "Calcul de l'effectif total 66, du rang de Q indice 1 (16,5 -> 17e valeur = 1 but), du rang de Q indice 3 (49,5 -> 50e valeur = 3 buts) par cumul des effectifs, interprétation et calcul de l'écart interquartile 3 - 1 = 2 buts.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move (balayage progressif des effectifs cumulés 7, 24, 37, 51 jusqu'à 66 et segment central de longueur 2 buts entre 1 et 3)",
+        "concepts_cles": [
+          "Effectif total 66",
+          "Effectifs cumulés 7, 24, 37, 51",
+          "Q indice 1 égale 1 but et Q indice 3 égale 3 buts",
+          "Écart interquartile égale 2 buts"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Confondre le rang avec la valeur et faire une moyenne",
+        "summary": "Mise en garde explicite contre trois pièges classiques : répondre Q indice 1 = 16,5 (le rang au lieu de la valeur), faire la moyenne de deux valeurs comme pour la médiane, ou croire que Q indice 1 vaut toujours 1.",
+        "support_visuel_suggere": "draw arrow + draw circle (comparaison visuelle entre le rang 17 et la valeur lue 1 but dans la première ligne du tableau)",
+        "concepts_cles": [
+          "Distinction rang vs valeur",
+          "Pas de moyenne pour les quartiles",
+          "Lecture dans la ligne des valeurs"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Méthode en quatre étapes et interprétation concrète",
+        "summary": "Récapitulatif des quatre étapes de calcul des quartiles et de l'écart interquartile, ainsi que leur traduction en pourcentages de la série.",
+        "support_visuel_suggere": "draw polygone + draw arrow (organigramme en 4 étapes : effectif total, rangs 25 et 75 pour cent, lecture cumulée, soustraction Q indice 3 moins Q indice 1)",
+        "concepts_cles": [
+          "Méthode complète des quartiles",
+          "Interprétation en pourcentages"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 1132,
+  "clean_word_count": 1705,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de statistiques. Aujourd'hui, tu vas apprendre à calculer les quartiles ainsi que l'écart interquartile d'une série statistique présentée dans un tableau d'effectifs.\n\nPour illustrer toute la méthode sur des données réelles, nous allons nous appuyer sur un tableau d'effectifs qui présente le nombre de buts marqués par match durant la Coupe du monde de football de 2010. Affichons à droite ce tableau : sur la première ligne figure le nombre de buts, rangé dans l'ordre croissant, 0 but, 1 but, 2 buts, 3 buts, et ainsi de suite ; sur la seconde ligne figure l'effectif, c'est-à-dire le nombre de matchs correspondants : 7 matchs à 0 but, 17 matchs à 1 but, 13 matchs à 2 buts, 14 matchs à 3 buts, jusqu'au dernier effectif égal à 1.\n\nAvant d'introduire les quartiles, faisons un bref rappel sur une caractéristique que tu connais déjà : la médiane. Traçons à droite un grand segment horizontal représentant l'ensemble de toutes nos valeurs rangées dans l'ordre croissant. Si je coupe cette série ordonnée exactement en deux parts égales pour avoir 50 pour cent des valeurs d'un côté et 50 pour cent de l'autre, je la coupe à l'aide de la médiane ! Souviens-toi de la règle pour la médiane : on range tout dans l'ordre croissant et on coupe pile au milieu. Si une valeur centrale existe, c'est la médiane ; si le milieu tombe entre deux valeurs, on prend les deux valeurs qui l'entourent et on calcule leur moyenne.\n\nDécouvrons maintenant concrètement ce que font les quartiles avant d'énoncer leurs définitions rigoureuses. Comme leur nom l'indique, dans le mot quartile, on entend le mot quart ! Au lieu de couper notre segment statistique en deux moitiés, les quartiles le coupent en quatre quarts égaux de 25 pour cent chacun ! Marquons sur notre segment à droite les trois repères qui découpent le segment en quatre morceaux : au premier quart, à 25 pour cent, nous plaçons le premier quartile, noté Q indice 1 ; au milieu, à 50 pour cent, nous retrouvons la médiane ; et au troisième quart, à 75 pour cent, nous plaçons le troisième quartile, noté Q indice 3. Tu comprends tout de suite pourquoi on parle de Q indice 1 et de Q indice 3, et non pas de Q indice 1 et de Q indice 2 : parce que la médiane peut être vue comme le deuxième quartile Q indice 2, même si sa méthode de calcul est légèrement différente !\n\nPosons maintenant les définitions formelles des quartiles et de l'écart interquartile. Pour déterminer Q indice 1, on cherche la première valeur de la série ordonnée telle qu'au moins 25 pour cent des valeurs de la série soient inférieures ou égales à Q indice 1. Concrètement, on calcule 25 pour cent de l'effectif total, c'est-à-dire 0 virgule 25 fois l'effectif total : si le résultat est un nombre entier, Q indice 1 est la valeur correspondant exactement à ce rang ; si le résultat n'est pas entier, on ne fait surtout pas de moyenne, on passe directement à l'entier juste après ! Pourquoi ? Parce qu'en prenant la valeur juste après, nous sommes certains d'avoir au moins 25 pour cent des valeurs avant Q indice 1 : avoir 26 pour cent ou 27 pour cent ne pose aucun problème, alors qu'en dessous on n'atteindrait pas les 25 pour cent exigés !\n\nC'est exactement le même principe pour le troisième quartile Q indice 3 : c'est la première valeur de la série ordonnée telle qu'au moins 75 pour cent des valeurs soient inférieures ou égales à Q indice 3. On calcule 75 pour cent de l'effectif total, soit 0 virgule 75 fois l'effectif total, et si le résultat est décimal, on prend l'entier immédiatement supérieur ! Enfin, on définit une dernière caractéristique de dispersion très simple : l'écart interquartile, qui mesure tout simplement la largeur du segment central entre Q indice 1 et Q indice 3, c'est-à-dire Q indice 3 moins Q indice 1.\n\nVoyons maintenant concrètement comment appliquer toute cette méthode pas à pas à notre tableau de la Coupe du monde 2010 !\n\nPremière étape : calculons l'effectif total, car si l'on veut couper une série en quatre quarts, il faut d'abord savoir combien il y a de valeurs en tout ! Nous additionnons tous les effectifs de la seconde ligne du tableau : 7 plus 17 plus 13 plus 14, et ainsi de suite jusqu'au dernier effectif qui vaut 1. En effectuant cette somme complète, nous trouvons 66. Mais 66 quoi ? 66 matchs, bien sûr !\n\nDeuxième étape : déterminons le premier quartile Q indice 1. Nous cherchons 25 pour cent de 66, ce qui revient à calculer 0 virgule 25 fois 66, ou encore 66 divisé par 4. À la calculatrice, cela donne 16 virgule 5. Attention, stop tout de suite ! Cela ne veut absolument pas dire que Q indice 1 est égal à 16 virgule 5 ! Cela signifie que nous cherchons la valeur qui se trouve au rang 16 virgule 5. Or, la 16 virgule 5 ième valeur n'existe pas ! Comme nous l'avons établi juste avant, nous prenons donc l'entier immédiatement supérieur après 16 virgule 5, qui est évidemment 17 ! Écrivons à gauche cette phrase indispensable sur ta copie : Q indice 1 est la dix-septième valeur de la série ordonnée.\n\nAllons maintenant chercher cette dix-septième valeur dans notre tableau d'effectifs en cumulant progressivement les paquets de matchs ! Regardons la première colonne : nous avons 7 matchs à 0 but. De la première à la septième valeur, nous ne sommes pas encore arrivés à la dix-septième valeur. Passons à la deuxième colonne : nous avons 17 matchs à 1 but. Ajoutons les effectifs : 7 plus 17 égale 24 ! En arrivant à 24 matchs, nous avons déjà dépassé le rang 17 : les matchs allant du huitième rang jusqu'au vingt-quatrième rang sont tous des matchs à 1 but ! Autrement dit, la dix-septième valeur se trouve en plein dans le paquet des matchs à 1 but. Nous pouvons donc conclure : Q indice 1 est égal à 1 but !\n\nTroisième étape : procédons exactement de la même manière pour le troisième quartile Q indice 3 ! Calculons 75 pour cent de 66, c'est-à-dire 0 virgule 75 fois 66, ou trois quarts de 66. On trouve 49 virgule 5 ! Là encore, la 49 virgule 5 ième valeur n'existe pas : nous faisons un petit saut à l'entier immédiatement supérieur, qui est 50 ! Écrivons clairement à gauche : Q indice 3 est la cinquantième valeur de la série ordonnée.\n\nReprenons notre cumul dans le tableau d'effectifs pour repérer le paquet qui contient la cinquantième valeur. Pour les matchs à 0 but, nous en avons 7. Avec les 17 matchs à 1 but, nous arrivons à 24. Passons aux matchs à 2 buts : nous en avons 13, et 24 plus 13 égale 37. Nous ne sommes toujours pas à 50 ! Passons aux matchs à 3 buts : nous en avons 14, et 37 plus 14 égale 51 ! Nous voulons la cinquantième valeur : elle se trouve juste à la toute fin du paquet des matchs à 3 buts, qui va du trente-huitième au cinquante-et-unième match ! Nous concluons donc : Q indice 3 est égal à 3 buts !\n\nPetite précision importante pour éviter un malentendu amusant : nous venons de trouver Q indice 1 égale 1 et Q indice 3 égale 3, mais cela n'a rien d'une règle mathématique ! C'est un pur hasard dû aux chiffres de la Coupe du monde 2010.\n\nInterprétons maintenant concrètement ces deux résultats : dire que Q indice 1 égale 1 but signifie qu'il y a eu au moins 25 pour cent des matchs qui ont connu 1 but ou moins. Et dire que Q indice 3 égale 3 buts signifie qu'il y a eu au moins 75 pour cent des matchs qui ont connu 3 buts ou moins.\n\nQuatrième étape : calculons enfin l'écart interquartile ! Souviens-toi de notre petit segment à droite : l'écart interquartile est simplement la distance entre Q indice 1 et Q indice 3, soit Q indice 3 moins Q indice 1. Ici, Q indice 3 vaut 3 et Q indice 1 vaut 1 : nous calculons 3 moins 1, ce qui donne 2 ! Et 2 quoi ? 2 buts, bien sûr, comme toutes les caractéristiques de cette série ! Que signifie concrètement cet écart interquartile de 2 buts ? Cela signifie qu'au moins 50 pour cent des matchs de la Coupe du monde 2010 sont regroupés dans l'intervalle central allant de 1 à 3 buts, donc séparés au maximum de 2 buts les uns des autres !\n\nAvant de terminer, pointons trois erreurs fréquentes très classiques en contrôle. Premièrement, après avoir calculé 0 virgule 25 fois 66 égale 16 virgule 5, on pourrait croire que le premier quartile vaut 16 virgule 5 ou 17, mais en réalité 17 n'est que le rang, la position dans la liste ! Il faut toujours retourner lire la vraie valeur dans la première ligne du tableau, ici 1 but ! Deuxièmement, lorsqu'on trouve un rang décimal comme 16 virgule 5 ou 49 virgule 5, on pourrait croire qu'il faut faire la moyenne de la seizième et de la dix-septième valeur comme pour une médiane, mais en réalité pour les quartiles on ne fait jamais de moyenne : on prend systématiquement la valeur du rang entier juste au-dessus ! Troisièmement, n'oublie jamais d'exprimer Q indice 1, Q indice 3 et l'écart interquartile avec l'unité concrète du problème, ici des buts.\n\nRécapitulons les quatre réflexes simples pour réussir tout exercice sur les quartiles : premièrement, calcule l'effectif total en additionnant tous les effectifs ; deuxièmement, multiplie l'effectif total par 0 virgule 25 puis par 0 virgule 75 et arrondis à l'entier supérieur si nécessaire pour trouver les rangs de Q indice 1 et de Q indice 3 ; troisièmement, utilise les effectifs cumulés croissants pour lire les valeurs correspondantes dans le tableau ; quatrièmement, calcule l'écart interquartile Q indice 3 moins Q indice 1 et rédige toujours une phrase d'interprétation claire avec les pourcentages !",
+  "created_at": "2026-12-14T11:02:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:39+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1705w vs 1132w raw, 2010 World Cup 66 matches quartiles Q1=1, Q3=3 & IQR=2 goals), 0 phonetic/LaTeX/Markdown/noise leaks, 7 visual anchors, 7-section layer1_plan (1/7 text), concrete quarter-cut before definitions, explicit erreur_frequente."
+}

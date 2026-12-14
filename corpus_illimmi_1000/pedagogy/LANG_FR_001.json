@@ -1,0 +1,125 @@
+{
+  "id": "LANG_FR_001",
+  "title": "Les propositions subordonnées relatives et complétives — Notions clés & Règles fondamentales",
+  "subject": "Français",
+  "level": "Première Générale",
+  "domain": "Grammaire Bac",
+  "pedagogical_target": "Savoir distinguer phrase simple et phrase complexe, puis identifier avec précision les propositions juxtaposées, coordonnées et les quatre grandes familles de propositions subordonnées (relative, conjonctive circonstancielle, conjonctive complétive et interrogative indirecte).",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "p9o5VyaoMNA",
+  "youtube_url": "https://www.youtube.com/watch?v=p9o5VyaoMNA",
+  "youtube_channel": "",
+  "youtube_video_title": "CLAUSES: Juxtaposed, coordinated, and subordinate",
+  "layer1_plan": {
+    "subject": "Identifier les types de propositions : juxtaposées, coordonnées et subordonnées",
+    "level": "Première Générale",
+    "domain": "Grammaire Bac",
+    "duration_target": 482,
+    "concepts_cles": [
+      "phrase simple et phrase complexe",
+      "propositions juxtaposées",
+      "propositions coordonnées",
+      "proposition subordonnée relative",
+      "proposition subordonnée conjonctive circonstancielle",
+      "proposition subordonnée conjonctive complétive",
+      "proposition subordonnée interrogative indirecte"
+    ],
+    "ton": "pédagogique, structuré, clair et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi savoir découper une phrase complexe en propositions ?",
+        "summary": "Présentation de l'objectif du cours : reconnaître avec certitude comment les propositions s'enchaînent dans une phrase complexe, par juxtaposition, coordination ou subordination.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "analyse grammaticale",
+          "phrase complexe",
+          "liens entre propositions"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Distinguer la phrase simple de la phrase complexe",
+        "summary": "Rappel visuel du critère du nombre de verbes conjugués à partir de l'exemple « Le docteur soigne un patient », puis introduction des trois liens de la phrase complexe.",
+        "support_visuel_suggere": "draw path + draw line",
+        "concepts_cles": [
+          "verbe conjugué",
+          "phrase simple",
+          "phrase complexe"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemples concrets : Juxtaposition, coordination et subordination en action",
+        "summary": "Observation comparée de trois phrases concrètes : « Je mange du chocolat, j'adore ça » (juxtaposition), les conjonctions « mais, ou, et, donc, or, ni, car » (coordination) et « Je mange une pomme qui vient du jardin » (subordination).",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "juxtaposition par ponctuation",
+          "conjonctions de coordination",
+          "adverbes de liaison",
+          "principale et subordonnée"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Les trois modes de liaison et la dépendance syntaxique",
+        "summary": "Énoncé rigoureux de la différence entre propositions indépendantes (juxtaposées ou coordonnées) et proposition subordonnée dépendante de la proposition principale.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "dépendance syntaxique",
+          "proposition principale",
+          "quatre familles de subordonnées"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition des quatre grandes familles de propositions subordonnées",
+        "summary": "Étude guidée et illustrée de la subordonnée relative (« Elle regarde les enfants qui jouent »), de la circonstancielle (cause, opposition, but, conséquence, condition, comparaison), de la complétive (« Je veux que tu rêves ») et de l'interrogative indirecte (« Je ne sais pas où est le chien », « Je me demande si tu viens »).",
+        "support_visuel_suggere": "draw line + draw arrow + draw path",
+        "concepts_cles": [
+          "pronom relatif",
+          "locution conjonctive",
+          "verbes de pensée, volonté ou parole",
+          "verbes d'interrogation ou d'ignorance"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Confondre les différents emplois de « que » et de « si »",
+        "summary": "Clarification du piège classique au Bac : ne jamais identifier une subordonnée sur son seul premier mot sans vérifier quel élément elle complète dans la principale.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "que relatif vs que conjonction",
+          "si interrogatif indirect vs si conditionnel"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : L'arbre de décision complet pour identifier toute proposition",
+        "summary": "Tableau récapitulatif en trois réflexes pour analyser n'importe quelle phrase complexe le jour de l'examen.",
+        "support_visuel_suggere": "draw path + draw arrow",
+        "concepts_cles": [
+          "arbre de décision",
+          "réflexe de grammaire Bac"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 761,
+  "clean_word_count": 1204,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de grammaire où nous allons apprendre à identifier avec certitude les différents types de propositions dans une phrase. Traçons au tableau un grand schéma d'ensemble : nous allons d'abord observer comment repérer les propositions juxtaposées, puis les propositions coordonnées, et enfin explorer en détail les différentes familles de propositions subordonnées. Cette méthode te permettra de ne plus jamais hésiter devant une phrase complexe le jour de l'examen.\n\nAvant de classer les propositions, rappelons une distinction fondamentale : celle entre la phrase simple et la phrase complexe. Encadrons le verbe conjugué dans l'exemple suivant : « Le docteur soigne un patient. » Cette phrase ne contient qu'un seul verbe conjugué, le verbe soigne : c'est une phrase simple, constituée d'une seule proposition. Dès qu'une phrase contient au moins deux verbes conjugués, nous sommes face à une phrase complexe, composée de plusieurs propositions. Et dans une phrase complexe, ces propositions peuvent être reliées entre elles de trois manières différentes : soit par juxtaposition, soit par coordination, soit par subordination.\n\nObservons concrètement ces trois mécanismes sur des exemples simples avant de les formaliser. Commençons par la juxtaposition : écrivons au tableau la phrase « Je mange du chocolat, j'adore ça. » Soulignons la virgule au milieu de la phrase : nous avons deux verbes conjugués, mange et adore, donc deux propositions, et elles sont reliées entre elles uniquement par un signe de ponctuation. Ce signe peut être une virgule, un point-virgule ou deux points. Ici, nos deux propositions sont donc des propositions juxtaposées. Passons maintenant à la coordination : les propositions coordonnées sont reliées entre elles par une conjonction de coordination. Tu connais certainement la célèbre liste des sept conjonctions de coordination : mais, ou, et, donc, or, ni, car. Soulignons également que deux propositions peuvent aussi être coordonnées par des adverbes de liaison, par exemple alors, puis, ensuite ou pourtant. Regardons enfin la subordination à travers l'exemple « Je mange une pomme qui vient du jardin. » Traçons une flèche qui relie la seconde partie à la première : « Je mange une pomme » constitue la proposition principale, et « qui vient du jardin » constitue la proposition subordonnée. Remarquons tout de suite un point capital : si nous coupons la phrase, « qui vient du jardin » ne peut absolument pas exister seule sans la proposition principale « Je mange une pomme ».\n\nPosons maintenant la définition rigoureuse qui distingue ces trois liens. Deux propositions juxtaposées ou coordonnées restent syntaxiquement indépendantes l'une de l'autre : chacune pourrait former une phrase autonome. À l'inverse, une proposition subordonnée dépend étroitement de la proposition principale et ne peut pas exister sans elle. En grammaire française, on distingue quatre grandes catégories de propositions subordonnées : la subordonnée relative, la subordonnée conjonctive circonstancielle, la subordonnée conjonctive complétive, et la subordonnée interrogative indirecte.\n\nDécomposons chacune de ces quatre familles dans un tableau à quatre colonnes que nous traçons au tableau. Première colonne : la proposition subordonnée relative. Elle commence toujours par un pronom relatif, c'est-à-dire qui, que, quoi, dont, où, lequel et tous ses composés comme laquelle, lesquels, lesquelles, auquel ou auxquelles. Surtout, elle complète toujours un nom ou un pronom. Observons l'exemple « Elle regarde les enfants qui jouent. » Soulignons « qui jouent » et traçons une flèche vers le nom « enfants » : « qui jouent » commence par le pronom relatif qui et complète le nom enfants, c'est donc bien une proposition subordonnée relative. Deuxième colonne : la proposition subordonnée circonstancielle, que l'on appelle aussi proposition subordonnée conjonctive circonstancielle, les deux appellations désignant exactement la même chose. Son rôle est d'indiquer les circonstances d'une action, et elle commence soit par une conjonction de subordination en un mot, soit par une locution conjonctive, c'est-à-dire une conjonction de subordination composée de plusieurs mots, comme de sorte que, si bien que ou aussi bien que. Passons en revue les grandes circonstances et leurs mots introducteurs : pour la cause, parce que, puisque ou comme ; pour l'opposition, même si, quoique ou bien que ; pour le but, de crainte que, pour que ou afin que ; pour la conséquence, de sorte que ou si bien que ; pour la condition, à condition que ou si ; et enfin pour la comparaison, aussi bien que, de même que ou autant que. Troisième colonne : la proposition subordonnée conjonctive complétive. Elle commence par la conjonction de subordination que ou par une locution conjonctive comme à ce que ou de ce que, et elle complète un verbe, le plus souvent un verbe de pensée, de sentiment, de volonté ou de parole. Regardons l'exemple « Je veux que tu rêves. » Soulignons « que tu rêves » et relions-le par une flèche au verbe « veux » : cette proposition commence par la conjonction de subordination que et complète le verbe de volonté vouloir, c'est donc une proposition subordonnée conjonctive complétive. Quatrième et dernière colonne : la proposition subordonnée interrogative indirecte. Elle permet de poser indirectement une question à l'intérieur d'une phrase de type déclaratif, c'est-à-dire sans point d'interrogation final. Elle complète un verbe qui suppose une interrogation ou une ignorance, et elle commence par un mot interrogatif comme où, si ou quand. Examinons deux exemples très clairs : d'abord, « Je ne sais pas où est le chien. » Soulignons « où est le chien » : cette proposition commence par le mot interrogatif où, pose indirectement une question et complète la proposition principale « Je ne sais pas », qui contient un verbe exprimant l'ignorance. C'est donc bien une subordonnée interrogative indirecte. Second exemple : « Je me demande si tu viens. » Soulignons « si tu viens » : elle commence par le mot interrogatif si, pose indirectement une question et complète le verbe « me demande », qui exprime une interrogation. Là encore, c'est une proposition subordonnée interrogative indirecte.\n\nArrêtons-nous sur une erreur fréquente qui piège beaucoup d'élèves au lycée. Traçons une flèche d'alerte sur les mots « que » et « si ». On pourrait croire que le mot introducteur suffit à lui seul pour nommer la subordonnée, par exemple que « que » annonce toujours une relative et que « si » annonce toujours une condition ; mais en réalité, il faut toujours regarder ce que la subordonnée complète ! Si « que » complète un nom, nous avons une subordonnée relative ; s'il complète un verbe de pensée, de sentiment, de volonté ou de parole, nous avons une subordonnée conjonctive complétive. De même, après un verbe d'interrogation comme « je me demande », le mot « si » introduit une interrogative indirecte et non une circonstancielle de condition.\n\nEn synthèse, retenons l'arbre de décision en trois étapes pour analyser n'importe quelle phrase complexe. Surlignons ces trois réflexes sur notre schéma final : d'abord, compter les verbes conjugués pour délimiter chaque proposition ; ensuite, observer le lien qui unit les propositions, signe de ponctuation pour la juxtaposition, conjonction ou adverbe de liaison pour la coordination, mot subordonnant pour la subordination ; enfin, dans le cas d'une subordonnée, examiner à la fois son mot introducteur et le mot qu'elle complète pour trancher sans erreur entre relative, circonstancielle, complétive ou interrogative indirecte.",
+  "created_at": "2026-12-14T09:58:30+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:59:33+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1204w vs 761w raw, simple/complex + juxtaposition/coordination/4 subordinate families + all examples, branding/YT purged), 0 phonetic/LaTeX/Markdown/noise leaks, 13 visual anchors, 7-section layer1_plan (1/7 text), concrete examples before definition, explicit erreur_frequente."
+}

@@ -4,25 +4,122 @@
   "subject": "Mathématiques",
   "level": "Seconde",
   "domain": "Algèbre & Équations",
-  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Résolution d'inéquations et tableaux de signes — Cours fondamental et définitions (Algèbre & Équations, Seconde).",
+  "pedagogical_target": "Savoir dresser le tableau de signes d'un produit de deux facteurs affines, déterminer leurs racines, appliquer la règle des signes et lire les intervalles solutions.",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
   "youtube_video_id": "50CByVTP4ig",
   "youtube_url": "https://www.youtube.com/watch?v=50CByVTP4ig",
   "youtube_channel": "Yvan Monka",
   "youtube_video_title": "Dresser un tableau de signes - Seconde",
-  "raw_word_count": 997,
-  "clean_word_count": 1008,
-  "narration_pedagogique": "Bonjour ce cours tu vas apprendre à dresser un tableau de signe d'une expression voilà l'expression avec laquelle tu vas travailler et. Donc l'objectif de l'exercice est en gros de savoir pour quelle valeur de x tout ça est positif pour quelle valeur de x tout ça est négatif bon. Comme ça brutalement ça paraît pas évident d'y répondre et c'est pour ça qu'en fait on va faire ça en plusieurs étapes. On va d'abord déterminer pour quelle valeur de x ce facteur là est positif et négatif pour quelle valeur de x. Ce facteur là est positif et négatif et on va obtenir l'ensemble grâce à la règle des sign et pour faire tout ça et pour simplifier la discussion on va présenter ceci dans un tableau. Alors préparons ce tableau voilà notre tableau est prêt il contient quatre lignes.\n\nAlors la première ligne ça sera pour les X c'est normal puisque la question est de savoir pour quelle valeur de x cette expression est positive ou négative on a dit qu'on a s'attaquera d'abord à au premier facteur c'estàdire 3x- on fera une étude sur cette ligne pour 3x-. Puis . Ensuite au deè facteur donc 1- 2x pour en déduire à la fin le signe du tout c'estàdire 3x- 9 facteur 1 2x. Voilà compléé la première colonne reste à savoir maintenant ce qu'on va y mettre sur la première ligne bienUt pas RVER. Cette expression sera pas toujours positive toujours négative elle va changer de SIG reste à savoir où elle va changer de. Quand on saura où elle va changer on pour mettre les vurs xresond bien cette expression va changer de là où.\n\nCe facteur là s'annule et là où ce facteur'n bien pour le trouver commençons par résoudre l'équation 3x - 9 égal 0. Puis . Ensuite l'équation 1- 2x égal 0 et de cette façon on saura là où ces deux expressions s 3x - 9 égal 0 ça. Nous donne 3x est ég 9 c'estàdire X est é= 9/ X est ég 3 1 - 2x égal à 0 c'est-à-dire - 2x est ég à -1. Ou X est ég à - 1 sur - 2 c'est-à-dire X est ég à 12 voilà la première expression s'annule en 3 la deuxème s'annule en 1 sur 2. On va les écrire dans l'ordre c'est très important de les écrire dans l'ordre sur la ligne des X.\n\nDonc dans l'ordre la plus petite est 1 sur 2 la plus grande est 3 la ligne de X est complé on va y indiquer également les Z0. Alors les zé on a dit que 3x- 9 é= 0 lorsque X est é= à 3. Donc 3x - 9 est ég à 0 lorsque X est ég à 3 ici je mets un 0 on a dit que 1 - 2x est ég. À 0 lorsque X est ég à 1 sur 2 1 - 2x est é= à 0 lorsque X est ég à 1 sur 2 je mets ici un 0 et bien sûr si jamais ça s'annule tout s'annule. Donc lorsque 3x - 9 est ég à 0 et bien le tout s'annule et de la même manière si jamais ça s'annule tout s'annule.\n\nDonc là je peux aussi mettre un 0 en 1 2 reste maintenant à compléter les signes qui sont ici je sais que là j'ai un zéro. Ce qui veut dire que là j'ai un changement de signe autrement dit si ici elle est positive là elle devient négative. Si jamais l' invverse ici elle est négative là elle devient positive bien maintenant la question est de quel signe est 3x - 9 avant 0. Il y a différentes façons de le faire soit on peut revenir à la représentation des fonctions affines c'est pas forcément le plus simple soit y a un. Petit truc pour s r faireors truc pour rapper bien c'est déj de regarder le coefficient qui est dev le bien le coefficient est.\n\nIl est positif le coeffici est posi bien comm contra une mé j'ai éalement plus une autre méthode et bien. C'est de faire un essai je prends un nombre qui est avant le 3 bon là j'ai 3 1 je vais prendre 0. Par exemple je va prendre 0 et je vais regarder de quel signe est le résultat je remplace 3 x 00 9 moins 9 bien le résultat est négatif ça confirme deè ligne. Ici le coefficient devant le X c'est 2 on a dit tout à l'heure avec notre petit truc que si le coefficient de le X est moins et bien on commence par un plus là ça s'annule. Donc ça ça change de signe moin de la même manière on aurait pu faire un petit essai je prends une valeur qui est avant 1/ demi.\n\nPar exemple 0 et je remplace 1 moins 2 x 0 ça fait 1 moins 0. Donc 1 1 est positif voilà et la dernière ligne et bien la dernière ligne c'est quoi c'est le produit des deux lignes ici et bien si c'est un produit on peut. Donc appliquer la règle des signes qui nous dit quoi et bien qui nous dit que moins par plus ça fait moin moins par moins plus plus par moins moin on a terminé on voit que notre expression 3x - 9 facteur de 1 - 2x est positive sur. Alors elle est positive où ça bien elle est positive ici là ici elle est positive elle est positive.\n\nDonc pour quelle valeur de x ell sont 1/2i 3 d'accord et 3x - 9 facteur de 1 - 2x est négatif sur et bien les négatives ici et ici c'est-à-dire ici c'est avant 1/ demi. Donc alors on aurait pu l'écrire hein la borne moins l'infini et plus l'infini et bien elle est négative sur l'intervalle qui va de moins l'infini à 1/ de ici union cet interval là qui va. Donc de 3 à plus 9 voilà et cette séquence est terminée.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Dresser un tableau de signes d'une expression produit de deux facteurs affines",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 713,
+    "concepts_cles": [
+      "Tableau de signes",
+      "Produit de facteurs affines",
+      "Racine d'une expression affine",
+      "Ordre croissant des valeurs",
+      "Coefficient directeur et signe",
+      "Règle des signes",
+      "Intervalles de positivité et négativité"
+    ],
+    "ton": "pédagogique, méthodique, clair et encourageant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi étudier le signe d'un produit ?",
+        "summary": "Présenter l'objectif d'un tableau de signes sur l'expression (3x - 9)(1 - 2x) et motiver la décomposition facteur par facteur.",
+        "support_visuel_suggere": "draw arrow + step_solution",
+        "concepts_cles": [
+          "Signe d'un produit",
+          "Décomposition en facteurs"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Tester des valeurs pour voir le signe changer",
+        "summary": "Évaluer concrètement (3x - 9)(1 - 2x) en x = 0 puis en x = 1 pour constater que le signe bascule et justifier une méthode systématique.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Test numérique",
+          "Changement de signe",
+          "Limites du tâtonnement"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Principe formel du tableau de signes d'un produit affine",
+        "summary": "Énoncer la structure en quatre lignes du tableau de signes, le rôle des valeurs d'annulation et la règle du coefficient devant x.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Structure du tableau de signes",
+          "Annulation d'un facteur",
+          "Règle des signes"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Construire le tableau, résoudre les équations et placer les zéros",
+        "summary": "Tracer le tableau à quatre lignes, résoudre 3x - 9 = 0 et 1 - 2x = 0, ranger 1/2 et 3 dans l'ordre croissant et placer les zéros sur chaque ligne.",
+        "support_visuel_suggere": "draw line + step_solution",
+        "concepts_cles": [
+          "Résolution de 3x - 9 = 0",
+          "Résolution de 1 - 2x = 0",
+          "Ordre croissant 1/2 puis 3",
+          "Placement des zéros"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Remplir les signes, appliquer la règle des signes et conclure",
+        "summary": "Compléter le signe de 3x - 9 et de 1 - 2x par la règle du coefficient et par test en x = 0, déduire la ligne produit et lire les intervalles solutions.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Signe de 3x - 9",
+          "Signe de 1 - 2x",
+          "Vérification par essai",
+          "Lecture d'intervalles"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Ordre des racines et signe du coefficient de x",
+        "summary": "Identifier les deux pièges classiques : écrire 3 avant 1/2 sur la ligne des x, et confondre le terme constant 1 avec le coefficient -2 dans 1 - 2x.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Inversion des racines",
+          "Repérage du coefficient de x"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La check-list en cinq étapes",
+        "summary": "Résumer la méthode complète de construction et de lecture d'un tableau de signes pour résoudre toute inéquation produit.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Check-list tableau de signes",
+          "Inéquation produit",
+          "Autovérification"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:31+00:00"
+  "raw_word_count": 997,
+  "clean_word_count": 1712,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de mathématiques de seconde. Aujourd'hui, tu vas apprendre à dresser le tableau de signes d'une expression factorisée. Regardons l'expression avec laquelle nous allons travailler : 3 x moins 9 facteur de 1 moins 2 x. L'objectif de cet exercice est très clair : nous voulons savoir exactement pour quelles valeurs de x tout ce produit est positif, et pour quelles valeurs de x il est négatif.\n\nAvant de poser une méthode générale, faisons un essai concret pour comprendre ce qui se passe. Testons par exemple la valeur x égale 0 dans notre expression : le premier facteur vaut 3 fois 0 moins 9, soit moins 9, et le deuxième facteur vaut 1 moins 2 fois 0, soit 1. Le produit vaut donc moins 9 fois 1, c'est-à-dire moins 9, un nombre négatif. Testons maintenant x égale 1 : le premier facteur vaut 3 fois 1 moins 9, soit moins 6, et le deuxième facteur vaut 1 moins 2 fois 1, soit moins 1. Le produit vaut alors moins 6 fois moins 1, c'est-à-dire plus 6, un nombre positif ! Tu le constates tout de suite : cette expression n'est ni toujours positive ni toujours négative, elle change de signe selon la valeur de x. Mais y répondre brutalement au hasard en testant des nombres un par un ne suffit pas. Pour couvrir tous les nombres réels de façon sûre, nous allons procéder en plusieurs étapes : étudier séparément le signe du premier facteur, puis celui du deuxième facteur, et combiner le tout grâce à la règle des signes.\n\nVoici le principe formel du tableau de signes pour un produit de deux expressions affines. Pour organiser clairement notre raisonnement, nous construisons un tableau contenant quatre lignes : une première ligne pour les valeurs de x allant de moins l'infini à plus l'infini, une deuxième ligne pour le signe du premier facteur, une troisième ligne pour le signe du second facteur, et une quatrième ligne pour le signe du produit. Chaque facteur affine change de signe exactement à la valeur de x où il s'annule. Une fois les deux facteurs étudiés, la dernière ligne s'obtient colonne par colonne par la règle des signes d'un produit : deux signes identiques donnent un plus, deux signes contraires donnent un moins, et si l'un des facteurs vaut zéro, alors tout le produit vaut zéro.\n\nPréparons maintenant notre tableau pour l'expression 3 x moins 9 facteur de 1 moins 2 x. Traçons à droite ce tableau composé de quatre lignes horizontales et de sa colonne de gauche. Sur la première ligne, nous inscrivons x, car notre question porte sur les valeurs de x. Sur la deuxième ligne, nous allons étudier le premier facteur, 3 x moins 9. Sur la troisième ligne, nous étudierons le deuxième facteur, 1 moins 2 x. Enfin, sur la quatrième et dernière ligne, nous déduirons le signe du tout, c'est-à-dire 3 x moins 9 facteur de 1 moins 2 x.\n\nMaintenant que la première colonne est prête, cherchons quelles valeurs de x placer sur la première ligne entre moins l'infini et plus l'infini. Notre expression va changer de signe là où le premier facteur s'annule et là où le deuxième facteur s'annule. Pour trouver ces deux valeurs charnières, résolvons successivement deux petites équations sur la partie gauche du tableau. Commençons par 3 x moins 9 égale 0. En ajoutant 9 des deux côtés, cela nous donne 3 x égale 9, c'est-à-dire x égale 9 sur 3, donc x égale 3. Résolvons ensuite la deuxième équation : 1 moins 2 x égale 0. En passant 1 de l'autre côté, on obtient moins 2 x égale moins 1, c'est-à-dire x égale moins 1 sur moins 2, donc x égale un demi.\n\nVoilà : la première expression s'annule en 3 et la deuxième s'annule en un demi. Plaçons ces deux nombres sur la ligne des x, entre moins l'infini et plus l'infini, en faisant très attention à les écrire dans l'ordre croissant ! Comme un demi est plus petit que 3, nous écrivons d'abord moins l'infini, puis un demi, puis 3, et enfin plus l'infini. Traçons deux traits verticaux sous un demi et sous 3 pour découper le tableau en trois intervalles bien nets.\n\nIndiquons maintenant tous les zéros dans le tableau. Nous avons montré que 3 x moins 9 est égal à 0 lorsque x vaut 3 : plaçons donc un zéro sur la ligne de 3 x moins 9, juste sous la valeur 3. Nous avons aussi montré que 1 moins 2 x est égal à 0 lorsque x vaut un demi : plaçons donc un zéro sur la ligne de 1 moins 2 x, juste sous la valeur un demi. Et sur la dernière ligne, celle du produit ? Bien sûr, si un facteur s'annule, tout le produit s'annule ! Donc lorsque 3 x moins 9 vaut 0, le produit vaut 0 : nous mettons un zéro en bas sous 3. De la même manière, lorsque 1 moins 2 x vaut 0, tout le produit s'annule : nous mettons également un zéro en bas sous un demi.\n\nPassons à la deuxième grande étape : compléter les signes dans chaque case. Regardons d'abord la ligne de 3 x moins 9. Nous savons que le zéro se trouve en 3, ce qui signifie que c'est exactement en 3 que le signe change : si l'expression est négative avant 3, elle devient positive après 3, et inversement. Comment savoir de quel signe est 3 x moins 9 avant son zéro ? Il existe deux méthodes très efficaces. La première méthode est une astuce rapide : on regarde le coefficient placé devant le x. Ici, dans 3 x moins 9, le coefficient devant le x est 3, qui est positif. Quand le coefficient devant le x est positif, on commence toujours par le signe contraire avant le zéro, c'est-à-dire par un moins ! Nous mettons donc un moins dans les deux cases situées avant 3, c'est-à-dire entre moins l'infini et un demi, puis entre un demi et 3. Ensuite, on traverse le zéro en 3, donc le signe change et devient plus entre 3 et plus l'infini. La deuxième méthode consiste à vérifier par un essai numérique : choisissons un nombre situé avant 3, par exemple 0, et remplaçons x par 0 dans 3 x moins 9. On calcule 3 fois 0 moins 9, ce qui fait 0 moins 9, donc moins 9. Le résultat est bien négatif : cela confirme notre signe moins avant 3 !\n\nComplétons maintenant la ligne du deuxième facteur, 1 moins 2 x, dont le zéro est en un demi. Utilisons d'abord notre astuce du coefficient devant le x : attention, le nombre qui multiplie x ici est moins 2, qui est négatif ! Puisque le coefficient devant le x est négatif, on commence par le signe contraire avant le zéro, c'est-à-dire par un plus. Nous écrivons donc un plus entre moins l'infini et un demi. Arrivé en un demi, l'expression s'annule et change de signe : elle devient négative après un demi. Nous écrivons donc un moins entre un demi et 3, puis encore un moins entre 3 et plus l'infini. Vérifions aussi par un essai avec un nombre avant un demi, par exemple 0 : 1 moins 2 fois 0 donne 1 moins 0, soit 1, qui est positif. Cela confirme totalement notre signe plus !\n\nIl ne reste plus qu'à remplir la dernière ligne, celle du produit 3 x moins 9 facteur de 1 moins 2 x. Observons chaque colonne verticalement et appliquons la règle des signes. Dans la première colonne, entre moins l'infini et un demi, nous avons un moins et un plus : moins par plus donne moins. Dans la deuxième colonne, entre un demi et 3, nous avons un moins et un moins : moins par moins donne plus. Dans la troisième colonne, entre 3 et plus l'infini, nous avons un plus et un moins : plus par moins donne moins.\n\nNotre tableau de signes est terminé et il nous permet de lire immédiatement la conclusion sous forme d'intervalles ! Regardons la dernière ligne du tableau. Où l'expression 3 x moins 9 facteur de 1 moins 2 x est-elle positive ? On repère le signe plus dans la colonne centrale, entre un demi et 3. Elle est donc positive ou nulle sur l'intervalle fermé un demi point-virgule 3. Et où cette expression est-elle négative ? On repère deux zones avec un signe moins : d'abord avant un demi, c'est-à-dire sur l'intervalle allant de moins l'infini ouvert à un demi fermé, puis après 3, c'est-à-dire sur l'intervalle allant de 3 fermé à plus l'infini ouvert. On réunit ces deux morceaux avec le symbole union : l'expression est négative ou nulle sur l'intervalle ouvert moins l'infini point-virgule un demi fermé, union l'intervalle fermé 3 point-virgule plus l'infini ouvert.\n\nAvant de nous quitter, mettons en lumière deux erreurs fréquentes qui font souvent perdre des points en contrôle. Première erreur : on pourrait croire qu'il suffit d'écrire les deux racines sur la première ligne dans l'ordre où on les a calculées, c'est-à-dire 3 puis un demi. Mais en réalité, la ligne des x représente un axe gradué orienté de moins l'infini à plus l'infini : il est absolument obligatoire de ranger les nombres du plus petit au plus grand, donc un demi avant 3, sinon tout le tableau est faux ! Deuxième piège classique : devant le facteur 1 moins 2 x, on pourrait croire que le coefficient directeur est le premier nombre que l'on lit, c'est-à-dire 1, et conclure qu'il est positif. Mais en réalité, le coefficient directeur est toujours le nombre qui multiplie x, ici moins 2, qui est négatif ! En cas de doute, ton meilleur filet de sécurité reste le petit test rapide avec x égale 0.\n\nPour conclure en synthèse, retiens cette check-list en cinq étapes pour dresser sans faute n'importe quel tableau de signes d'un produit : résous chaque facteur égal à zéro, range les racines dans l'ordre croissant sur la ligne des x, place tous les zéros, remplis les signes de chaque ligne affine en vérifiant au besoin avec une valeur simple comme 0, puis applique la règle des signes colonne par colonne pour lire tes intervalles solutions.",
+  "created_at": "2026-12-13T16:52:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:02:23+00:00",
+  "certification_notes": "Certified Wave 1B: full teacher pedagogy preserved (1712w vs 997w raw), 0 LaTeX/Markdown/operator/branding/YouTube/unspaced-cap leaks, 12 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

@@ -1,0 +1,126 @@
+{
+  "id": "PHYS_004",
+  "title": "Exercice classique corrigé : Mouvements, trajectoires et vitesse moyenne (Niveau Seconde)",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Savoir décrire un mouvement à l'aide du vocabulaire scientifique exact (trajectoire, référentiel, mouvement rectiligne ou circulaire, uniforme, accéléré ou ralenti), lire une chronophotographie et calculer une vitesse moyenne.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "G40MRFzjIc4",
+  "youtube_url": "https://www.youtube.com/watch?v=G40MRFzjIc4",
+  "youtube_channel": "Paul Olivier",
+  "youtube_video_title": "Movement: trajectory and speed 🔟/🔟 Quiz to revise | Middle school | Physics",
+  "layer1_plan": {
+    "subject": "Auto-évaluation guidée et corrigée sur les mouvements, trajectoires, référentiels, chronophotographies et vitesse moyenne",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 560,
+    "concepts_cles": [
+      "Trajectoire d'un mobile",
+      "Relativité du mouvement et référentiel",
+      "Mouvement uniforme, accéléré et ralenti",
+      "Lecture de chronophotographie",
+      "Trajectoire rectiligne et circulaire",
+      "Calcul de vitesse moyenne"
+    ],
+    "ton": "pédagogique, interactif, stimulant et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Tester ses réflexes sur la description d'un mouvement",
+        "summary": "Présenter le parcours de questions corrigées permettant de réviser trajectoires, référentiels, chronophotographies et vitesse moyenne.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Auto-évaluation guidée",
+          "Trajectoire et vitesse",
+          "Vocabulaire scientifique"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Le passager dans la nacelle d'une grande roue",
+        "summary": "Observer la situation concrète d'un passager dans une grande roue pour ressentir immédiatement pourquoi le mouvement dépend du référentiel choisi.",
+        "support_visuel_suggere": "draw circle + draw arrow",
+        "concepts_cles": [
+          "Grande roue",
+          "Immobilité relative",
+          "Choix du référentiel"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Repères essentiels : Trajectoire, chronophotographie et vitesse moyenne",
+        "summary": "Rappeler les définitions rigoureuses de trajectoire, référentiel, chronophotographie et la formule de la vitesse moyenne v = d / delta t.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Définition de trajectoire",
+          "Référentiel",
+          "Chronophotographie",
+          "Formule de la vitesse moyenne"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Questions 1 à 4 : Vocabulaire du mouvement et relativité du référentiel",
+        "summary": "Corriger en détail les questions sur la définition de trajectoire, le mouvement uniforme, la dépendance à l'observateur et la nacelle de la grande roue.",
+        "support_visuel_suggere": "draw circle + draw arrow + step_solution",
+        "concepts_cles": [
+          "Trajectoire versus chronophotographie",
+          "Mouvement uniforme",
+          "Référentiel terrestre versus nacelle"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Questions 5 à 8 : Chronophotographies et calcul de vitesse sur marathon",
+        "summary": "Analyser la chronophotographie de la voiture puis celle du ballon, et calculer la vitesse moyenne d'un marathonien parcourant 42,195 km en 3 heures.",
+        "support_visuel_suggere": "draw line + draw path + step_solution",
+        "concepts_cles": [
+          "Lecture d'écarts successifs",
+          "Mouvement rectiligne accéléré",
+          "Calcul 42,195 divisé par 3",
+          "Vitesse moyenne en km par heure"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Confondre forme de la trajectoire et évolution de la vitesse",
+        "summary": "Déconstruire les deux pièges classiques : qualifier une trajectoire d'accélérée au lieu de droite, et oublier de préciser le référentiel ou de diviser la distance par la durée.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Double adjectif obligatoire",
+          "Trajectoire versus vitesse",
+          "Sens de la division v = d / delta t"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les quatre réflexes pour réussir tout exercice sur le mouvement",
+        "summary": "Récapituler la méthode complète : préciser le référentiel, qualifier la trajectoire, qualifier l'évolution de la vitesse, et vérifier les unités dans le calcul de vitesse moyenne.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Référentiel",
+          "Trajectoire et vitesse",
+          "Contrôle d'unités"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 426,
+  "clean_word_count": 1344,
+  "narration_pedagogique": "Bonjour à tous et bienvenue dans ce cours d'exercices corrigés de physique sur le thème du mouvement. Aujourd'hui, nous allons réviser et tester tes connaissances à travers une série de questions précises portant sur les trajectoires, les référentiels, la lecture de chronophotographies et le calcul d'une vitesse moyenne. Pour chaque question, il n'y a qu'une seule réponse juste parmi les propositions : je t'invite à choisir mentalement ta réponse avant que nous l'analysions ensemble au tableau.\n\nAvant de rappeler les définitions formelles et d'enchaîner les questions, partons d'une scène très concrète que tu connais bien : une grande roue qui tourne doucement dans une fête foraine. Dessinons à droite le grand cercle de cette roue et plaçons un passager bien assis à l'intérieur de l'une des nacelles. Pose-toi cette question toute simple : ce passager est-il immobile ou en mouvement ? Si tu l'observes depuis le sol, il monte, il tourne, il redescend : il décrit un grand cercle, il est donc clairement en mouvement ! En revanche, si tu es assis juste en face de lui dans la même nacelle, sa distance par rapport à toi et par rapport aux parois de la nacelle ne change absolument pas : il est immobile ! Cet exemple concret montre immédiatement la règle numéro un de toute la mécanique : pour parler d'un mouvement, il faut toujours préciser par rapport à quel objet de référence on observe.\n\nPosons maintenant clairement nos repères théoriques. L'objet par rapport auquel on étudie le mouvement s'appelle le référentiel. L'ensemble des positions successives occupées par un objet au cours de son mouvement s'appelle sa trajectoire. Pour visualiser cette trajectoire et l'évolution de la vitesse, on utilise souvent une chronophotographie, qui consiste à photographier un objet à intervalles de temps égaux et à superposer toutes ses positions sur une même image. Enfin, pour quantifier la rapidité globale d'un déplacement sur une distance d parcourue pendant une durée delta t, on calcule la vitesse moyenne v en divisant la distance d par la durée delta t.\n\nPassons à présent à la première série de questions de notre quiz corrigé, consacrée au vocabulaire et aux référentiels. Première question : comment appelle-t-on l'ensemble des positions occupées par un objet au cours de son mouvement ? Est-ce le déplacement, la trajectoire ou la chronophotographie ? La bonne réponse est la trajectoire ! La chronophotographie n'est que la méthode photographique qui permet d'enregistrer ces positions successives, tandis que la courbe formée par toutes les positions est bien la trajectoire.\n\nDeuxième question : le mouvement d'un objet dont la vitesse ne varie pas est qualifié de mouvement constant, mouvement uniforme ou mouvement invariable ? En physique, le seul terme rigoureux est mouvement uniforme ! Retiens bien ce mot : uniforme signifie toujours que la valeur de la vitesse reste constante au cours du temps.\n\nTroisième question : le mouvement d'un objet dépend-il de l'observateur, c'est-à-dire du référentiel, ou est-il le même quel que soit l'observateur ? Grâce à notre exemple de la grande roue, tu sais tout de suite que la réponse exacte est qu'il dépend de l'observateur, autrement dit du référentiel choisi. On dit en physique que le mouvement est relatif.\n\nQuatrième question, qui prolonge directement ce principe : un passager assis dans une nacelle d'une grande roue en fonctionnement est immobile par rapport au sol, par rapport au centre de la roue, ou par rapport à la nacelle ? Observons notre schéma de la grande roue à droite : par rapport au sol et par rapport au centre de la roue, la nacelle tourne le long du cercle, donc le passager est en mouvement circulaire. La seule bonne réponse est qu'il est immobile par rapport à la nacelle dans laquelle il est assis !\n\nAbordons maintenant la deuxième série de questions, dédiée à la lecture de chronophotographies et au calcul de vitesse moyenne. Cinquième question : traçons à droite la chronophotographie d'une voiture qui démarre sur une route rectiligne, avec ses positions successives matérialisées par des points alignés horizontalement dont l'espacement grandit de gauche à droite. Quel adjectif permet de décrire la trajectoire de cette voiture à partir de cette chronophotographie : accélérée, droite ou alignée ? Attention aux mots ! La bonne réponse est droite : la trajectoire est une ligne droite, ce qui correspond à un mouvement rectiligne. L'adjectif accélérée concerne la vitesse, jamais la forme de la trajectoire, et ce sont les points qui sont alignés, pas la trajectoire elle-même.\n\nSixième question, sur cette même chronophotographie de la voiture : comment décrire l'évolution de la vitesse de cette voiture ? La vitesse diminue, la vitesse ne varie pas, ou la vitesse augmente ? Regardons sur le tableau les distances entre deux positions consécutives de la voiture : comme la chronophotographie est prise à intervalles de temps égaux, un écart de plus en plus grand signifie que la voiture parcourt une distance plus grande pendant la même durée. La bonne réponse est donc que la vitesse augmente ! Rappelons les deux autres cas par comparaison : si les écarts restent égaux, la vitesse ne varie pas ; si les écarts se resserrent, la vitesse diminue.\n\nSeptième question : dessinons maintenant la chronophotographie d'un ballon qui tombe verticalement, avec des points alignés sur une même droite verticale et des intervalles qui s'allongent de plus en plus vers le bas. Comment décrire le mouvement complet de ce ballon à partir de cette chronophotographie : rectiligne uniforme, rectiligne accéléré ou rectiligne ralenti ? Procédons en deux temps : premièrement, les positions sont sur une ligne droite, donc le mouvement est rectiligne ; deuxièmement, les distances entre deux flashs successifs augmentent, donc la vitesse augmente et le mouvement est accéléré. La réponse exacte est donc un mouvement rectiligne accéléré ! Si le ballon était lancé vers le haut, les écarts se resserreraient et le mouvement serait rectiligne ralenti.\n\nHuitième et dernière question, un calcul concret de vitesse moyenne : un bon coureur amateur parcourt les 42 virgule 195 kilomètres d'un marathon en 3 heures. Sa vitesse moyenne est-elle d'environ 42 kilomètres par heure, 28 kilomètres par heure ou 14 kilomètres par heure ? Écrivons le calcul étape par étape à gauche du tableau. Nous appliquons la formule de la vitesse moyenne : v est égale à la distance d divisée par la durée delta t. Ici, la distance d vaut 42 virgule 195 kilomètres et la durée delta t vaut 3 heures. Les unités sont déjà cohérentes pour obtenir un résultat en kilomètres par heure ! Calculons 42 virgule 195 divisé par 3 : 42 divisé par 3 fait exactement 14, et 0 virgule 195 divisé par 3 fait 0 virgule 065. On obtient donc environ 14 virgule 065 kilomètres par heure. La bonne réponse parmi les trois propositions est donc environ 14 kilomètres par heure !\n\nAvant de terminer, pointons deux erreurs très fréquentes en contrôle pour les éviter à coup sûr. Première erreur : sur une chronophotographie, on pourrait croire qu'un seul mot comme accéléré ou droit suffit pour décrire complètement un mouvement, ou bien qualifier la trajectoire d'accélérée. Mais en réalité, un mouvement se décrit toujours avec deux informations bien distinctes : d'abord la forme de la trajectoire, qui peut être rectiligne, circulaire ou curviligne, puis l'évolution de la vitesse, qui peut être uniforme, accélérée ou ralentie ! Deuxième piège classique, lors du calcul d'une vitesse moyenne : on pourrait croire qu'il faut multiplier la distance par la durée, ou oublier de vérifier les unités. Mais en réalité, la vitesse est toujours une distance divisée par une durée, et pour obtenir des kilomètres par heure il faut impérativement exprimer la distance en kilomètres et la durée en heures.\n\nEn synthèse, garde ces quatre réflexes simples pour réussir tous tes exercices de mécanique : commence toujours par préciser le référentiel d'étude, décris la forme de la trajectoire à partir de l'ensemble des positions, analyse l'espacement entre les positions d'une chronophotographie pour déterminer si la vitesse est uniforme, accélérée ou ralentie, et applique rigoureusement la relation v égale d divisé par delta t en contrôlant les unités.",
+  "created_at": "2026-12-13T17:58:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:04:34+00:00",
+  "certification_notes": "Certified Wave 3: full teacher pedagogy preserved (1344w vs 426w raw, 8-question mechanics quiz + marathon 42.195 km / 3 h = 14 km/h, Whisper loop & YT outro scrubbed), 0 phonetic/LaTeX/Markdown/noise leaks, 8 visual anchors, 7-section layer1_plan (1/7 text), concrete Ferris wheel example before definitions, explicit erreur_frequente."
+}

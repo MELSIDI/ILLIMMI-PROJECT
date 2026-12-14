@@ -1,0 +1,117 @@
+{
+  "id": "MATH_078",
+  "title": "Calculer le déterminant de deux vecteurs du plan — Méthode pas à pas",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Maîtriser la formule du déterminant de deux vecteurs en coordonnées (x fois y prime moins x prime fois y), calculer les coordonnées de vecteurs définis par des points A, B et C, puis interpréter la nullité ou la non-nullité du déterminant en termes de colinéarité, d'alignement et de parallélisme.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "Wo_OmP6rutk",
+  "youtube_url": "https://www.youtube.com/watch?v=Wo_OmP6rutk",
+  "youtube_channel": "J'ai 20 en maths",
+  "youtube_video_title": "How to Calculate the Determinant of Two Vectors - Planar Vectors and Collinearity - 10th Grade",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 495,
+    "concepts_cles": [
+      "Déterminant de deux vecteurs",
+      "Produit en croix des coordonnées",
+      "Coordonnées des vecteurs A B et A C",
+      "Colinéarité de vecteurs",
+      "Alignement et parallélisme"
+    ],
+    "ton": "bienveillant, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi calculer le déterminant de deux vecteurs ?",
+        "summary": "Introduction du déterminant comme outil simple et rapide pour tester la colinéarité de deux vecteurs, l'alignement de points et le parallélisme de droites.",
+        "support_visuel_suggere": "draw arrow + draw line (deux vecteurs u et v dans le plan avec leurs coordonnées en colonnes)",
+        "concepts_cles": [
+          "Déterminant",
+          "Colinéarité"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Coordonnées d'un vecteur à partir de deux points",
+        "summary": "Rappel des formules des coordonnées du vecteur A B (x indice B moins x indice A ; y indice B moins y indice A) et de la règle des signes avec les nombres négatifs.",
+        "support_visuel_suggere": "draw 2drep + draw arrow (repère affichant un point de départ A et un point d'arrivée B avec le vecteur A B)",
+        "concepts_cles": [
+          "Coordonnées de vecteur",
+          "Règle des signes"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Premier calcul direct sur deux vecteurs u et v",
+        "summary": "Calcul concret du déterminant des vecteurs u(2 ; 4) et v(1 ; 3) par produit en croix en colonnes avant l'énoncé général de la formule.",
+        "support_visuel_suggere": "draw arrow + draw line (écriture en colonnes des coordonnées de u et v avec deux flèches croisées)",
+        "concepts_cles": [
+          "Écriture en colonnes",
+          "Produit en croix"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Formule formelle du déterminant de u(x ; y) et v(x prime ; y prime)",
+        "summary": "Énoncé rigoureux de la formule x fois y prime moins x prime fois y et du lien fondamental entre déterminant nul et vecteurs colinéaires.",
+        "support_visuel_suggere": "text (encadré formel de la formule du déterminant et de son lien avec la colinéarité)",
+        "concepts_cles": [
+          "Formule x y prime moins x prime y",
+          "Interprétation de la nullité"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Exercice complet : Déterminant des vecteurs A B et A C",
+        "summary": "Calcul des coordonnées de A B (2 ; 3) et A C (-2 ; 0) pour A(1 ; 2), B(3 ; 5) et C(-1 ; 2), puis calcul du déterminant 2 fois 0 moins (-2) fois 3 = 6 et conclusion sur le non-alignement.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + draw polygone (placement de A(1 ; 2), B(3 ; 5), C(-1 ; 2), tracé des vecteurs A B et A C non colinéaires et calcul en croix donnant 6)",
+        "concepts_cles": [
+          "Calcul de A B et A C",
+          "Double signe moins",
+          "Déterminant non nul égal à 6"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Double signe moins et multiplication en ligne",
+        "summary": "Mise en garde explicite contre deux fautes très fréquentes : oublier que moins moins 2 fois 3 devient plus 6, et multiplier horizontalement au lieu de faire le produit en croix.",
+        "support_visuel_suggere": "draw line + draw arrow (alerte visuelle sur le double signe moins dans 0 - (-2)*3 et rappel des flèches croisées)",
+        "concepts_cles": [
+          "Gestion des nombres négatifs",
+          "Produit en croix vs produit en ligne"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Méthode et ouverture vers alignement et parallélisme",
+        "summary": "Récapitulatif des trois réflexes pour calculer un déterminant sans faute et rappel de son utilité directe pour démontrer un alignement ou un parallélisme.",
+        "support_visuel_suggere": "draw polygone + draw arrow (organigramme des étapes : coordonnées en colonnes, produit en croix, test égal ou différent de 0)",
+        "concepts_cles": [
+          "Réflexe du déterminant",
+          "Applications géométriques"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 448,
+  "clean_word_count": 1212,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de géométrie vectorielle. Aujourd'hui, tu vas apprendre à calculer avec une précision totale le déterminant de deux vecteurs du plan, un outil redoutable qui va te simplifier la vie pour vérifier instantanément si deux vecteurs sont colinéaires.\n\nAvant de nous lancer dans les calculs, rappelons deux prérequis essentiels. Premièrement, lorsque tu connais les coordonnées de deux points A et B dans un repère, les coordonnées du vecteur A B se calculent toujours en faisant les coordonnées du point d'arrivée moins celles du point de départ : x indice B moins x indice A pour l'abscisse, et y indice B moins y indice A pour l'ordonnée. Deuxièmement, reste toujours très vigilant avec les nombres négatifs : soustraire un nombre négatif revient à ajouter son opposé, autrement dit moins par moins donne plus !\n\nCommençons par un premier exemple concret très simple avant d'énoncer la formule générale. Imaginons que l'on nous donne directement deux vecteurs par leurs coordonnées : le vecteur u de coordonnées 2 et 4, et le vecteur v de coordonnées 1 et 3. Écrivons à droite les coordonnées de ces deux vecteurs en colonnes, l'une à côté de l'autre : dans la première colonne, 2 en haut et 4 en bas pour le vecteur u ; dans la seconde colonne, 1 en haut et 3 en bas pour le vecteur v.\n\nComment calcule-t-on leur déterminant ? Traçons à droite deux flèches croisées en forme de croix entre nos deux colonnes ! La première diagonale relie le nombre en haut à gauche, 2, au nombre en bas à droite, 3 : nous multiplions 2 fois 3, ce qui donne 6. La seconde diagonale relie le nombre en haut à droite, 1, au nombre en bas à gauche, 4 : nous multiplions 1 fois 4, ce qui donne 4. Puis nous soustrayons le second produit au premier : 6 moins 4, ce qui est égal à 2 ! Voilà : le déterminant de u et v vaut 2.\n\nPosons maintenant la formule formelle à retenir par cœur. Soit un vecteur u de coordonnées x et y, et un vecteur v de coordonnées x prime et y prime. Le déterminant des vecteurs u et v se calcule par la formule : x fois y prime, moins x prime fois y. Observe bien cette symétrie en croix : l'abscisse du premier vecteur multipliée par l'ordonnée du second, moins l'abscisse du second vecteur multipliée par l'ordonnée du premier. Pourquoi cet outil est-il si précieux ? Parce que si le déterminant vaut 0, les deux vecteurs sont colinéaires, ce qui permettra ensuite de démontrer très facilement que des points sont alignés ou que des droites sont parallèles ! Si au contraire le déterminant est différent de 0, les vecteurs ne sont pas colinéaires.\n\nPassons maintenant à un exercice complet très classique, où les vecteurs ne sont pas donnés directement mais définis à partir de trois points ! On nous donne trois points dans un repère du plan : le point A de coordonnées 1 et 2, le point B de coordonnées 3 et 5, et le point C de coordonnées moins 1 et 2. Notre objectif est de calculer le déterminant du vecteur A B et du vecteur A C.\n\nPremière étape : calculons les coordonnées du vecteur A B à l'aide de la formule x indice B moins x indice A en abscisse, et y indice B moins y indice A en ordonnée. Remplaçons par les coordonnées connues de B et de A : en abscisse, nous avons 3 moins 1, ce qui donne 2 ; en ordonnée, nous avons 5 moins 2, ce qui donne 3. Le vecteur A B a donc tout simplement pour coordonnées 2 et 3.\n\nDeuxième étape : faisons exactement le même travail pour le vecteur A C, avec la formule x indice C moins x indice A en abscisse, et y indice C moins y indice A en ordonnée. Remplaçons par les coordonnées connues de C et de A : en abscisse, nous avons moins 1 moins 1, ce qui donne moins 2 ; en ordonnée, nous avons 2 moins 2, ce qui donne 0. Au final, les coordonnées du vecteur A C sont donc moins 2 et 0.\n\nTroisième étape : appliquons maintenant notre formule du déterminant ! Plaçons à droite nos deux vecteurs en colonnes côte à côte : à gauche, le vecteur A B avec 2 en haut et 3 en bas ; à droite, le vecteur A C avec moins 2 en haut et 0 en bas. Traçons nos deux flèches en croix pour appliquer x fois y prime moins x prime fois y : ici x vaut 2, y vaut 3, x prime vaut moins 2 et y prime vaut 0. Nous écrivons donc : 2 fois 0, moins entre parenthèses moins 2, fois 3.\n\nCalculons calmement sans nous précipiter ! D'abord, 2 fois 0 donne 0. Ensuite, regardons bien moins entre parenthèses moins 2 fois 3 : moins 2 fois 3 fait moins 6, et avec le signe moins devant la parenthèse, moins moins 6 devient plus 6 ! Nous obtenons donc 0 plus 6, soit 6 ! Le déterminant des vecteurs A B et A C est égal à 6.\n\nInterprétons immédiatement ce résultat sur un dessin ! Plaçons à droite nos trois points A, B et C dans le repère et traçons les flèches des vecteurs A B et A C. Comme le déterminant vaut 6, qui est différent de 0, les vecteurs A B et A C ne sont pas colinéaires, ce qui signifie que les points A, B et C ne sont pas alignés : ils forment bien un vrai triangle A B C !\n\nPrenons un instant pour repérer deux erreurs fréquentes qui font perdre des points faciles en contrôle. Premièrement, dans le calcul 2 fois 0 moins entre parenthèses moins 2 fois 3, on pourrait croire que le signe moins de la formule et le signe moins du nombre moins 2 se confondent en un seul signe moins pour donner moins 6, mais en réalité il y a bien deux signes moins qui se succèdent : la soustraction de la formule et le nombre négatif moins 2, ce qui donne plus 6 ! Mets toujours des parenthèses autour des coordonnées négatives. Deuxièmement, en écrivant les vecteurs en colonnes, on pourrait croire qu'il faut multiplier les deux nombres du haut ensemble et les deux nombres du bas ensemble, mais en réalité le déterminant est toujours un produit en croix : haut gauche fois bas droite, moins haut droite fois bas gauche !\n\nPour conclure ce cours, retenons trois réflexes simples pour calculer un déterminant sans jamais te tromper. Premièrement, si on te donne des points, commence toujours par calculer proprement les coordonnées de chaque vecteur avec la règle arrivée moins départ. Deuxièmement, écris les deux vecteurs en colonnes côte à côte et applique le produit en croix x fois y prime moins x prime fois y en protégeant chaque nombre négatif par des parenthèses. Troisièmement, observe le résultat : s'il vaut 0, tes vecteurs sont colinéaires, ce qui te permettra de prouver un alignement de points ou un parallélisme de droites ; s'il est différent de 0, ils ne sont pas colinéaires !",
+  "created_at": "2026-12-13T19:14:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:51+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (1212w vs 448w raw, det(u,v)=2 & det(A B, A C)=6, Whisper loop & branding purged), 100% spaced geometry, 8+ visual anchors, 7-section layer1_plan (1/7 text), concrete example before formula, explicit erreur_frequente."
+}

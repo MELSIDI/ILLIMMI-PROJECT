@@ -1,0 +1,122 @@
+{
+  "id": "LANG_FR_004",
+  "title": "Exercice & Sujet corrigé : Les propositions subordonnées relatives et complétives (Entraînement Bac)",
+  "subject": "Français",
+  "level": "Première Générale",
+  "domain": "Grammaire Bac",
+  "pedagogical_target": "Savoir structurer et justifier mot à mot une réponse de grammaire à l'oral du Bac de français sur la proposition subordonnée conjonctive circonstancielle, en démontrant chaque terme de l'étiquette grammaticale à partir d'un extrait du Malade imaginaire de Molière.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "BeHVHFyMubY",
+  "youtube_url": "https://www.youtube.com/watch?v=BeHVHFyMubY",
+  "youtube_channel": "Stephane Descazeaux",
+  "youtube_video_title": "[Bac Français] Question de grammaire : La proposition subordonnée conjonctive circonstancielle",
+  "layer1_plan": {
+    "subject": "Question de grammaire au Bac oral : justifier une proposition subordonnée conjonctive circonstancielle",
+    "level": "Première Générale",
+    "domain": "Grammaire Bac",
+    "duration_target": 382,
+    "concepts_cles": [
+      "question de grammaire au Bac oral",
+      "proposition subordonnée conjonctive circonstancielle",
+      "verbe conjugué",
+      "conjonction de subordination",
+      "locution conjonctive",
+      "circonstances : condition, cause, conséquence, but, concession"
+    ],
+    "ton": "pédagogique, méthodique, exigeant et bienveillant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Réussir la question de grammaire à l'issue de l'explication linéaire",
+        "summary": "Mise en situation d'examen : à l'oral du Bac, après l'explication linéaire, il faut structurer sa réponse sur la proposition subordonnée conjonctive circonstancielle en deux paragraphes précis.",
+        "support_visuel_suggere": "draw path + draw arrow",
+        "concepts_cles": [
+          "oral du Bac de français",
+          "question de grammaire",
+          "réponse en deux phases"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Conjonction de subordination vs locution conjonctive",
+        "summary": "Rappel visuel des outils introducteurs : différence entre une conjonction de subordination simple (si, quand, comme) et une locution conjonctive composée de plusieurs mots (parce que, bien que, afin que).",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "conjonction de subordination",
+          "locution conjonctive",
+          "verbe conjugué"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Analyser une réplique du Malade imaginaire de Molière",
+        "summary": "Étude directe de la phrase « Si tu ne me l'arrêtes, je te donnerai ma malédiction » : délimitation de la subordonnée, repérage du verbe conjugué et de la conjonction « si ».",
+        "support_visuel_suggere": "draw line + draw path + mouse move",
+        "concepts_cles": [
+          "Le Malade imaginaire",
+          "conjonction si",
+          "délimitation de la subordonnée"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Principe formel : Justifier chaque mot de l'étiquette grammaticale",
+        "summary": "Règle méthodologique rigoureuse : une réponse complète démontre successivement pourquoi le groupe est une proposition, pourquoi elle est subordonnée conjonctive, et pourquoi elle est circonstancielle.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "justification mot à mot",
+          "critères syntaxiques",
+          "architecture de la réponse"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition en deux phases : De la justification à l'identification de la circonstance",
+        "summary": "Déroulé complet des deux paragraphes oraux sur l'exemple de Molière : phase 1 (proposition, subordonnée, conjonctive) puis phase 2 (circonstance de condition parmi les cinq circonstances au programme).",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "phase 1 : nature et justification",
+          "phase 2 : analyse de la circonstance",
+          "les cinq circonstances du Bac"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Donner l'étiquette sans démontrer chaque terme",
+        "summary": "Mise en garde contre le réflexe qui fait perdre des points à l'oral : réciter le nom de la proposition sans justifier la présence du verbe conjugué ni la nature du mot subordonnant.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "absence de justification",
+          "attentes de l'examinateur"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La trame orale prête à l'emploi pour le jour J",
+        "summary": "Récapitulatif de la grille de réponse en deux paragraphes et des cinq circonstances à maîtriser (condition, cause, conséquence, but, concession).",
+        "support_visuel_suggere": "draw path + draw arrow",
+        "concepts_cles": [
+          "trame orale en deux temps",
+          "cinq circonstances clés"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 387,
+  "clean_word_count": 955,
+  "narration_pedagogique": "Bonjour à tous et bienvenue dans ce cours de méthode consacré à la proposition subordonnée conjonctive circonstancielle pour l'oral du Bac de français. Rappelle-toi le déroulement de l'épreuve : juste à l'issue de ton explication linéaire de texte, l'examinateur te pose une question de grammaire, qui porte très fréquemment sur la proposition subordonnée conjonctive circonstancielle. Traçons au tableau un plan en deux grands blocs : ta réponse orale doit s'organiser en deux phases bien distinctes. La première phase, véritable premier paragraphe de ta réponse, consiste à définir et à justifier précisément chaque mot de l'expression « proposition subordonnée conjonctive circonstancielle ». La seconde phase, qui forme ton deuxième paragraphe, consiste à identifier et à analyser la circonstance exacte exprimée par cette proposition, qu'il s'agisse de la cause, du but, de la conséquence, de la condition ou de la concession.\n\nAvant de nous exercer sur un texte littéraire, faisons un rapide rappel visuel sur les mots qui introduisent ce type de subordonnée. Traçons au tableau deux colonnes côte à côte. Dans la première colonne, inscrivons les conjonctions de subordination simples, composées d'un seul mot, comme si, quand, comme, lorsque ou puisque. Dans la seconde colonne, inscrivons les locutions conjonctives : une locution conjonctive joue exactement le même rôle qu'une conjonction de subordination, sauf qu'elle est composée de deux ou plusieurs mots, par exemple parce que, bien que, afin que, pour que, de sorte que ou à condition que. Retiens aussi qu'il n'y a de proposition que s'il y a un verbe conjugué.\n\nMettons immédiatement cette méthode en pratique sur un exemple concret tiré du Malade imaginaire de Molière, imaginons que tu viennes d'en faire l'explication linéaire devant ton examinateur. Écrivons la phrase au tableau : « Si tu ne me l'arrêtes, je te donnerai ma malédiction. » Délimitons entre crochets le premier groupe de mots : « Si tu ne me l'arrêtes. » Observons d'abord ce qui se trouve à l'intérieur : nous repérons le verbe conjugué « arrêtes », au présent de l'indicatif. Soulignons ensuite le tout premier mot qui ouvre ce groupe : le mot « si », qui est une conjonction de subordination. Enfin, relions par une flèche ce groupe de mots à la proposition principale « je te donnerai ma malédiction » : on sent tout de suite que « Si tu ne me l'arrêtes » ne peut pas tenir tout seul et pose une condition pour que la malédiction se réalise.\n\nPosons maintenant la règle d'or qui garantit tous les points à la question de grammaire. Face à l'examinateur, chaque mot de l'étiquette grammaticale doit être justifié explicitement : tu dois prouver pourquoi c'est une proposition, puis pourquoi elle est subordonnée et conjonctive, et enfin pourquoi elle est circonstancielle en nommant la circonstance précise qu'elle exprime.\n\nDécomposons mot à mot ta réponse orale modèle sur notre phrase du Malade imaginaire, en suivant nos deux phases. Entrons d'abord dans la phase 1, le premier paragraphe de ta réponse. Première étape : tu annonces que le groupe « Si tu ne me l'arrêtes » est une proposition, et tu justifies immédiatement ce mot en disant qu'on peut parler de proposition parce que ce groupe de mots contient un verbe conjugué, ici le verbe arrêtes. Deuxième étape : tu justifies les mots « subordonnée conjonctive » ! Tu expliques à ton examinateur qu'elle dépend de la proposition principale « je te donnerai ma malédiction » et qu'elle est introduite par le mot « si », qui est une conjonction de subordination. Garde aussi en tête que dans un autre extrait, la proposition aurait pu être introduite par une locution conjonctive de deux ou plusieurs mots, et la justification aurait été tout aussi rigoureuse. À ce stade, tu as parfaitement justifié devant ton examinateur pourquoi l'on parle d'une proposition subordonnée conjonctive ! Il te reste alors à justifier le dernier mot : « circonstancielle ». C'est ce qui nous fait basculer naturellement dans la phase 2, le deuxième paragraphe de ta réponse. Traçons une flèche vers la droite pour passer à cette seconde étape : l'identification et l'analyse de la circonstance. Dans notre phrase « Si tu ne me l'arrêtes, je te donnerai ma malédiction », la subordonnée exprime une hypothèse indispensable à la réalisation de la principale : il s'agit donc d'une proposition subordonnée conjonctive circonstancielle de condition, qui occupe la fonction de complément circonstanciel de condition du verbe donnerai. Et dans d'autres sujets d'examen, cette phase 2 te permettra de reconnaître et d'analyser les cinq grandes circonstances au programme : la condition, la cause, la conséquence, le but ou la concession.\n\nPrenons un instant pour repérer l'erreur fréquente qui coûte des points le jour de l'oral. Traçons une flèche d'alerte sous les quatre mots de l'étiquette grammaticale. On pourrait croire qu'il suffit de prononcer la formule « c'est une proposition subordonnée conjonctive circonstancielle de condition » et de s'arrêter là ; mais en réalité, l'examinateur n'attend pas une simple étiquette récitée par cœur, il veut vérifier que tu sais démontrer chaque terme ! Si tu oublies d'expliquer la présence du verbe conjugué pour le mot proposition, ou de nommer précisément la conjonction de subordination ou la locution conjonctive pour le mot conjonctive, ta justification reste incomplète.\n\nEn synthèse, retiens cette trame orale prête à l'emploi pour le jour de ton examen. Surlignons nos deux paragraphes sur le schéma bilan : dans le premier paragraphe, délimite la subordonnée, prouve qu'il s'agit d'une proposition grâce à son verbe conjugué, puis justifie qu'elle est subordonnée conjonctive en identifiant sa conjonction de subordination ou sa locution conjonctive ; dans le second paragraphe, nomme clairement la circonstance parmi les cinq piliers du programme, à savoir condition, cause, conséquence, but ou concession, et précise sa fonction de complément circonstanciel.",
+  "created_at": "2026-12-14T09:58:30+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:59:33+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (955w vs 387w raw, Bac oral 2-phase grammar method + Le Malade imaginaire + 5 circumstances), 0 phonetic/LaTeX/Markdown/noise leaks, 7 visual anchors, 7-section layer1_plan (1/7 text), concrete example before rule, explicit erreur_frequente."
+}

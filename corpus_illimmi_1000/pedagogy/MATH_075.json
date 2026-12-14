@@ -1,0 +1,121 @@
+{
+  "id": "MATH_075",
+  "title": "Problème type Bac : Colinéarité de vecteurs et déterminant — Raisonnement en plusieurs étapes",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Savoir transformer une équation réduite de droite en équation cartésienne et appliquer le critère de colinéarité des vecteurs directeurs (a b prime moins a prime b égale zéro) pour démontrer que deux droites sont parallèles.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "NjsVdVolhvU",
+  "youtube_url": "https://www.youtube.com/watch?v=NjsVdVolhvU",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Démontrer que deux droites sont parallèles - Seconde",
+  "layer1_plan": {
+    "subject": "Démontrer que deux droites sont parallèles à partir de leurs équations cartésiennes",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 443,
+    "concepts_cles": [
+      "équation cartésienne de droite",
+      "équation réduite de droite",
+      "vecteur directeur",
+      "critère de colinéarité",
+      "droites parallèles"
+    ],
+    "ton": "pédagogique, rigoureux, progressif et bienveillant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Vérifier le parallélisme de deux droites d et d prime",
+        "summary": "Présentation des deux droites d (y = 3x + 5) et d prime (-6x + 2y + 7 = 0) et du lien géométrique entre droites parallèles et vecteurs directeurs colinéaires.",
+        "support_visuel_suggere": "draw 2drep + draw line + draw arrow",
+        "concepts_cles": [
+          "droites parallèles",
+          "vecteurs directeurs colinéaires",
+          "équations de droites"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Vecteur directeur d'une équation cartésienne",
+        "summary": "Rappel rapide qu'une droite d'équation cartésienne a x + b y + c = 0 admet pour vecteur directeur (-b ; a).",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "équation cartésienne",
+          "vecteur directeur moins b et a",
+          "colinéarité"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Transformer l'équation réduite de d en équation cartésienne",
+        "summary": "Passage concret de l'équation réduite y = 3x + 5 à la forme cartésienne 3x - y + 5 = 0 pour mettre les deux droites d et d prime sur le même format.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "équation réduite",
+          "passage à l'équation cartésienne",
+          "extraction des coefficients"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Propriété formelle : Le critère a b prime moins a prime b égale zéro",
+        "summary": "Énoncé rigoureux du critère de parallélisme de deux droites d'équations cartésiennes a x + b y + c = 0 et a' x + b' y + c' = 0 issu de la colinéarité de leurs vecteurs directeurs.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "critère de parallélisme",
+          "déterminant nul",
+          "vecteurs directeurs"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas : Calcul du critère et conclusion pour d et d prime",
+        "summary": "Identification de a = 3, b = -1, a' = -6, b' = 2, calcul détaillé de 3*2 - (-6)*(-1) = 6 - 6 = 0 et conclusion sur le parallélisme de d et d prime.",
+        "support_visuel_suggere": "draw line + draw path + mouse move",
+        "concepts_cles": [
+          "identification des coefficients",
+          "calcul algébrique avec signes négatifs",
+          "conclusion sur le parallélisme"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Lire a et b sur une équation réduite ou se tromper de signe",
+        "summary": "Déconstruction des deux pièges majeurs : confondre les coefficients d'une équation réduite avec ceux d'une équation cartésienne, et mal gérer les trois signes moins dans -(-6)*(-1).",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "piège équation réduite vs cartésienne",
+          "gestion des signes négatifs"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La méthode infaillible pour tester le parallélisme de deux droites",
+        "summary": "Bilan des trois étapes clés : écrire les deux droites en équations cartésiennes, extraire a, b, a prime, b prime, puis calculer a b prime moins a prime b.",
+        "support_visuel_suggere": "draw path + draw line",
+        "concepts_cles": [
+          "méthode en trois étapes",
+          "vérification de parallélisme"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 433,
+  "clean_word_count": 1107,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours où tu vas apprendre à démontrer que deux droites sont parallèles à partir de leurs équations cartésiennes. Regardons tout de suite l'exercice concret que nous allons résoudre : on nous donne deux droites, la droite d d'équation y égale 3 x plus 5, et la droite d prime d'équation moins 6 x plus 2 y plus 7 égale zéro. Traçons dans un repère deux droites parallèles accompagnées chacune d'un vecteur directeur qui indique sa direction. Tu le vois immédiatement sur le dessin : le fait que deux droites soient parallèles entraîne que tout vecteur directeur de la première droite est colinéaire à tout vecteur directeur de la seconde droite !\n\nAvant d'appliquer ce principe, rappelons brièvement un résultat clé sur les équations cartésiennes. Une équation cartésienne de droite s'écrit toujours sous la forme a x plus b y plus c égale zéro, avec un membre de droite égal à zéro. Traçons une flèche le long d'une droite d'équation a x plus b y plus c égale zéro : tu sais qu'un vecteur directeur de cette droite a pour coordonnées moins b en abscisse et a en ordonnée. De même, pour une seconde droite d prime d'équation cartésienne a prime x plus b prime y plus c prime égale zéro, un vecteur directeur aura pour coordonnées moins b prime en abscisse et a prime en ordonnée.\n\nRevenons maintenant à notre exemple concret avec la droite d et la droite d prime. Observons attentivement les deux équations écrites au tableau : la droite d prime est bien donnée par une équation cartésienne, moins 6 x plus 2 y plus 7 égale zéro. Mais il y a un petit souci avec la droite d : son équation est y égale 3 x plus 5, ce qui n'est pas encore une équation cartésienne ! En fait, ce n'est pas un gros problème : tu reconnais tout de suite une équation réduite de droite, de la forme y égale m x plus p, exactement comme pour une fonction affine. Nous savons très facilement transformer cette écriture en une équation cartésienne où tout se trouve du même côté pour obtenir zéro de l'autre côté. Traçons une flèche pour déplacer le terme y du membre de gauche vers le membre de droite : 3 x ne bouge pas, y passe à droite et change de signe pour devenir moins y, le plus 5 ne bouge pas, et il ne reste plus rien de l'autre côté, c'est-à-dire zéro ! En échangeant simplement les deux membres de l'égalité pour lire dans le sens habituel, la droite d admet pour équation cartésienne : 3 x moins y plus 5 égale zéro. Nos deux droites sont maintenant toutes les deux écrites sous forme cartésienne.\n\nÉnonçons à présent la propriété rigoureuse qui permet de tester le parallélisme de deux droites à partir de leurs équations cartésiennes. Soit une droite d d'équation cartésienne a x plus b y plus c égale zéro et une droite d prime d'équation cartésienne a prime x plus b prime y plus c prime égale zéro. Les droites d et d prime sont parallèles si et seulement si a multiplié par b prime moins a prime multiplié par b est égal à zéro. Lorsque tu vois cette égalité, tu reconnais immédiatement le critère de colinéarité appliqué aux deux vecteurs directeurs, de coordonnées respectives moins b et a pour la première droite, et moins b prime et a prime pour la seconde droite : dire que ces deux vecteurs directeurs sont colinéaires équivaut exactement à écrire que a multiplié par b prime moins a prime multiplié par b égale zéro.\n\nDécomposons maintenant pas à pas le calcul pour nos deux droites d et d prime. Plaçons les deux équations cartésiennes l'une sous l'autre au tableau afin d'extraire chaque coefficient sans aucune étourderie. Pour la droite d, d'équation 3 x moins y plus 5 égale zéro, le coefficient devant x est a égale 3, et le coefficient devant y est b égale moins 1, puisque moins y signifie moins 1 fois y. Pour la droite d prime, d'équation moins 6 x plus 2 y plus 7 égale zéro, le coefficient devant x est a prime égale moins 6, et le coefficient devant y est b prime égale 2. Remarque que les constantes c égale 5 et c prime égale 7 n'interviennent pas dans le test de parallélisme, car elles déplacent la droite sans changer sa direction. Posons-nous maintenant la question décisive : est-ce que a multiplié par b prime moins a prime multiplié par b est égal à zéro ? Calculons cette expression en remplaçant chaque lettre par sa valeur : nous obtenons 3 multiplié par 2, moins le produit de moins 6 par moins 1. Calculons chaque morceau avec méthode : d'une part, 3 multiplié par 2 nous donne 6 ; d'autre part, moins 6 multiplié par moins 1 nous donne plus 6, car moins multiplié par moins donne plus. Nous devons donc calculer 6 moins 6, ce qui donne exactement zéro ! Puisque notre quantité a multiplié par b prime moins a prime multiplié par b est nulle, nous pouvons conclure rigoureusement, d'après la propriété du cours, que les deux droites d et d prime sont parallèles.\n\nPrenons un instant pour repérer deux erreurs fréquentes sur ce type d'exercice. Traçons une flèche d'alerte vers l'équation de la droite d et vers notre calcul de différence. Premièrement, on pourrait croire que l'on peut lire directement a égale 3 et b égale 5 sur l'équation réduite y égale 3 x plus 5 ; mais en réalité, 5 est la constante et le terme y se trouve de l'autre côté du signe égale ! Sans passer d'abord à l'équation cartésienne 3 x moins y plus 5 égale zéro, tu manquerais le coefficient b égale moins 1 et le calcul serait entièrement faux. Deuxièmement, lors du calcul de moins le produit de moins 6 par moins 1, veille à compter soigneusement les trois signes moins : d'abord moins 6 multiplié par moins 1 donne plus 6, puis la soustraction de la formule fait 6 moins 6 égale zéro.\n\nEn synthèse, retenons les trois réflexes simples pour démontrer que deux droites sont parallèles. Surlignons ces trois étapes sur notre schéma récapitulatif : d'abord, vérifier que les deux droites sont bien écrites sous forme d'équations cartésiennes égales à zéro, en transformant toute équation réduite si nécessaire ; ensuite, relever proprement les quatre coefficients a, b, a prime et b prime ; enfin, calculer a multiplié par b prime moins a prime multiplié par b et vérifier si le résultat vaut zéro pour conclure au parallélisme.",
+  "created_at": "2026-12-13T18:12:50+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:50+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (1107w vs 433w raw, y=3x+5 -> 3x-y+5=0 & ab'-a'b=0 parallelism), 0 phonetic/LaTeX/Markdown/noise leaks, 8 visual anchors, 7-section layer1_plan (1/7 text), concrete conversion before property, explicit erreur_frequente."
+}

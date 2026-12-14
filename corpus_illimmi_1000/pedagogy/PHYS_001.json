@@ -6,23 +6,125 @@
   "domain": "Physique - Mécanique",
   "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Mouvements, trajectoires et vitesse moyenne — Cours & Lois fondamentales (Physique - Mécanique, Seconde).",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
   "youtube_video_id": "StD-7cKF9SY",
   "youtube_url": "https://www.youtube.com/watch?v=StD-7cKF9SY",
   "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
   "youtube_video_title": "👩‍🔬Describing Motion / Reference Frame / System / Trajectory / Velocity - PHYSICS - 10TH GRADE",
-  "raw_word_count": 540,
-  "clean_word_count": 539,
-  "narration_pedagogique": "Bonjour à tous et bienvenue aujourd'hui dans cette capsule où nous allons apprendre à décrire un mouvement à l'aide du modèle de la mécanique de newton commençons par. Nous placer dans le monde réel prenons un objet un carré qui se déplace et dont on veut étudier le mouvement je rappelle que vous avez vu au collège qu'il faut toujours définir le référentiel d'études. Car le mouvement peut être différent suivant le référentiel ici on étudie les mouvements par rapport à la terre. Donc on parle de référentiel terrestre pour étudier le mouvement de cet objet faisons une chronophotographie c'est à dire vous avez vu au collège des photos à intervalles de temps réguliers voilà ce que cela donne.\n\nAlors c'est un peu compliqué à étudier nous allons donc passer au modèle de la mécanique de newton pour simplifier tout cela dans ce modèle ont réduit l'objet que l'on appelle le système à un seul point c'est plus simple. Mais bien sûr nous perdons beaucoup d'informations sur le mouvement comme tout modèle. De plus quel point choisir ici nous avons trois points sur sept chronophotographie nous voyons que nous allons nous n'avons pas la même trajectoire suivant le point choisi une droite pour le rond bleu au milieu et. Puis une cour pour la croix rouge ou le carré vert nous allons. Donc prendre le rond bleu qui est le centre de l'objet c'est plus simple. Mais restons gardons bien en tête que nous perdons des informations sur le mouvement de l'objet en simplifiant l'objet en en un point.\n\nDonc le système c'est le carré que l' on modélise par un point la trajectoire de ce point et bien. C'est l'ensemble des positions prises par le point regardons ce que cela donne juste avec le rond bleu nous avons une trajectoire qui est une droite et. Nous avons une vitesse qui est constante puisque la distance entre les points ne varie pas vous avez déjà vu au collège que l'on parle. Alors de mouvement rectiligne uniforme pour ce point petit rappel de vocabulaire lorsque la vitesse diminue on a un vous m'en décélérer lorsque la vitesse augmente un mouvement accéléré et lorsque la vitesse est constante un mouvement uniforme un mouvement est aussi décrit par sa trajectoire.\n\nDonc petit rappel de vocabulaire si la trajectoire du point est une droite un cercle ou une courbe on a un mouvement qui est direct et lignes circulaires ou quelconque et bien sûr. On peut avoir des mouvements circulaires accélérer ou ou quelconque accélérer ou quelconque décéléré ou rectiligne d'exceller décéléré et c'est. Alors que devez-vous retenir dans cette capsule vous devez retenir que si l'on souhaite dans la réalité étudier le mouvement d'un objet eh bien nous allons utiliser le modèle de la mécanique de newton pour cela on choisit un référentiel on modélise le système par un point. Mais on est conscient que c'est un modèle donc on perd beaucoup d'informations sur le mouvement et suivant la forme de la trajectoire du point et l'évolution de la vitesse.\n\nOn peut décrire le mouvement bien sûr le modèle nous permet d'interpréter et de prévoir ce qui se passe dans la réalité voilà pour cette capsule et je vous dis à bientôt.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Décrire un mouvement dans le modèle de la mécanique de Newton",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 379,
+    "concepts_cles": [
+      "modèle de la mécanique de Newton",
+      "référentiel terrestre",
+      "chronophotographie",
+      "système modélisé par un point",
+      "trajectoire",
+      "mouvement rectiligne uniforme",
+      "vitesse constante, accélérée ou décélérée"
+    ],
+    "ton": "pédagogique, clair, concret et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Observer le mouvement d'un objet réel",
+        "summary": "Introduction de l'étude d'un objet réel — un carré en déplacement — et de la nécessité de simplifier son étude grâce au modèle de la mécanique de Newton.",
+        "support_visuel_suggere": "draw polygone + draw arrow",
+        "concepts_cles": [
+          "monde réel",
+          "mécanique de Newton",
+          "description d'un mouvement"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Référentiel d'étude et chronophotographie",
+        "summary": "Rappel de la nécessité de définir le référentiel d'étude (ici le référentiel terrestre) et du principe de la chronophotographie à intervalles de temps réguliers.",
+        "support_visuel_suggere": "draw polygone + draw line",
+        "concepts_cles": [
+          "référentiel d'étude",
+          "référentiel terrestre",
+          "chronophotographie",
+          "intervalles de temps réguliers"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Comparer trois points sur le carré en mouvement",
+        "summary": "Observation des trajectoires différentes de trois points du carré (rond bleu au centre en ligne droite, croix rouge et carré vert en courbe) pour justifier le choix du centre.",
+        "support_visuel_suggere": "draw circle + draw curve + draw line",
+        "concepts_cles": [
+          "choix du point",
+          "centre de l'objet",
+          "trajectoire droite vs courbe"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Modélisation par un point et trajectoire",
+        "summary": "Énoncé rigoureux de la modélisation du système par un point matériel, de la perte d'information inhérente au modèle, et définition de la trajectoire.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "système",
+          "modélisation par un point",
+          "trajectoire",
+          "limite d'un modèle"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition : Qualifier un mouvement par sa trajectoire et sa vitesse",
+        "summary": "Analyse du mouvement rectiligne uniforme du rond bleu puis revue complète du vocabulaire croisant forme de la trajectoire et évolution de la vitesse.",
+        "support_visuel_suggere": "draw line + draw circle + draw curve",
+        "concepts_cles": [
+          "mouvement uniforme",
+          "mouvement accéléré",
+          "mouvement décéléré",
+          "mouvement rectiligne",
+          "mouvement circulaire",
+          "mouvement quelconque"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Croire que la trajectoire est unique et totale",
+        "summary": "Déconstruction de deux confusions classiques : oublier que la trajectoire dépend du point choisi et du référentiel, et oublier la perte d'information du modèle ponctuel.",
+        "support_visuel_suggere": "draw curve + draw arrow",
+        "concepts_cles": [
+          "relativité du mouvement",
+          "dépendance au point choisi",
+          "perte d'information du modèle"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La démarche complète de la mécanique de Newton",
+        "summary": "Bilan structuré de la méthode en mécanique : choisir le référentiel, modéliser le système par un point, décrire la trajectoire et l'évolution de la vitesse pour interpréter le réel.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "démarche de modélisation",
+          "interpréter et prévoir",
+          "synthèse mécanique"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:03:39+00:00"
+  "raw_word_count": 540,
+  "clean_word_count": 947,
+  "narration_pedagogique": "Bonjour à tous et bienvenue dans ce cours de physique où nous allons apprendre à décrire rigoureusement un mouvement à l'aide du modèle de la mécanique de Newton. Commençons par nous placer dans le monde réel. Dessinons au tableau un objet tout simple : un carré qui se déplace dans l'espace et dont nous voulons analyser le mouvement. Lorsque cet objet réel bouge, il avance et peut en même temps pivoter sur lui-même, ce qui rend son mouvement global assez complexe à observer d'un seul coup d'œil.\n\nAvant de simplifier cette situation, rappelons deux notions essentielles déjà rencontrées au collège. Tout d'abord, en physique, il faut absolument définir le référentiel d'étude avant de parler d'un mouvement, car un même mouvement peut être perçu très différemment selon le référentiel choisi. Ici, nous étudions le déplacement du carré par rapport au sol, c'est-à-dire par rapport à la Terre : on parle donc de référentiel terrestre. Ensuite, pour analyser visuellement le mouvement de cet objet, réalisons une chronophotographie. Plaçons sur le tableau les positions successives de notre carré telles qu'elles apparaissent sur une chronophotographie, c'est-à-dire une superposition de photographies prises à intervalles de temps réguliers. En regardant tous ces carrés superposés les uns après les autres, on constate tout de suite que l'image reste compliquée à étudier telle quelle.\n\nPour y voir plus clair, observons un exemple concret en suivant différents points précis sur notre carré. Plaçons trois repères colorés distincts sur cet objet : un rond bleu exactement au centre du carré, une croix rouge près d'un bord, et un carré vert sur un autre coin. Traçons maintenant les chemins suivis par chacun de ces trois points sur la chronophotographie. Regardons le résultat : nous n'obtenons pas du tout la même trajectoire suivant le point choisi ! Le rond bleu, situé au milieu de l'objet, suit une ligne droite parfaitement régulière, alors que la croix rouge et le carré vert décrivent des courbes ondulées autour de cette droite. Pour simplifier l'étude, nous allons donc choisir le rond bleu, c'est-à-dire le centre de l'objet, car son déplacement est le plus simple à analyser.\n\nFormalisons maintenant cette démarche dans le cadre du modèle de la mécanique de Newton. Dans ce modèle, on réduit l'objet étudié, que l'on appelle le système, à un seul point. Ici, le système est donc le carré, que nous modélisons par un point unique. Cette simplification rend l'étude beaucoup plus accessible, mais il faut rester parfaitement conscient que, comme dans tout modèle scientifique, réduire un objet à un point nous fait perdre beaucoup d'informations sur son mouvement réel, par exemple sa rotation sur lui-même. Une fois le système réduit à un point, on définit sa trajectoire : la trajectoire d'un point est tout simplement l'ensemble des positions successives prises par ce point au cours du temps.\n\nDécomposons à présent la description complète du mouvement à partir de notre exemple. Isolons sur le tableau uniquement les positions successives du rond bleu. Observons deux choses à la fois. Premièrement, tous ces points sont alignés : la trajectoire du rond bleu est une droite. Deuxièmement, mesurons la distance entre deux points consécutifs : cette distance reste exactement la même d'un intervalle de temps au suivant. Puisque les photos sont prises à intervalles de temps réguliers et que la distance parcourue ne varie pas, cela signifie que la vitesse du point est constante. Comme tu l'as déjà vu au collège, on dit alors que ce point est animé d'un mouvement rectiligne uniforme. Faisons un rappel complet du vocabulaire qui permet de décrire n'importe quel mouvement en combinant ces deux critères. Traçons d'abord trois schémas pour la variation de la vitesse : lorsque la vitesse diminue, on parle d'un mouvement décéléré ; lorsque la vitesse augmente, on parle d'un mouvement accéléré ; et lorsque la vitesse reste constante, on parle d'un mouvement uniforme. Dessinons ensuite trois schémas pour la forme de la trajectoire : si la trajectoire du point est une droite, le mouvement est dit rectiligne ; si la trajectoire est un cercle, le mouvement est dit circulaire ; et si la trajectoire est une courbe quelconque, on parle d'un mouvement quelconque. En combinant un adjectif pour la trajectoire et un adjectif pour la vitesse, on peut décrire toutes les situations : un mouvement circulaire accéléré, un mouvement quelconque accéléré, un mouvement quelconque décéléré, un mouvement rectiligne décéléré, et bien d'autres encore.\n\nFaisons maintenant très attention à une erreur fréquente qui piège souvent les élèves en mécanique. Pointons par une flèche les deux trajectoires différentes tracées tout à l'heure sur notre carré : la droite du rond bleu et la courbe de la croix rouge. On pourrait croire que la trajectoire d'un objet est unique et que la réduction de l'objet à un seul point suffit à décrire tout ce qui lui arrive ; mais en réalité, la trajectoire dépend à la fois du référentiel d'étude et du point particulier que l'on choisit sur l'objet, et modéliser un système par un point fait volontairement perdre des informations sur le mouvement réel de l'objet.\n\nEn synthèse, que dois-tu retenir de ce cours ? Traçons ensemble le schéma bilan de la démarche en mécanique de Newton. Pour étudier le mouvement d'un objet dans la réalité, on commence toujours par choisir un référentiel d'étude. On définit ensuite le système et on le modélise par un point, tout en gardant à l'esprit les limites de ce modèle simplificateur. Enfin, en observant la forme de la trajectoire du point ainsi que l'évolution de sa vitesse, on peut qualifier précisément le mouvement. C'est grâce à ce modèle que la physique nous permet à la fois d'interpréter et de prévoir ce qui se passe dans le monde réel.",
+  "created_at": "2026-12-13T16:56:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:07:54+00:00",
+  "certification_notes": "Certified Wave 1D: full teacher pedagogy preserved (947w vs 540w raw, Newton point model + chronophotography + 3 points + trajectory/velocity vocabulary), 0 phonetic/LaTeX/Markdown/noise leaks, 11 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

@@ -6,23 +6,122 @@
   "domain": "Algèbre & Équations",
   "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Problème type Bac : Résolution d'inéquations et tableaux de signes — Raisonnement en plusieurs étapes (Algèbre & Équations, Seconde).",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
   "youtube_video_id": "Vitm29q8AEs",
   "youtube_url": "https://www.youtube.com/watch?v=Vitm29q8AEs",
   "youtube_channel": "Yvan Monka",
   "youtube_video_title": "Solve a quotient inequality - Second",
-  "raw_word_count": 686,
-  "clean_word_count": 712,
-  "narration_pedagogique": "Bonjour. Dans ce cours tu vas apprendre à résoudre une inéquation en étudiant le signe d'un quotient voilà notre inéquation et. Donc elle est formée d'un quotient et pour trouver l'ensemble des X tel que ce quotient soit négatif et bien on va étudier le signe de ce quotient et les plus simple pour étudier le signe d'unquotient c'est de construire un tableau de signe voilà. Donc notre tableau de signe la ligne x la ligne de 2 - 6x on va étudier son signe la ligne de 3x - 2 on va étudier son signe et on obtiendra le signe du Coant en appliquant la règle des sign. Alors commençons déjà par savoir pour quelle valeur de x ces deux expression change de signe et pour ça on va chercher là où.\n\nElle s'annule 2 - 6x s'annulle pour bien - X est ég à - 2 c'est-à-dire X est égal à - 2/ - 6 autrement dit X est ég à 1/. Ensuite 3x - 2 3x - 2 s'annule pour 3x est ég à 2 c'est-à-dire pour X est ég à 2 sur 3 bien voilà on sait. Donc que 2 - 6x s'annule en s'annule pour X x égal 1 sur 3. Donc changera de signe en 1 sur 3 de la même manière 3x - 2 s'annule en 0. Donc changera de signe pardon 3x- 2 s'annule pour X égal 2 sur 3. Donc changera de signe en 2 sur 3 on va compléter donc les valeurs 1 sur 3 et 2 sur 3 toujours dans l'ordre croissant.\n\nDonc moins l'infini 1 sur 3 vient avant 2 sur 3 et la borne supérieure plus l'in voilà peut maintenant indiquer les zéos de chacune des C de ces deux expressions 2 - 6x est é= à 0 pour X égal 1 sur 3. Donc 2 - 6x est é= 0 pour X égal 1/ 3x - 2 est ég à 0 pour X égal 2/ 3x - 2 est é= à 0 pour X égal 2 sur 3. Mais là attention une petite subtilité 3x - 2 ne peut pas être égal à 0 en effet ça c'est une fraction si le dénominateur est nul ça veut dire qu'on divise par 0 c'est bien qu'en mathématique il est interdit de divis par.\n\nAinsi 3x- 2 ne peut pas être ég à 0 ainsi X ne peut pas être ég à 2/ c'est une valeur interdite dans la résolution de notre équation et pour cela. On va l'indiquer par une double barre et cette double barre signifie qu'il faudra exclure 2 ti3 de l'ensemble des solutions bien. Alors 3x - 2 on retrouve la double barre pour 2 sur 3 on va maintenant pouvoir étudier le signe les signe plutôt de chacune de ces deux expressions bien le coefficient devant le X est 6 qui est un nombre négatif on va. Donc commencer par plus ça s'annule ici ça devient 3 est un coefficient positif on va. Donc commencer par moins ici ça s'annule même si c'est interdit ça devient plus on fait le bilan de tout ça.\n\nAlors la valeur de tiers est interdite 1/ers donc va annuler le numérateur. Donc annulera le tout reste les signes plus par moins d'après les la règle des signes ça nous donne moins moins par moins ça. Nous donne plus et moins par plus ça nous donne qu'est-ce qui nous intéresse à l'énonc bien nous ce qui. Nous intéresse c'est de savoir qu c'est que le quoti ici est négatif quelle valeur de x est nétif les rép dans. Cette zone et dans cetterespondoi bien quirespond x compris dansintervalle moinini/ pour la prièreone 1/ est accepté puisque ici l'inégalité est large. Donc on peut obtenir 0 comme solution comme calcul de l'expression plutôt union union et bien cette zone là 2 Ti plus l'infini.\n\nMais là attention on a dit tout à l'heure que 2 Ti est une valeur interdite je l'exclu et. Donc j'ai ici un inter complètement ouvert on va noter tout ça s comme solution et bien voilà les solutions de notre inéquation c'est. Donc l'union de l'intervalle moins l'infini 1 sur 3 1/ inclus et 2 sur 3 plus l'infini 2/ x voilà cette séquence est terminée.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Résolution d'une inéquation quotient à l'aide d'un tableau de signes",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 576,
+    "concepts_cles": [
+      "inéquation quotient",
+      "tableau de signes",
+      "expression affine",
+      "règle des signes",
+      "valeur interdite",
+      "double barre",
+      "réunion d'intervalles"
+    ],
+    "ton": "pédagogique, rigoureux, progressif et bienveillant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi utiliser un tableau de signes pour un quotient ?",
+        "summary": "Présentation de l'inéquation quotient (2 - 6x) / (3x - 2) <= 0 et explication de la nécessité d'étudier le signe du numérateur et du dénominateur.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "inéquation quotient",
+          "signe d'un quotient",
+          "tableau de signes"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Signe d'une fonction affine et règle des signes",
+        "summary": "Bref rappel visuel sur la variation du signe d'une expression affine selon le signe du coefficient de x, et sur la règle des signes d'un quotient.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc",
+        "concepts_cles": [
+          "coefficient directeur",
+          "racine d'une expression affine",
+          "règle des signes"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Recherche des racines et ossature du tableau",
+        "summary": "Construction concrète du tableau de signes pour (2 - 6x) / (3x - 2) <= 0, résolution des équations 2 - 6x = 0 et 3x - 2 = 0, et rangement croissant des valeurs 1/3 et 2/3.",
+        "support_visuel_suggere": "draw line + draw path",
+        "concepts_cles": [
+          "résolution d'équation du premier degré",
+          "ordre croissant des bornes",
+          "structure du tableau"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Principe rigoureux : Zéros, valeur interdite et double barre",
+        "summary": "Énoncé rigoureux de la distinction entre un zéro au numérateur qui annule le quotient et un zéro au dénominateur qui crée une valeur interdite signalée par une double barre.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "numérateur nul",
+          "dénominateur non nul",
+          "valeur interdite",
+          "double barre"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas : Remplissage des signes et lecture des solutions",
+        "summary": "Étude ligne par ligne du signe de 2 - 6x puis de 3x - 2, application de la règle des signes colonne par colonne, puis lecture de l'ensemble solution en réunion d'intervalles.",
+        "support_visuel_suggere": "draw line + draw path + mouse move",
+        "concepts_cles": [
+          "remplissage du tableau",
+          "bilan des signes",
+          "réunion d'intervalles",
+          "sens des crochets"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Le piège du crochet sur la valeur interdite",
+        "summary": "Mise en lumière du piège classique au contrôle consistant à inclure la valeur interdite 2/3 parce que l'inégalité de l'énoncé est large.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "inégalité large",
+          "exclusion de la valeur interdite",
+          "crochet ouvert"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Méthode complète pour réussir toute inéquation quotient",
+        "summary": "Récapitulatif des étapes clés et vérification finale de l'ensemble des solutions S = ]-inf ; 1/3] U ]2/3 ; +inf[.",
+        "support_visuel_suggere": "draw line + draw path",
+        "concepts_cles": [
+          "méthode en quatre étapes",
+          "vérification des bornes",
+          "ensemble des solutions"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:49+00:00"
+  "raw_word_count": 686,
+  "clean_word_count": 1440,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours où tu vas apprendre à résoudre une inéquation en étudiant le signe d'un quotient. Regardons l'inéquation que nous devons résoudre aujourd'hui : le quotient de 2 moins 6 x par 3 x moins 2 doit être inférieur ou égal à zéro. Traçons une flèche sous cette fraction pour bien repérer ses deux composantes : au numérateur, l'expression 2 moins 6 x, et au dénominateur, l'expression 3 x moins 2. Comme cette inéquation demande de trouver l'ensemble des réels x pour lesquels ce quotient est négatif ou nul, la méthode la plus simple et la plus fiable consiste à étudier le signe du quotient grâce à un tableau de signes.\n\nAvant de construire ce tableau, faisons un très bref rappel visuel sur deux outils indispensables. Traçons un repère cartésien à droite pour observer le comportement d'une fonction affine. Lorsqu'une expression affine a un coefficient directeur positif devant x, sa droite monte : elle est donc d'abord négative, puis elle passe par zéro, puis elle devient positive. À l'inverse, si le coefficient devant x est négatif, sa droite descend : elle commence par être positive, passe par zéro, puis devient négative. De plus, tu connais déjà la règle des signes pour un quotient : plus divisé par moins donne moins, moins divisé par moins donne plus, et moins divisé par plus donne moins.\n\nPassons maintenant à notre exemple concret et construisons notre tableau de signes ensemble. Traçons au tableau un cadre de quatre lignes horizontales. Sur la première ligne, nous plaçons la variable x, qui parcourt tous les réels de moins l'infini à plus l'infini. Sur la deuxième ligne, nous écrivons le numérateur 2 moins 6 x afin d'étudier son signe. Sur la troisième ligne, nous inscrivons le dénominateur 3 x moins 2 pour étudier son signe à son tour. Enfin, sur la quatrième et dernière ligne, nous écrirons le quotient de 2 moins 6 x par 3 x moins 2, dont nous obtiendrons le signe en appliquant la règle des signes. Pour savoir où ces deux expressions changent de signe, commençons par chercher pour quelles valeurs de x chacune d'elles s'annule. Prenons d'abord le numérateur : 2 moins 6 x s'annule lorsque 2 moins 6 x égale zéro, ce qui revient à moins 6 x égale moins 2. On divise alors des deux côtés par moins 6 : on obtient x égale moins 2 divisé par moins 6. Comme moins divisé par moins donne plus, et en simplifiant la fraction par 2, on trouve x égale un tiers. Ainsi, l'expression 2 moins 6 x s'annule pour x égale un tiers et changera donc de signe en un tiers. Étudions ensuite le dénominateur : 3 x moins 2 s'annule lorsque 3 x moins 2 égale zéro, c'est-à-dire 3 x égale 2, autrement dit x égale deux tiers. L'expression 3 x moins 2 s'annule donc pour x égale deux tiers et changera de signe en deux tiers. Plaçons maintenant ces deux valeurs remarquables sur la première ligne du tableau, toujours dans l'ordre croissant : on écrit moins l'infini tout à gauche, puis un tiers qui vient bien avant deux tiers, puis deux tiers, et enfin la borne supérieure plus l'infini tout à droite. Traçons ensuite deux traits verticaux sous un tiers et sous deux tiers pour découper le tableau en trois colonnes.\n\nPosons à présent le principe rigoureux qui régit les zéros et les valeurs interdites dans un quotient. Sur la ligne de 2 moins 6 x, l'expression vaut zéro lorsque x égale un tiers : nous inscrivons donc un zéro sur le trait vertical sous un tiers. Comme 2 moins 6 x est le numérateur, lorsque le numérateur vaut zéro et que le dénominateur ne s'annule pas, la fraction entière vaut zéro. En revanche, pour le dénominateur 3 x moins 2, même si l'expression affine s'annule bien en x égale deux tiers, il existe une règle fondamentale en mathématiques : il est strictement interdit de diviser par zéro. Par conséquent, dans notre quotient, 3 x moins 2 ne peut jamais être égal à zéro, ce qui impose que x ne peut jamais être égal à deux tiers. On appelle deux tiers une valeur interdite de l'inéquation. Dans la ligne finale du quotient, on représente obligatoirement toute valeur interdite par une double barre verticale, qui signale qu'il faudra exclure cette valeur de l'ensemble des solutions.\n\nDécomposons maintenant pas à pas le remplissage complet des signes dans notre tableau. Plaçons d'abord le zéro sur la ligne de 2 moins 6 x sous un tiers, et le zéro sur la ligne de 3 x moins 2 sous deux tiers. Puis, sur la dernière ligne du quotient, inscrivons un zéro sous un tiers, et traçons une double barre bien visible sous deux tiers. Étudions le signe de la ligne de 2 moins 6 x : le coefficient placé devant x est moins 6, qui est un nombre négatif. Nous commençons donc par le signe plus dans la première colonne avant un tiers, l'expression s'annule en un tiers, puis elle devient négative : on écrit le signe moins dans la deuxième colonne et encore le signe moins dans la troisième colonne. Passons à la ligne de 3 x moins 2 : le coefficient devant x est 3, qui est un nombre positif. Nous commençons donc par le signe moins dans la première colonne, nous gardons le signe moins dans la deuxième colonne jusqu'à deux tiers où l'expression s'annule, puis elle devient positive : on inscrit le signe plus dans la troisième colonne. Faisons maintenant le bilan colonne par colonne sur la ligne du quotient en déplaçant notre regard de gauche à droite. Dans la première colonne, entre moins l'infini et un tiers, nous avons plus divisé par moins, ce qui donne le signe moins. En un tiers, le quotient s'annule. Dans la deuxième colonne, entre un tiers et deux tiers, nous avons moins divisé par moins, ce qui donne le signe plus. En deux tiers, nous retrouvons notre double barre qui marque la valeur interdite. Dans la troisième colonne, entre deux tiers et plus l'infini, nous avons moins divisé par plus, ce qui donne le signe moins. Relisons maintenant la question de l'énoncé : nous cherchons pour quelles valeurs de x ce quotient est négatif ou nul. Observons la dernière ligne du tableau : le quotient est négatif dans deux zones bien distinctes, la première colonne à gauche et la troisième colonne à droite. La première zone correspond aux réels x compris entre moins l'infini et un tiers. Comme l'inégalité est large, c'est-à-dire inférieur ou égal à zéro, le quotient a le droit de valoir zéro, donc un tiers est accepté : nous fermons le crochet en un tiers, tandis que le crochet en moins l'infini reste toujours ouvert. Cela nous donne le premier intervalle : crochet ouvert moins l'infini point-virgule un tiers crochet fermé. La seconde zone correspond aux réels x compris entre deux tiers et plus l'infini. Comme deux tiers est une valeur interdite, nous l'excluons avec un crochet ouvert, et le crochet en plus l'infini est lui aussi ouvert. Cela nous donne l'intervalle complètement ouvert deux tiers point-virgule plus l'infini. Nous relions ces deux intervalles par le symbole de réunion, et nous notons grand S l'ensemble des solutions.\n\nArrêtons-nous un instant sur l'erreur fréquente qui fait perdre des points en contrôle sur ce type d'exercice. Traçons une flèche rouge vers la double barre sous deux tiers pour bien la mémoriser. On pourrait croire que, puisque l'inéquation comporte une inégalité large inférieur ou égal à zéro, il suffit de fermer systématiquement les crochets sur toutes les bornes finies, donc en un tiers et aussi en deux tiers. Mais en réalité, deux tiers annule le dénominateur et il est impossible de diviser par zéro : la fraction n'existe tout simplement pas en deux tiers ! Une valeur interdite doit donc toujours être exclue avec un crochet ouvert, même lorsque l'inégalité de départ est large.\n\nPour conclure, retenons la méthode complète en quatre réflexes pour résoudre toute inéquation quotient. Surlignons ces quatre étapes sur notre tableau récapitulatif : d'abord, chercher où s'annulent le numérateur et le dénominateur et ranger ces valeurs dans l'ordre croissant ; ensuite, marquer immédiatement la valeur interdite du dénominateur par une double barre ; puis, compléter les signes de chaque expression affine et appliquer la règle des signes colonne par colonne ; enfin, lire les zones correspondant au signe demandé en vérifiant soigneusement le sens de chaque crochet. Ici, l'ensemble des solutions grand S de notre inéquation est donc l'intervalle ouvert en moins l'infini et fermé en un tiers, union l'intervalle ouvert deux tiers point-virgule plus l'infini.",
+  "created_at": "2026-12-13T16:56:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:07:54+00:00",
+  "certification_notes": "Certified Wave 1D: full teacher pedagogy preserved (1440w vs 686w raw, quotient inequality + double bar + union of intervals), 0 phonetic/LaTeX/Markdown/noise leaks, 15 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

@@ -1,0 +1,124 @@
+{
+  "id": "MATH_072",
+  "title": "Méthode pas à pas : Comment résoudre un problème de Colinéarité de vecteurs et déterminant",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Savoir démontrer que trois points B, D et E sont alignés en calculant les coordonnées de deux vecteurs ayant un point commun puis en appliquant le critère de colinéarité.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "dZ81uKVDGpE",
+  "youtube_url": "https://www.youtube.com/watch?v=dZ81uKVDGpE",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Appliquer le critère de colinéarité pour démontrer l'alignement - Seconde",
+  "layer1_plan": {
+    "subject": "Démontrer l'alignement de trois points à l'aide du critère de colinéarité",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 438,
+    "concepts_cles": [
+      "Alignement de trois points",
+      "Vecteurs colinéaires",
+      "Point commun entre deux vecteurs",
+      "Coordonnées d'un vecteur à partir de deux points",
+      "Critère de colinéarité par produit en croix"
+    ],
+    "ton": "pédagogique, méthodique, clair et rassurant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Prouver que trois points sont alignés par les vecteurs",
+        "summary": "Présenter les trois points B(3 ; 2), D(6 ; -1) et E(5 ; 0) et l'objectif de démontrer rigoureusement leur alignement.",
+        "support_visuel_suggere": "draw 2drep + draw line",
+        "concepts_cles": [
+          "Points B, D et E",
+          "Alignement dans le plan",
+          "Approche vectorielle"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Visualisation géométrique : Deux vecteurs accrochés au point B",
+        "summary": "Représenter trois points alignés B, D et E avec le vecteur B D en rouge et le vecteur B E en vert pour voir qu'ils partagent la même direction et un point commun.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Vecteur B D en rouge",
+          "Vecteur B E en vert",
+          "Même direction",
+          "Point d'attache commun"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Propriété et critère de colinéarité pour l'alignement",
+        "summary": "Énoncer l'équivalence entre l'alignement de B, D et E et la colinéarité de deux vecteurs ayant un sommet commun, ainsi que le critère x y' - y x' = 0.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Colinéarité et alignement",
+          "Formule des coordonnées d'un vecteur",
+          "Critère de colinéarité"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Calculer les coordonnées des vecteurs B D et B E",
+        "summary": "Calculer pas à pas les coordonnées du vecteur B D = (3 ; -3) et du vecteur B E = (2 ; -2) avec la règle arrivée moins départ.",
+        "support_visuel_suggere": "step_solution + draw arrow",
+        "concepts_cles": [
+          "Coordonnées du vecteur B D",
+          "Coordonnées du vecteur B E",
+          "Règle arrivée moins départ"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Appliquer le critère de colinéarité et conclure",
+        "summary": "Calculer le produit en croix 3 fois (-2) moins (-3) fois 2 = -6 + 6 = 0 pour prouver la colinéarité et conclure à l'alignement de B, D et E.",
+        "support_visuel_suggere": "step_solution + draw arrow + draw line",
+        "concepts_cles": [
+          "Calcul en croix",
+          "Résultat nul",
+          "Conclusion sur l'alignement"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Double signe moins et oubli du point commun",
+        "summary": "Alerter sur l'erreur de signe dans la soustraction du critère de colinéarité (- (-3) fois 2 = +6) et sur l'importance d'inverser départ et arrivée.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Piège du double signe moins",
+          "Sens de soustraction des coordonnées",
+          "Choix des vecteurs"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La méthode en trois étapes pour démontrer un alignement",
+        "summary": "Récapituler les trois réflexes : choisir deux vecteurs avec un point commun, calculer leurs coordonnées, vérifier que le critère de colinéarité vaut zéro.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Choix de deux vecteurs liés",
+          "Critère nul",
+          "Rédaction d'examen"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 548,
+  "clean_word_count": 1050,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de géométrie de seconde. Aujourd'hui, tu vas apprendre à appliquer le critère de colinéarité pour démontrer que trois points sont alignés. Voici notre exercice : dans un repère du plan, on te donne trois points avec leurs coordonnées : le point B de coordonnées 3 et 2, le point D de coordonnées 6 et moins 1, et le point E de coordonnées 5 et 0. La question est un grand classique des contrôles : démontrer que les points B, D et E sont alignés.\n\nAvant de lancer les calculs, commençons concrètement par comprendre géométriquement ce que signifie l'alignement de trois points. Traçons à droite une droite et plaçons dessus trois points B, D et E alignés. Regardons maintenant cette figure avec des yeux vectoriels : dessinons en rouge le vecteur B D, qui va de B vers D, et dessinons en vert le vecteur B E, qui va de B vers E. Observons attentivement ces deux flèches : comme les trois points reposent tous sur une même droite, le vecteur B D et le vecteur B E possèdent exactement la même direction ! Ils n'ont pas forcément la même longueur, et ils pourraient même ne pas avoir le même sens si les points étaient rangés autrement, mais une chose est absolument certaine : ils ont la même direction.\n\nTraduisons maintenant cette observation en règle formelle. En mathématiques, deux vecteurs qui ont la même direction s'appellent des vecteurs colinéaires. De plus, nos deux vecteurs B D et B E sont accrochés l'un à l'autre par un même point commun, le point B : s'ils sont colinéaires tout en partageant ce point B, ils sont nécessairement posés sur la même ligne droite ! Ainsi, démontrer que les points B, D et E sont alignés revient exactement à démontrer que les vecteurs B D et B E sont colinéaires. Précisons bien que le choix de ces deux vecteurs est libre : tu aurais tout aussi bien pu choisir le vecteur D E et le vecteur D B, ou encore le vecteur E B et le vecteur E D ; du moment que les deux vecteurs fabriqués avec les trois points partagent un sommet commun, le résultat sera toujours le même ! Pour vérifier numériquement si deux vecteurs de coordonnées x et y d'une part, et x prime et y prime d'autre part, sont colinéaires, nous disposons du critère de colinéarité : les deux vecteurs sont colinéaires si et seulement si le calcul en croix x fois y prime moins y fois x prime est égal à 0.\n\nPassons maintenant à la première étape de résolution : calculer les coordonnées du vecteur B D et celles du vecteur B E. Rappelons d'abord la formule générale pour les coordonnées d'un vecteur A B : on fait toujours arrivée moins départ, c'est-à-dire x indice B moins x indice A pour l'abscisse, et y indice B moins y indice A pour l'ordonnée. Écrivons nos calculs à gauche du tableau en commençant par le vecteur B D. Toujours dans le sens arrivée moins départ, nous commençons par les coordonnées de D auxquelles nous soustrayons celles de B : pour la première coordonnée, 6 moins 3, ce qui donne 3 ; pour la deuxième coordonnée, moins 1 moins 2, ce qui donne moins 3. Le vecteur B D a donc pour coordonnées 3 et moins 3.\n\nEffectuons exactement la même démarche pour le vecteur B E, en soustrayant les coordonnées de B à celles de E. Pour la première coordonnée, 5 moins 3, ce qui nous donne 2. Pour la deuxième coordonnée, 0 moins 2, ce qui nous donne moins 2. Le vecteur B E a donc pour coordonnées 2 et moins 2.\n\nAbordons la deuxième étape : démontrer que le vecteur B D de coordonnées 3 et moins 3 est colinéaire au vecteur B E de coordonnées 2 et moins 2. Ici, plutôt que de chercher un coefficient de proportionnalité fractionnaire de tête, le critère de colinéarité par produit en croix est l'outil idéal ! Regardons au tableau les deux couples de coordonnées placés côte à côte : 3 et moins 3 pour le vecteur B D, et 2 et moins 2 pour le vecteur B E. Traçons les deux diagonales du produit en croix : nous calculons la première diagonale, 3 fois moins 2, à laquelle nous soustrayons la deuxième diagonale, moins 3 fois 2. Effectuons soigneusement chaque terme : 3 fois moins 2 donne moins 6. Ensuite, moins 3 fois 2 donne moins 6, et comme il y a un signe moins devant ce produit, moins moins 6 devient plus 6 ! Nous obtenons donc moins 6 plus 6, qui est exactement égal à 0.\n\nLe critère de colinéarité est égal à 0 ! Nous pouvons donc conclure rigoureusement en deux phrases propres : les vecteurs B D et B E sont colinéaires, et comme ils possèdent le point B en commun, on en déduit que les points B, D et E sont alignés.\n\nAvant de terminer, mettons en lumière deux erreurs très fréquentes en contrôle pour ne jamais tomber dedans. Première erreur : lors du calcul du critère de colinéarité 3 fois moins 2 moins parenthèse moins 3 fois 2, on pourrait croire que les deux signes moins se fusionnent en un seul signe moins et calculer moins 6 moins 6 égale moins 12, concluant à tort que les points ne sont pas alignés ! Mais en réalité, la formule comporte un signe moins de soustraction auquel s'ajoute le signe moins de la coordonnée moins 3 : soustraire moins 6 revient à ajouter plus 6, ce qui donne bien moins 6 plus 6 égale 0. Deuxième erreur classique : dans la formule des coordonnées du vecteur B D, on pourrait croire qu'il faut soustraire dans l'ordre de lecture, c'est-à-dire B moins D. Mais en réalité, c'est toujours le point d'arrivée moins le point de départ, donc D moins B !\n\nEn synthèse, retiens cette méthode en trois étapes infaillibles pour démontrer que trois points sont alignés : forme deux vecteurs partageant un même point commun, calcule leurs coordonnées avec la règle arrivée moins départ, puis vérifie que le produit en croix du critère de colinéarité vaut 0 pour conclure à la colinéarité et donc à l'alignement des trois points.",
+  "created_at": "2026-12-13T18:08:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:50+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (1050w vs 548w raw, B(3;2), D(6;-1), E(5;0) alignment via B D & B E cross-product = 0), 100% spaced vectors, 8 visual anchors, 7-section layer1_plan (1/7 text), concrete geometry before criterion, explicit erreur_frequente."
+}

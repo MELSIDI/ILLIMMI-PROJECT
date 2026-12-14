@@ -1,0 +1,128 @@
+{
+  "id": "MATH_056",
+  "title": "Révision express & Fiche de synthèse : Tout retenir sur Résolution d'inéquations et tableaux de signes",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Savoir résoudre une inéquation produit par tableau de signes en distinguant parfaitement les inégalités larges et les inégalités strictes pour orienter les crochets des intervalles solutions.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "ZBB8azlwMQA",
+  "youtube_url": "https://www.youtube.com/watch?v=ZBB8azlwMQA",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "EXERCISE: Solving a product inequality - Year 10",
+  "layer1_plan": {
+    "subject": "Résolution d'inéquations produits par tableau de signes (inégalité large et inégalité stricte)",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 885,
+    "concepts_cles": [
+      "Inéquation produit",
+      "Tableau de signes à quatre lignes",
+      "Racines de facteurs affines",
+      "Règle des signes d'un produit",
+      "Inégalité large versus inégalité stricte",
+      "Orientation des crochets d'intervalles",
+      "Réunion d'intervalles"
+    ],
+    "ton": "pédagogique, dynamique, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Maîtriser les inéquations produits grâce au tableau de signes",
+        "summary": "Présenter l'objectif d'entraînement sur deux inéquations produits complémentaires, l'une large et l'autre stricte.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Inéquation produit",
+          "Tableau de signes",
+          "Inégalité large et stricte"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Tester des valeurs sur (2x + 4)(3x - 3) >= 0",
+        "summary": "Tester x = 0, x = 2 et x = 1 sur le premier produit pour voir concrètement quelles valeurs satisfont l'inégalité et pourquoi le tableau est indispensable.",
+        "support_visuel_suggere": "draw arrow + step_solution",
+        "concepts_cles": [
+          "Test de valeurs",
+          "Positivité d'un produit",
+          "Annulation autorisée"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Méthode générale : Tableau de signes et choix des crochets",
+        "summary": "Énoncer la procédure en quatre étapes pour résoudre une inéquation produit et la règle exacte d'inclusion ou d'exclusion des bornes finies.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Structure en quatre lignes",
+          "Signe d'un facteur affine",
+          "Règle des signes",
+          "Bornes incluses ou exclues"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Exercice 1 : Résoudre (2x + 4)(3x - 3) >= 0",
+        "summary": "Construire le tableau de signes complet avec les racines -2 et 1, appliquer la règle des signes et lire la réunion d'intervalles fermés aux bornes finies.",
+        "support_visuel_suggere": "draw line + step_solution + mouse move",
+        "concepts_cles": [
+          "Racines -2 et 1",
+          "Coefficients directeurs positifs",
+          "Réunion d'intervalles",
+          "Crochets fermés"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Exercice 2 : Résoudre (15 - 5x)(x + 1) > 0",
+        "summary": "Dresser le tableau de signes avec les racines -1 et 3 dans l'ordre croissant, gérer le coefficient négatif -5 et exclure les bornes pour l'inégalité stricte.",
+        "support_visuel_suggere": "draw line + step_solution + draw arrow",
+        "concepts_cles": [
+          "Racines -1 et 3",
+          "Coefficient négatif -5",
+          "Inégalité stricte",
+          "Intervalle ouvert"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Crochets en inégalité stricte et terme en x inversé",
+        "summary": "Déconstruire les pièges classiques : fermer les crochets par habitude devant un signe strict et se tromper de signe devant 15 - 5x.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Piège des crochets",
+          "Coefficient négatif inversé",
+          "Oubli des zéros du produit"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Fiche réflexe sur les inéquations produits",
+        "summary": "Récapituler la méthode rapide et la règle d'or distinguant supérieur ou égal à zéro et strictement supérieur à zéro.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Fiche de synthèse",
+          "Réflexe d'examen",
+          "Contrôle des crochets"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 938,
+  "clean_word_count": 2125,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours d'entraînement et de synthèse en mathématiques de seconde. Aujourd'hui, tu vas t'exercer à résoudre deux inéquations produits grâce au tableau de signes. C'est une méthode redoutablement efficace : une fois le tableau de signes construit proprement, l'ensemble des solutions se lit quasiment tout seul ! Nous allons traiter ensemble deux exercices complémentaires : le premier porte sur une inégalité large, avec supérieur ou égal à zéro, et le second porte sur une inégalité stricte, avec strictement supérieur à zéro. Tu verras exactement comment ce petit détail change la forme finale de la réponse.\n\nAvant de récapituler la méthode générale, faisons une rapide prise de contact concrète avec notre première inéquation : 2 x plus 4 facteur de 3 x moins 3 supérieur ou égal à 0. Regardons sur le tableau ce que donne cette expression pour quelques valeurs simples de x. Si on choisit x égale 0, le premier facteur vaut 4 et le second vaut moins 3 ; le produit vaut donc moins 12, qui est négatif, donc 0 n'est pas solution. Si on choisit x égale 2, le premier facteur vaut 8 et le second vaut 3 ; le produit vaut 24, qui est positif, donc 2 est bien solution ! Et si on essaie x égale 1, le premier facteur vaut 6 et le second vaut 0 ; le produit vaut 0, et comme l'inégalité autorise l'égalité à 0, le nombre 1 est lui aussi solution. Tu vois bien que tester des valeurs isolées ne permet pas de lister toutes les solutions : il nous faut un outil global qui donne le signe sur tout l'ensemble des réels.\n\nRappelons donc la méthode générale pour résoudre une inéquation produit par tableau de signes. Pour étudier le signe d'un produit de deux facteurs affines, on prépare un tableau de quatre lignes : une ligne pour x de moins l'infini à plus l'infini, une ligne pour le premier facteur, une ligne pour le second facteur, et une dernière ligne pour le produit. On commence par résoudre deux petites équations pour trouver où chaque facteur s'annule, puis on range ces deux racines dans l'ordre croissant sur la ligne des x et on place tous les zéros, y compris sur la ligne du produit. Pour remplir le signe de chaque facteur affine, on regarde le signe du coefficient placé devant x : s'il est positif, la ligne commence par moins avant son zéro puis passe à plus après ; s'il est négatif, elle commence par plus avant son zéro puis passe à moins après. On applique ensuite la règle des signes colonne par colonne pour remplir la ligne du produit. Enfin, pour écrire l'ensemble des solutions, on repère les colonnes portant le signe voulu et on vérifie l'inégalité : si l'égalité à zéro est autorisée, on inclut les racines finies avec des crochets fermés ; si l'inégalité est stricte, on exclut les racines avec des crochets ouverts.\n\nPassons tout de suite à la correction détaillée du premier exercice : résoudre l'inéquation 2 x plus 4 facteur de 3 x moins 3 supérieur ou égal à 0. Prends un instant si tu le souhaites pour anticiper chaque étape avec moi. La première chose à faire est de construire le tableau de signes de l'expression 2 x plus 4 facteur de 3 x moins 3. Tout repose sur ce tableau : puisque nous cherchons là où le produit est supérieur ou égal à 0, il nous suffira ensuite d'extraire directement les zones positives du tableau.\n\nTraçons à droite notre tableau de signes avec ses quatre lignes. La première ligne est consacrée à x, puisque nous cherchons les valeurs de x solutions : c'est tout en haut que nous lirons nos intervalles à la fin. La deuxième ligne est dédiée au premier facteur, 2 x plus 4. La troisième ligne correspond au second facteur, 3 x moins 3. Enfin, la quatrième ligne donne le signe du produit 2 x plus 4 facteur de 3 x moins 3.\n\nAttention : ni 2 x plus 4 ni 3 x moins 3 ne gardent un signe constant, ils changent tous les deux de signe ! Déterminons d'abord exactement où chacun d'eux s'annule en écrivant les deux équations à gauche du tableau. Pour le premier facteur, nous résolvons 2 x plus 4 égale 0. Cela donne 2 x égale moins 4, ou encore x égale moins 4 sur 2, ce qui fait x égale moins 2. Pour le second facteur, nous résolvons 3 x moins 3 égale 0. Cela donne 3 x égale 3, soit x égale 3 sur 3, donc x égale 1. Nous avons nos deux racines : moins 2 et 1. Plaçons-les sur la ligne des x entre moins l'infini et plus l'infini, dans l'ordre croissant : d'abord moins 2, puis 1, et traçons deux traits verticaux sous ces deux valeurs.\n\nPlaçons maintenant tous les zéros dans le tableau. Comme 2 x plus 4 s'annule en moins 2, nous inscrivons un zéro sur la ligne de 2 x plus 4 sous la valeur moins 2. Comme 3 x moins 3 s'annule en 1, nous inscrivons un zéro sur la ligne de 3 x moins 3 sous la valeur 1. Et sur la ligne du produit ? Si le premier facteur s'annule en moins 2, forcément tout le produit s'annule en moins 2 ; de même, si le second facteur s'annule en 1, tout le produit s'annule en 1, car zéro multiplié par n'importe quel nombre donne toujours zéro ! Nous plaçons donc un zéro sous moins 2 et un zéro sous 1 sur la dernière ligne.\n\nComplétons maintenant les signes ligne par ligne. Sur la ligne de 2 x plus 4, observons le coefficient devant le terme en x : c'est 2, qui est positif. Puisqu'il est positif, nous démarrons par un signe moins avant le zéro en moins 2. Au passage du zéro, le signe change : nous écrivons donc plus entre moins 2 et 1, puis encore plus entre 1 et plus l'infini. Faisons exactement pareil pour la ligne de 3 x moins 3 : le coefficient devant x est 3, qui est lui aussi positif. Nous démarrons donc par un signe moins entre moins l'infini et moins 2, nous continuons par un signe moins entre moins 2 et 1, puis nous traversons le zéro en 1, donc le signe change et devient plus entre 1 et plus l'infini.\n\nAppliquons maintenant la règle des signes colonne par colonne pour remplir la dernière ligne du produit. Dans la première colonne, moins par moins donne plus. Dans la deuxième colonne, plus par moins donne moins. Dans la troisième colonne, plus par plus donne plus.\n\nIl ne reste plus qu'à lire l'ensemble des solutions ! Regardons la dernière ligne du tableau : nous cherchons là où le produit est supérieur ou égal à 0. Où est-il strictement supérieur à 0 ? Dans deux zones : la première colonne, avant moins 2, et la troisième colonne, après 1, là où figurent les signes plus. Et comme on demande supérieur ou égal à 0, nous avons aussi le droit de prendre les zéros situés en moins 2 et en 1 ! Remontons vers la ligne des x pour traduire ces deux zones en intervalles : la première va de moins l'infini jusqu'à moins 2 inclus, et la seconde va de 1 inclus jusqu'à plus l'infini. Nous écrivons donc l'ensemble des solutions grand S égale l'intervalle ouvert moins l'infini point-virgule moins 2 fermé, union l'intervalle fermé 1 point-virgule plus l'infini ouvert. Rappelons que les crochets en moins 2 et en 1 sont bien fermés car le produit peut être égal à zéro.\n\nPassons maintenant au deuxième exercice : résoudre l'inéquation 15 moins 5 x facteur de x plus 1 strictement supérieur à 0. Prends un court moment pour réfléchir à la démarche avant de dérouler la correction. Ici encore, nous allons construire un tableau de signes pour déterminer précisément où ce produit est, cette fois-ci, strictement positif.\n\nPréparons à droite ce second tableau de signes à quatre lignes : toujours une ligne pour x, une ligne pour le premier facteur 15 moins 5 x, une ligne pour le second facteur x plus 1, et une dernière ligne pour le produit 15 moins 5 x facteur de x plus 1. Cherchons d'abord où chaque facteur s'annule. À gauche du tableau, résolvons 15 moins 5 x égale 0 : cela donne moins 5 x égale moins 15, ou 5 x égale 15, donc x égale 15 sur 5, soit x égale 3. Pour la seconde équation, x plus 1 égale 0, c'est encore plus rapide : x égale moins 1.\n\nNous avons donc deux valeurs d'annulation à placer sur la ligne des x : moins 1 et 3. Toujours dans l'ordre croissant ! Plaçons donc d'abord moins 1, puis 3, entre moins l'infini et plus l'infini, et traçons les deux séparations verticales. Plaçons les zéros : 15 moins 5 x est égal à 0 pour x égale 3, donc nous mettons un zéro sur la ligne de 15 moins 5 x sous la valeur 3. Ensuite, x plus 1 est égal à 0 pour x égale moins 1, donc nous mettons un zéro sur la ligne de x plus 1 sous la valeur moins 1. Et n'oublions surtout pas de reporter les deux zéros tout en bas, sur la ligne du produit, sous moins 1 et sous 3 !\n\nRemplissons les signes des deux facteurs. Sur la ligne de 15 moins 5 x, regardons très attentivement le signe qui est devant le terme en x : c'est moins 5, donc un coefficient négatif ! Comme ce coefficient est négatif, nous commençons par le signe plus avant le zéro : nous inscrivons donc plus entre moins l'infini et moins 1, puis plus entre moins 1 et 3. En 3, l'expression s'annule et change de signe : nous écrivons donc moins entre 3 et plus l'infini. Sur la ligne de x plus 1, le coefficient devant x est plus 1, donc positif : nous commençons par un signe moins entre moins l'infini et moins 1, nous traversons le zéro en moins 1, puis nous mettons plus entre moins 1 et 3 et encore plus entre 3 et plus l'infini.\n\nAppliquons la règle des signes sur la dernière ligne du produit. Première colonne : plus par moins donne moins. Deuxième colonne : plus par plus donne plus. Troisième colonne : moins par plus donne moins.\n\nNous n'avons plus qu'à conclure en lisant la zone solution ! Observons la dernière ligne : nous cherchons là où le produit est strictement positif. Il porte le signe plus uniquement dans la colonne centrale, entre moins 1 et 3. Mais attention, c'est le moment décisif : nous voulons que le produit soit strictement supérieur à 0, il n'a donc pas le droit de s'annuler ! Autrement dit, les valeurs où figure un zéro sur la ligne du produit doivent être exclues. Nous devons donc exclure moins 1, car en moins 1 le produit s'annule, et exclure 3, car en 3 le produit s'annule également. L'ensemble des solutions s'écrit donc grand S égale l'intervalle ouvert moins 1 point-virgule 3, avec les deux crochets tournés vers l'extérieur.\n\nAvant de conclure cette fiche de révision, pointons deux erreurs extrêmement fréquentes en évaluation pour t'en protéger définitivement. Première erreur : on pourrait croire que dès qu'on lit une zone positive dans le tableau de signes, on peut fermer automatiquement les crochets autour des racines. Mais en réalité, l'orientation des crochets dépend toujours du symbole de l'inéquation de départ : avec supérieur ou égal à zéro, on ferme les crochets sur les racines finies, alors qu'avec strictement supérieur à zéro, on les ouvre impérativement pour exclure les valeurs qui annulent le produit ! Et bien sûr, du côté de moins l'infini et de plus l'infini, les crochets restent toujours ouverts. Deuxième erreur classique : devant un facteur comme 15 moins 5 x, on pourrait croire que le coefficient directeur est positif parce que le premier nombre écrit est 15. Mais en réalité, c'est toujours le coefficient collé à x qui dicte la règle : ici moins 5 est négatif, donc on commence bien par plus avant le zéro, et non par moins !\n\nPour résumer en synthèse, garde cette feuille de route en tête devant toute inéquation produit : trouve les racines de chaque facteur, range-les dans l'ordre croissant sur la ligne des x, place tous les zéros sans oublier la dernière ligne, remplis les signes grâce au coefficient devant x, combine par la règle des signes, puis ajuste soigneusement tes crochets selon que l'inégalité est large ou stricte. Avec ce réflexe bien ancré, les inéquations produits n'auront plus aucun secret pour toi.",
+  "created_at": "2026-12-13T17:34:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:42:20+00:00",
+  "certification_notes": "Certified Wave 2A: full teacher pedagogy preserved (2125w vs 938w raw, both product inequalities large & strict + brackets), 0 phonetic/LaTeX/Markdown/noise leaks, 17 visual anchors, 7-section layer1_plan (1/7 text), concrete example before method, explicit erreur_frequente."
+}

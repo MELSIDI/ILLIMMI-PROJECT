@@ -1,0 +1,108 @@
+{
+  "id": "MATH_070",
+  "title": "Correction d'exercice classique : Vecteurs du plan et translation (Entraînement Lycée)",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Construire géométriquement un point défini par une égalité vectorielle (vecteur A N = 2 vecteur A B + vecteur A C et vecteur A P = 3 vecteur A B - vecteur A C) en reportant les vecteurs bout à bout depuis le point d'origine A et en remplaçant une soustraction par l'addition du vecteur opposé.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "1C6KEwbO-b8",
+  "youtube_url": "https://www.youtube.com/watch?v=1C6KEwbO-b8",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "EXERCISE: Constructing a point from a vector equality - Year 10",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 400,
+    "concepts_cles": [
+      "Construction de point par égalité vectorielle",
+      "Origine et extrémité d'un vecteur",
+      "Addition bout à bout",
+      "Multiplication d'un vecteur par un réel",
+      "Vecteur opposé",
+      "Soustraction de vecteurs"
+    ],
+    "ton": "clair, rythmé et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Placer un point à partir d'une égalité vectorielle",
+        "summary": "Présenter trois points A, B et C déjà placés sur le plan et poser les deux défis de construction : placer le point N puis le point P à partir de leurs égalités vectorielles.",
+        "support_visuel_suggere": "draw polygone + draw arrow",
+        "concepts_cles": [
+          "Égalité vectorielle",
+          "Construction géométrique"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Question 1 : Construire le point N tel que vecteur A N égale 2 vecteur A B plus vecteur A C",
+        "summary": "Partir du point A, reporter bout à bout 2 fois le vecteur A B puis 1 fois le vecteur A C pour atteindre l'extrémité du vecteur A N et placer exactement le point N.",
+        "support_visuel_suggere": "draw arrow + draw circle + mouse move",
+        "concepts_cles": [
+          "Origine commune A",
+          "Report de 2 vecteur A B",
+          "Addition de vecteur A C"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Principe général de construction et gestion de la soustraction",
+        "summary": "Formaliser que construire un point M défini par vecteur A M revient à tracer la somme vectorielle depuis l'origine A, et rappeler que soustraire un vecteur A C équivaut à ajouter son opposé vecteur C A.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Point origine de construction",
+          "Opposé moins vecteur A C égale vecteur C A"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Question 2 : Construire le point P tel que vecteur A P égale 3 vecteur A B moins vecteur A C",
+        "summary": "Partir du point A, enchaîner 3 fois le vecteur A B, puis ajouter bout à bout le vecteur C A (sens contraire du vecteur A C) pour obtenir l'extrémité du vecteur A P et placer le point P.",
+        "support_visuel_suggere": "draw arrow + draw circle + mouse move",
+        "concepts_cles": [
+          "Report de 3 vecteur A B",
+          "Ajout du vecteur opposé C A",
+          "Position du point P"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "erreur_frequente",
+        "title": "5. Erreurs fréquentes : Mauvais point de départ ou mauvais sens pour moins vecteur A C",
+        "summary": "Démonter les deux pièges classiques : repartir de A pour tracer le second vecteur au lieu de poursuivre bout à bout, et oublier d'inverser la flèche lors d'une soustraction.",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Piège du retour à l'origine",
+          "Piège du sens d'une soustraction"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "synthese",
+        "title": "6. Synthèse : La méthode en trois étapes pour toute construction vectorielle",
+        "summary": "Récapituler les trois réflexes clés : repérer le point de départ, transformer les soustractions en vecteurs opposés, et enchaîner tous les vecteurs bout à bout.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Méthode de construction",
+          "Réflexe d'examen"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 488,
+  "clean_word_count": 954,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours d'entraînement. Aujourd'hui, tu vas t'entraîner à construire un point sur une figure à partir d'une égalité vectorielle. Nous allons traiter deux configurations successives sur des points A, B et C déjà placés : dans la première question nous construirons un point N, et dans la seconde question nous construirons un point P. Avant chaque correction, prends un court instant pour imaginer ton tracé, puis suivons ensemble chaque étape au tableau.\n\nCommençons tout de suite avec notre première question concrète : construire le point N défini par l'égalité vectorielle vecteur A N égale 2 vecteur A B plus vecteur A C. Plaçons sur notre tableau les trois points de départ A, B et C, et observons les deux vecteurs de référence vecteur A B et vecteur A C. Comment trouver la position exacte du point N ? C'est très simple : construire le point N revient en réalité à construire le vecteur A N ! En effet, comme l'origine de ce vecteur est le point A qui est déjà connu sur la figure, dès que nous aurons tracé le vecteur A N à partir de A, son extrémité nous donnera précisément le point N.\n\nPassons à la construction concrète de 2 vecteur A B plus vecteur A C en partant du point A. Plaçons notre crayon sur le point A. Traçons d'abord le vecteur 2 vecteur A B : une première flèche qui va de A jusqu'à B représente une fois le vecteur A B, puis nous prolongeons bout à bout dans la même direction, le même sens et avec exactement la même longueur pour tracer une deuxième fois le vecteur A B. Nous voilà à l'extrémité du vecteur 2 vecteur A B. Ensuite, à partir de cette extrémité, sans revenir au point A, nous devons ajouter le vecteur A C ! Traçons donc bout à bout une flèche parallèle au vecteur A C, dirigée dans le même sens et de même longueur que le vecteur A C. Regardons le point d'arrivée de cette dernière flèche : en reliant le point de départ A à cette extrémité finale, nous obtenons exactement le vecteur A N, égal à 2 vecteur A B plus vecteur A C ! Nous marquons donc le point N exactement à cette extrémité.\n\nFormalisons maintenant le principe général de cette méthode pour qu'elle marche à tous les coups. Lorsqu'un point inconnu est défini par une égalité dont le membre de gauche est un vecteur partant d'un point connu, comme vecteur A N ou vecteur A P, on part systématiquement de ce point connu A et l'on enchaîne bout à bout tous les vecteurs du membre de droite. Et que fait-on lorsqu'il y a un signe moins devant un vecteur, comme moins vecteur A C ? On se rappelle simplement que soustraire le vecteur A C revient exactement à ajouter son vecteur opposé, c'est-à-dire le vecteur C A : même direction, même longueur, mais sens opposé ! Moins vecteur A C est strictement égal à plus vecteur C A.\n\nAppliquons maintenant ce principe à la deuxième question : sur une nouvelle configuration de trois points A, B et C, nous voulons construire le point P défini par l'égalité vectorielle vecteur A P égale 3 vecteur A B moins vecteur A C. Là encore, construire le point P revient à construire le vecteur A P, dont l'origine est le point A. Nous partons donc du point A pour construire bout à bout le vecteur 3 vecteur A B moins vecteur A C.\n\nAllons-y pas à pas sur le tableau ! En partant du point A, traçons d'abord trois fois le vecteur A B mis bout à bout : une fois le vecteur A B jusqu'au point B, puis une deuxième fois dans le même prolongement, puis une troisième fois encore dans la même direction, le même sens et la même longueur. Nous arrivons ainsi à l'extrémité du vecteur 3 vecteur A B. Maintenant, à ce vecteur 3 vecteur A B, nous devons enlever le vecteur A C, autrement dit ajouter le vecteur C A puisque moins vecteur A C est exactement le même vecteur que vecteur C A. Depuis l'extrémité de nos trois vecteurs A B, traçons donc une flèche parallèle au vecteur A C et de même longueur, mais en revenant dans le sens opposé, celui qui va de C vers A ! Observons où se termine cette flèche : c'est l'extrémité du vecteur 3 vecteur A B moins vecteur A C, c'est-à-dire précisément l'extrémité du vecteur A P ! Nous plaçons notre point P à cet endroit exact, et notre construction est terminée.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui font perdre des points en contrôle. Premièrement, lorsqu'on trace 2 vecteur A B plus vecteur A C, on pourrait croire qu'il faut tracer 2 vecteur A B à partir de A puis revenir au point A pour tracer vecteur A C, mais en réalité une somme vectorielle se construit toujours bout à bout en enchaînant le second vecteur à l'extrémité du premier. Deuxièmement, devant moins vecteur A C dans la deuxième question, on pourrait croire qu'il faut tracer la flèche dans le sens de A vers C, mais en réalité le signe moins impose d'inverser la flèche pour ajouter le vecteur opposé C A.\n\nEn synthèse, pour construire n'importe quel point défini par une égalité vectorielle, retiens toujours ces trois réflexes : identifie le point connu qui sert d'origine au vecteur cherché, transforme immédiatement toute soustraction en addition du vecteur opposé en inversant les deux lettres, puis construis ton chemin bout à bout depuis l'origine pour placer le point exactement à l'extrémité finale. Bravo pour ton entraînement et à très vite pour la suite !",
+  "created_at": "2026-12-13T18:08:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:49+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (954w vs 488w raw, N from 2 A B + A C & P from 3 A B - A C, Whisper loop purged), 100% spaced vectors, 12 visual anchors, 6-section layer1_plan (1/6 text), concrete Q1 before rule, explicit erreur_frequente."
+}

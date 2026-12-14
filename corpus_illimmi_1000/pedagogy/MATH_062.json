@@ -1,0 +1,123 @@
+{
+  "id": "MATH_062",
+  "title": "Méthode pas à pas : Comment résoudre un problème de Vecteurs du plan et translation",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Savoir utiliser les propriétés vectorielles du parallélogramme et la caractérisation vectorielle du milieu pour démontrer qu'un point est le milieu d'un segment.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "XokpP_8mTOE",
+  "youtube_url": "https://www.youtube.com/watch?v=XokpP_8mTOE",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Utiliser des propriétés sur les vecteurs - Seconde",
+  "layer1_plan": {
+    "subject": "Démonstration géométrique par les vecteurs : parallélogrammes et milieu d'un segment",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 522,
+    "concepts_cles": [
+      "Égalité de vecteurs",
+      "Parallélogramme et vecteurs égaux",
+      "Caractérisation vectorielle du milieu",
+      "Transitivité de l'égalité vectorielle",
+      "Construction géométrique par parallèles"
+    ],
+    "ton": "pédagogique, rigoureux, guidé et enthousiaste",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Démontrer une propriété géométrique avec les vecteurs",
+        "summary": "Présenter le problème des deux parallélogrammes A B C D et A F B D et l'objectif de démontrer que B est le milieu du segment C F.",
+        "support_visuel_suggere": "draw polygone + draw arrow",
+        "concepts_cles": [
+          "Démonstration vectorielle",
+          "Parallélogrammes",
+          "Milieu d'un segment"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Construction concrète : Tracer A B C D puis construire A F B D",
+        "summary": "Dessiner d'abord le parallélogramme A B C D, puis construire le point F par intersection des parallèles aux droites B D et A D pour observer visuellement que B est le milieu du segment C F.",
+        "support_visuel_suggere": "draw polygone + draw line + mouse move",
+        "concepts_cles": [
+          "Construction du point F",
+          "Parallèles aux côtés",
+          "Conjecture visuelle"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Propriétés fondamentales : Milieu, parallélogramme et transitivité",
+        "summary": "Rappeler la caractérisation vectorielle du milieu, l'égalité des vecteurs de côtés opposés d'un parallélogramme et la méthode du vecteur intermédiaire commun.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Propriété du milieu",
+          "Propriété du parallélogramme",
+          "Vecteur intermédiaire commun"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Exploiter le premier parallélogramme A B C D",
+        "summary": "Traduire l'objectif en égalité vecteur C B = vecteur B F, repérer le vecteur pont D A sur la figure et établir vecteur C B = vecteur D A dans A B C D.",
+        "support_visuel_suggere": "draw polygone + draw arrow",
+        "concepts_cles": [
+          "Objectif vecteur C B = vecteur B F",
+          "Vecteur pont D A",
+          "Parallélogramme A B C D"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Exploiter A F B D et conclure sur le milieu B",
+        "summary": "Établir vecteur B F = vecteur D A dans le parallélogramme orange A F B D, en déduire vecteur C B = vecteur B F par transitivité et conclure que B est le milieu du segment C F.",
+        "support_visuel_suggere": "draw polygone + draw arrow + step_solution",
+        "concepts_cles": [
+          "Parallélogramme A F B D",
+          "Transitivité",
+          "Conclusion sur le milieu B"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Ordre des sommets et sens des vecteurs",
+        "summary": "Alerter sur l'inversion du sens des vecteurs dans le parallélogramme ou dans la relation du milieu (écrire vecteur C B = vecteur F B au lieu de vecteur B F).",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Sens opposé des vecteurs",
+          "Ordre des lettres du parallélogramme",
+          "Erreur sur la relation du milieu"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La stratégie en trois étapes pour réussir une démonstration vectorielle",
+        "summary": "Résumer le raisonnement général : construire une figure lisible, traduire l'objectif en vecteurs, et relier les deux membres via un vecteur intermédiaire.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Méthode de démonstration",
+          "Chaînage par un tiers vecteur",
+          "Rédaction rigoureuse"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 598,
+  "clean_word_count": 1252,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de géométrie de seconde. Aujourd'hui, tu vas apprendre à appliquer les propriétés fondamentales des vecteurs pour rédiger une véritable démonstration géométrique. Voici le problème que nous allons résoudre ensemble : on nous donne deux parallélogrammes, l'un nommé parallélogramme A B C D et l'autre nommé parallélogramme A F B D. À partir de ces deux seules données, nous devons démontrer que le point B est le milieu du segment C F.\n\nAvant de dérouler les propriétés théoriques, commençons concrètement par construire la figure au tableau ! Faire un dessin propre permet d'abord d'observer visuellement que le point B est bien le milieu du segment C F, et surtout de voir clairement comment organiser notre démonstration. Dessinons d'abord à droite le parallélogramme A B C D en tournant bien dans l'ordre des sommets : A, puis B, puis C, puis D. Cette première figure est très simple à tracer. Ce qui demande un peu plus d'attention, c'est de construire le deuxième parallélogramme, le parallélogramme A F B D, sur la même figure. Regardons bien les lettres de son nom : A, F, B, D. Nous possédons déjà trois sommets sur quatre, à savoir les points B, D et A, qui forment déjà deux côtés du contour, le segment B D et le segment D A ! Il nous manque uniquement le point F pour refermer le parallélogramme A F B D. Où doit-il se situer ? Pour que A F B D soit un parallélogramme, le côté A F doit être parallèle au côté D B, et le côté B F doit être parallèle au côté A D. Traçons donc la droite parallèle à la droite B D passant par le point A, puis traçons la droite parallèle à la droite A D passant par le point B. À l'intersection de ces deux droites se trouve exactement notre point F ! Colorons ce second parallélogramme A F B D en orange pour bien le distinguer du premier. Maintenant, observons la figure : si nous relions le point C au point F, le point B semble effectivement tomber pile au milieu du segment C F ! Mais en mathématiques, observer sur un dessin ne suffit jamais : il faut le démontrer rigoureusement.\n\nRappelons les trois outils formels qui vont nous permettre de boucler cette démonstration en quelques lignes seulement. Premier outil, la propriété vectorielle du milieu : de façon générale, un point B est le milieu d'un segment A C si et seulement si le vecteur A B est égal au vecteur B C. Appliquons-la immédiatement à notre objectif : pour prouver que le point B est le milieu du segment C F, il suffit d'arriver à démontrer que le vecteur C B est égal au vecteur B F. Si nous parvenons à prouver cette égalité vectorielle, c'est gagné ! Nous appliquerons directement la propriété du milieu et la démonstration sera terminée. Deuxième outil, la propriété vectorielle du parallélogramme : dans tout parallélogramme, les vecteurs portés par deux côtés opposés et orientés dans le même sens sont égaux. Troisième outil, une technique de raisonnement très puissante en mathématiques : pour prouver que deux objets sont égaux, une méthode infaillible consiste à prouver qu'ils sont tous les deux égaux à un même troisième objet !\n\nMettons cette stratégie en œuvre dès maintenant. Demandons-nous : est-ce que le vecteur C B et le vecteur B F seraient tous les deux égaux à un même troisième vecteur sur notre figure ? Regardons attentivement notre dessin et traçons en couleur les flèches du vecteur C B et du vecteur B F. Ça saute tout de suite aux yeux ! Tous les deux ont exactement la même direction, le même sens et la même longueur que le vecteur D A, le côté commun qui relie le sommet D au sommet A ! Vérifions-le rigoureusement dans chacun des deux parallélogrammes.\n\nCommençons par la première étape en nous plaçant dans le premier parallélogramme, le parallélogramme A B C D. Dessinons sur la figure la flèche du vecteur C B et celle du vecteur D A. Pourquoi ces deux vecteurs sont-ils égaux ? Tout simplement parce que l'énoncé nous dit que A B C D est un parallélogramme ! En suivant le contour A, B, C, D, le côté C B et le côté D A sont bien deux côtés opposés orientés dans le même sens. D'après la propriété du parallélogramme, puisque A B C D est un parallélogramme, nous pouvons écrire sur la partie gauche du tableau : vecteur C B égale vecteur D A. Voilà notre première égalité solidement établie.\n\nPassons à la deuxième étape : est-ce que le vecteur B F est lui aussi égal au vecteur D A ? Plaçons-nous cette fois-ci dans le parallélogramme orange, le parallélogramme A F B D. Pointons du regard les côtés opposés de ce parallélogramme en suivant son contour A, F, B, D : le côté B F fait face au côté D A, et lorsque l'on va de B vers F on se déplace exactement dans la même direction et le même sens que lorsque l'on va de D vers A ! En appliquant exactement la même propriété du parallélogramme, nous pouvons noter : A F B D est un parallélogramme, donc le vecteur B F est égal au vecteur D A.\n\nNous arrivons maintenant à la conclusion ! Regardons les deux égalités écrites l'une sous l'autre au tableau : d'une part, le vecteur C B est égal au vecteur D A ; d'autre part, le vecteur B F est égal au même vecteur D A. Puisque deux vecteurs égaux à un même troisième vecteur sont égaux entre eux, nous en concluons immédiatement que le vecteur C B est égal au vecteur B F. Il ne nous reste plus qu'à conclure avec la propriété du milieu annoncée au départ : comme le vecteur C B est égal au vecteur B F, on en déduit que le point B est bien le milieu du segment C F. Notre démonstration est complète, propre et irréfutable !\n\nAvant de nous quitter, soulignons deux erreurs classiques qui font souvent trébucher les élèves dans ce type de démonstration. Première erreur : on pourrait croire que pour prouver que le point B est le milieu du segment C F, on peut écrire indifféremment vecteur C B égale vecteur F B. Mais en réalité, le vecteur C B et le vecteur F B pointent tous les deux vers B, ils sont donc de sens contraires et opposés ! Pour caractériser le milieu B, les deux flèches doivent se suivre dans le même sens, comme un relais : on va de C vers B, puis de B vers F, donc impérativement vecteur C B égale vecteur B F. Deuxième piège classique : lorsqu'on utilise le parallélogramme A F B D, on pourrait croire qu'on peut associer les lettres au hasard ou inverser l'ordre des points et écrire vecteur B F égale vecteur A D. Mais en réalité, le vecteur A D est de sens opposé au vecteur D A : il faut toujours suivre le contour du parallélogramme sur le dessin et vérifier le sens de chaque flèche !\n\nEn synthèse, retiens cette méthode en trois réflexes pour réussir toutes tes démonstrations vectorielles : réalise toujours une figure claire pour repérer un vecteur intermédiaire commun, traduis chaque parallélogramme de l'énoncé par une égalité de vecteurs en contrôlant soigneusement les flèches, puis relie tes égalités par transitivité pour conclure avec la propriété du milieu.",
+  "created_at": "2026-12-13T17:46:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:57:04+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1252w vs 598w raw, parallelograms A B C D & A F B D -> B midpoint of segment C F), 100% spaced geometry clusters, 12 visual anchors, 7-section layer1_plan (1/7 text), concrete construction before properties, explicit erreur_frequente."
+}

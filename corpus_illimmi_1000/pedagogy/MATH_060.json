@@ -1,0 +1,119 @@
+{
+  "id": "MATH_060",
+  "title": "Correction d'exercice classique : Résolution d'inéquations et tableaux de signes (Entraînement Lycée)",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Dresser le tableau de signes de toute fonction affine f(x) = ax + b (y compris avec a positif, a négatif, expression inversée b - x, et cas particulier d'une fonction constante) en reliant la valeur d'annulation et le sens de variation graphique de la droite.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "zZ9SbX8mC2o",
+  "youtube_url": "https://www.youtube.com/watch?v=zZ9SbX8mC2o",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Dresser un tableau de signes (fonction affine) - Seconde",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 630,
+    "concepts_cles": [
+      "Tableau de signes",
+      "Fonction affine",
+      "Racine d'une fonction affine",
+      "Signe du coefficient directeur a",
+      "Position par rapport à l'axe des abscisses",
+      "Signe contraire de a puis signe de a",
+      "Fonction constante"
+    ],
+    "ton": "pédagogique, structuré et dynamique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi dresser le tableau de signes d'une fonction affine ?",
+        "summary": "Présenter les quatre fonctions affines f, g, h et k à étudier et expliquer l'importance du tableau de signes pour la résolution des inéquations au lycée.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Tableau de signes",
+          "Étude de signe"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret et explication graphique sur f de x égale 4 x moins 4",
+        "summary": "Construire le tableau de f sur tous les réels, calculer sa racine x égale 1, et observer sur la droite croissante pourquoi f est négative avant 1 puis positive après 1.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + draw line",
+        "concepts_cles": [
+          "Ensemble de définition des réels",
+          "Équation f de x égale 0",
+          "Droite croissante et axe des abscisses"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Règle générale du signe d'une fonction affine a x plus b",
+        "summary": "Comparer les deux allures graphiques (droite croissante si a positif, droite décroissante si a négatif) et énoncer le réflexe pratique : commencer par le signe contraire de a avant le zéro, puis le signe de a après.",
+        "support_visuel_suggere": "draw 2drep + draw line + draw arrow",
+        "concepts_cles": [
+          "Fonction croissante versus décroissante",
+          "Règle du signe contraire de a"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Application rapide : Tableaux de signes de g et de h",
+        "summary": "Dresser le tableau de g de x égale moins 3 x plus 1 (racine 1 tiers, a négatif donc plus zéro moins), puis celui de h de x égale 7 moins x en la réécrivant moins 1 x plus 7 (racine 7, a égale moins 1 donc plus zéro moins).",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Coefficient directeur négatif",
+          "Réécriture de 7 moins x en moins 1 x plus 7"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Cas particulier : Tableau de signes de la fonction constante k de x égale moins 2",
+        "summary": "Montrer qu'une fonction constante ne s'annule jamais et garde un signe unique (ici toujours négatif) sur tout l'ensemble des réels sans placer de zéro dans le tableau.",
+        "support_visuel_suggere": "draw 2drep + draw line",
+        "concepts_cles": [
+          "Fonction constante",
+          "Signe constant sans zéro"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Mauvais repérage de a et inversion de l'ordre des signes",
+        "summary": "Démonter trois pièges classiques : confondre le premier terme 7 avec a dans 7 moins x, commencer par le signe de a au lieu du signe contraire, et vouloir résoudre k de x égale 0 pour une fonction constante.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Identification du facteur de x",
+          "Ordre des signes dans le tableau"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Le réflexe express pour tout tableau de signes affine",
+        "summary": "Récapituler les deux étapes automatiques pour a non nul et le réflexe immédiat pour les fonctions constantes.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Méthode en deux étapes",
+          "Synthèse des trois cas"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 1369,
+  "clean_word_count": 1514,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à déterminer le signe d'une fonction affine et à présenter ce résultat dans un tableau de signes. Nous allons traiter quatre fonctions affines successives : f, g, h et k. C'est une méthode absolument fondamentale au lycée, qu'il faut maîtriser parfaitement, car elle sert directement ensuite pour résoudre de nombreuses inéquations.\n\nCommençons tout de suite par un exemple concret avec notre première fonction : f de x égale 4 x moins 4. Traçons au tableau la structure de notre tableau de signes, composée de deux lignes. Sur la première ligne, nous inscrivons les valeurs prises par x, c'est-à-dire l'ensemble de définition de la fonction. Comme f est une fonction affine, elle est définie pour tous les nombres réels : nous plaçons donc moins l'infini à gauche et plus l'infini à droite. Sur la deuxième ligne, nous allons indiquer le signe pris par f de x selon les valeurs de x. Je vais non seulement te montrer la méthode, mais aussi t'expliquer exactement pourquoi elle fonctionne.\n\nLa toute première étape consiste toujours à déterminer pour quelle valeur de x la fonction s'annule, car c'est précisément en passant par zéro qu'une fonction affine change de signe. Résolvons donc l'équation f de x égale 0, c'est-à-dire 4 x moins 4 égale 0. Cela nous donne 4 x égale 4, puis en divisant de part et d'autre par 4, nous obtenons x égale 1. Ainsi, f de x vaut zéro lorsque x est égal à 1. Plaçons le nombre 1 sur la première ligne de notre tableau, entre moins l'infini et plus l'infini, et traçons juste en dessous un trait vertical barré d'un zéro sur la ligne du signe de f de x.\n\nMaintenant, comment savoir quel signe mettre avant 1 et quel signe mettre après 1 ? Pour le comprendre visuellement une bonne fois pour toutes, dessinons à droite un petit repère avec l'axe des abscisses et la droite représentative d'une fonction affine. Rappelons qu'une fonction affine est représentée par une droite, et c'est justement cette simplicité géométrique qui rend l'étude de son signe si directe. Observons d'abord une droite qui monte, c'est-à-dire une fonction affine croissante qui coupe l'axe des abscisses au point d'abscisse 1, là où f de x égale 0. Regardons ce qui se passe à gauche, avant 1 : la droite est située en dessous de l'axe des abscisses, ce qui signifie que la fonction renvoie systématiquement des valeurs négatives ! Regardons maintenant à droite, après 1 : la droite passe au-dessus de l'axe des abscisses, donc la fonction renvoie systématiquement des valeurs positives ! Pour f de x égale 4 x moins 4, le coefficient directeur a, c'est-à-dire le nombre attaché à x par la multiplication, vaut 4. Comme 4 est un nombre positif, la droite monte et la fonction f est croissante : nous sommes donc exactement dans cette situation ! Nous inscrivons un signe moins avant le zéro, puis un signe plus après le zéro. Et voilà, le tableau de signes de f est déjà terminé !\n\nFormalisons maintenant cette règle générale pour toute fonction affine de la forme a x plus b lorsque a est différent de zéro. Dessinons côte à côte sur notre tableau les deux allures possibles d'une droite oblique. Premier cas, si le coefficient directeur a est strictement positif : la fonction est croissante, la droite traverse l'axe des abscisses en montant, donc la fonction est d'abord négative, puis nulle à sa racine, puis positive. Dans le tableau, on écrit moins, zéro, plus. Second cas, si le coefficient directeur a est strictement négatif : la fonction est décroissante, il se passe exactement le contraire ! Avant la racine, la droite est au-dessus de l'axe des abscisses, donc la fonction est positive ; ensuite elle s'annule ; puis après la racine, elle passe en dessous de l'axe et devient négative. Dans le tableau, on écrit plus, zéro, moins. En pratique, une fois que tu as bien compris ce dessin, il suffit de regarder le signe du coefficient a : on commence toujours à gauche par le signe contraire de a, puis zéro, puis le signe de a à droite ! Si a est positif, on commence par moins ; si a est négatif, on commence par plus. Note qu'il existe un troisième cas, celui où la fonction est constante, que nous verrons juste à la fin sur la fonction k.\n\nAppliquons maintenant cette méthode rapidement sur nos exemples suivants : tu vas voir à quelle vitesse cela fonctionne une fois la technique comprise ! Préparons le tableau de signes pour la deuxième fonction : g de x égale moins 3 x plus 1. Première étape : trouvons où g s'annule en résolvant g de x égale 0, c'est-à-dire moins 3 x plus 1 égale 0. On fait passer le plus 1 à droite, ce qui donne moins 3 x égale moins 1, puis on divise par moins 3 : x égale moins 1 divisé par moins 3, que l'on simplifie aussitôt en 1 tiers puisque moins divisé par moins donne plus. Plaçons 1 tiers sur la première ligne du tableau et le zéro juste en dessous. Deuxième étape : observons le signe du coefficient a. Dans moins 3 x plus 1, le nombre qui multiplie x est moins 3, qui est négatif. Comme a est négatif, la fonction g est décroissante : on commence donc par le signe contraire de a, c'est-à-dire plus, puis zéro en 1 tiers, puis moins après 1 tiers. Notre tableau de signes de g est complet.\n\nPassons à la troisième fonction : h de x égale 7 moins x. Première étape : cherchons la valeur qui annule h en résolvant h de x égale 0, soit 7 moins x égale 0. Cela donne moins x égale moins 7, donc x égale 7. Plaçons 7 sur la ligne des x et le zéro en dessous. Deuxième étape : regardons attentivement le signe du coefficient directeur a. Ici, l'expression 7 moins x est écrite dans l'ordre inverse et le coefficient devant x n'est pas affiché explicitement ! Réécrivons h de x autrement pour bien voir a : 7 moins x est strictement identique à moins 1 x plus 7. Soulignons le nombre moins 1 devant x : notre coefficient directeur a est égal à moins 1, qui est strictement négatif ! Puisque a est négatif, la fonction h est décroissante : elle est d'abord positive, puis nulle en 7, puis négative. Nous remplissons donc la deuxième ligne avec plus, zéro, moins.\n\nTerminons avec la quatrième fonction : k de x égale moins 2. C'est précisément le cas particulier annoncé au début : k est une fonction constante ! Ici, toute la mécanique consistant à résoudre k de x égale 0 est totalement inutile, et il ne faut surtout pas essayer de l'appliquer, au risque de s'embrouiller. Demandons-nous simplement ce que signifie k de x égale moins 2 : cela veut dire que pour n'importe quelle valeur de x, l'image k de x est toujours égale à moins 2. Traçons sur un petit repère la droite horizontale d'ordonnée moins 2 : elle reste intégralement en dessous de l'axe des abscisses, sans jamais le couper ! Or moins 2 est un nombre strictement négatif. Donc pour tout réel x de moins l'infini à plus l'infini, k de x est strictement négatif. Dans le tableau de signes de k, il n'y a aucune valeur intermédiaire et aucun zéro : on inscrit simplement un grand signe moins sur toute la ligne.\n\nPrenons un instant pour déjouer les trois erreurs les plus fréquentes en contrôle. Premièrement, devant une expression inversée comme h de x égale 7 moins x, on pourrait croire que le coefficient directeur a vaut 7 parce que 7 apparaît en premier, mais en réalité a est toujours le coefficient qui multiplie x : ici il faut lire moins 1 x plus 7, donc a vaut moins 1. Deuxièmement, lorsqu'on remplit le tableau pour a positif, on pourrait croire qu'il faut mettre plus d'abord et moins ensuite, mais en réalité une droite croissante part d'en dessous de l'axe des abscisses pour passer au-dessus : on met donc toujours le signe contraire de a à gauche du zéro, puis le signe de a à droite. Troisièmement, devant une fonction constante comme k de x égale moins 2, on pourrait vouloir résoudre moins 2 égale 0, mais en réalité une constante non nulle ne s'annule jamais et son tableau ne contient qu'un seul signe.\n\nEn synthèse, pour dresser le tableau de signes d'une fonction affine a x plus b avec a non nul, applique deux étapes imparables : résous d'abord a x plus b égale 0 pour placer la racine et le zéro, puis identifie soigneusement le coefficient a qui multiplie x pour inscrire le signe contraire de a à gauche et le signe de a à droite. Et si la fonction est constante, recopie directement le signe de la constante sur tout l'intervalle sans aucun zéro. Bravo pour ton travail et à très vite pour la suite !",
+  "created_at": "2026-12-13T17:47:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:00:28+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1514w vs 1369w raw, 4 affine sign tables f,g,h,k + graphical justification + constant function), 0 phonetic/LaTeX/Markdown/noise leaks, 14 visual anchors, 7-section layer1_plan (1/7 text), concrete example before rule, explicit erreur_frequente."
+}

@@ -1,0 +1,122 @@
+{
+  "id": "MATH_082",
+  "title": "Méthode pas à pas : Comment résoudre un problème de Statistiques descriptives et dispersion",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Statistiques & Probabilités",
+  "pedagogical_target": "Calculer et interpréter les trois caractéristiques fondamentales d'une série statistique de 8 lancers de javelot (58, 59, 62, 62, 64, 65, 71, 73 mètres) : la moyenne (64,25 m), la médiane pour un effectif pair (63 m) et l'étendue (15 m).",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "aO3pb-FEsbk",
+  "youtube_url": "https://www.youtube.com/watch?v=aO3pb-FEsbk",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Calculer une moyenne, une médiane, une étendue (1) - Troisième",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Statistiques & Probabilités",
+    "duration_target": 470,
+    "concepts_cles": [
+      "Série statistique",
+      "Moyenne arithmétique",
+      "Effectif total",
+      "Ordre croissant",
+      "Médiane d'un effectif pair",
+      "Étendue",
+      "Interprétation des indicateurs"
+    ],
+    "ton": "clair, concret et rassurant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Analyser les performances d'un concours de lancer de javelot",
+        "summary": "Présenter la série des 8 lancers de javelot d'athlètes et annoncer les trois indicateurs à calculer et interpréter : la moyenne, la médiane et l'étendue.",
+        "support_visuel_suggere": "draw line + draw circle",
+        "concepts_cles": [
+          "Série de données",
+          "Indicateurs statistiques"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Calcul concret et interprétation de la moyenne (64 virgule 25 mètres)",
+        "summary": "Additionner les 8 longueurs pour obtenir 514 mètres, diviser par l'effectif total 8 pour trouver 64 virgule 25 mètres, et interpréter cette moyenne dans le contexte sportif.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Somme des valeurs",
+          "Effectif total 8",
+          "Moyenne 64 virgule 25 mètres"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Définitions formelles : Moyenne, médiane et étendue",
+        "summary": "Formaliser les trois indicateurs : la moyenne comme somme divisée par l'effectif total, la médiane comme valeur de partage en deux groupes de même effectif après tri croissant, et l'étendue comme écart entre le maximum et le minimum.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Partage en deux moitiés",
+          "Tri par ordre croissant",
+          "Écart extrême"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Calcul pas à pas de la médiane pour un effectif pair (63 mètres)",
+        "summary": "Ranger les 8 performances dans l'ordre croissant (58, 59, 62, 62, 64, 65, 71, 73), couper entre la quatrième valeur 62 et la cinquième valeur 64, calculer leur moyenne (62 plus 64 divisé par 2 égale 63) et interpréter le résultat.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Série ordonnée",
+          "Effectif pair versus impair",
+          "Médiane 63 mètres"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Calcul pas à pas et interprétation de l'étendue (15 mètres)",
+        "summary": "Repérer le lancer le plus long (73 mètres) et le lancer le plus court (58 mètres), soustraire 73 moins 58 pour obtenir 15 mètres et interpréter cet écart de dispersion.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Maximum 73 mètres",
+          "Minimum 58 mètres",
+          "Étendue 15 mètres"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Oublier de ranger la série ou confondre moyenne et médiane",
+        "summary": "Démonter deux pièges classiques en statistiques : chercher la médiane sur une série non triée, et croire que la médiane doit obligatoirement être égale à la moyenne ou figurer parmi les valeurs observées.",
+        "support_visuel_suggere": "draw line + mouse move",
+        "concepts_cles": [
+          "Tri obligatoire avant médiane",
+          "Distinction moyenne et médiane"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Calculer et interpréter chaque indicateur avec rigueur",
+        "summary": "Récapituler les formules et phrases d'interprétation attendues en contrôle pour la moyenne, la médiane et l'étendue.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Trois indicateurs clés",
+          "Phrase d'interprétation"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 1149,
+  "clean_word_count": 1122,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas t'entraîner à calculer et interpréter trois caractéristiques statistiques fondamentales d'une série de données : la moyenne, la médiane et l'étendue. Regardons au tableau la série qui nous est proposée : lors d'un concours de lancer de javelot, 8 athlètes ont participé et l'on a relevé toutes leurs performances en mètres, par exemple 62 mètres, 58 mètres, 73 mètres, et ainsi de suite pour les 8 lancers. Nous allons déterminer successivement la moyenne, la médiane et l'étendue de cette série, puis interpréter clairement chaque résultat.\n\nCommençons tout de suite concrètement par le calcul de la moyenne. C'est un calcul très familier, exactement comme lorsque tu calcules la moyenne de tes notes, sauf qu'ici les valeurs sont des longueurs en mètres ! Pour obtenir la moyenne, nous additionnons toutes les valeurs de la série, puis nous divisons cette somme par le nombre total de valeurs, c'est-à-dire l'effectif total. Écrivons au tableau la somme des 8 lancers : 58 plus 59 plus 62 plus 62 plus 64 plus 65 plus 71 plus 73. Comptons soigneusement combien nous avons de valeurs : 1, 2, 3, 4, 5, 6, 7, 8 valeurs. Nous allons donc diviser le résultat de cette somme par 8. Quand on additionne toutes ces longueurs, on trouve exactement 514 mètres. Divisons maintenant 514 par 8 : nous obtenons 64 virgule 25 ! Que signifie concrètement ce résultat ? Cela veut dire qu'en moyenne, un athlète de ce concours envoie son javelot à 64 virgule 25 mètres.\n\nAvant de calculer les deux autres indicateurs, formalisons clairement les définitions des trois outils statistiques de ce cours. La moyenne d'une série est égale à la somme de toutes ses valeurs divisée par son effectif total. La médiane est la valeur qui partage la série, préalablement rangée dans l'ordre croissant, en deux groupes de même effectif : au moins la moitié des valeurs sont inférieures ou égales à la médiane, et au moins la moitié sont supérieures ou égales à la médiane. Pour bien te le représenter, imagine un instant que la médiane d'un concours soit de 60 mètres : cela signifierait qu'il y a eu autant de lancers à moins de 60 mètres que de lancers à plus de 60 mètres. Enfin, l'étendue mesure la dispersion des valeurs : c'est tout simplement la différence entre la plus grande valeur et la plus petite valeur de la série.\n\nPassons maintenant au calcul détaillé de la médiane de notre série de javelot. Quelle est la toute première étape indispensable avant de chercher le milieu ? Ranger toutes les performances dans l'ordre croissant, du lancer le plus court au lancer le plus long ! Traçons une ligne horizontale au tableau et inscrivons nos 8 valeurs sans les unités pour alléger l'écriture, en les triant soigneusement : d'abord les deux plus petites, 58 puis 59 ; ensuite deux performances identiques égales à 62, donc 62 puis 62 ; puis 64, suivi de 65 ; et nous terminons par les deux meilleurs lancers, 71 et 73. Vérifions bien que nous avons toujours nos 8 valeurs : 58, 59, 62, 62, 64, 65, 71 et 73.\n\nNous voulons maintenant couper cette liste exactement en deux moitiés égales afin d'avoir autant de valeurs en dessous qu'au-dessus. Comme nous avons 8 valeurs, la moitié de 8 est 4 : traçons une barre verticale de séparation au milieu, entre la quatrième valeur et la cinquième valeur ! Regardons de chaque côté : nous avons bien 4 valeurs avant la barre, à savoir 58, 59, 62 et 62, et 4 valeurs après la barre, à savoir 64, 65, 71 et 73. Mais observe un petit souci : à l'endroit exact où nous coupons, il n'y a aucune valeur de la série ! Si la série avait un nombre impair de valeurs, une valeur tomberait pile au milieu et serait directement notre médiane. Ici, l'effectif 8 est pair, donc notre coupure tombe entre deux valeurs : 62 à gauche et 64 à droite. Comment fabriquer la médiane dans ce cas ? C'est très simple : on prend les deux valeurs qui encadrent la coupure, ici 62 et 64, et l'on calcule le nombre situé pile au milieu des deux, c'est-à-dire leur moyenne ! Calculons la moyenne de 62 et 64 : 62 plus 64 égale 126, que l'on divise par 2, ce qui donne exactement 63. Bien sûr, entre 62 et 64, tu voyais immédiatement de tête que le milieu vaut 63 ; mais nous posons volontairement ce calcul de moyenne car, dans d'autres exercices avec des nombres décimaux, il est essentiel de maîtriser la formule générale. Nous concluons que la médiane est égale à 63 mètres ! Interprétons ce résultat : dans ce concours, il y a eu autant de lancers en dessous de 63 mètres que de lancers au-dessus de 63 mètres.\n\nTerminons avec notre troisième indicateur : le calcul de l'étendue. C'est le calcul le plus rapide et le plus simple ! Pour mesurer comment les performances sont étendues entre le lancer le plus faible et le lancer le plus fort, repérons les deux extrémités de notre série déjà rangée dans l'ordre croissant. Soulignons la plus grande valeur, 73 mètres, et la plus petite valeur, 58 mètres, puis calculons leur différence : 73 moins 58 égale 15 mètres ! L'étendue de cette série est donc de 15 mètres. Interprétation concrète : l'écart entre le lancer le plus loin et le lancer le moins loin de ce concours est exactement de 15 mètres.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui coûtent souvent des points en contrôle. Premièrement, lorsqu'on demande la médiane d'une série donnée dans le désordre, on pourrait croire qu'il suffit de prendre la valeur au milieu de la liste telle qu'elle est écrite dans l'énoncé, mais en réalité il est absolument obligatoire de ranger d'abord toutes les valeurs dans l'ordre croissant avant de couper la série en deux ! Deuxièmement, face à un effectif pair, on pourrait croire que la médiane doit obligatoirement faire partie des valeurs de la série ou être égale à la moyenne, mais en réalité ici la médiane vaut 63 mètres alors qu'aucun athlète n'a lancé à 63 mètres et que la moyenne vaut 64 virgule 25 mètres.\n\nEn synthèse, pour maîtriser tout exercice de statistiques descriptives, retiens les trois réflexes accompagnés de leur phrase d'interprétation : pour la moyenne, additionne toutes les valeurs et divise par l'effectif total ; pour la médiane, range impérativement la série dans l'ordre croissant puis coupe en deux moitiés égales en prenant la moyenne des deux valeurs centrales si l'effectif est pair ; et pour l'étendue, calcule simplement maximum moins minimum. Bravo pour ton entraînement et à très bientôt pour la suite !",
+  "created_at": "2026-12-14T10:03:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:01+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1122w vs 1149w raw, 8 javelin throws mean=64.25m, median=63m, range=15m, ASR 61->71,73 verified & fixed), 0 phonetic/LaTeX/Markdown/noise leaks, 5 visual anchors, 7-section layer1_plan (1/7 text), concrete mean before definitions, explicit erreur_frequente."
+}

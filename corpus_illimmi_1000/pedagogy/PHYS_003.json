@@ -6,23 +6,121 @@
   "domain": "Physique - Mécanique",
   "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Étude de cas pas à pas : Mouvements, trajectoires et vitesse moyenne (Exemple d'application) (Physique - Mécanique, Seconde).",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
   "youtube_video_id": "1vVNYNCIoNA",
   "youtube_url": "https://www.youtube.com/watch?v=1vVNYNCIoNA",
   "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
   "youtube_video_title": "👩‍🔬What is the velocity vector? What is it for? - PHYSICS - SECOND",
-  "raw_word_count": 499,
-  "clean_word_count": 498,
-  "narration_pedagogique": "Bonjour à tous et bienvenue aujourd'hui dans cette capsule où nous allons parler du vecteur vitesse d'un point qui est utilisé dans le modèle de la mécanique de newton. Nous avons déjà vu dans une précédente capsules que pour étudier le mouvement d'un système on choisit un référentiel d'études et on modélise le système étudié.\n\nPar exemple ici une voiture par un point voici la crds au taux chronophotographie du système modélisé par un point dans le référentiel terrestre on peut dire que la trajectoire est une droite. Mais sans autre information on ne peut rien dire sur la vitesse. Car on ne connaît pas le sens du mouvement donc cette vitesse peu diminuée ou augmentée pour disposer.\n\nDe plus d'informations sur le mouvement est bien dans le modèle de la mécanique de newton on utilise un outil mathématique que. Vous connaissez c'est le vecteur et on va parler du vecteur vitesse ici dans cette capsule avec tort à plusieurs caractéristiques une direction un sens et une norme voici des différents vecteurs vitesse du point de ce mouvement. Alors on verra en classe comment les tracés ici on regarde us comment est-ce que quelle information on peut en tirer de ces vecteurs vitesse v1 c'est le vecteur vitesse au point m 1. Donc il a pour direction horizontal et pour sens de la droite vers la gauche il possède une norme c'est à dire une longueur qui est proportionnel bien sûr à la valeur de la vitesse à partir de l'échelle et.\n\nDonc à partir de la représentation de ces vecteurs vitesse et bien on peut dire un petit peu plus de choses on peut dire déjà que le sens c'est de la droite vers la gauche et que la valeur de la vitesse augmente. Donc nous pouvons dire que le mouvement est rectiligne accéléré prenons un deuxième exemple un système qui est une randonneuse que l' on modélise par un point air nous travaillons dans le référentiel terrestre voilà vous disposez.\n\nPar exemple de la chronophotographie 2 ce point et vous avez les vecteurs vitesse associés. Alors qu'est ce que l'on peut dire et bien regardons le vecteur vitesse v 0 il est dirigé dans une direction horizontale de la gauche vers la droite et. Si on le mesure il a une norme de 3 mètres par seconde eh bien nous pouvons maintenant dire que le mouvement de. Cette randonneuse modélisé par un point est un mouvement rectiligne uniforme de la gauche vers la droite il est uniforme. Car lave la norme des vecteurs ne varie pas alors que devez-vous retenir dans cette capsule vous devez retenir que dans le modèle de la mécanique de newton. Ont défini un outil qui est le vecteur vitesse qui a une direction un sens et une norme et suivant la variation du vecteur vitesse en direction en. Ce sens où en norme eh bien on peut décrire l'évolution du mouvement voilà pour cette capsule et je vous dis à bientôt.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Le vecteur vitesse d'un point : caractéristiques et exploitation sur des exemples concrets",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 362,
+    "concepts_cles": [
+      "vecteur vitesse",
+      "direction",
+      "sens",
+      "norme",
+      "échelle de vitesse",
+      "mouvement rectiligne accéléré",
+      "mouvement rectiligne uniforme"
+    ],
+    "ton": "pédagogique, concret, rigoureux et progressif",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi une chronophotographie seule ne suffit pas",
+        "summary": "Mise en évidence d'une limite d'une chronophotographie non orientée d'une voiture : sans connaître le sens du parcours, impossible de dire si la vitesse augmente ou diminue.",
+        "support_visuel_suggere": "draw line + draw circle",
+        "concepts_cles": [
+          "chronophotographie",
+          "ambiguïté du sens",
+          "besoin d'un outil vectoriel"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Référentiel et modélisation d'un système par un point",
+        "summary": "Rappel rapide de la méthode de mécanique de Newton : choix du référentiel terrestre et modélisation du système étudié par un point.",
+        "support_visuel_suggere": "draw circle + draw line",
+        "concepts_cles": [
+          "référentiel terrestre",
+          "système",
+          "modélisation par un point"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret 1 : Lire le vecteur vitesse sur le mouvement d'une voiture",
+        "summary": "Introduction des vecteurs vitesse sur la chronophotographie de la voiture, lecture du vecteur v1 au point M1 (direction horizontale, sens droite vers gauche, norme croissante).",
+        "support_visuel_suggere": "draw arrow + draw circle + draw line",
+        "concepts_cles": [
+          "vecteur vitesse v1",
+          "point M1",
+          "mouvement rectiligne accéléré"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Les trois caractéristiques du vecteur vitesse",
+        "summary": "Définition rigoureuse du vecteur vitesse dans le modèle de la mécanique de Newton : direction, sens et norme proportionnelle à la valeur de la vitesse selon l'échelle.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "direction",
+          "sens",
+          "norme",
+          "proportionnalité et échelle"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition sur un second exemple : La randonneuse au point R",
+        "summary": "Analyse pas à pas de la chronophotographie d'une randonneuse modélisée par le point R et du vecteur v0 de norme 3 mètres par seconde pour conclure à un mouvement rectiligne uniforme.",
+        "support_visuel_suggere": "draw arrow + draw line + mouse move",
+        "concepts_cles": [
+          "point R",
+          "vecteur vitesse v0",
+          "norme constante",
+          "mouvement rectiligne uniforme"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Confondre direction et sens ou ignorer le sens du parcours",
+        "summary": "Clarification du piège classique entre direction géométrique et sens d'orientation, ainsi que de l'impossibilité de conclure sur l'accélération sans connaître le sens.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "distinction direction et sens",
+          "piège d'interprétation chronophotographique"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Exploiter les variations du vecteur vitesse",
+        "summary": "Récapitulatif des trois caractéristiques du vecteur vitesse et de la façon dont leur variation permet de décrire toute l'évolution d'un mouvement.",
+        "support_visuel_suggere": "draw arrow + draw path",
+        "concepts_cles": [
+          "variation du vecteur vitesse",
+          "évolution du mouvement",
+          "réflexe d'analyse"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:03:38+00:00"
+  "raw_word_count": 499,
+  "clean_word_count": 906,
+  "narration_pedagogique": "Bonjour à tous et bienvenue dans ce cours où nous allons étudier le vecteur vitesse d'un point dans le modèle de la mécanique de Newton. Imaginons un problème très concret : plaçons au tableau la chronophotographie d'une voiture modélisée par un point qui se déplace sur une route droite. Regardons les points alignés sur cet axe horizontal : nous pouvons tout de suite affirmer que la trajectoire est une droite. Pourtant, sans aucune autre information, nous sommes bloqués pour parler de la vitesse ! Pourquoi ? Parce que nous ne connaissons pas le sens du mouvement. Selon que la voiture roule de la gauche vers la droite ou de la droite vers la gauche, les écarts entre deux points consécutifs soit diminuent, soit augmentent : la vitesse pourrait donc aussi bien diminuer qu'augmenter.\n\nAvant de lever cette ambiguïté, rappelons brièvement la base de notre méthode. Pour étudier le mouvement d'un système, nous commençons toujours par choisir un référentiel d'étude, ici le référentiel terrestre lié au sol, puis nous dessinons un seul point pour modéliser le système étudié, par exemple notre voiture, et nous traçons la ligne qui relie ses positions successives.\n\nPour disposer de toutes les informations nécessaires sur ce mouvement, utilisons maintenant un outil mathématique que tu connais déjà : le vecteur. Plaçons sur notre chronophotographie les flèches représentant les différents vecteurs vitesse du point au cours du mouvement de la voiture. Nous apprendrons plus loin à construire ces flèches avec précision ; aujourd'hui, concentrons-nous sur les informations physiques que nous pouvons directement lire dessus. Observons en particulier le vecteur vitesse v indice 1, tracé au point M indice 1. Regardons sa flèche : elle est portée par une droite horizontale, donc sa direction est horizontale. Sa pointe est orientée vers la gauche, donc son sens va de la droite vers la gauche. Enfin, elle possède une certaine longueur, que l'on appelle sa norme, et cette longueur est directement proportionnelle à la valeur de la vitesse grâce à une échelle de représentation. En comparant maintenant les vecteurs vitesse successifs le long de la trajectoire de la voiture, tout devient limpide : les flèches pointent toutes de la droite vers la gauche, ce qui fixe sans aucun doute le sens du mouvement, et leur longueur augmente d'un point au suivant, ce qui prouve que la valeur de la vitesse augmente. Nous pouvons donc conclure avec certitude que le mouvement de la voiture est rectiligne accéléré, orienté de la droite vers la gauche.\n\nFormalisons maintenant ce que nous venons de découvrir. Dans le modèle de la mécanique de Newton, le vecteur vitesse d'un point est un outil vectoriel caractérisé par trois grandeurs indissociables : sa direction, qui correspond à la droite qui porte le vecteur ; son sens, qui indique l'orientation du déplacement le long de cette droite ; et sa norme, c'est-à-dire sa longueur, qui est proportionnelle à la valeur de la vitesse du point à l'instant considéré selon l'échelle choisie.\n\nDécomposons à présent un deuxième exemple concret pour bien ancrer cette lecture. Considérons un nouveau système : une randonneuse qui marche, que nous modélisons par un point noté R, toujours dans le référentiel terrestre. Traçons au tableau la chronophotographie de ce point R ainsi que les vecteurs vitesse associés à chaque position. Suivons d'abord le premier vecteur vitesse, noté v indice 0. Regardons attentivement ses trois caractéristiques : sa direction est horizontale, son sens est orienté de la gauche vers la droite, et si nous mesurons sa longueur à l'aide de l'échelle, nous trouvons une norme égale à 3 mètres par seconde. Déplaçons maintenant notre regard vers les vecteurs vitesse suivants le long de la trajectoire : toutes les flèches restent alignées selon la même direction horizontale, toutes pointent de la gauche vers la droite, et surtout elles ont toutes exactement la même longueur. Puisque la norme des vecteurs vitesse ne varie pas et que la trajectoire est une droite, nous pouvons affirmer que le mouvement de cette randonneuse modélisée par le point R est un mouvement rectiligne uniforme, orienté de la gauche vers la droite.\n\nAvant de conclure, arrêtons-nous sur deux erreurs fréquentes qui reviennent souvent dans les copies. Traçons deux flèches horizontales pointant en sens opposés pour bien illustrer la nuance. Premièrement, on pourrait croire qu'une simple série de points de plus en plus espacés vers la gauche suffit à conclure immédiatement que le mouvement est accéléré ; mais en réalité, sans connaître le sens du parcours donné par la numérotation des points ou par les vecteurs vitesse, impossible de trancher entre une accélération vers la gauche et une décélération vers la droite. Deuxièmement, dans le langage courant, on pourrait croire que « vers la droite » désigne la direction du mouvement ; mais en réalité, en physique, la direction désigne uniquement la droite géométrique, par exemple horizontale, tandis que le sens précise l'orientation sur cette droite, de la gauche vers la droite ou de la droite vers la gauche.\n\nEn synthèse, retenons l'essentiel de ce cours sur notre schéma bilan. Traçons une flèche de synthèse reliant les trois caractéristiques du vecteur vitesse : sa direction, son sens et sa norme. Dans le modèle de la mécanique de Newton, le vecteur vitesse est l'outil clé pour décrire un mouvement : en observant comment ce vecteur varie, ou au contraire reste identique, en direction, en sens ou en norme au cours du temps, nous pouvons décrire avec exactitude toute l'évolution du mouvement d'un point.",
+  "created_at": "2026-12-13T16:56:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:07:55+00:00",
+  "certification_notes": "Certified Wave 1D: full teacher pedagogy preserved (906w vs 499w raw, car v1/M1 + hiker R/v0 + direction/sens/norme), 0 phonetic/LaTeX/Markdown/noise leaks, 12 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

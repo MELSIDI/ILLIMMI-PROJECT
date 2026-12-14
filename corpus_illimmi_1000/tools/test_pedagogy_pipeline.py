@@ -377,32 +377,287 @@ class TestPedagogyPipeline(unittest.TestCase):
         course_files = sorted(p for p in PEDAGOGY_DIR.glob("*.json") if p.name != "progress.json")
         self.assertGreaterEqual(len(course_files), 45, "Expected at least all 45 certified courses in pedagogy/")
 
-        valid_source_types = {"certified_course", "cached_transcript", "youtube_live"}
+        core_keys = {
+            "id",
+            "title",
+            "subject",
+            "level",
+            "domain",
+            "pedagogical_target",
+            "language",
+            "source_type",
+            "narration_pedagogique",
+            "created_at",
+        }
+        valid_source_types = {
+            "certified_course",
+            "agent_authored_from_youtube",
+            "cached_transcript",
+            "youtube_live",
+        }
         for jf in course_files:
             data = json.loads(jf.read_text(encoding="utf-8"))
             self.assertTrue(
-                self.REQUIRED_SCHEMA_KEYS.issubset(data.keys()),
-                f"{jf.name} missing schema keys: {self.REQUIRED_SCHEMA_KEYS - set(data.keys())}",
+                core_keys.issubset(data.keys()),
+                f"{jf.name} missing core schema keys: {core_keys - set(data.keys())}",
             )
             self.assertIn(data["source_type"], valid_source_types)
             self.assertIn(data["language"], {"fr", "en"})
-            text = data["narration_pedagogique"]
-            self.assertEqual(data["clean_word_count"], len(text.split()), f"word count mismatch in {jf.name}")
-            self.assertTrue(data["quality_checks"]["passed"], f"quality_checks.passed is False in {jf.name}")
-            re_audit = TranscriptSanitizer.quality_audit(text, language=data["language"])
-            self.assertTrue(re_audit["passed"], f"Re-audit failed for {jf.name}: {re_audit}")
+            text = str(data["narration_pedagogique"] or "")
+            self.assertTrue(text.strip(), f"Empty narration in {jf.name}")
+            if "clean_word_count" in data and data["source_type"] != "agent_authored_from_youtube":
+                self.assertEqual(data["clean_word_count"], len(text.split()), f"word count mismatch in {jf.name}")
+
+            # Every explicitly agent-certified file must pass the strict oral phonetic audit
+            if data.get("agent_certified") is True:
+                self.assertTrue(
+                    str(data.get("certified_by") or "").strip(),
+                    f"agent_certified=True without certified_by in {jf.name}",
+                )
+                re_audit = exporter.audit_oral_narration(text, min_words=80)
+                self.assertTrue(
+                    re_audit["passed"],
+                    f"Strict phonetic audit failed on agent-certified {jf.name}: {re_audit['reasons']}",
+                )
 
         progress_path = PEDAGOGY_DIR / "progress.json"
         self.assertTrue(progress_path.exists())
         progress = json.loads(progress_path.read_text(encoding="utf-8"))
-        self.assertEqual(progress["total_completed"], len(course_files))
-        self.assertEqual(progress["total_passed"], len(course_files))
+        self.assertIn("total_completed", progress)
+        self.assertIn("total_passed", progress)
 
 
 # ===========================================================================
-# 3. LoRA JSONL Exporter Tests
+# 3. LoRA JSONL Exporter Tests (STRICT Agent-Certification + Phonetic Gate)
 # ===========================================================================
+def _make_sample_layer1_plan() -> dict:
+    return {
+        "subject": "Mathématiques",
+        "level": "Seconde",
+        "domain": "Géométrie",
+        "duration_target": 240,
+        "ton": "pédagogique, bienveillant et rigoureux",
+        "concepts_cles": ["parallélogramme", "vecteur", "translation"],
+        "plan_pedagogique": [
+            {
+                "section_id": "sec_1",
+                "type": "accroche",
+                "title": "1. Accroche concrète",
+                "summary": "Découverte d'une translation sur un quadrillage.",
+                "support_visuel_suggere": "draw polygone + draw arrow",
+                "concepts_cles": ["translation", "déplacement"],
+            },
+            {
+                "section_id": "sec_2",
+                "type": "exemple_concret",
+                "title": "2. Exemple sur un parallélogramme A B C D",
+                "summary": "Construction pas à pas d'un parallélogramme et égalité de vecteurs.",
+                "support_visuel_suggere": "draw polygone + draw arrow",
+                "concepts_cles": ["parallélogramme A B C D", "vecteur A B"],
+            },
+            {
+                "section_id": "sec_3",
+                "type": "definition_formelle",
+                "title": "3. Définition formelle",
+                "summary": "Énoncé rigoureux de l'égalité vectorielle.",
+                "support_visuel_suggere": "text",
+                "concepts_cles": ["direction", "sens", "norme"],
+            },
+            {
+                "section_id": "sec_4",
+                "type": "erreur_frequente",
+                "title": "4. Piège classique sur l'ordre des sommets",
+                "summary": "Ne pas confondre parallélogramme A B C D et A B D C.",
+                "support_visuel_suggere": "draw polygone + mouse move",
+                "concepts_cles": ["ordre des sommets"],
+            },
+        ],
+    }
+
+
 class TestExportPedagogyLora(unittest.TestCase):
+    def test_strict_agent_certification_gate_rejects_uncertified_and_regex_only(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ped_dir = root / "pedagogy"
+            courses_dir = root / "courses"
+            out_dir = root / "out"
+            ped_dir.mkdir()
+            courses_dir.mkdir()
+
+            base_prose = (
+                _make_clean_pedagogy_prose(150, "fr")
+                + "\n\nTraçons le parallélogramme A B C D et le triangle A B C, puis "
+                "observons le segment A B et la droite A B ainsi que le vecteur A B."
+            )
+
+            records = [
+                # MUST PASS: explicitly agent-certified with certified_by + layer1_plan
+                {
+                    "id": "MATH_CERT_01",
+                    "title": "Vecteurs et parallélogrammes",
+                    "subject": "Mathématiques",
+                    "level": "Seconde",
+                    "domain": "Géométrie",
+                    "pedagogical_target": "Maîtriser le lien entre vecteurs et parallélogrammes.",
+                    "language": "fr",
+                    "source_type": "agent_authored_from_youtube",
+                    "authored_by": "author-1",
+                    "agent_certified": True,
+                    "certified_by": "certifier",
+                    "layer1_plan": _make_sample_layer1_plan(),
+                    "narration_pedagogique": base_prose,
+                },
+                # MUST REJECT: regex-only youtube_live (no certification)
+                {
+                    "id": "YT_REGEX_01",
+                    "title": "Cours regex brut",
+                    "subject": "Mathématiques",
+                    "level": "Seconde",
+                    "language": "fr",
+                    "source_type": "youtube_live",
+                    "narration_pedagogique": base_prose,
+                },
+                # MUST REJECT: youtube_live even if agent_certified were erroneously true
+                {
+                    "id": "YT_REGEX_FAKE_CERT",
+                    "title": "Cours regex faussement marqué",
+                    "subject": "Mathématiques",
+                    "level": "Seconde",
+                    "language": "fr",
+                    "source_type": "youtube_live",
+                    "agent_certified": True,
+                    "certified_by": "someone",
+                    "narration_pedagogique": base_prose,
+                },
+                # MUST REJECT: agent_authored_from_youtube awaiting certifier (agent_certified=False)
+                {
+                    "id": "AUTHORED_PENDING_01",
+                    "title": "Cours en attente de certification",
+                    "subject": "Mathématiques",
+                    "level": "Seconde",
+                    "language": "fr",
+                    "source_type": "agent_authored_from_youtube",
+                    "authored_by": "author-2",
+                    "agent_certified": False,
+                    "layer1_plan": _make_sample_layer1_plan(),
+                    "narration_pedagogique": base_prose,
+                },
+                # MUST REJECT: agent_certified=True but certified_by is empty
+                {
+                    "id": "CERT_NO_SIGNER",
+                    "title": "Cours sans signataire",
+                    "subject": "Mathématiques",
+                    "level": "Seconde",
+                    "language": "fr",
+                    "source_type": "agent_authored_from_youtube",
+                    "agent_certified": True,
+                    "certified_by": "",
+                    "narration_pedagogique": base_prose,
+                },
+                # MUST REJECT: cached_transcript without agent certification
+                {
+                    "id": "CACHED_UNCERT_01",
+                    "title": "Cache non certifié",
+                    "subject": "Physique-Chimie",
+                    "level": "Première",
+                    "language": "fr",
+                    "source_type": "cached_transcript",
+                    "narration_pedagogique": base_prose,
+                },
+                # MUST REJECT: certified_course with agent_certified=False
+                {
+                    "id": "CERT_COURSE_REVOKED",
+                    "title": "Cours certifié révoqué",
+                    "subject": "Mathématiques",
+                    "level": "Seconde",
+                    "language": "fr",
+                    "source_type": "certified_course",
+                    "agent_certified": False,
+                    "narration_pedagogique": base_prose,
+                },
+            ]
+            for rec in records:
+                (ped_dir / f"{rec['id']}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
+
+            manifest = exporter.export_all(
+                pedagogy_dir=ped_dir,
+                courses_dir=courses_dir,
+                out_dir=out_dir,
+                val_ratio=0.0,
+                min_words=80,
+                include_courses_fallback=False,
+                rebuild_progress=True,
+            )
+
+            self.assertEqual(manifest["agent_certified_count"], 1)
+            self.assertEqual(manifest["uncertified_skipped_count"], 6)
+            self.assertEqual(manifest["pedagogy_stats"]["exported_count"], 1)
+            self.assertEqual(manifest["pedagogy_stats"]["uncertified_skipped_count"], 6)
+            self.assertEqual(manifest["layer1_planner_stats"]["exported_count"], 1)
+            self.assertTrue(manifest["quality_audit"]["strict_agent_certification_enforced"])
+            self.assertTrue(manifest["quality_audit"]["zero_uncertified_exported"])
+            self.assertTrue(manifest["quality_audit"]["zero_unspaced_geometry_in_exported_oral"])
+
+            skipped_ids = {e["id"] for e in manifest["quality_audit"]["skipped_uncertified"]}
+            self.assertEqual(
+                skipped_ids,
+                {
+                    "YT_REGEX_01",
+                    "YT_REGEX_FAKE_CERT",
+                    "AUTHORED_PENDING_01",
+                    "CERT_NO_SIGNER",
+                    "CACHED_UNCERT_01",
+                    "CERT_COURSE_REVOKED",
+                },
+            )
+
+            # Verify progress.json rebuilt cleanly from true agent-certified files
+            progress = json.loads((ped_dir / "progress.json").read_text(encoding="utf-8"))
+            self.assertEqual(progress["total_agent_certified"], 1)
+            self.assertEqual(progress["total_passed"], 1)
+            self.assertEqual(progress["total_uncertified_skipped"], 6)
+            self.assertEqual(progress["total_with_layer1_plan"], 1)
+            self.assertIn("MATH_CERT_01", progress["completed_ids"])
+            self.assertNotIn("YT_REGEX_01", progress["completed_ids"])
+
+    def test_secondary_phonetic_gate_catches_unspaced_geometry_and_passes_spaced(self) -> None:
+        base = _make_clean_pedagogy_prose(120, "fr")
+
+        # Spaced geometry letters MUST PASS cleanly
+        spaced_good = (
+            f"{base}\n\nConsidérons le parallélogramme A B C D, le triangle A B C, "
+            "le segment A B, la droite A B et le vecteur A B ainsi que le repère O I J."
+        )
+        good_audit = exporter.audit_oral_narration(spaced_good, min_words=80)
+        self.assertTrue(good_audit["passed"], f"Spaced geometry should pass: {good_audit}")
+        self.assertTrue(good_audit["no_unspaced_geometry"])
+
+        # Unspaced geometry clusters MUST BE CAUGHT
+        bad_cases = [
+            ("ABCD", f"{base} Considérons le parallélogramme ABCD."),
+            ("triangle ABC", f"{base} Traçons le triangle ABC rectangle en A."),
+            ("[AB]", f"{base} Le milieu du segment [AB] est le point I."),
+            ("(AB)", f"{base} La droite (AB) est parallèle à l'axe."),
+            ("segment AB", f"{base} Mesurons la longueur du segment AB."),
+            ("vecteur AB", f"{base} Le vecteur AB représente la translation."),
+            ("EFGH", f"{base} Soit le quadrilatère EFGH."),
+            ("IJKL", f"{base} Construisons le carré IJKL."),
+            ("MNPQ", f"{base} Observons le losange MNPQ."),
+            ("raw_op", f"{base} On obtient x <= 5 dans ce cas."),
+            ("raw_caret", f"{base} On calcule x^2 plus 1."),
+            ("raw_sub", f"{base} La suite u_n est croissante."),
+            ("yt_video", f"{base} Dans cette vidéo nous allons étudier les fonctions."),
+        ]
+        for label, text in bad_cases:
+            audit = exporter.audit_oral_narration(text, min_words=80)
+            self.assertFalse(audit["passed"], f"Secondary phonetic gate missed violation '{label}'")
+            if label not in ("raw_op", "raw_caret", "raw_sub", "yt_video"):
+                self.assertFalse(
+                    audit["no_unspaced_geometry"],
+                    f"no_unspaced_geometry should be False for '{label}': {audit}",
+                )
+
     def test_exporter_quality_gate_and_splits_isolated(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -412,17 +667,26 @@ class TestExportPedagogyLora(unittest.TestCase):
             ped_dir.mkdir()
             courses_dir.mkdir()
 
-            # Valid FR & EN records + 3 invalid records (LaTeX, Markdown, too short)
+            # 2 valid agent-certified records (FR with spaced geometry + layer1_plan, EN)
+            # + 4 invalid certified records (LaTeX, Markdown, unspaced ABCD, too short)
+            # + 1 uncertified youtube_live record
             valid_fr = {
                 "id": "MATH_001",
-                "title": "Fonctions affines",
+                "title": "Fonctions affines et géométrie",
                 "subject": "Mathématiques",
                 "level": "Seconde",
                 "domain": "Fonctions",
                 "pedagogical_target": "Maîtriser les fonctions affines",
                 "language": "fr",
-                "source_type": "youtube_live",
-                "narration_pedagogique": _make_clean_pedagogy_prose(160, "fr"),
+                "source_type": "agent_authored_from_youtube",
+                "authored_by": "author-1",
+                "agent_certified": True,
+                "certified_by": "certifier",
+                "layer1_plan": _make_sample_layer1_plan(),
+                "narration_pedagogique": (
+                    _make_clean_pedagogy_prose(160, "fr")
+                    + " Traçons le parallélogramme A B C D et le segment A B."
+                ),
             }
             valid_en = {
                 "id": "LANG_EN_001",
@@ -432,23 +696,46 @@ class TestExportPedagogyLora(unittest.TestCase):
                 "domain": "Grammar",
                 "pedagogical_target": "Master present perfect",
                 "language": "en",
-                "source_type": "youtube_live",
+                "source_type": "agent_authored_from_youtube",
+                "authored_by": "author-2",
+                "agent_certified": True,
+                "certified_by": "certifier",
                 "narration_pedagogique": _make_clean_pedagogy_prose(160, "en"),
             }
             bad_latex = dict(valid_fr, id="BAD_LATEX", narration_pedagogique=_make_clean_pedagogy_prose(160) + " $\\frac{1}{2}$")
             bad_md = dict(valid_fr, id="BAD_MD", narration_pedagogique=_make_clean_pedagogy_prose(160) + " **gras**")
+            bad_geom = dict(valid_fr, id="BAD_GEOM", narration_pedagogique=_make_clean_pedagogy_prose(160) + " Le triangle ABC et [AB].")
             bad_short = dict(valid_fr, id="BAD_SHORT", narration_pedagogique="Bonjour, cours trop court.")
+            uncert_yt = {
+                "id": "UNCERT_YT",
+                "title": "Non certifié",
+                "subject": "Mathématiques",
+                "level": "Seconde",
+                "language": "fr",
+                "source_type": "youtube_live",
+                "narration_pedagogique": _make_clean_pedagogy_prose(160, "fr"),
+            }
 
-            for rec in (valid_fr, valid_en, bad_latex, bad_md, bad_short):
+            for rec in (valid_fr, valid_en, bad_latex, bad_md, bad_geom, bad_short, uncert_yt):
                 (ped_dir / f"{rec['id']}.json").write_text(json.dumps(rec, ensure_ascii=False), encoding="utf-8")
             # Ensure progress.json is ignored
-            (ped_dir / "progress.json").write_text(json.dumps({"total_completed": 5}), encoding="utf-8")
+            (ped_dir / "progress.json").write_text(json.dumps({"total_completed": 7}), encoding="utf-8")
 
             # One certified .hc course
             cdir = courses_dir / "MATH_001"
             cdir.mkdir()
             (cdir / "metadata.json").write_text(
-                json.dumps({"id": "MATH_001", "title": "Fonctions", "subject": "Mathématiques", "level": "Seconde", "duration_seconds": 120.0}),
+                json.dumps(
+                    {
+                        "id": "MATH_001",
+                        "title": "Fonctions",
+                        "subject": "Mathématiques",
+                        "level": "Seconde",
+                        "duration_seconds": 120.0,
+                        "certified_by": "antigravity-argon",
+                        "status": "COMPLETED",
+                    }
+                ),
                 encoding="utf-8",
             )
             (cdir / "user_prompt.txt").write_text("Explique les fonctions affines.", encoding="utf-8")
@@ -465,18 +752,45 @@ class TestExportPedagogyLora(unittest.TestCase):
                 include_courses_fallback=False,
             )
 
+            self.assertEqual(manifest["pedagogy_stats"]["agent_certified_count"], 6)
+            self.assertEqual(manifest["pedagogy_stats"]["uncertified_skipped_count"], 1)
+            self.assertEqual(manifest["pedagogy_stats"]["phonetic_rejected_count"], 4)
             self.assertEqual(manifest["pedagogy_stats"]["exported_count"], 2)
-            self.assertEqual(manifest["pedagogy_stats"]["rejected_count"], 3)
+            self.assertEqual(manifest["pedagogy_stats"]["rejected_count"], 5)
+            self.assertEqual(manifest["layer1_planner_stats"]["exported_count"], 1)
             self.assertEqual(manifest["hc_exemplars_stats"]["exported_count"], 1)
-            self.assertEqual(manifest["combined_stats"]["total_records"], 3)
+            self.assertEqual(manifest["combined_stats"]["total_records"], 4)
+            self.assertTrue(manifest["quality_audit"]["strict_agent_certification_enforced"])
+            self.assertTrue(manifest["quality_audit"]["zero_uncertified_exported"])
             self.assertTrue(manifest["quality_audit"]["zero_raw_latex_in_exported_oral"])
             self.assertTrue(manifest["quality_audit"]["zero_raw_markdown_in_exported_oral"])
+            self.assertTrue(manifest["quality_audit"]["zero_unspaced_geometry_in_exported_oral"])
             self.assertTrue(manifest["quality_audit"]["all_records_valid_chat_sft"])
+
+            # Verify system prompt alignment with layer2_audio_system.md Rules 7-8
+            ped_rows = [
+                json.loads(ln)
+                for ln in (out_dir / "pedagogy_1000_lora.jsonl").read_text(encoding="utf-8").splitlines()
+                if ln.strip()
+            ]
+            fr_row = next(r for r in ped_rows if r["course_id"] == "MATH_001")
+            self.assertIn("parallélogramme A B C D", fr_row["messages"][0]["content"])
+            self.assertIn("triangle A B C", fr_row["messages"][0]["content"])
+
+            # Verify Layer 1 planner JSONL has valid parseable JSON assistant output
+            l1_rows = [
+                json.loads(ln)
+                for ln in (out_dir / "pedagogy_layer1_planner_lora.jsonl").read_text(encoding="utf-8").splitlines()
+                if ln.strip()
+            ]
+            self.assertEqual(len(l1_rows), 1)
+            parsed_l1 = json.loads(l1_rows[0]["messages"][2]["content"])
+            self.assertGreaterEqual(len(parsed_l1["plan_pedagogique"]), 3)
 
             # Verify split counts sum to total
             comb_train = manifest["combined_stats"]["split"]["combined_train_count"]
             comb_val = manifest["combined_stats"]["split"]["combined_val_count"]
-            self.assertEqual(comb_train + comb_val, 3)
+            self.assertEqual(comb_train + comb_val, 4)
             self.assertGreaterEqual(comb_val, 1)
 
             # Verify SHA-256 checksums match written files
@@ -491,13 +805,21 @@ class TestExportPedagogyLora(unittest.TestCase):
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 
         ped_jsonl = TRAINING_DIR / "pedagogy_1000_lora.jsonl"
+        l1_jsonl = TRAINING_DIR / "pedagogy_layer1_planner_lora.jsonl"
         hc_jsonl = TRAINING_DIR / "certified_hc_exemplars_lora.jsonl"
         comb_jsonl = TRAINING_DIR / "illimmi_lora_combined.jsonl"
-        for p in (ped_jsonl, hc_jsonl, comb_jsonl):
+        for p in (ped_jsonl, l1_jsonl, hc_jsonl, comb_jsonl):
             self.assertTrue(p.exists(), f"Missing generated JSONL: {p}")
 
+        # Verify strict certification manifest metadata
+        self.assertIn("agent_certified_count", manifest)
+        self.assertIn("uncertified_skipped_count", manifest)
+        self.assertTrue(manifest["quality_audit"]["strict_agent_certification_enforced"])
+        self.assertTrue(manifest["quality_audit"]["zero_uncertified_exported"])
+        self.assertTrue(manifest["quality_audit"]["zero_unspaced_geometry_in_exported_oral"])
+
         # Verify every dataset checksum & row count recorded in manifest
-        for key, info in manifest["datasets"].items():
+        for _, info in manifest["datasets"].items():
             fp = TRAINING_DIR / info["filename"]
             self.assertTrue(fp.exists(), f"Manifest dataset missing: {fp}")
             self.assertEqual(_sha256(fp), info["sha256"], f"SHA-256 mismatch for {info['filename']}")
@@ -511,11 +833,20 @@ class TestExportPedagogyLora(unittest.TestCase):
                 for m in rec["messages"]:
                     self.assertTrue(m["content"].strip())
 
-                # Oral pedagogy records must have zero raw LaTeX/Markdown/branding/noise
+                # Oral pedagogy records must be agent-certified & pass strict phonetic audit
                 if rec.get("task") == "pedagogy_narration":
+                    self.assertTrue(rec.get("agent_certified"), f"Uncertified record exported: {rec.get('id')}")
+                    self.assertTrue(str(rec.get("certified_by") or "").strip(), f"Missing certified_by: {rec.get('id')}")
+                    self.assertNotEqual(rec.get("source_type"), "youtube_live", f"Regex-only youtube_live leaked: {rec.get('id')}")
                     assistant_text = rec["messages"][2]["content"]
                     audit = exporter.audit_oral_narration(assistant_text, min_words=80)
                     self.assertTrue(audit["passed"], f"Oral audit failed on {rec.get('id')}: {audit['reasons']}")
+
+                # Layer 1 planner records must have valid JSON assistant content
+                if rec.get("task") == "layer1_pedagogical_plan":
+                    self.assertTrue(rec.get("agent_certified"), f"Uncertified layer1 record exported: {rec.get('id')}")
+                    parsed = json.loads(rec["messages"][2]["content"])
+                    self.assertIsInstance(parsed, dict)
 
         # All 45 certified .hc courses must be included in certified_hc_exemplars_lora.jsonl
         certified_dirs = sorted(d.name for d in COURSES_DIR.iterdir() if d.is_dir())
@@ -528,10 +859,11 @@ class TestExportPedagogyLora(unittest.TestCase):
             hc_body = r["messages"][2]["content"]
             self.assertRegex(hc_body, r'(?m)^\s*course\s+"')
 
-        # Combined count == pedagogy + hc
+        # Combined count == pedagogy + layer1 + hc
         ped_rows = [json.loads(ln) for ln in ped_jsonl.read_text(encoding="utf-8").splitlines() if ln.strip()]
+        l1_rows = [json.loads(ln) for ln in l1_jsonl.read_text(encoding="utf-8").splitlines() if ln.strip()]
         comb_rows = [json.loads(ln) for ln in comb_jsonl.read_text(encoding="utf-8").splitlines() if ln.strip()]
-        self.assertEqual(len(comb_rows), len(ped_rows) + len(hc_rows))
+        self.assertEqual(len(comb_rows), len(ped_rows) + len(l1_rows) + len(hc_rows))
         self.assertTrue(manifest["quality_audit"]["zero_raw_latex_in_exported_oral"])
         self.assertTrue(manifest["quality_audit"]["zero_raw_markdown_in_exported_oral"])
         self.assertTrue(manifest["quality_audit"]["all_records_valid_chat_sft"])

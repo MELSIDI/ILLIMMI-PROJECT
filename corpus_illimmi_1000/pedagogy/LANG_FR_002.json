@@ -1,0 +1,125 @@
+{
+  "id": "LANG_FR_002",
+  "title": "Méthode Bac pas à pas : Les propositions subordonnées relatives et complétives",
+  "subject": "Français",
+  "level": "Première Générale",
+  "domain": "Grammaire Bac",
+  "pedagogical_target": "Maîtriser la méthode rigoureuse pour identifier la nature et la fonction des propositions subordonnées (relatives, complétives et circonstancielles), utiliser le test de substitution du pronom relatif et distinguer sans erreur le que relatif du que conjonction de subordination.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "pGQ1nFbzfmY",
+  "youtube_url": "https://www.youtube.com/watch?v=pGQ1nFbzfmY",
+  "youtube_channel": "Un Cours de 5 Minutes",
+  "youtube_video_title": "Identify the SUBORDINATES: the different subordinations",
+  "layer1_plan": {
+    "subject": "Méthode pour identifier les trois grandes familles de propositions subordonnées",
+    "level": "Première Générale",
+    "domain": "Grammaire Bac",
+    "duration_target": 442,
+    "concepts_cles": [
+      "proposition principale et subordonnée",
+      "mot subordonnant",
+      "subordonnée relative",
+      "test d'intégration de l'antécédent",
+      "subordonnée complétive",
+      "distinction que relatif et que conjonction",
+      "subordonnée circonstancielle"
+    ],
+    "ton": "pédagogique, méthodique, rassurant et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Démystifier la subordination grâce à des tests fiables",
+        "summary": "Présentation du défi classique de la subordination et promesse d'astuces simples pour reconnaître sans hésiter les trois grandes familles de subordonnées.",
+        "support_visuel_suggere": "draw path + draw arrow",
+        "concepts_cles": [
+          "subordination",
+          "méthode d'identification",
+          "mots subordonnants"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Proposition principale accueillante et subordonnée insérée",
+        "summary": "Rappel visuel du mécanisme d'enchâssement : la principale accueille, la subordonnée s'insère à l'intérieur en commençant par un mot subordonnant.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "proposition principale",
+          "proposition subordonnée",
+          "enchâssement"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret littéraire : La subordonnée relative chez Maupassant",
+        "summary": "Analyse de la phrase tirée de Bel-Ami (« C'était une immense maison dont il fallut escalader les six étages ») et démonstration du test infaillible de réintégration de l'antécédent.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "pronom relatif dont",
+          "antécédent maison",
+          "test de suppression et réintégration"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Les trois grandes familles de propositions subordonnées",
+        "summary": "Énoncé structuré des critères grammaticaux des subordonnées relatives (complètent un nom ou pronom), complétives (complètent le plus souvent un verbe) et circonstancielles (compléments circonstanciels).",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "subordonnée relative",
+          "subordonnée complétive",
+          "subordonnée circonstancielle"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition : Complétives (y compris cas rares) et circonstancielles",
+        "summary": "Étude pas à pas de la complétive (« que chacun gardât la responsabilité de sa copie »), du cas rare sujet (« Qu'il vienne me fera plaisir »), des interrogatives et exclamatives indirectes, puis de la circonstancielle de temps (« Pendant que je m'occuperai de tout, vous allez vous exercer »).",
+        "support_visuel_suggere": "draw line + draw path + draw arrow",
+        "concepts_cles": [
+          "conjonction que après un verbe",
+          "subordonnée complétive sujet",
+          "interrogative et exclamative indirectes",
+          "locution conjonctive pendant que",
+          "complément circonstanciel de temps"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Confondre « que » pronom relatif et « que » conjonction",
+        "summary": "Mise en lumière du piège numéro un au Bac : distinguer visuellement les deux homonymes « que » selon qu'ils complètent un nom ou un verbe.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "homonymie du mot que",
+          "nom complété vs verbe complété"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les trois tests rapides pour ne plus jamais se tromper",
+        "summary": "Récapitulatif des trois vérifications pratiques (réintégration du nom, complément du verbe, suppression et question circonstancielle).",
+        "support_visuel_suggere": "draw path + draw arrow",
+        "concepts_cles": [
+          "tests grammaticaux",
+          "réflexes Bac de français"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 712,
+  "clean_word_count": 1104,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours consacré à l'identification des propositions subordonnées. En grammaire, la subordination a souvent la réputation d'être un véritable casse-tête. Pourtant, avec deux ou trois astuces bien senties et quelques tests très simples, on a toujours moyen de retomber sur ses pattes ! Traçons au tableau un schéma à trois branches qui va nous servir de boussole pour reconnaître à coup sûr chaque grande famille de subordonnées.\n\nCommençons par rappeler le principe même de la subordination. La subordination est un phénomène syntaxique qui consiste à intégrer une proposition à l'intérieur d'une autre. Dessinons au tableau un grand cadre représentant la proposition principale, c'est-à-dire la proposition qui accueille, et insérons à l'intérieur un second cadre représentant la proposition subordonnée, celle qui s'incruste dans la première. Retiens bien que la proposition subordonnée commence par un mot subordonnant. C'est souvent ce petit mot qui impressionne les élèves, parce que sa classe grammaticale ne saute pas immédiatement aux yeux comme celle d'un nom ou d'un adjectif. Nous allons justement apprendre à les démasquer un par un.\n\nEntrons directement dans le vif du sujet avec un exemple concret tiré du roman Bel-Ami de Guy de Maupassant. Écrivons cette phrase au tableau : « C'était une immense maison dont il fallut escalader les six étages. » Observons bien le mot subordonnant : tu repères tout de suite le mot « dont », qui appartient à la liste des pronoms relatifs, aux côtés de qui, que, quoi, où, lequel, laquelle, par lesquels, grâce auquel, bref tous les composés de lequel. Soulignons la proposition introduite par ce pronom : « dont il fallut escalader les six étages. » Vérifions trois indices décisifs : cette proposition contient bien un verbe conjugué, le verbe fallut ; elle commence par un mot de la liste des pronoms relatifs ; et surtout, traçons une flèche qui relie cette subordonnée au nom « maison » : elle complète le nom maison en lui apportant une précision. On peut déjà affirmer sans grand doute qu'il s'agit d'une proposition subordonnée relative ! Mais il existe en plus une méthode imparable pour s'en assurer définitivement : isole mentalement la subordonnée du reste de la phrase, supprime le pronom relatif, et essaie d'intégrer dans cette nouvelle phrase le nom qu'elle complétait dans l'ancienne. Ici, cela donne : « Il fallut escalader les six étages de cette immense maison. » La phrase obtenue est parfaitement correcte ! Cela démontre sans appel que le mot subordonnant était bien un pronom relatif remplaçant le nom maison, et que la proposition est bien une subordonnée relative.\n\nFormalisons à présent les trois grandes familles de propositions subordonnées en français. Première famille : la proposition subordonnée relative, introduite par un pronom relatif, qui complète dans l'immense majorité des cas un nom ou un pronom appelé son antécédent. Deuxième famille : la proposition subordonnée complétive, dont la forme la plus fréquente est la subordonnée conjonctive complétive introduite par la conjonction de subordination que, qui complète le plus souvent un verbe. Troisième famille : la proposition subordonnée circonstancielle, introduite par une conjonction de subordination ou une locution conjonctive, qui occupe dans la phrase la fonction de complément circonstanciel.\n\nDécomposons maintenant en détail les deux autres familles à l'aide d'exemples concrets. Regardons d'abord les subordonnées complétives. Écrivons au tableau la phrase : « Elle voulait que chacun gardât la responsabilité de sa copie. » Soulignons « que chacun gardât la responsabilité de sa copie » et traçons une flèche vers le verbe « voulait ». Ici, le mot que suit un verbe et la proposition entière complète le verbe vouloir : il s'agit donc bien d'une proposition subordonnée conjonctive complétive, appelée ainsi parce qu'elle commence par une conjonction de subordination. Soyons tout à fait honnêtes : il existe aussi des subordonnées complétives qui ne complètent pas un verbe en position de complément, mais qui sont directement sujet du verbe, comme dans la phrase « Qu'il vienne me fera plaisir. » Encadrons « Qu'il vienne » : c'est le sujet du verbe fera ! Ce cas reste assez exceptionnel et très rare, donc rassure-toi, mais il est bon de le connaître. Note également qu'à côté de la conjonctive complétive, la famille des complétives englobe aussi la subordonnée interrogative indirecte, que l'on peut reformuler sous la forme d'une question, et la subordonnée exclamative indirecte, que l'on peut reformuler sous la forme d'une exclamation. Passons enfin à la troisième grande famille : les subordonnées circonstancielles. Écrivons au tableau l'exemple : « Pendant que je m'occuperai de tout, vous allez vous exercer. » Isolons entre crochets « Pendant que je m'occuperai de tout » : remarquons d'abord que si nous supprimons tout ce bloc, la phrase « Vous allez vous exercer » reste parfaitement complète et grammaticale ! Ensuite, soulignons « pendant que » : c'est notre locution conjonctive, composée de plusieurs mots. Enfin, posons la question « Quand allez-vous vous exercer ? » : l'ensemble « pendant que je m'occuperai de tout » répond à la question quand et occupe donc la fonction de complément circonstanciel de temps. C'est une proposition subordonnée conjonctive circonstancielle de temps.\n\nArrêtons-nous maintenant sur l'erreur fréquente numéro un qui piège les candidats au Bac de français. Traçons deux flèches en parallèle au tableau pour comparer deux phrases contenant toutes les deux le mot « que ». On pourrait croire que dès que l'on aperçoit le mot « que », on peut conclure automatiquement à une subordonnée relative ; mais en réalité, le mot « que » a deux identités grammaticales complètement différentes ! Le « que » pronom relatif introduit une subordonnée relative qui complète un nom, et l'on peut réintégrer ce nom dans la subordonnée ; tandis que le « que » conjonction de subordination introduit une subordonnée complétive qui complète un verbe, comme le verbe vouloir dans notre exemple. Il faut donc toujours être extrêmement vigilant face au mot « que ».\n\nEn synthèse, retenons nos trois tests rapides pour identifier n'importe quelle subordonnée sans paniquer. Surlignons ces trois réflexes sur notre schéma récapitulatif : premier test, la subordonnée complète-t-elle un nom que l'on peut réintégrer en supprimant le pronom ? Si oui, c'est une relative. Deuxième test, complète-t-elle un verbe essentiel après la conjonction que, ou reformule-t-elle une question ou une exclamation ? Si oui, c'est une complétive. Troisième test, est-elle déplaçable ou supprimable tout en répondant à une question de temps, de cause, de but, de condition ou de conséquence ? Si oui, c'est une circonstancielle. Même s'il existe des cas particuliers plus subtils, cette méthode en trois réflexes te permettra déjà de réussir la grande majorité des analyses grammaticales.",
+  "created_at": "2026-12-14T09:58:30+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:59:33+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1104w vs 712w raw, Maupassant Bel-Ami + antecedent test + completives/subject/indirect + circumstantial, YT outro purged), 0 phonetic/LaTeX/Markdown/noise leaks, 9 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definitions, explicit erreur_frequente."
+}

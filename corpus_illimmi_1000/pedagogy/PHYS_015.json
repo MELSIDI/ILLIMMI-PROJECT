@@ -1,0 +1,118 @@
+{
+  "id": "PHYS_015",
+  "title": "Principe de conservation de l'énergie et chaîne énergétique — Application au bateau pop-pop",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Énergie",
+  "pedagogical_target": "Identifier les quatre formes d'énergie d'un système (cinétique, potentielle de pesanteur, interne et de masse), savoir repérer laquelle varie, construire et lire une chaîne énergétique (bateau pop-pop), et écrire rigoureusement le bilan de conservation de l'énergie pour différents systèmes.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "d23wgYKU8Fs",
+  "youtube_url": "https://www.youtube.com/watch?v=d23wgYKU8Fs",
+  "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
+  "youtube_video_title": "Principe de conservation de l'énergie pour le TP",
+  "layer1_plan": {
+    "subject": "Physique-Chimie",
+    "level": "Seconde",
+    "domain": "Physique - Énergie",
+    "duration_target": 480,
+    "concepts_cles": [
+      "Principe de conservation de l'énergie",
+      "Énergies macroscopiques : cinétique et potentielle de pesanteur",
+      "Énergies microscopiques : interne et de masse",
+      "Chaîne énergétique",
+      "Transfert thermique et transfert mécanique",
+      "Bilan énergétique entre état initial et état final"
+    ],
+    "ton": "clair, structuré et pédagogique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Comment faire le bilan énergétique d'un système réel ?",
+        "summary": "Présentation de l'objectif du cours : apprendre à appliquer rigoureusement le principe de conservation de l'énergie à un système concret issu des travaux pratiques.",
+        "support_visuel_suggere": "draw polygone + draw arrow (schéma d'un système entouré recevant une flèche d'énergie entrante et cédant une flèche sortante)",
+        "concepts_cles": [
+          "Conservation de l'énergie",
+          "Définition d'un système"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Quatre grandeurs physiques qui signalent une variation d'énergie",
+        "summary": "Rappel rapide des quatre grandeurs observables à surveiller : la vitesse, l'altitude, l'état microscopique ou la température, et la masse lors d'une réaction nucléaire.",
+        "support_visuel_suggere": "draw line + draw polygone (tableau visuel reliant vitesse, altitude, réaction chimique ou température, et masse aux 4 formes d'énergie)",
+        "concepts_cles": [
+          "Vitesse et altitude",
+          "Transformations chimique, physique et nucléaire"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Le fonctionnement du bateau pop-pop",
+        "summary": "Découverte de la chaîne énergétique concrète du bateau pop-pop (bougie plus air, eau chauffée et vaporisée, propulsion du bateau sur l'eau horizontale) avant de formaliser les équations.",
+        "support_visuel_suggere": "draw polygone + draw arrow (chaîne énergétique complète : bougie plus air -> transfert thermique Q -> eau -> transfert mécanique W indice M -> bateau pop-pop)",
+        "concepts_cles": [
+          "Chaîne énergétique du bateau pop-pop",
+          "Transfert thermique et transfert mécanique"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Les quatre formes d'énergie et le principe de conservation",
+        "summary": "Définition structurée des deux énergies macroscopiques (cinétique et potentielle de pesanteur) et des deux énergies microscopiques (interne et de masse), puis énoncé de l'équation de conservation.",
+        "support_visuel_suggere": "text (classification formelle des 4 formes d'énergie et formule générale énergie initiale + reçue = énergie finale + cédée)",
+        "concepts_cles": [
+          "Énergies macroscopiques et microscopiques",
+          "Équation générale de conservation de l'énergie"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Deux bilans énergétiques complets : Le bateau puis la bougie plus air",
+        "summary": "Application pas à pas du principe de conservation en entourant d'abord le bateau (E indice c initiale + W indice M = E indice c finale) puis le système bougie plus air (U initiale = U finale + Q).",
+        "support_visuel_suggere": "draw circle + draw arrow + mouse move (encerclement successif du réservoir bateau puis du réservoir bougie plus air sur la chaîne énergétique avec lecture des flèches entrantes et sortantes)",
+        "concepts_cles": [
+          "Bilan du bateau pop-pop",
+          "Bilan du système bougie plus air",
+          "Élimination des formes constantes"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Sens des transferts et confusion chimique-nucléaire",
+        "summary": "Mise en garde contre deux fautes classiques : placer l'énergie cédée du mauvais côté du signe égal, ou attribuer une variation d'énergie de masse à une combustion chimique.",
+        "support_visuel_suggere": "draw arrow + draw line (comparaison visuelle entre flèche entrante ajoutée à gauche et flèche sortante ajoutée à droite)",
+        "concepts_cles": [
+          "Énergie reçue à gauche vs cédée à droite",
+          "Énergie interne vs énergie de masse"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Méthode en trois étapes pour réussir tout bilan énergétique",
+        "summary": "Récapitulatif des trois réflexes à appliquer sur toute chaîne énergétique en travaux pratiques comme en évaluation.",
+        "support_visuel_suggere": "draw polygone + draw arrow (organigramme en 3 étapes : définir le système, repérer les formes qui varient, écrire le bilan avec transferts)",
+        "concepts_cles": [
+          "Méthode du bilan énergétique",
+          "Lecture d'une chaîne énergétique"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 614,
+  "clean_word_count": 1179,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de physique. Aujourd'hui, tu vas apprendre à appliquer de manière simple et rigoureuse le principe de conservation de l'énergie à un système, en t'appuyant sur une chaîne énergétique concrète réalisée en travaux pratiques.\n\nAvant de poser les formules, voyons concrètement comment repérer si une forme d'énergie varie dans un système. En physique, quatre grandeurs simples servent d'indices : si la vitesse d'un objet change, c'est son énergie cinétique qui varie ; si son altitude change, c'est son énergie potentielle de pesanteur ; s'il subit une réaction chimique, un changement d'état physique ou une élévation de température, c'est son énergie interne ; et si sa masse elle-même varie, ce qui n'arrive que lors d'une transformation nucléaire, c'est son énergie de masse.\n\nDécouvrons d'abord notre exemple concret avant d'écrire les équations générales : la chaîne énergétique du célèbre bateau pop-pop ! Dessinons à droite ce petit bateau posé sur une surface d'eau horizontale et traçons en dessous sa chaîne énergétique. Comment fonctionne le bateau pop-pop ? Une petite bougie placée dans le bateau se met à brûler au contact de l'air : le système bougie plus air subit une réaction chimique de combustion. Grâce à cette combustion, il transfère de l'énergie par transfert thermique, noté grand Q, à de l'eau contenue dans une petite chaudière. L'eau chauffe, se vaporise et se met à pulser en éjectant des jets d'eau par de petits tuyaux à l'arrière : elle fournit ainsi un mouvement, c'est-à-dire un transfert mécanique d'énergie, noté W indice M, au bateau pop-pop, qui se met alors à avancer sur l'eau !\n\nFormalisons maintenant les outils à connaître parfaitement. Tout système peut posséder jusqu'à quatre formes d'énergie, que nous classons en deux grandes familles. D'abord, en bleu au tableau, les deux énergies macroscopiques, visibles à notre échelle : l'énergie cinétique, liée à la vitesse du système, et l'énergie potentielle de pesanteur, liée à son altitude. Ensuite, en orange au tableau, les deux énergies microscopiques, liées à la matière à petite échelle : l'énergie interne, notée grand U, qui varie dès que les interactions entre les particules du système sont modifiées lors d'une transformation chimique, d'un changement d'état physique ou d'une variation de température ; et enfin l'énergie de masse, qui ne varie que si la masse varie lors d'une transformation nucléaire.\n\nÉnonçons maintenant le principe fondamental de conservation de l'énergie pour un système choisi entre un instant initial et un instant final : toute l'énergie que le système possède au départ, appelée énergie initiale, plus toute l'énergie qu'il reçoit de l'extérieur, est rigoureusement égale à toute l'énergie qu'il possède à la fin, appelée énergie finale, plus toute l'énergie qu'il cède éventuellement à un autre réservoir ou à un convertisseur ! Écrivons à gauche cette règle d'or : énergie initiale plus énergie reçue égale énergie finale plus énergie cédée.\n\nAppliquons maintenant ce principe pas à pas sur deux systèmes différents pris dans la chaîne énergétique de notre bateau pop-pop !\n\nPremier système étudié : le bateau pop-pop lui-même. Entourons au tableau le réservoir du bateau tout à droite de notre chaîne énergétique ! Définissons clairement nos deux instants : l'instant initial, c'est le bateau à l'arrêt ; l'instant final, c'est le bateau en mouvement qui avance sur l'eau. Regardons les flèches de transfert qui touchent notre système entouré : à gauche, une flèche arrive vers le bateau, c'est le transfert mécanique W indice M qu'il reçoit de l'eau ; à droite, aucune flèche ne sort du bateau, il n'y a donc pas d'énergie cédée à un autre réservoir dans ce modèle.\n\nÉcrivons le principe de conservation de l'énergie pour le bateau : énergie initiale du bateau plus W indice M égale énergie finale du bateau. Nous ne rajoutons rien à droite puisqu'aucune flèche d'énergie cédée ne sort à droite. Maintenant, passons en revue nos quatre formes d'énergie pour voir laquelle varie ! Le bateau passe de l'arrêt au mouvement : sa vitesse varie, donc son énergie cinétique varie ! En revanche, le bateau glisse sur une surface d'eau horizontale : son altitude ne change pas, donc son énergie potentielle de pesanteur ne varie pas. De même, son énergie interne ne varie pas et son énergie de masse ne varie pas. Comme seule l'énergie cinétique varie, les autres formes se simplifient des deux côtés et le principe de conservation s'écrit tout simplement : E indice c initiale plus W indice M égale E indice c finale !\n\nRefaisons exactement cette même démarche sur un deuxième système de la chaîne : le système bougie plus air. Entourons au tableau le réservoir bougie plus air tout à gauche de notre chaîne énergétique ! Définissons nos deux instants : à l'instant initial, la bougie n'est pas allumée ; à l'instant final, la bougie brûle. Observons les flèches autour de ce système : à gauche, aucune flèche n'arrive, donc le système ne reçoit aucune énergie de l'extérieur ; à droite, une flèche sort vers l'eau, c'est le transfert thermique grand Q que le système cède à l'eau !\n\nÉcrivons d'abord le bilan général : énergie initiale de bougie plus air, plus 0 puisqu'il ne reçoit rien, égale énergie finale de bougie plus air, plus le transfert thermique grand Q cédé à l'eau. Cherchons maintenant quelle forme d'énergie varie pour le système bougie plus air ! Il y a une réaction chimique de combustion entre la cire de la bougie et le dioxygène de l'air : c'est donc son énergie interne grand U qui varie ! En revanche, la bougie ne se déplace pas donc sa vitesse ne varie pas, son altitude ne varie pas, et comme il s'agit d'une réaction chimique et non nucléaire, sa masse ne varie pas non plus. En remplaçant par la seule forme d'énergie qui varie, nous obtenons l'équation très élégante : U initiale égale U finale plus grand Q !\n\nPrenons un instant pour déjouer deux erreurs fréquentes classiques en travaux pratiques et en contrôle. Premièrement, lorsqu'un système cède de l'énergie comme la bougie qui transfère de la chaleur grand Q à l'eau, on pourrait croire qu'il faut ajouter grand Q du côté de l'énergie initiale à gauche, mais en réalité seules les énergies reçues par le système, correspondant aux flèches qui entrent, s'ajoutent à l'énergie initiale à gauche ! Les énergies cédées, correspondant aux flèches qui sortent, se placent toujours à droite avec l'énergie finale. Deuxièmement, face à une bougie qui fond et se consume, on pourrait croire que son énergie de masse varie, mais en réalité une combustion est une transformation chimique, jamais nucléaire : c'est son énergie interne grand U qui varie !\n\nPour conclure ce cours, retenons trois réflexes indispensables pour réussir tous tes bilans énergétiques. Premièrement, délimite et entoure clairement le système que tu étudies sur la chaîne énergétique, en précisant l'instant initial et l'instant final. Deuxièmement, passe en revue les quatre formes d'énergie possibles pour repérer avec certitude celles qui varient. Troisièmement, applique le principe de conservation de l'énergie en mettant bien les transferts reçus à gauche avec l'énergie initiale et les transferts cédés à droite avec l'énergie finale !",
+  "created_at": "2026-12-13T19:58:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:59:08+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1179w vs 614w raw, 4 energy forms + pop-pop boat chain + balances for boat & candle+air), 0 phonetic/LaTeX/Markdown/noise leaks, 7 visual anchors, 7-section layer1_plan (1/7 text), concrete boat before formulas, explicit erreur_frequente."
+}

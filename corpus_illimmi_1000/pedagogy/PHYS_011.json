@@ -1,0 +1,125 @@
+{
+  "id": "PHYS_011",
+  "title": "Problème type Bac : Mouvements, trajectoires et vitesse moyenne — Résolution multi-notions",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Savoir déterminer complètement l'équation horaire x(t) d'un mouvement rectiligne uniformément varié à partir des conditions initiales et de la vitesse à un instant ultérieur.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "BT8JrXGk6Bg",
+  "youtube_url": "https://www.youtube.com/watch?v=BT8JrXGk6Bg",
+  "youtube_channel": "Académie de Sciences  and Education Plus",
+  "youtube_video_title": "Determine the equation of the trajectory",
+  "layer1_plan": {
+    "subject": "Déterminer l'équation horaire d'un mouvement rectiligne uniformément varié",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 530,
+    "concepts_cles": [
+      "Mouvement rectiligne uniformément varié",
+      "Équation horaire de la position",
+      "Conditions initiales x indice 0 et v indice 0",
+      "Dérivation de la position pour obtenir la vitesse",
+      "Calcul de l'accélération constante",
+      "Équation horaire finale"
+    ],
+    "ton": "pédagogique, rigoureux, progressif et clair",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Reconstruire toute la loi horaire d'un mouvement à partir de trois données",
+        "summary": "Présenter le problème du mouvement rectiligne uniformément varié avec x indice 0 = 0 et v = -4 m/s à t = 0 s, puis v = 2 m/s à t = 2 s.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Équation horaire",
+          "Mouvement uniformément varié",
+          "Données initiales et ultérieures"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Visualisation concrète : Suivre l'évolution de la vitesse sur un axe",
+        "summary": "Représenter sur un axe horizontal le mobile partant de l'origine vers les x négatifs à -4 m/s puis atteignant +2 m/s après 2 secondes, pour sentir physiquement une accélération de +3 m/s².",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Axe de déplacement O x",
+          "Changement de sens de la vitesse",
+          "Variation de vitesse de 6 m/s en 2 s"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Formule générale et lien par dérivation entre position et vitesse",
+        "summary": "Énoncer la loi horaire générale x(t) = (1/2) a t² + v0 t + x0 d'un mouvement rectiligne uniformément varié et la relation v(t) = dx/dt.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Formule x(t) du MRUV",
+          "Paramètres a, v indice 0 et x indice 0",
+          "Vitesse comme dérivée de la position"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Exploiter les conditions initiales à t = 0 seconde",
+        "summary": "Identifier x indice 0 = 0 et reconnaître que la vitesse à t = 0 s est la vitesse initiale v indice 0 = -4 m/s, menant à x(t) = (1/2) a t² - 4t.",
+        "support_visuel_suggere": "step_solution + draw arrow",
+        "concepts_cles": [
+          "Condition initiale x indice 0 = 0",
+          "Vitesse initiale v indice 0 = -4 m/s",
+          "Expression intermédiaire de x(t)"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Dériver x(t), calculer l'accélération a et conclure",
+        "summary": "Dériver x(t) pour obtenir v(t) = a t - 4, remplacer t = 2 s et v = 2 m/s pour résoudre 2a - 4 = 2 -> a = 3 m/s², puis écrire x(t) = (3/2) t² - 4t.",
+        "support_visuel_suggere": "step_solution + draw 2drep + draw 2dfunc",
+        "concepts_cles": [
+          "Dérivée de (1/2) a t²",
+          "Résolution de 2a - 4 = 2",
+          "Accélération a = 3 m/s²",
+          "Équation horaire finale"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Oublier le facteur un demi ou mal lire la vitesse initiale",
+        "summary": "Mettre en garde contre l'oubli du coefficient 1/2 devant a t² et contre la perte du signe moins sur la vitesse initiale v indice 0 = -4 m/s.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Coefficient un demi indispensable",
+          "Signe de la vitesse initiale",
+          "Vérification par dérivation"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La méthode en trois étapes pour toute équation horaire",
+        "summary": "Récapituler la stratégie complète : poser la loi générale, injecter les conditions initiales à t = 0, dériver pour trouver a puis vérifier les trois conditions de l'énoncé.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Identification des trois paramètres",
+          "Dérivation position-vitesse",
+          "Autocontrôle final"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 617,
+  "clean_word_count": 1273,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce problème de physique mécanique. Aujourd'hui, nous allons apprendre à déterminer complètement l'équation horaire d'un mouvement rectiligne uniformément varié. Voici l'énoncé exact que nous devons résoudre : un mobile se déplace en ligne droite selon un mouvement uniformément varié tel qu'à l'instant t égale 0 seconde, sa position initiale x indice 0 vaut 0 mètre et sa vitesse v vaut moins 4 mètres par seconde ; puis, à l'instant t égale 2 secondes, sa vitesse v vaut 2 mètres par seconde. Notre objectif est de déterminer l'équation horaire x de t de ce mouvement.\n\nAvant de poser la formule générale, visualisons concrètement ce que fait ce mobile sur sa trajectoire. Traçons à droite un axe horizontal gradué O x orienté vers la droite, avec son origine au point 0. À l'instant initial t égale 0 seconde, le mobile passe exactement par l'origine 0, mais sa vitesse vaut moins 4 mètres par seconde : le signe moins signifie qu'il recule d'abord vers la gauche ! Deux secondes plus tard, à t égale 2 secondes, sa vitesse vaut désormais plus 2 mètres par seconde : non seulement il a freiné et s'est arrêté un instant, mais il est reparti vers la droite ! Regardons de combien sa vitesse a augmenté en 2 secondes : pour passer de moins 4 mètres par seconde à plus 2 mètres par seconde, la vitesse a gagné 6 mètres par seconde en 2 secondes, soit une accélération constante de 3 mètres par seconde au carré. Vérifions tout cela avec la méthode analytique rigoureuse attendue en examen.\n\nRappelons maintenant la loi formelle du cours. L'énoncé nous précise clairement que le mouvement est rectiligne et uniformément varié, c'est-à-dire que le mobile se déplace en ligne droite avec une accélération a constante. Nous connaissons donc immédiatement la forme générale de son équation horaire de position : x de t est égale à un demi de a fois t au carré, plus v indice 0 fois t, plus x indice 0. Dans cette expression, trois constantes caractérisent entièrement le mouvement : la position initiale x indice 0, la vitesse initiale v indice 0 et l'accélération constante a. De plus, en mécanique à une dimension selon l'axe O x, la vitesse v de t est égale à la dérivée de la position x par rapport au temps t.\n\nPassons à la première étape de la résolution : exploiter les conditions initiales à la date t égale 0 seconde. C'est un moment clé de l'exercice, car les données à t égale 0 nous donnent tout de suite deux des trois constantes ! D'une part, l'énoncé indique qu'à t égale 0 seconde, x indice 0 est égal à 0 : nous connaissons donc déjà la valeur de x indice 0, qui disparaît de la formule. D'autre part, l'énoncé indique qu'à t égale 0 seconde, la vitesse v est égale à moins 4 mètres par seconde. Attention, même si l'énoncé a écrit simplement v sans mettre l'indice 0, comme cette valeur est donnée à la date initiale t égale 0, au commencement du mouvement, cette vitesse est forcément la vitesse initiale v indice 0 ! Nous avons donc v indice 0 égale moins 4 mètres par seconde. Écrivons au tableau notre équation horaire en remplaçant x indice 0 par 0 et v indice 0 par moins 4 : nous obtenons x de t égale un demi de a fois t au carré moins 4 t.\n\nPassons maintenant à la deuxième étape : déterminer la dernière inconnue, l'accélération a, en utilisant la donnée à t égale 2 secondes où la vitesse vaut 2 mètres par seconde. Comme cette information porte sur la vitesse, nous allons dériver l'expression de x de t par rapport au temps t pour trouver l'équation horaire de la vitesse v de t ! Regardons soigneusement la dérivation terme par terme à gauche du tableau. La variable est ici le temps t. Pour dériver le premier terme, un demi de a fois t au carré, l'exposant 2 descend devant et la puissance de t diminue de 1, passant de 2 à 2 moins 1, donc 1 : nous obtenons 2 fois un demi de a fois t à la puissance 1. Or 2 multiplié par un demi donne 1 ! Le premier terme se simplifie donc tout simplement en a fois t. Pour le deuxième terme, la dérivée de moins 4 t par rapport au temps t est égale à moins 4. L'expression de la vitesse à tout instant t est donc v de t égale a fois t moins 4.\n\nIl ne reste plus qu'à utiliser la condition à t égale 2 secondes : lorsque je remplace le temps t par 2 secondes, je remplace la vitesse v par 2 mètres par seconde dans v de t égale a fois t moins 4. Cela nous donne l'équation 2 égale a fois 2 moins 4, que nous pouvons écrire dans le sens le plus confortable : 2 a moins 4 égale 2. Isolons le terme 2 a en passant moins 4 de l'autre côté du signe égal, où il devient plus 4 : nous obtenons 2 a égale 2 plus 4, ce qui donne 2 a égale 6. Pour trouver a, nous divisons par 2 : a égale 6 sur 2, c'est-à-dire a égale 3 mètres par seconde au carré ! Nous retrouvons exactement la valeur que notre intuition physique avait anticipée.\n\nConcluons en écrivant l'équation horaire finale du mouvement. Maintenant que nous savons que l'accélération a vaut 3, remplaçons a par 3 dans notre expression intermédiaire x de t égale un demi de a fois t au carré moins 4 t. Nous obtenons x de t égale un demi multiplié par 3 fois t au carré moins 4 t, ce qui s'écrit proprement x de t égale 3 demis de t au carré moins 4 t, ou encore 1 virgule 5 fois t au carré moins 4 t, avec x en mètres et t en secondes. Traçons à droite la parabole correspondante dans un repère temps-position : elle part bien de 0 avec une pente négative de moins 4, descend puis remonte avec une pente de plus 2 à t égale 2 secondes !\n\nAvant de nous quitter, signalons deux erreurs très fréquentes en contrôle pour t'en préserver. Première erreur : en récitant l'équation horaire d'un mouvement uniformément varié, on pourrait croire qu'elle s'écrit a fois t au carré plus v indice 0 fois t plus x indice 0, en oubliant le coefficient un demi. Mais en réalité, sans ce facteur un demi, lorsque tu dérives par rapport au temps, le 2 qui descend donnerait 2 a fois t au lieu de a fois t, ce qui fausserait complètement l'accélération ! Deuxième piège classique : on pourrait croire que la vitesse v égale moins 4 mètres par seconde n'est pas v indice 0 sous prétexte que l'indice zéro n'était pas imprimé, ou bien oublier le signe moins lors de la substitution. Mais en réalité, toute vitesse mesurée à t égale 0 seconde est par définition la vitesse initiale v indice 0, et son signe négatif est essentiel pour décrire le sens de départ du mobile.\n\nEn synthèse, garde cette méthode en trois temps pour déterminer n'importe quelle équation horaire d'un mouvement rectiligne uniformément varié : écris la forme générale avec le facteur un demi, identifie x indice 0 et v indice 0 grâce aux conditions initiales à t égale 0, dérive x de t pour obtenir v de t et calculer l'accélération a avec la donnée restante, puis remplace a dans x de t et vérifie mentalement les conditions de l'énoncé.",
+  "created_at": "2026-12-14T10:00:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:38+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1273w vs 617w raw, MRUV x(t)=(3/2)t^2-4t from x0=0, v0=-4, v(2)=2 -> a=3, ASR glitches & YT like/sub purged), 0 phonetic/LaTeX/Markdown/noise leaks, 5 visual anchors, 7-section layer1_plan (1/7 text), concrete axis before formula, explicit erreur_frequente."
+}

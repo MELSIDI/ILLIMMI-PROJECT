@@ -1,0 +1,124 @@
+{
+  "id": "MATH_081",
+  "title": "Statistiques descriptives et dispersion — Cours fondamental et définitions",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Statistiques & Probabilités",
+  "pedagogical_target": "Savoir représenter une série statistique à deux variables par un nuage de points en choisissant des échelles adaptées, puis calculer et placer son point moyen G de coordonnées x barre et y barre.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "Nn6uckb3RvE",
+  "youtube_url": "https://www.youtube.com/watch?v=Nn6uckb3RvE",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Représenter un nuage de points et déterminer le point moyen - Première - Terminale",
+  "layer1_plan": {
+    "subject": "Représenter un nuage de points et déterminer le point moyen G d'une série statistique à deux variables",
+    "level": "Seconde",
+    "domain": "Statistiques & Probabilités",
+    "duration_target": 503,
+    "concepts_cles": [
+      "Série statistique à deux variables",
+      "Nuage de points",
+      "Choix des échelles d'un repère",
+      "Point moyen G",
+      "Moyenne des abscisses x barre",
+      "Moyenne des ordonnées y barre"
+    ],
+    "ton": "pédagogique, concret, méthodique et rassurant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Analyser le lien entre budget publicitaire et chiffre d'affaires",
+        "summary": "Présenter le tableau statistique à deux variables sur six années d'une entreprise et l'objectif de visualiser la tendance par un nuage de points et son point moyen.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Série à deux variables",
+          "Budget publicitaire et chiffre d'affaires",
+          "Représentation graphique"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Lire un tableau colonne par colonne",
+        "summary": "Traduire concrètement les colonnes du tableau en couples de coordonnées, en commençant par la première année (8 ; 40), soit 8 000 euros de publicité pour 40 000 euros de chiffre d'affaires.",
+        "support_visuel_suggere": "draw line + draw arrow + step_solution",
+        "concepts_cles": [
+          "Lecture par colonne",
+          "Couples de coordonnées",
+          "Interprétation en milliers d'euros"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Définitions formelles : Nuage de points et point moyen G",
+        "summary": "Définir le nuage de points d'une série statistique à deux variables et les formules exactes des coordonnées x barre et y barre du point moyen G.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Nuage de points",
+          "Point moyen G",
+          "Formules de x barre et y barre"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Choisir les échelles et tracer le nuage de points",
+        "summary": "Adapter l'échelle des abscisses (1 cm pour 1 unité jusqu'à 18) et des ordonnées (1 cm pour 10 unités jusqu'à 95) puis placer les six points sans les relier.",
+        "support_visuel_suggere": "draw 2drep + draw circle + mouse move",
+        "concepts_cles": [
+          "Échelle horizontale et verticale",
+          "Placement des six points",
+          "Points non reliés"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Calculer les coordonnées du point moyen G et le placer",
+        "summary": "Calculer x barre = (8+10+12+14+16+18)/6 = 13 et y barre = (40+55+55+65+95+80)/6 = 65, puis placer G(13 ; 65) au cœur du nuage.",
+        "support_visuel_suggere": "step_solution + draw 2drep + draw circle",
+        "concepts_cles": [
+          "Calcul de x barre égale 13",
+          "Calcul de y barre égale 65",
+          "Placement du point moyen G"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Relier les points du nuage ou mal choisir l'échelle",
+        "summary": "Alerter contre le réflexe de relier les points par des segments et contre le choix d'une échelle non adaptée en ordonnée ou d'un mauvais diviseur dans la moyenne.",
+        "support_visuel_suggere": "draw 2drep + mouse move",
+        "concepts_cles": [
+          "Ne pas relier un nuage de points",
+          "Adaptation des échelles",
+          "Contrôle visuel de G"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les quatre réflexes sur un nuage de points",
+        "summary": "Récapituler la méthode complète : observer les valeurs maximales pour choisir les échelles, placer les points sans les relier, calculer x barre et y barre, et vérifier la position centrale de G.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Échelles adaptées",
+          "Nuage isolé",
+          "Centre de gravité G"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 714,
+  "clean_word_count": 1207,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de mathématiques consacré aux statistiques à deux variables. Aujourd'hui, tu vas apprendre à représenter un nuage de points à partir d'un tableau de données réelles, puis à calculer et placer un point très important que l'on appelle le point moyen. C'est un outil essentiel en économie, en sciences et en statistiques pour repérer d'un seul coup d'œil la tendance générale qui relie deux grandeurs.\n\nCommençons tout de suite par découvrir notre exemple concret. Une entreprise a relevé sur six années consécutives son budget publicitaire, noté x en milliers d'euros, ainsi que le chiffre d'affaires correspondant, noté y en milliers d'euros. Observons le tableau de données au tableau : sur la première année, nous lisons 8 pour x et 40 pour y, ce qui signifie très concrètement que cette année-là, l'entreprise a investi un budget publicitaire de 8 000 euros et a réalisé un chiffre d'affaires de 40 000 euros. Sur la deuxième année, nous avons 10 et 55 ; sur la troisième année, 12 et 55 ; sur la quatrième année, 14 et 65 ; sur la cinquième année, 16 et 95 ; et enfin sur la sixième année, 18 et 80. Pour construire le graphique, il suffit de considérer chaque colonne du tableau comme un point du plan dont les coordonnées sont x et y : le premier point a donc pour coordonnées 8 et 40, le deuxième 10 et 55, le troisième 12 et 55, et ainsi de suite jusqu'au dernier point de coordonnées 18 et 80.\n\nPosons maintenant les deux définitions formelles à retenir. Pour une série statistique à deux variables composée de n couples de valeurs x indice i et y indice i, l'ensemble des points de coordonnées x indice i et y indice i placés dans un repère s'appelle le nuage de points de la série. Pour résumer la position centrale de ce nuage, on définit le point moyen, généralement noté grand G : puisque c'est un point, il est déterminé par deux coordonnées notées x barre et y barre. Son abscisse x barre est tout simplement la moyenne arithmétique de toutes les abscisses x indice i de la série, et son ordonnée y barre est la moyenne arithmétique de toutes les ordonnées y indice i de la série.\n\nPassons à la première étape de notre construction : choisir intelligemment les échelles du repère et tracer le nuage de points. Avant de dessiner les axes, regardons toujours les plus grandes valeurs à placer pour que tout tienne confortablement sur notre feuille ! Sur l'axe des abscisses, la plus grande valeur de x est 18 : nous devons donc pouvoir lire au moins jusqu'à 18. C'est très simple : en choisissant 1 centimètre pour 1 unité sur l'axe horizontal, nous allons jusqu'à 18 centimètres, ce qui passe parfaitement. En revanche, regardons l'axe des ordonnées pour les valeurs de y : nous devons monter jusqu'à 95 ! Si nous gardions 1 centimètre pour 1 unité, il nous faudrait une feuille de 95 centimètres de haut, ce qui ne marche évidemment pas ! Nous allons donc diviser l'échelle par 10 sur l'axe vertical : nous choisissons 1 centimètre pour 10 unités, c'est-à-dire 10 milliers d'euros par centimètre, ce qui permet de monter jusqu'à 100 en seulement 10 centimètres !\n\nTraçons à droite notre repère muni de ces deux échelles bien graduées et plaçons nos six points colonne par colonne. Plaçons d'abord le premier point de coordonnées 8 et 40 : 8 en abscisse et 40 en ordonnée. Poursuivons en plaçant le deuxième point de coordonnées 10 et 55, puis le troisième point de coordonnées 12 et 55, puis le quatrième point de coordonnées 14 et 65, puis le cinquième point de coordonnées 16 et 95, et enfin le sixième point de coordonnées 18 et 80. Observons sur le graphique notre nuage de points qui prend forme : on voit clairement une tendance globale à la hausse ! Et attention à une règle essentielle : il s'agit d'un nuage de points, donc on ne relie surtout pas ces points entre eux par des segments, sauf dans un contexte très particulier qui serait alors explicitement indiqué par l'énoncé.\n\nPassons maintenant à la deuxième étape : calculer les coordonnées x barre et y barre du point moyen grand G, puis le placer sur le graphique. Écrivons les calculs à gauche du tableau. Commençons par l'abscisse x barre : nous faisons la moyenne des six abscisses x indice i, c'est-à-dire 8 plus 10 plus 12 plus 14 plus 16 plus 18, et nous divisons cette somme par le nombre total de points, qui vaut 6. Additionnons : 8 plus 10 égale 18, plus 12 égale 30, plus 14 égale 44, plus 16 égale 60, plus 18 égale 78. Nous calculons 78 divisé par 6, ce qui donne exactement 13 ! Donc x barre est égal à 13. Procédons exactement de la même manière pour l'ordonnée y barre : nous additionnons toutes les ordonnées, c'est-à-dire 40 plus 55 plus 55 plus 65 plus 95 plus 80, puis nous divisons bien sûr cette somme par 6. Calculons la somme : 40 plus 55 égale 95, plus 55 égale 150, plus 65 égale 215, plus 95 égale 310, plus 80 égale 390. En divisant 390 par 6, nous trouvons exactement 65 ! Donc y barre est égal à 65. Le point moyen grand G a ainsi pour coordonnées 13 et 65.\n\nIl ne nous reste plus qu'à représenter ce point moyen sur notre repère ! Plaçons le point grand G d'abscisse 13 et d'ordonnée 65 dans une couleur bien visible, par exemple en rouge avec une petite croix entourée. Regardons où il tombe sur le graphique : il se positionne pile au cœur du nuage de points, comme son centre d'équilibre ! C'est d'ailleurs un excellent moyen de vérifier instantanément qu'il n'y a aucune erreur de calcul dans nos moyennes.\n\nAvant de terminer, soulignons deux erreurs classiques très fréquentes en contrôle pour les éviter sans effort. Première erreur : une fois tous les points placés dans le repère, on pourrait croire qu'il faut les relier un par un par des segments de droite pour tracer une courbe brisée. Mais en réalité, un nuage de points représente des couples de mesures indépendants : on laisse toujours les points isolés, sans les relier ! Deuxième piège fréquent : au moment de calculer x barre et y barre, on pourrait croire qu'il faut utiliser la même échelle sur les deux axes ou bien diviser la somme par la plus grande valeur au lieu de l'effectif total. Mais en réalité, en statistiques on adapte librement l'échelle de chaque axe à ses valeurs maximales, et on divise toujours chaque somme par le nombre exact de colonnes du tableau, ici 6.\n\nEn synthèse, retiens ces quatre réflexes simples pour réussir tout exercice sur les nuages de points : repère d'abord les valeurs maximales de x et de y pour choisir des échelles adaptées sur chaque axe, place chaque colonne comme un point sans relier les points entre eux, calcule x barre et y barre en faisant la moyenne séparée des abscisses et des ordonnées, puis place le point moyen grand G en vérifiant visuellement qu'il se situe bien au centre du nuage.",
+  "created_at": "2026-12-14T10:00:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:39+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1207w vs 714w raw, 6-year scatter plot + scales + mean point G(13;65), ASR 1375 fixed), 0 phonetic/LaTeX/Markdown/noise leaks, 11 visual anchors, 7-section layer1_plan (1/7 text), concrete table before definitions, explicit erreur_frequente."
+}

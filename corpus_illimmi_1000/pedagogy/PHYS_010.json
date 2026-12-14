@@ -1,0 +1,123 @@
+{
+  "id": "PHYS_010",
+  "title": "Exercice classique corrigé : Mouvements, trajectoires et vitesse moyenne (Niveau Seconde)",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Savoir manipuler la formule de la vitesse moyenne v = d / t grâce à deux méthodes rigoureuses pour isoler une grandeur au numérateur (distance d) ou au dénominateur (durée t).",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "hJiBJnFDSVg",
+  "youtube_url": "https://www.youtube.com/watch?v=hJiBJnFDSVg",
+  "youtube_channel": "Paul Olivier",
+  "youtube_video_title": "How to calculate: SPEED, DISTANCE, TIME? | Physics-Chemistry (middle school, high school)",
+  "layer1_plan": {
+    "subject": "Manipuler la formule vitesse, distance et durée pour isoler une grandeur",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 512,
+    "concepts_cles": [
+      "Formule de la vitesse moyenne",
+      "Manipulation de formule littérale",
+      "Isoler un terme au numérateur",
+      "Isoler un terme au dénominateur",
+      "Opération inverse sur une égalité",
+      "Simplification d'une fraction égale à 1"
+    ],
+    "ton": "pédagogique, méthodique, rassurant et clair",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi savoir manipuler une formule plutôt que d'en apprendre trois ?",
+        "summary": "Expliquer l'intérêt universel en physique et en mathématiques de savoir transformer v = d / t pour retrouver d ou t sans effort de mémorisation.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Manipulation littérale",
+          "Relation vitesse-distance-durée",
+          "Économie de mémoire"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Trois questions différentes sur un même trajet en voiture",
+        "summary": "Partir d'un trajet concret à 80 km par heure pendant 2 heures pour voir comment une seule relation lie la vitesse, la distance et la durée.",
+        "support_visuel_suggere": "draw line + draw arrow + step_solution",
+        "concepts_cles": [
+          "Trajet concret",
+          "Recherche de distance ou de durée",
+          "Lien entre les trois grandeurs"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Vocabulaire et règles d'or : Isoler un terme et conserver l'égalité",
+        "summary": "Définir ce que signifie isoler un terme dans une égalité et énoncer les deux règles de transformation au numérateur et au dénominateur.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Isoler un terme",
+          "Numérateur et dénominateur",
+          "Conservation d'une égalité"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Astuce 1 : Isoler la distance d au numérateur",
+        "summary": "Multiplier les deux membres de v = d / t par t, simplifier t / t = 1 et obtenir d = v fois t étape par étape.",
+        "support_visuel_suggere": "step_solution + draw arrow",
+        "concepts_cles": [
+          "Opération inverse de la division",
+          "Simplification t sur t égale 1",
+          "Formule d = v fois t"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Astuce 2 : Isoler la durée t au dénominateur",
+        "summary": "Faire remonter t au numérateur en multipliant par t des deux côtés, puis diviser les deux membres par v pour obtenir t = d / v.",
+        "support_visuel_suggere": "step_solution + draw arrow + mouse move",
+        "concepts_cles": [
+          "Passage du dénominateur au numérateur",
+          "Division par v des deux côtés",
+          "Formule t = d divisé par v"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Inverser la fraction t = v / d ou oublier un membre",
+        "summary": "Démonter le piège classique qui consiste à écrire t = v / d au lieu de d / v et rappeler qu'une opération doit toujours porter sur les deux côtés de l'égalité.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Piège t = v / d",
+          "Équilibre des deux membres"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La fiche réflexe des deux astuces",
+        "summary": "Récapituler les deux astuces valables pour toutes les formules de physique-chimie et les trois formes équivalentes de la relation de vitesse.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Numérateur : opération inverse",
+          "Dénominateur : multiplier d'abord",
+          "Savoir-faire transversal"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 692,
+  "clean_word_count": 1230,
+  "narration_pedagogique": "Bonjour à tous et bienvenue dans ce cours de physique-chimie consacré à un savoir-faire absolument indispensable : la manipulation de formules mathématiques. C'est un grand classique que tu utilises tout le temps, aussi bien en mathématiques qu'en physique-chimie. Aujourd'hui, nous allons travailler sur la toute première formule que tu rencontres au collège et au lycée, et sans doute la plus utilisée : la formule de la vitesse moyenne, qui exprime que la vitesse v est égale à la distance parcourue d divisée par la durée du parcours t. Sans revenir sur les questions d'unités, nous allons nous concentrer entièrement sur deux astuces très simples pour manipuler cette formule sans jamais te tromper.\n\nAvant de formaliser ces deux astuces, partons d'une situation concrète que tu connais bien. Traçons à droite une ligne droite représentant le trajet d'une voiture qui roule à une vitesse constante de 80 kilomètres par heure pendant une durée de 2 heures. Dans un premier exercice, on peut te donner la distance de 160 kilomètres et la durée de 2 heures, et te demander la vitesse : tu appliques directement 160 divisé par 2 égale 80 kilomètres par heure. Mais dans un deuxième exercice, on peut te donner la vitesse de 80 kilomètres par heure et la durée de 2 heures, et te demander la distance parcourue ! Et dans un troisième exercice, on peut te donner la distance de 160 kilomètres et la vitesse de 80 kilomètres par heure, et te demander la durée du voyage ! C'est exactement là qu'intervient la manipulation de formule : savoir exprimer chaque grandeur en fonction des deux autres t'évite d'apprendre par cœur trois formules différentes et te garantit de ne jamais les mélanger.\n\nPosons d'abord un point de vocabulaire très précis et les règles formelles du jeu. En mathématiques et en physique, on dit que l'on isole un terme lorsqu'on l'exprime en fonction des autres grandeurs, de sorte qu'il se retrouve tout seul d'un côté du signe égal. Par exemple, si un exercice te demande de calculer la distance d, il faut isoler d, ce qui revient à obtenir une égalité de la forme d égale quelque chose, avec d seul à gauche ou à droite. Pour transformer une égalité sans la fausser, une règle absolue gouverne toutes les manipulations : toute opération effectuée d'un côté du signe égal doit impérativement être effectuée à l'identique de l'autre côté. À partir de là, deux situations distinctes se présentent : soit le terme à isoler est au numérateur, au-dessus du trait de fraction, soit il est au dénominateur, sous le trait de fraction.\n\nVoyons maintenant la première astuce, qui sert à isoler un terme placé au numérateur. Écrivons notre relation de départ au tableau : v égale d divisé par t. Ici, nous voulons isoler la distance d, qui se trouve bien au numérateur, au-dessus du trait de fraction. Voici la première astuce : pour isoler un terme au numérateur, on effectue l'opération inverse sur tous les termes qui se trouvent autour de lui, c'est-à-dire du même côté du signe égal. Regardons ce qui gêne autour de d : c'est le fait d'être divisé par t ! Nous voulons donc nous débarrasser de cette division par t. Quelle est l'opération inverse de la division ? C'est la multiplication ! Attention : pour conserver l'égalité, nous devons effectuer exactement la même opération de chaque côté. Traçons des flèches des deux côtés et multiplions à gauche et à droite de l'égalité par t. À gauche, nous obtenons v multiplié par t. À droite, nous obtenons d multiplié par t, divisé par t : nous faisons apparaître la fraction t sur t ! Et c'est là tout l'intérêt de cette astuce : tu sais qu'un nombre non nul divisé par lui-même est toujours égal à 1, comme 2 sur 2 égale 1 ou 10 sur 10 égale 1 ; donc dans notre formule, t sur t est égal à 1 ! On dit que les deux t se simplifient. Barrons-les proprement au tableau : il nous reste v fois t égale d. La grandeur d est maintenant isolée, toute seule d'un côté du signe égal ! Nous pouvons la réécrire plus naturellement de gauche à droite : d égale v multiplié par t. Pour calculer une distance, il faut donc multiplier la vitesse par la durée.\n\nAbordons maintenant la deuxième situation à laquelle tu seras très souvent confronté : isoler un terme qui se trouve au dénominateur, c'est-à-dire sous le trait de fraction. Reprenons notre formule de départ v égale d divisé par t, et supposons cette fois que l'exercice te demande de calculer la durée t. Regardons au tableau : la lettre t est coincée sous le trait de fraction. Voici la deuxième astuce : pour isoler un terme au dénominateur, on commence toujours par multiplier chaque membre de l'égalité par ce terme, ce qui a pour effet immédiat de le faire remonter au numérateur ! Ensuite, une fois qu'il est au numérateur, on applique simplement la première astuce. Faisons-le ensemble étape par étape. Première étape : t est au dénominateur, donc je multiplie par t à gauche et à droite de l'égalité. À droite, t sur t se simplifie, et nous retrouvons notre relation intermédiaire v fois t égale d. Super : le terme t est maintenant au numérateur ! Deuxième étape : que trouve-t-on autour de t du côté gauche ? Il est multiplié par v ! Pour nous débarrasser de cette multiplication par v, nous appliquons l'opération inverse, qui est la division par v, des deux côtés de l'égalité. À gauche, v sur v se simplifie et vaut 1, laissant t tout seul. À droite, il apparaît d divisé par v. Nous obtenons ainsi t égale d divisé par v ! Pour calculer une durée, il faut donc diviser la distance parcourue par la vitesse.\n\nAvant de conclure, mettons en lumière deux erreurs extrêmement fréquentes en contrôle pour ne jamais te laisser piéger. Première erreur : face à v égale d sur t, lorsqu'il faut isoler t au dénominateur, on pourrait croire qu'il suffit de diviser par d de chaque côté et d'écrire directement t égale v divisé par d. Mais en réalité, si tu divises par d, il reste 1 sur t à droite, et non pas t ! Tu viens alors d'inverser la fraction : la bonne formule est bien t égale d divisé par v, et le passage obligatoire par la multiplication par t te protège à coup sûr de cette inversion. Deuxième piège classique : on pourrait croire que l'on peut multiplier ou diviser un seul côté de la formule pour faire disparaître une lettre qui gêne. Mais en réalité, une égalité fonctionne comme une balance en équilibre : toute opération doit être appliquée symétriquement aux deux membres en même temps.\n\nPour conclure en synthèse, retiens cette fiche réflexe des deux astuces qui fonctionnent sur toutes les formules de physique-chimie : si la grandeur cherchée est au numérateur, applique l'opération inverse des deux côtés de l'égalité pour simplifier ce qui l'entoure ; si elle est au dénominateur, commence toujours par multiplier les deux membres par cette grandeur pour la faire passer au numérateur, puis isole-la. À partir de la seule relation v égale d divisé par t, tu sais désormais retrouver sans la moindre hésitation d égale v fois t et t égale d divisé par v.",
+  "created_at": "2026-12-14T10:00:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:38+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1230w vs 692w raw, literal formula manipulation v=d/t -> d=v*t & t=d/v, YT/capsule purged), 0 phonetic/LaTeX/Markdown/noise leaks, 5 visual anchors, 7-section layer1_plan (1/7 text), concrete car trip before rules, explicit erreur_frequente."
+}

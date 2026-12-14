@@ -4,25 +4,118 @@
   "subject": "Mathématiques",
   "level": "Seconde",
   "domain": "Fonctions",
-  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Méthode pas à pas : Comment résoudre un problème de Fonctions affines et droites du plan (Fonctions, Seconde).",
+  "pedagogical_target": "Tracer dans un repère une droite définie par son équation : méthode des deux points (ordonnée à l'origine et substitution bien choisie dans le repère) pour une équation y = ax + b, ainsi que le tracé rigoureux des droites particulières horizontale y = c et verticale x = k.",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
   "youtube_video_id": "cUdhxkaTqqk",
   "youtube_url": "https://www.youtube.com/watch?v=cUdhxkaTqqk",
   "youtube_channel": "Yvan Monka",
   "youtube_video_title": "Representing a straight line in a frame of reference - Year 10",
-  "raw_word_count": 841,
-  "clean_word_count": 839,
-  "narration_pedagogique": "Bonjour. Dans ce cours tu vas apprendre à représenter une droite définie à partir de son équation ici dans cet exercice. On te donne trois droites chacune définie par son équation et l'objectif c'est de la tracer dans le repère ici bien première des choses qu'il faut rappeler c'est évident bien sûr. Mais rappelons quand même c'est que par deux points ne passe qu'une et une seule droite ça c'est connu depuis Euclide bon et bien ça veut dire quoi. Ça veut dire que finalement pour tracer nos droite j'aurais besoin que de deux points on peut le vérifier à l'aide d'un troisième point. Mais en tous les cas deux points suffisent pour tracer la droite nous on s'en contentera bien que je peux que te conseiller de temps en temps de le vérifier surtout si c'est dans pour un DM.\n\nPar exemple il faut prendre son temps et s'assurer que le résultat est juste. Alors pour D1 on nous dit y égal 2x plus 3 petit rappel si y est sous la forme AX plus B. Donc représentation d'une droite a c'est le coefficient directeur de la droite et B c'est son ordonnée à l'origine et bien B c'est son ordonnée à l'origine ça ça va nous donner très rapidement et quasi gratuitement un premier point. Car si 3 est l'ordonnée à l'origine de D1 et ça veut dire que la droite D1 intercepte l'axe des ordonnées en 3IS et voilà le premier point de la droite D reste à trouver un deuxiè point bien pour ça on pourrait utiliser le coefficient directeur.\n\nMais c'est pas ce qu'on va faire ici on va vraiment utiliser et bien l'expression de de la droite bien pour ça on va prendre une valeur de x on va la remplacer làdedans et on va trouver le Y qui correspond nécessairement ce X Y vérifie l'équation et. Donc ce point sera sur prons une valeur de x n'importe laquelle vraiment n'importe laquelle on prendre.\n\nPar exemple 4 x égal 4 y fait combien alors si x égal 4 ça va me faire bien l'écrire y est é= 2 x 4 plus 3. Je remplace 2 x 4 8 plus 3 11 ça veut dire que pour x égal 4 je trouve y égal 11 ou là. On sort de l'écran toi certainement de ta feuille c'est pas bon 4 on a pris une valeur qui est un petit peu trop grande. Alors on pourrait essayer de même avec x égal 2 y égal 2 x 2 plus 3 2 x 2 4 plus 3 7. Donc pour x égal 2 y égal 7 bon on empiète un petit peu là sur le texte ça nous plaît pas ça.\n\nC'est simplement pour te montrer qu'on peut prendre n'importe quelle valeur je vais en essayer une autre et c'est celle-ci que je vais garder je vais prendre un négatif X est é= à 2. Donc je partirai d'ici pour X est égal à - 2 et bien dans ce cas-là y est ég à 2 x - 2 plus 3 2 x. 2 moins 4 plus 3 moins 1 y égal -1 et bien ceci ça veut dire que le point de coordonné - 2 moins 1 appartient à la droite D1 ce point là se trouve sur la droite. Alors x 2 y voilà le deè point qui est sur on tout à l'URE que par de point pass une seule droite voilà on peut noter son nom.\n\nDonc on a tracé pass à la droiteite son équation est assez particulière y 4 pas de X finalement ça ne dépend pas de X ça veut dire. Que pour n'importe quel x j'ai toujours y égal 4 toujours pour x égal 3 bien j'ai y égal 4 pour x égal 2 et bien g y. Égal 4 allez pour x égal 4 bien j'ai aussi y égal 4 j'ai toujours y égal 4 et bien. Si j'ai toujours y égal 4 cela veut dire que la droite et la droite verticale pardon et la droite horizontale qui passe par le point d'ordonnée 4. Voilà la droite D de on peut noter pour la droite D3 et bien c'est un peu du même type.\n\nOn aura pas beaucoup de calcul à faire je je vous rassurant ici X est é= à 3 qu'est-ce que cela signifie cela signifie que quoi qu'il arrive. X est ég à 3 pour n'importe quelle valeur de y X sera toujours égal à 3 pour y égal 1. Par exemple j'aurais X qui sera égal à 3 mais pour y égal - 2 j'auris aussi x égal 3 et. Puis pour y égal 0 bien j'auris aussi x égal 3 et pour y égal 5 et ca on aura toujours x égal 3 et par là.\n\nOn en déduit que la droite des 3 est une droite verticale qui passe par le point d'abscisse 3 trçons voilà la droite des trois on marque également son n voilà cette séquence est terminée.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Fonctions",
+    "duration_target": 520,
+    "concepts_cles": [
+      "Tracé d'une droite",
+      "Postulat d'Euclide",
+      "Équation réduite y égale a x plus b",
+      "Ordonnée à l'origine",
+      "Substitution de coordonnées",
+      "Droite horizontale",
+      "Droite verticale"
+    ],
+    "ton": "clair, pratique et rassurant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Tracer trois droites à partir de leurs équations",
+        "summary": "Présenter le repère et les trois équations des droites d indice 1, d indice 2 et d indice 3 que l'on va représenter graphiquement.",
+        "support_visuel_suggere": "draw 2drep",
+        "concepts_cles": [
+          "Équation de droite",
+          "Repère cartésien"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Deux points suffisent pour définir une droite",
+        "summary": "Rappeler le postulat d'Euclide selon lequel par deux points distincts passe une unique droite, tout en conseillant un troisième point de vérification en devoir maison.",
+        "support_visuel_suggere": "draw line + draw circle + mouse move",
+        "concepts_cles": [
+          "Postulat d'Euclide",
+          "Point de vérification"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Tracer la droite d indice 1 d'équation y égale 2 x plus 3",
+        "summary": "Placer le premier point gratuit sur l'axe des ordonnées en 3, tester x égale 4 puis x égale 2 pour illustrer le choix d'une valeur adaptée au repère, puis retenir x égale moins 2 donnant y égale moins 1 et tracer d indice 1.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + draw circle",
+        "concepts_cles": [
+          "Ordonnée à l'origine",
+          "Choix judicieux d'abscisse",
+          "Substitution dans l'équation"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Formalisation : Les trois familles d'équations de droites",
+        "summary": "Structurer les trois cas rencontrés dans le plan : équation réduite y égale a x plus b pour une droite oblique, y égale constante pour une droite horizontale et x égale constante pour une droite verticale.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Équation réduite",
+          "Coefficient directeur",
+          "Droites parallèles aux axes"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Tracé pas à pas des droites particulières d indice 2 et d indice 3",
+        "summary": "Placer des points d'ordonnée constante 4 pour tracer la droite horizontale d indice 2 d'équation y égale 4, puis des points d'abscisse constante 3 pour tracer la droite verticale d indice 3 d'équation x égale 3.",
+        "support_visuel_suggere": "draw 2drep + draw line + draw circle",
+        "concepts_cles": [
+          "Droite horizontale y égale 4",
+          "Droite verticale x égale 3",
+          "Alignement de points"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Confondre droite horizontale et droite verticale",
+        "summary": "Démonter la confusion très répandue entre y égale 4 et x égale 3 en rappelant la méthode infaillible de placer deux points concrets.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + mouse move",
+        "concepts_cles": [
+          "Inversion horizontal et vertical",
+          "Vérification par deux points"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Réflexes pour tracer toute droite sans erreur",
+        "summary": "Récapituler la méthode complète de tracé d'une droite oblique, horizontale ou verticale dans un repère.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Méthode des deux points",
+          "Synthèse des trois cas"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:12+00:00"
+  "raw_word_count": 841,
+  "clean_word_count": 1248,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à représenter graphiquement une droite définie à partir de son équation. Traçons à droite un repère cartésien gradué : dans cet exercice, on nous donne trois droites, notées d indice 1, d indice 2 et d indice 3, chacune définie par son équation, et notre objectif est de tracer précisément chacune de ces trois droites dans ce repère.\n\nAvant de commencer le moindre calcul, rappelons un résultat de géométrie fondamental, connu depuis Euclide : par deux points distincts ne passe qu'une et une seule droite. Dessinons deux points sur le tableau et relions-les par une unique ligne droite. Qu'est-ce que cette propriété implique concrètement pour notre exercice ? Elle signifie que, pour tracer une droite, nous n'avons besoin que de deux points ! Bien sûr, on peut toujours calculer un troisième point pour vérifier que nos trois points sont parfaitement alignés. Nous nous contenterons ici de deux points par droite, mais je te conseille vivement d'utiliser ce troisième point de contrôle lorsque tu as le temps, par exemple dans un devoir maison, afin de t'assurer que ton tracé est parfaitement juste.\n\nCommençons tout de suite par un exemple concret avec la première droite, d indice 1, dont l'équation est y égale 2 x plus 3. Dans une écriture de la forme y égale a x plus b, le nombre a est le coefficient directeur et le nombre b est l'ordonnée à l'origine. Or cette ordonnée à l'origine, ici égale à 3, va nous offrir presque gratuitement notre tout premier point ! Dire que 3 est l'ordonnée à l'origine de d indice 1 signifie que la droite d indice 1 coupe l'axe des ordonnées exactement au point d'ordonnée 3. Plaçons immédiatement ce premier point de coordonnées 0 point-virgule 3 sur l'axe vertical de notre repère.\n\nIl nous reste maintenant à trouver un deuxième point de la droite d indice 1. Pour cela, on pourrait utiliser le coefficient directeur, mais nous allons ici exploiter directement l'équation de la droite : il suffit de choisir une valeur de x, de la remplacer dans l'expression 2 x plus 3, et de calculer le y correspondant. Le couple de coordonnées x point-virgule y ainsi obtenu vérifie nécessairement l'équation, donc le point se trouve obligatoirement sur la droite d indice 1. En théorie, on peut choisir vraiment n'importe quelle valeur de x. Testons par exemple x égale 4 : en remplaçant x par 4, on écrit y égale 2 multiplié par 4 plus 3, ce qui donne 8 plus 3, donc y égale 11. Regardons notre repère à droite : pour x égale 4 et y égale 11, le point sort complètement du tableau, et il sortirait sans doute aussi de ta feuille ! La valeur 4 est donc un peu trop grande. Essayons alors x égale 2 : on calcule y égale 2 multiplié par 2 plus 3, soit 4 plus 3, ce qui donne 7. Le point de coordonnées 2 point-virgule 7 est encore un peu haut et empiète sur le haut du tableau. Ces deux essais te montrent bien que toute valeur est mathématiquement valable, mais qu'il est malin de choisir une valeur qui tombe confortablement dans notre repère. Essayons une valeur négative, et c'est celle-ci que nous allons garder : choisissons x égale moins 2. Remplaçons dans l'équation : y égale 2 multiplié par moins 2, plus 3. Calculons étape par étape : 2 fois moins 2 donne moins 4, et moins 4 plus 3 donne moins 1. Nous trouvons donc y égale moins 1, ce qui signifie que le point de coordonnées moins 2 point-virgule moins 1 appartient à la droite d indice 1. Plaçons ce deuxième point dans le repère à l'abscisse moins 2 et à l'ordonnée moins 1. Comme par deux points passe une unique droite, traçons la droite reliant nos deux points et inscrivons son nom d indice 1 le long du tracé.\n\nÀ partir de cet exemple concret, formalisons les trois types d'équations de droites que tu rencontreras dans le plan. Premièrement, une équation de la forme y égale a x plus b définit une droite non verticale de coefficient directeur a et d'ordonnée à l'origine b, passant toujours par le point de coordonnées 0 point-virgule b. Deuxièmement, une équation sans x de la forme y égale constante définit une droite horizontale, parallèle à l'axe des abscisses. Troisièmement, une équation sans y de la forme x égale constante définit une droite verticale, parallèle à l'axe des ordonnées.\n\nAppliquons maintenant cela pas à pas à nos deux autres droites, dont les équations sont particulières et ne demandent presque aucun calcul. Observons la droite d indice 2, d'équation y égale 4. Remarque qu'il n'y a pas de x dans cette équation : autrement dit, l'ordonnée y ne dépend pas de x. Pour n'importe quelle valeur de x, nous avons toujours y égale 4 ! Plaçons concrètement plusieurs points dans notre repère pour bien le visualiser : pour x égale 3, on a y égale 4 ; pour x égale 2, on a encore y égale 4 ; pour x égale 4, on a toujours y égale 4. Tous ces points se situent à la même hauteur 4 ! La droite d indice 2 est donc la droite horizontale qui passe par le point d'ordonnée 4 sur l'axe vertical. Traçons cette droite horizontale et notons son nom d indice 2.\n\nPassons enfin à la droite d indice 3, d'équation x égale 3. C'est exactement le même principe, sans calcul compliqué : quoi qu'il arrive, pour n'importe quelle valeur de y, l'abscisse x sera toujours égale à 3. Plaçons quelques points sur le repère pour le vérifier : pour y égale 1, on a x égale 3 ; pour y égale moins 2, on a aussi x égale 3 ; pour y égale 0, encore x égale 3 ; et pour y égale 5, toujours x égale 3. Tous ces points s'alignent verticalement au-dessus et au-dessous de l'abscisse 3. On en déduit que la droite d indice 3 est la droite verticale qui passe par le point d'abscisse 3 sur l'axe des abscisses. Traçons cette droite verticale et marquons son nom d indice 3.\n\nArrêtons-nous un instant sur l'erreur la plus fréquente de ce chapitre. Face aux équations particulières, on pourrait croire que la droite d'équation y égale 4 est verticale parce que l'axe des y est vertical, et que la droite d'équation x égale 3 est horizontale parce que l'axe des x est horizontal, mais en réalité c'est exactement l'inverse ! Lorsque y reste fixé à 4, tous les points sont à la même hauteur et forment une droite horizontale ; lorsque x reste fixé à 3, tous les points ont la même abscisse et forment une droite verticale. Dès que tu as un doute, teste simplement deux ou trois points comme nous venons de le faire : tu ne te tromperas jamais.\n\nEn synthèse, pour tracer toute droite à partir de son équation, rappelle-toi que deux points bien placés dans le repère suffisent, avec un troisième point en bonus pour vérifier ton travail. Pour une équation y égale a x plus b, commence par l'ordonnée à l'origine b sur l'axe vertical, puis calcule un second point en choisissant une valeur de x adaptée à ta grille. Enfin, retiens que y égale constante donne une droite horizontale, tandis que x égale constante donne une droite verticale. Bravo pour ton travail et à bientôt pour un prochain cours !",
+  "created_at": "2026-12-13T16:54:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:07:53+00:00",
+  "certification_notes": "Certified Wave 1A: full teacher pedagogy preserved (1248w vs 841w raw, Euclid + d1/d2/d3 + all test points), 0 phonetic/LaTeX/Markdown/noise leaks, 13 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

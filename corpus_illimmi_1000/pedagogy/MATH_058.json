@@ -1,0 +1,126 @@
+{
+  "id": "MATH_058",
+  "title": "Méthode pas à pas : Comment résoudre un problème de Résolution d'inéquations et tableaux de signes",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Comprendre et maîtriser la résolution d'une inéquation du second degré en la ramenant à zéro, en calculant le discriminant delta et les racines d'un trinôme, en dressant son tableau de signes à l'aide de la parabole, puis en concluant par une réunion d'intervalles.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "AEL4qKKNvp8",
+  "youtube_url": "https://www.youtube.com/watch?v=AEL4qKKNvp8",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Solving an inequality by studying the sign of a trinomial - First",
+  "layer1_plan": {
+    "subject": "Résolution d'une inéquation du second degré par étude du signe d'un trinôme",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 636,
+    "concepts_cles": [
+      "inéquation du second degré",
+      "trinôme réduit",
+      "discriminant delta",
+      "racines d'un trinôme",
+      "parabole",
+      "tableau de signes",
+      "réunion d'intervalles ouverts"
+    ],
+    "ton": "pédagogique, rigoureux, progressif et bienveillant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi ramener une inéquation du second degré à zéro ?",
+        "summary": "Présentation de l'inéquation -2x^2 + 6x + 6 < x^2 - 3 et explication de la nécessité de tout regrouper à gauche pour étudier le signe d'un trinôme.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "inéquation du second degré",
+          "comparaison à zéro",
+          "signe d'un trinôme"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Trinôme du second degré, discriminant et parabole",
+        "summary": "Rappel visuel sur la forme réduite a x^2 + b x + c, le rôle du discriminant delta pour trouver les racines et le lien entre le signe de a et l'orientation de la parabole.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc",
+        "concepts_cles": [
+          "coefficients a, b et c",
+          "discriminant delta",
+          "orientation d'une parabole"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Réduction du trinôme, calcul de delta et des racines",
+        "summary": "Passage à -3x^2 + 6x + 9 < 0, calcul détaillé de delta = 144 > 0 avec la règle des signes, puis calcul des deux racines x1 = -1 et x2 = 3.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "réduction algébrique",
+          "discriminant égal à 144",
+          "racines moins 1 et 3"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Propriété formelle : Signe d'un trinôme possédant deux racines distinctes",
+        "summary": "Énoncé rigoureux de la règle du signe d'un trinôme : signe de a à l'extérieur des racines et signe opposé à a entre les racines, justifié par l'allure de la parabole.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "règle du signe d'un trinôme",
+          "signe de a à l'extérieur des racines",
+          "changement de signe aux racines"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas : Parabole en colline, tableau de signes et solutions",
+        "summary": "Tracé de la parabole tournée vers le bas passant par -1 et 3, remplissage du tableau de signes (-, 0, +, 0, -) et lecture de l'ensemble solution avec crochets ouverts.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + draw line + mouse move",
+        "concepts_cles": [
+          "parabole en forme de colline",
+          "tableau de signes du trinôme",
+          "inégalité stricte",
+          "réunion d'intervalles ouverts"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Oublier de comparer à zéro ou fermer les crochets",
+        "summary": "Déconstruction de trois pièges classiques : calculer delta avant d'avoir tout ramené à zéro, se tromper de signe dans moins 4 fois a fois c, et inclure les racines malgré l'inégalité stricte.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "piège du membre non nul",
+          "erreur de signe dans delta",
+          "exclusion des racines"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les quatre réflexes pour toute inéquation du second degré",
+        "summary": "Récapitulatif méthodologique complet et confirmation de l'ensemble des solutions S = ]-inf ; -1[ U ]3 ; +inf[.",
+        "support_visuel_suggere": "draw path + draw line",
+        "concepts_cles": [
+          "méthode en quatre étapes",
+          "vérification graphique",
+          "ensemble des solutions"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 441,
+  "clean_word_count": 1590,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours où tu vas apprendre à résoudre une inéquation du second degré en étudiant le signe d'un trinôme. Regardons l'inéquation que nous souhaitons résoudre aujourd'hui : moins 2 x au carré plus 6 x plus 6 strictement inférieur à x au carré moins 3. Traçons une flèche sous chacun des deux membres pour bien observer la situation : nous avons des termes en x au carré de part et d'autre du symbole d'inégalité ! Nous n'avons donc pas encore un unique trinôme comparé à zéro. Pour pouvoir étudier un signe à l'aide d'un tableau de signes, notre tout premier objectif sera de tout ramener à gauche du symbole d'inégalité afin d'obtenir un trinôme réduit comparé à zéro.\n\nAvant de nous lancer dans les calculs, faisons un rapide rappel visuel sur l'outil du trinôme du second degré. Traçons à droite un repère cartésien avec une courbe en forme de parabole. Un trinôme réduit s'écrit sous la forme a x au carré plus b x plus c, avec un coefficient a différent de zéro. Pour savoir où cette parabole coupe l'axe des abscisses, c'est-à-dire pour trouver les racines du trinôme, on calcule son discriminant delta, défini par b au carré moins 4 fois a fois c. Lorsque delta est strictement positif, le trinôme possède deux racines distinctes et change de signe à chaque traversée de l'axe des abscisses.\n\nPassons maintenant à notre exemple concret et avançons étape par étape. Écrivons notre inéquation de départ au tableau : moins 2 x au carré plus 6 x plus 6 strictement inférieur à x au carré moins 3. Traçons deux flèches courbes pour déplacer les termes du membre de droite vers le membre de gauche en changeant leur signe : x au carré devient moins x au carré, et moins 3 devient plus 3. Cela nous donne : moins 2 x au carré plus 6 x plus 6 moins x au carré plus 3 strictement inférieur à zéro. Réduisons maintenant le membre de gauche en regroupant les termes de même nature : moins 2 x au carré moins x au carré fait moins 3 x au carré ; le terme en x reste plus 6 x ; et 6 plus 3 nous donne plus 9. Nous obtenons ainsi l'inéquation équivalente : moins 3 x au carré plus 6 x plus 9 strictement inférieur à zéro ! Nous voulons donc savoir quand le trinôme moins 3 x au carré plus 6 x plus 9 est strictement négatif. Identifions bien ses trois coefficients : a égale moins 3, b égale 6 et c égale 9. Calculons d'abord le discriminant delta afin de déterminer les racines de ce trinôme. Par formule, delta égale b au carré moins 4 fois a fois c, soit 6 au carré moins 4 multiplié par moins 3 multiplié par 9. Faisons très attention au signe du second produit : moins 4 multiplié par moins 3 donne plus 12, car moins multiplié par moins donne plus ! Ensuite, 12 multiplié par 9 vaut 108. Or 6 au carré vaut 36, donc delta égale 36 plus 108, ce qui nous donne exactement 144. Comme notre discriminant vaut 144 et est strictement positif, notre trinôme possède deux racines réelles distinctes, que nous notons x indice 1 et x indice 2. Remarquons que 144 est un carré parfait : la racine carrée de 144 vaut 12. Calculons maintenant les deux racines. La première racine, x indice 1, est donnée par la formule moins b plus racine carrée de delta, le tout divisé par 2 fois a. En remplaçant par nos valeurs, nous obtenons moins 6 plus racine carrée de 144, le tout divisé par 2 multiplié par moins 3, c'est-à-dire moins 6 plus 12 divisé par moins 6. Au numérateur, moins 6 plus 12 vaut 6, et 6 divisé par moins 6 donne exactement moins 1 ! Calculons de la même manière la seconde racine, x indice 2, donnée par moins b moins racine carrée de delta, le tout divisé par 2 fois a. Cela nous donne moins 6 moins racine carrée de 144, le tout divisé par 2 multiplié par moins 3, soit moins 6 moins 12 divisé par moins 6. Au numérateur, moins 6 moins 12 vaut moins 18, et moins 18 divisé par moins 6 donne exactement 3 ! Notre trinôme s'annule donc en deux valeurs précises : moins 1 et 3.\n\nÉnonçons maintenant la propriété rigoureuse qui permet de connaître immédiatement le signe d'un trinôme du second degré possédant deux racines distinctes. Géométriquement, la représentation graphique d'un trinôme a x au carré plus b x plus c est une parabole dont l'orientation dépend uniquement du signe du coefficient a. Si a est positif, la parabole est tournée vers le haut, en forme de vallée : le trinôme est positif à l'extérieur des racines et négatif entre les racines. À l'inverse, si a est négatif, la parabole est tournée vers le bas, en forme de colline : le trinôme est négatif à l'extérieur des racines et positif entre les racines. En résumé, un trinôme du second degré possédant deux racines distinctes est toujours du signe de a à l'extérieur des racines, et du signe contraire à celui de a entre ses deux racines.\n\nDécomposons maintenant la fin de la résolution en reliant le dessin de la parabole et le tableau de signes. Traçons à droite un repère et dessinons la parabole associée à notre trinôme moins 3 x au carré plus 6 x plus 9. Ici, le coefficient a vaut moins 3, qui est un nombre négatif : notre parabole a donc une forme de colline tournée vers le bas, qui traverse l'axe horizontal en moins 1 puis en 3. Traçons juste à côté notre tableau de signes sur deux lignes : sur la première ligne, plaçons la variable x allant de moins l'infini à plus l'infini, avec nos deux racines rangées dans l'ordre croissant, d'abord moins 1 puis 3. Sur la seconde ligne, écrivons notre trinôme moins 3 x au carré plus 6 x plus 9, avec un zéro sous moins 1 et un zéro sous 3, puisque le trinôme s'annule en ces deux racines et va y changer de signe. Suivons maintenant le tracé de la parabole de gauche à droite pour remplir les trois cases du tableau. En venant de moins l'infini jusqu'à la première racine moins 1, la courbe se situe en dessous de l'axe des abscisses : le trinôme est donc négatif, nous inscrivons le signe moins dans la première colonne. Entre les deux racines, entre moins 1 et 3, la parabole passe au-dessus de l'axe pour former le sommet de la colline : le trinôme est donc positif, nous inscrivons le signe plus dans la deuxième colonne. Enfin, après la racine 3 et jusqu'à plus l'infini, la courbe redescend sous l'axe des abscisses : le trinôme redevient négatif, nous inscrivons le signe moins dans la troisième colonne. Relisons à présent notre inéquation réduite : nous cherchons quand le trinôme moins 3 x au carré plus 6 x plus 9 est strictement inférieur à zéro, c'est-à-dire strictement négatif. Observons la dernière ligne du tableau : les signes moins se trouvent dans deux zones, d'abord de moins l'infini jusqu'à moins 1, puis de 3 jusqu'à plus l'infini. Vérifions avec soin le sens des crochets ! L'inégalité est stricte, strictement inférieur à zéro : le trinôme n'a donc pas le droit d'être égal à zéro. Par conséquent, nous excluons la racine moins 1 avec un crochet ouvert, et pour la même raison nous excluons la racine 3 avec un crochet ouvert. Quant à moins l'infini et plus l'infini, leurs crochets sont toujours ouverts. L'ensemble des solutions, noté grand S, s'écrit donc comme la réunion de deux intervalles ouverts : crochet ouvert moins l'infini point-virgule moins 1 crochet ouvert, union crochet ouvert 3 point-virgule plus l'infini crochet ouvert.\n\nPrenons un instant pour repérer les erreurs fréquentes qui coûtent cher le jour du devoir. Traçons une flèche d'alerte vers l'étape initiale et vers les crochets finaux. Premièrement, on pourrait croire que l'on peut calculer tout de suite le discriminant delta du membre de gauche moins 2 x au carré plus 6 x plus 6 sans toucher au membre de droite ; mais en réalité, un tableau de signes ne fonctionne que lorsqu'on compare une expression à zéro, il faut donc impérativement tout ramener d'un seul côté avant de calculer delta ! Deuxièmement, lors du calcul de moins 4 multiplié par a multiplié par c, beaucoup d'élèves oublient le signe moins devant a égale moins 3 et soustraient 108 au lieu de l'ajouter : garde toujours le réflexe de la règle des signes, moins par moins donne plus. Enfin, surveille toujours le caractère strict ou large de l'inégalité afin de ne jamais fermer les crochets sur les racines lorsque l'inégalité est stricte.\n\nEn synthèse, retenons les quatre réflexes incontournables pour résoudre n'importe quelle inéquation du second degré. Surlignons ces quatre étapes sur notre récapitulatif : d'abord, tout ramener dans un seul membre pour obtenir un trinôme réduit comparé à zéro ; ensuite, calculer le discriminant delta et les racines éventuelles ; puis, dresser le tableau de signes en t'appuyant mentalement sur l'allure de la parabole, vallée si a est positif ou colline si a est négatif ; enfin, lire les intervalles correspondant au signe demandé en choisissant rigoureusement des crochets ouverts ou fermés. Ici, les solutions de notre inéquation forment exactement la réunion de l'intervalle ouvert moins l'infini point-virgule moins 1 et de l'intervalle ouvert 3 point-virgule plus l'infini.",
+  "created_at": "2026-12-13T17:40:21+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:45:30+00:00",
+  "certification_notes": "Certified Wave 2A: full teacher pedagogy preserved (1590w vs 441w raw, -2x^2+6x+6<x^2-3 -> delta=144 -> roots -1,3 -> hill parabola + open union), 0 phonetic/LaTeX/Markdown/noise leaks, 13 visual anchors, 7-section layer1_plan (1/7 text), concrete example before property, explicit erreur_frequente."
+}

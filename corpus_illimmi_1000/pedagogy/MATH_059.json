@@ -1,0 +1,119 @@
+{
+  "id": "MATH_059",
+  "title": "Exemple guidé et calcul détaillé : Résolution d'inéquations et tableaux de signes en pratique",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Modéliser un problème concret de comparaison de tarifs par une inéquation du premier degré (choix de l'inconnue, traduction algébrique, résolution en conservant le sens de l'inégalité lors de la division par un nombre positif, et interprétation concrète à l'entier supérieur).",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "UVuBIhV7m0Y",
+  "youtube_url": "https://www.youtube.com/watch?v=UVuBIhV7m0Y",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Solving a problem using an inequality - Year 10",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 600,
+    "concepts_cles": [
+      "Mise en inéquation",
+      "Choix de l'inconnue",
+      "Comparaison de tarifs",
+      "Résolution d'inéquation du premier degré",
+      "Division par un nombre positif",
+      "Interprétation entière d'une solution"
+    ],
+    "ton": "clair, concret et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Comparer deux tarifs d'une salle de spectacle",
+        "summary": "Présenter les deux formules tarifaires de la salle de spectacle (abonnement annuel à 35 euros ou ticket à l'unité à 6 euros 50) et poser la question concrète du seuil de rentabilité.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Tarif forfaitaire",
+          "Tarif proportionnel"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exploration concrète sur quelques nombres de spectacles",
+        "summary": "Comparer concrètement les deux tarifs pour 1, 2, 7 et 15 spectacles afin de ressentir intuitivement le basculement avant de formaliser l'inéquation.",
+        "support_visuel_suggere": "draw 2drep + draw line + draw circle",
+        "concepts_cles": [
+          "Test numérique concret",
+          "Seuil de rentabilité"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Méthode générale de mise en inéquation d'un problème",
+        "summary": "Formaliser les quatre étapes rigoureuses : désigner l'inconnue x, traduire l'énoncé en inéquation, résoudre algébriquement en veillant au sens de l'inégalité, et conclure concrètement.",
+        "support_visuel_suggere": "draw arrow + draw path",
+        "concepts_cles": [
+          "Inconnue x",
+          "Traduction algébrique",
+          "Sens d'une inégalité"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Exprimer les deux tarifs en fonction de x et poser l'inéquation",
+        "summary": "Construire pas à pas l'expression 6 virgule 5 x pour le tarif sans abonnement à partir de 2, 3 et 7 spectacles, simplifier le zéro monétaire, puis traduire plus avantageux par 6 virgule 5 x supérieur ou égal à 35.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Expression en fonction de x",
+          "Inéquation 6 virgule 5 x supérieur ou égal à 35"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Résoudre l'inéquation et interpréter la valeur approchée 5 virgule 4",
+        "summary": "Diviser les deux membres par le nombre positif 6 virgule 5 pour obtenir x supérieur ou égal à 35 sur 6 virgule 5 soit environ 5 virgule 4, puis en déduire le premier entier qui convient, soit 6 entrées.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Isolation de l'inconnue",
+          "Valeur approchée décimale",
+          "Passage au premier entier supérieur"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Arrondir 5 virgule 4 à 5 ou oublier le signe du diviseur",
+        "summary": "Démonter le piège classique de l'arrondi naïf à 5 entrées (qui ne coûte que 32 euros 50) et rappeler la règle du signe lors de la division d'une inéquation.",
+        "support_visuel_suggere": "draw line + draw circle + mouse move",
+        "concepts_cles": [
+          "Piège de l'arrondi naïf",
+          "Règle du signe du diviseur"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les quatre réflexes de modélisation par inéquation",
+        "summary": "Récapituler la démarche complète depuis l'énoncé concret jusqu'à la phrase réponse contextualisée.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Démarche en quatre étapes",
+          "Conclusion contextualisée"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 1203,
+  "clean_word_count": 1443,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à résoudre un problème concret de la vie courante à l'aide d'une inéquation. Regardons ensemble la situation qui nous est proposée : une salle de spectacle affiche deux formules tarifaires différentes pour la saison. Traçons deux colonnes côte à côte au tableau pour bien comparer ces deux options.\n\nDans la première colonne, l'option avec abonnement : tu prends un abonnement au début de l'année qui coûte 35 euros pour toute l'année, et ensuite tu peux aller voir autant de spectacles que tu veux sans rien payer de plus. Prenons des exemples concrets : si tu vas voir 7 spectacles dans l'année, tu paies 35 euros. Si tu vas voir 15 spectacles, tu paies toujours 35 euros. Et si finalement tu ne vas voir aucun spectacle, tant pis, tu as tout de même payé tes 35 euros. Dans la seconde colonne, l'option sans abonnement : tu ne prends pas d'abonnement et tu paies ton ticket à l'entrée à chaque fois, au tarif de 6 euros 50 par spectacle. Si tu vas voir un seul spectacle, tu paies 6 euros 50. Si tu vas voir deux spectacles, tu paies le double, c'est-à-dire 2 fois 6 euros 50, soit 13 euros. Traçons à droite un petit graphique comparatif : la courbe de l'abonnement reste horizontale à 35 euros, tandis que le prix au ticket grimpe régulièrement à chaque nouvelle entrée.\n\nObservons tout de suite ce qui se passe concrètement avant de lancer le moindre calcul algébrique. Si tu ne vas voir qu'un seul spectacle dans l'année, tu comprends immédiatement que l'abonnement n'est pas du tout avantageux : payer 35 euros pour un seul spectacle au lieu de 6 euros 50 revient beaucoup trop cher. À l'inverse, si tu vas voir 15 spectacles, l'abonnement est largement gagnant. La question naturelle que l'on se pose est donc la suivante : à partir de combien d'entrées devient-il plus avantageux de choisir l'abonnement plutôt que de payer au ticket ? Est-ce à partir de 5 entrées ? De 10 entrées ? Pour répondre avec une certitude absolue, nous allons mettre ce problème en inéquation.\n\nFormalisons d'abord les quatre grandes étapes de cette méthode, qui fonctionne pour tous les problèmes de ce type. Première étape : désigner clairement une inconnue, qui représente exactement la grandeur que l'on cherche. Deuxième étape : traduire l'énoncé en langage mathématique en exprimant chaque tarif en fonction de cette inconnue, puis en écrivant l'inéquation qui traduit la condition de l'énoncé. Troisième étape : résoudre algébriquement cette inéquation en respectant les règles sur le sens des inégalités. Quatrième étape : interpréter le résultat mathématique pour formuler une conclusion concrète adaptée au problème.\n\nAppliquons maintenant cette méthode pas à pas, en commençant par le choix de l'inconnue. Que cherchons-nous dans notre problème ? Relisons la question : à partir de combien d'entrées est-il plus avantageux de choisir l'abonnement ? Ce que nous cherchons, c'est le nombre d'entrées. Nous allons donc appeler x le nombre d'entrées. À partir du moment où x est clairement défini, nous pouvons utiliser toutes les techniques du calcul littéral pour traduire nos deux tarifs en fonction de x.\n\nCommençons par exprimer le prix à payer sans abonnement pour x spectacles. Testons d'abord sur quelques valeurs numériques pour que la formule saute aux yeux. Pour 2 spectacles, on paie 6 euros 50 multiplié par 2. Pour 3 spectacles, on paie naturellement 6 euros 50 multiplié par 3. Pour 7 spectacles, on paie 6 euros 50 multiplié par 7. Dans le cas général, pour x spectacles, c'est exactement la même règle : on paie 6 euros 50 multiplié par x. Petite simplification très utile pour le calcul : dans 6 euros 50, le zéro final est là parce qu'il s'agit d'une écriture monétaire en centimes, mais dans nos calculs algébriques ce zéro est inutile ; nous écrivons donc tout simplement 6 virgule 5 x. Quant au tarif avec abonnement, il est encore plus simple : quel que soit le nombre d'entrées x, il reste égal à 35.\n\nRevenons maintenant à l'énoncé pour poser l'inéquation. On nous demande à partir de combien d'entrées il est plus avantageux de choisir l'abonnement. Mathématiquement, qu'est-ce que signifie plus avantageux ? Cela signifie que l'abonnement est moins cher que le tarif sans abonnement ! Autrement dit, le prix de l'abonnement, 35, doit être plus petit que le prix sans abonnement, 6 virgule 5 x. Dessinons deux flèches au tableau pour montrer les deux manières équivalentes d'écrire cette comparaison : dire que 35 est inférieur ou égal à 6 virgule 5 x revient exactement au même que dire, en lisant dans l'autre sens, que 6 virgule 5 x est supérieur ou égal à 35. Nous tenons notre inéquation : 6 virgule 5 x supérieur ou égal à 35.\n\nPassons à la résolution de cette inéquation pour isoler x. Nous voulons nous débarrasser du nombre 6 virgule 5 qui multiplie x. Pour neutraliser une multiplication par 6 virgule 5, il suffit de diviser par 6 virgule 5 ! Mais attention à la règle fondamentale des inéquations : si je divise le membre de gauche par 6 virgule 5, je suis obligé de diviser également le membre de droite par 6 virgule 5, sinon l'inégalité n'est plus vraie. Pense-y intuitivement : si une somme est plus grande qu'une autre, alors sa moitié reste plus grande que la moitié de l'autre, son tiers reste plus grand que le tiers de l'autre, et en divisant des deux côtés par un même nombre strictement positif, l'ordre est parfaitement conservé. Ici, 6 virgule 5 est bien un nombre strictement positif, donc aucun problème : le sens de l'inégalité ne change pas ! À gauche, les deux 6 virgule 5 se simplifient, et il nous reste : x supérieur ou égal à 35 divisé par 6 virgule 5.\n\nCherchons maintenant la valeur de ce quotient 35 divisé par 6 virgule 5. Est-ce un nombre entier ou un nombre décimal ? Calculons-le à la calculatrice : on obtient un nombre dont l'écriture décimale ne s'arrête pas, environ 5 virgule 3 8 4 et la suite de décimales, que nous approchons par environ 5 virgule 4. Ce n'est pas un nombre entier, ce qui nous oblige à réfléchir attentivement au sens concret de ce résultat. Traçons une petite droite graduée au tableau et plaçons les entiers 5 et 6, puis le point d'abscisse 5 virgule 4 entre les deux. Notre inéquation indique que x doit être supérieur ou égal à environ 5 virgule 4. Or que représente x ? C'est le nombre d'entrées dans la salle de spectacle ! On ne peut évidemment pas acheter 5 virgule 4 entrées : le nombre d'entrées est obligatoirement un nombre entier. Dire que x doit être supérieur ou égal à 5 virgule 4 signifie qu'il faut 5 entrées et un peu plus. Donc 5 entrées ne conviennent pas ! Vérifions-le en une seconde : 5 fois 6 euros 50 donne 32 euros 50, ce qui reste inférieur à 35 euros. En revanche, dès 6 entrées, 6 fois 6 euros 50 donne 39 euros, ce qui dépasse le prix de l'abonnement ! Le premier entier supérieur à 5 virgule 4 est donc 6.\n\nDistinguons bien les deux conclusions : la conclusion mathématique de l'inéquation est x supérieur ou égal à 35 divisé par 6 virgule 5, soit environ 5 virgule 4, tandis que la conclusion concrète de notre problème est x supérieur ou égal à 6. On peut donc rédiger la phrase réponse : à partir de 6 entrées, il est plus avantageux de choisir l'abonnement.\n\nArrêtons-nous sur deux erreurs fréquentes à éviter en contrôle. Premièrement, en trouvant x supérieur ou égal à environ 5 virgule 4, on pourrait croire qu'il faut arrondir 5 virgule 4 à l'entier le plus proche et répondre 5 entrées, mais en réalité 5 est inférieur à 5 virgule 4 et ne vérifie pas l'inégalité : il faut impérativement passer à l'entier immédiatement supérieur, soit 6 entrées. Deuxièmement, lors de la division des deux membres d'une inéquation, on pourrait oublier de vérifier le signe du diviseur : ici 6 virgule 5 est positif donc le sens reste identique, mais en réalité si l'on divisait par un nombre négatif, il faudrait inverser le sens de l'inégalité.\n\nEn synthèse, face à tout problème concret à résoudre par inéquation, garde toujours ces quatre réflexes dans l'ordre : nomme précisément l'inconnue x, exprime chaque grandeur en fonction de x pour écrire l'inéquation, résous-la en surveillant le signe du diviseur, puis reviens toujours au contexte réel pour donner une réponse entière et sensée. Bravo pour ton attention et à très vite pour la suite !",
+  "created_at": "2026-12-13T17:46:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:00:27+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1443w vs 1203w raw, theater subscription 35 EUR vs 6.50 EUR/ticket -> 6 entries), 0 phonetic/LaTeX/Markdown/noise leaks, 7 visual anchors, 7-section layer1_plan (1/7 text), concrete exploration before method, explicit erreur_frequente."
+}

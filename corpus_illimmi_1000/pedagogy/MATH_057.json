@@ -1,0 +1,121 @@
+{
+  "id": "MATH_057",
+  "title": "Résoudre une équation du premier degré avec parenthèses et distributivité — Méthode pas à pas",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Algèbre & Équations",
+  "pedagogical_target": "Comprendre ce que signifie résoudre une équation, maîtriser la suppression des parenthèses (simple distributivité et signe moins devant une parenthèse), regrouper les termes en x et les constantes, puis isoler x et simplifier la solution.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "6gW4rXWr3fY",
+  "youtube_url": "https://www.youtube.com/watch?v=6gW4rXWr3fY",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Solve an equation - Second",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Algèbre & Équations",
+    "duration_target": 635,
+    "concepts_cles": [
+      "Équation du premier degré",
+      "Simple distributivité",
+      "Signe moins devant une parenthèse",
+      "Isolement de l'inconnue x",
+      "Réduction des membres",
+      "Simplification de fraction",
+      "Vérification d'une solution"
+    ],
+    "ton": "bienveillant, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : L'équation 3(x - 5) = 2 - (x + 3) et l'objectif",
+        "summary": "Présentation de l'équation à résoudre au tableau et mise en lumière des deux membres encombrés de parenthèses qui empêchent d'isoler x immédiatement.",
+        "support_visuel_suggere": "draw polygone + draw arrow (encadrement visuel des deux membres et des parenthèses à libérer)",
+        "concepts_cles": [
+          "Équation du premier degré",
+          "Membres d'une égalité"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Distributivité simple et suppression de parenthèses",
+        "summary": "Rappel visuel de la formule de simple distributivité a(b + c) = ab + ac et de la règle de changement de signe devant une parenthèse précédée d'un signe moins.",
+        "support_visuel_suggere": "draw curve + draw arrow (flèches courbes de distributivité de a vers b et c, et du signe moins sur la parenthèse)",
+        "concepts_cles": [
+          "Simple distributivité",
+          "Signe moins devant une parenthèse"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Ce que signifie isoler x sur une balance",
+        "summary": "Visualisation concrète de la cible finale x = un nombre par analogie d'équilibre gauche-droite avant d'énoncer la méthode générale de résolution.",
+        "support_visuel_suggere": "draw line + draw polygone (schéma de séparation visuelle : tous les x à gauche du signe égal, tous les nombres à droite)",
+        "concepts_cles": [
+          "Isolement de l'inconnue",
+          "Équilibre des deux membres"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle et méthode en quatre étapes",
+        "summary": "Définition rigoureuse de la résolution d'une équation (trouver les valeurs de x vérifiant l'égalité) et présentation de la démarche structurée en quatre étapes.",
+        "support_visuel_suggere": "text (énoncé formel de la définition et liste structurée des 4 étapes de résolution)",
+        "concepts_cles": [
+          "Solution d'une équation",
+          "Méthode en 4 étapes"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas : Développement, regroupement et division",
+        "summary": "Résolution détaillée de 3(x - 5) = 2 - (x + 3) : développement en 3x - 15 = 2 - x - 3, regroupement avec contrôle des cinq termes, réduction à 4x = 14, division par 4, simplification en 7/2 et vérification.",
+        "support_visuel_suggere": "draw arrow + draw line + mouse move (flèches de transfert des termes avec changement de signe, contrôle des 5 termes et simplification 14/4 vers 7/2)",
+        "concepts_cles": [
+          "Suppression des parenthèses",
+          "Transposition avec changement de signe",
+          "Réduction et division",
+          "Simplification en fraction irréductible"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Le piège du 2 devant la parenthèse",
+        "summary": "Démontage des pièges classiques en seconde : croire que le 2 est en facteur dans 2 - (x + 3), oublier de distribuer le moins sur +3, ou oublier de changer de signe lors d'un transfert.",
+        "support_visuel_suggere": "draw arrow + draw circle (zoom d'alerte sur le signe moins entre 2 et la parenthèse x + 3)",
+        "concepts_cles": [
+          "Piège du faux facteur",
+          "Distribution du signe moins",
+          "Changement de signe"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les quatre réflexes pour ne plus rater une équation",
+        "summary": "Récapitulatif rapide des quatre étapes clés et de l'écriture finale de l'ensemble des solutions S = {7/2}.",
+        "support_visuel_suggere": "draw polygone + draw arrow (organigramme visuel en 4 étapes de la méthode)",
+        "concepts_cles": [
+          "Ensemble des solutions",
+          "Automatismes algébriques"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 719,
+  "clean_word_count": 1555,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas revoir en détail et consolider une méthode essentielle de tout le lycée : comment résoudre proprement une équation du premier degré contenant des parenthèses.\n\nÉcrivons à gauche l'équation que nous souhaitons résoudre aujourd'hui : 3 facteur de entre parenthèses x moins 5, égale 2 moins entre parenthèses x plus 3. Encadrons le membre de gauche et le membre de droite au tableau : tu remarques tout de suite que notre inconnue x apparaît des deux côtés du signe égal, et qu'elle est en plus enfermée dans des parenthèses.\n\nAvant de commencer les calculs, faisons un rapide rappel des deux outils algébriques qui vont nous libérer de ces parenthèses. Premier outil : la simple distributivité. Dessinons à droite deux flèches courbes au-dessus de l'expression a facteur de entre parenthèses b plus c : le facteur a multiplie d'abord b, puis il multiplie c, ce qui donne a fois b plus a fois c. Deuxième outil : lorsqu'une parenthèse est précédée d'un simple signe moins, comme moins entre parenthèses x plus 3, cela signifie que l'on distribue le signe moins sur chacun des termes à l'intérieur, ce qui change tous leurs signes.\n\nAvant d'énoncer la méthode générale, prenons un instant pour visualiser concrètement notre objectif. Que voulons-nous obtenir tout à la fin de notre calcul ? Nous voulons obtenir une écriture très simple : x égale un nombre, que nous ne connaissons pas encore. Cela paraît évident, mais c'est précisément cette image finale qui va guider toute notre stratégie ! Traçons à droite une ligne verticale sous le signe égal pour séparer deux zones bien nettes : à gauche, nous voulons uniquement x tout seul ; à droite, nous voulons uniquement un nombre. Regarde notre équation de départ : pour l'instant, nous sommes très loin de ce résultat ! Nous avons des x à gauche, des x à droite, des nombres à gauche, des nombres à droite, et tout est bloqué dans des parenthèses à cause des priorités opératoires.\n\nPosons maintenant la définition et la méthode formelles. Résoudre une équation, c'est trouver la valeur, ou les valeurs, de l'inconnue x telles que, si l'on remplace x par cette valeur dans l'égalité de départ, les deux membres soient rigoureusement égaux. Pour y parvenir avec une équation du premier degré, la méthode tient en quatre étapes claires : premièrement, on se débarrasse de toutes les parenthèses ; deuxièmement, on rassemble tous les termes en x à gauche du signe égal et tous les nombres seuls à droite ; troisièmement, on réduit chaque membre ; quatrièmement, on divise pour isoler x tout seul et on simplifie la fraction obtenue.\n\nAllons-y pas à pas sur notre équation : 3 facteur de entre parenthèses x moins 5, égale 2 moins entre parenthèses x plus 3.\n\nPremière étape : débarrassons-nous des parenthèses, car tant qu'elles sont là, tout est figé et nous ne pouvons rien déplacer. Regardons d'abord le membre de gauche : 3 facteur de entre parenthèses x moins 5. Appliquons la simple distributivité en traçant deux flèches courbes depuis le 3 vers x et vers moins 5. Concrètement, cela nous donne : 3 fois x, qui fait 3 x, puis plus 3 fois moins 5, ou encore moins 3 fois 5, qui fait moins 15. Le membre de gauche devient donc 3 x moins 15.\n\nRegardons maintenant très attentivement le membre de droite : 2 moins entre parenthèses x plus 3. Attention, prudence maximale ici ! Le nombre 2 qui est devant n'est absolument pas en facteur de la parenthèse x plus 3 ! Il en est séparé par un symbole moins, c'est une soustraction. Nous ne multiplions donc pas la parenthèse par 2 : nous recopions tranquillement le 2, puis nous distribuons uniquement le signe moins sur la parenthèse x plus 3. Cela donne 2, puis moins x, puis moins plus 3, c'est-à-dire moins 3. Notre équation s'écrit maintenant : 3 x moins 15 égale 2 moins x moins 3.\n\nSuper ! Notre expression ne contient plus aucune parenthèse. Nous allons désormais pouvoir faire des mouvements de part et d'autre du signe égal pour regrouper tous les x à gauche et tous les nombres à droite.\n\nCommençons par les termes en x : nous avons 3 x à gauche et moins x à droite. Le terme 3 x est déjà bien placé à gauche, nous le recopions tel quel. En revanche, le moins x situé à droite doit traverser le signe égal pour venir à gauche : traçons une flèche de transfert vers la gauche ! En changeant de membre, moins x change de signe et devient plus x. Nous écrivons donc 3 x plus x à gauche.\n\nPassons aux nombres sans x que nous voulons tous à droite du signe égal. Le nombre 2 est déjà bien placé à droite, nous le recopions. Le moins x n'est plus là puisqu'il est parti à gauche. Le nombre moins 3 est déjà bien placé à droite, nous le recopions. Mais attention, n'avons-nous rien oublié ? Si ! Regarde le moins 15 qui était à gauche et que nous n'avons pas encore recopié : où doit-il aller ? Il doit lui aussi passer de l'autre côté, à droite ! Traçons une flèche vers la droite : en passant de l'autre côté du signe égal, moins 15 change de signe et devient plus 15.\n\nFaisons un contrôle rapide terme par terme pour être certain de n'avoir rien oublié en route : nos cinq termes de départ sont tous bien là ! Le 3 x est resté à gauche, le moins 15 est passé à droite en devenant plus 15, le 2 est resté à droite, le moins x est passé à gauche en devenant plus x, et le moins 3 est resté à droite. Tout est vérifié : nous avons bien uniquement des x à gauche et uniquement des nombres à droite : 3 x plus x égale 2 moins 3 plus 15.\n\nTroisième étape : on réduit à gauche et on réduit à droite ! À gauche, 3 x plus x, c'est-à-dire 3 x plus 1 x, cela donne 4 x. À droite, calculons étape par étape : 2 moins 3 donne moins 1, et moins 1 plus 15 donne 14. Nous arrivons à l'équation toute simple : 4 x égale 14.\n\nQuatrième et dernière étape : isoler x ! Moi, je ne veux pas 4 x, je veux x tout seul. Comment passer de 4 x égale 14 à x égale un nombre ? Comme 4 multiplie x, cette multiplication à gauche devient une division par 4 à droite : x égale 14 divisé par 4. Tu peux aussi le comprendre très intuitivement : si 4 fois x vaut 14, alors x, qui est 4 fois plus petit que 4 x, vaut 14 divisé par 4.\n\nAttention, ne laissons pas notre résultat sous la forme 14 sur 4 ! En mathématiques, on simplifie toujours une fraction au maximum. Ici, 14 et 4 sont tous les deux pairs, donc divisibles par 2 : 14 divisé par 2 donne 7, et 4 divisé par 2 donne 2. Nous obtenons donc x égale 7 demis.\n\nVérifions en deux secondes que 7 demis vérifie bien notre égalité de départ ! À gauche, 7 demis moins 5 fait 7 demis moins 10 demis, soit moins 3 demis, et 3 fois moins 3 demis donne moins 9 demis. À droite, 7 demis plus 3 fait 7 demis plus 6 demis, soit 13 demis, et 2 moins 13 demis fait 4 demis moins 13 demis, soit moins 9 demis également ! Les deux membres sont rigoureusement égaux : notre solution est validée à cent pour cent. Nous concluons en écrivant l'ensemble des solutions : grand S égale accolade 7 demis accolade.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui coûtent très cher en contrôle. Premièrement, face à une écriture comme 2 moins entre parenthèses x plus 3, on pourrait croire que le 2 multiplie la parenthèse et qu'il faut distribuer 2 ou moins 2, mais en réalité le 2 est séparé de la parenthèse par un signe moins : seule la soustraction s'applique à la parenthèse, ce qui donne 2 moins x moins 3 et surtout pas 2 x plus 6 ! Deuxièmement, lorsqu'on déplace un terme comme moins 15 ou moins x de l'autre côté du signe égal, on pourrait croire qu'on peut le recopier avec le même signe, mais en réalité chaque changement de membre inverse son signe : moins 15 devient plus 15, et moins x devient plus x. Et n'oublie jamais de simplifier ta fraction finale !\n\nPour conclure ce cours, retenons les quatre réflexes incontournables pour résoudre n'importe quelle équation du premier degré. Premièrement, supprime d'abord toutes les parenthèses en appliquant la distributivité et en surveillant de près tout signe moins devant une parenthèse. Deuxièmement, regroupe tous les x à gauche et tous les nombres à droite en changeant de signe à chaque traversée du signe égal, puis vérifie que tu n'as oublié aucun terme. Troisièmement, réduis chaque membre jusqu'à obtenir une forme simple a x égale b. Quatrièmement, divise par le coefficient devant x, simplifie ta fraction et écris clairement l'ensemble des solutions grand S entre accolades. Avec cette méthode rigoureuse, les équations du premier degré n'auront plus aucun secret pour toi !",
+  "created_at": "2026-12-13T18:35:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:45:29+00:00",
+  "certification_notes": "Certified Wave 2A: full teacher pedagogy preserved (1555w vs 719w raw, 3(x-5)=2-(x+3) + 5-term check + simplification 7/2 + verification), 0 phonetic/LaTeX/Markdown/noise leaks, 9 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
+}

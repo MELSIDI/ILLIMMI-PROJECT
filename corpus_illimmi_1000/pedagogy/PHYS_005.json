@@ -1,0 +1,121 @@
+{
+  "id": "PHYS_005",
+  "title": "Vecteur vitesse instantanée et dérivée du vecteur position en mécanique",
+  "subject": "Physique-Chimie",
+  "level": "Terminale",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Comprendre le passage de la vitesse moyenne à la vitesse instantanée par passage à la limite, maîtriser la notation physique d x sur d t, définir le vecteur vitesse comme la dérivée du vecteur position par rapport au temps, et calculer ses coordonnées à partir des équations horaires.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "EGi7vk4_QYo",
+  "youtube_url": "https://www.youtube.com/watch?v=EGi7vk4_QYo",
+  "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
+  "youtube_video_title": "Understanding mechanics in the final year of high school - the velocity vector",
+  "layer1_plan": {
+    "subject": "Physique-Chimie",
+    "level": "Terminale",
+    "domain": "Physique - Mécanique",
+    "duration_target": 607,
+    "concepts_cles": [
+      "Vitesse moyenne et vitesse instantanée",
+      "Limite lorsque delta t tend vers zéro",
+      "Nombre dérivé",
+      "Notation physique d x sur d t",
+      "Vecteur position O M",
+      "Coordonnées du vecteur vitesse",
+      "Dérivation des équations horaires"
+    ],
+    "ton": "bienveillant, clair et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : De la vitesse moyenne à la vitesse instantanée",
+        "summary": "Introduction de la notion centrale de vecteur vitesse instantanée en mécanique de terminale pour décrire précisément le mouvement d'un système à chaque instant.",
+        "support_visuel_suggere": "draw line + draw arrow (axe horizontal O x montrant un mobile entre la date t et la date t + delta t)",
+        "concepts_cles": [
+          "Vecteur vitesse instantanée",
+          "Mécanique de terminale"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Vitesse moyenne et nombre dérivé",
+        "summary": "Rappel de la vitesse moyenne d divisé par delta t vue en seconde et première, et du lien mathématique entre taux d'accroissement limite et nombre dérivé.",
+        "support_visuel_suggere": "draw 2drep + draw curve (taux d'accroissement entre t et t + delta t convergeant vers la tangente à la courbe)",
+        "concepts_cles": [
+          "Vitesse moyenne",
+          "Nombre dérivé"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Rapprocher deux positions sur un axe O x",
+        "summary": "Observation concrète d'un système se déplaçant sur un axe O x entre x(t) et x(t + delta t) lorsque l'intervalle de temps delta t devient minuscule et tend vers zéro.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move (réduction progressive de l'écart d entre M(t) et M(t + delta t) sur l'axe O x)",
+        "concepts_cles": [
+          "Axe O x",
+          "Passage à la limite delta t vers 0"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Notation d x sur d t et dérivée du vecteur O M",
+        "summary": "Introduction de la notation différentielle physique d x sur d t, passage au plan à deux dimensions et relation fondamentale reliant le vecteur vitesse à la dérivée du vecteur position O M.",
+        "support_visuel_suggere": "text (encadré formel des coordonnées v indice x, v indice y et de la relation vectorielle fondamentale)",
+        "concepts_cles": [
+          "Notation d x sur d t",
+          "Vecteur position O M",
+          "Dérivée vectorielle par rapport au temps"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Application pas à pas : Dériver les coordonnées x(t) et y(t)",
+        "summary": "Calcul complet des composantes du vecteur vitesse d'un point M à partir des équations horaires x(t) = 339 t et y(t) = -4,9 t² + 5,57 t + 2.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + draw arrow (trajectoire parabolique du point M dans le plan et vecteur position O M avec vecteur vitesse tangent)",
+        "concepts_cles": [
+          "Équations horaires de position",
+          "Calcul de d x sur d t et d y sur d t",
+          "Dérivée d'une constante nulle"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Dériver la constante ou confondre x prime et d x sur d t",
+        "summary": "Mise en garde contre trois pièges classiques : oublier que la dérivée d'une constante vaut 0, oublier le facteur 2 en dérivant t au carré, ou traiter d x sur d t comme une fraction simplifiable par d.",
+        "support_visuel_suggere": "draw arrow + draw line (mise en évidence des pièges sur la dérivation de -4,9 t² + 5,57 t + 2 et sur le symbole d sur d t)",
+        "concepts_cles": [
+          "Dérivée de t au carré",
+          "Dérivée d'une constante",
+          "Sens du symbole d sur d t"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Relation fondamentale à connaître par cœur",
+        "summary": "Récapitulatif des relations clés entre vecteur position et vecteur vitesse en coordonnées cartésiennes pour aborder sereinement la mécanique.",
+        "support_visuel_suggere": "draw polygone + draw arrow (schéma récapitulatif du passage de O M(t) vers v(t) par dérivation)",
+        "concepts_cles": [
+          "Vecteur vitesse dérivée de O M",
+          "Coordonnées du vecteur vitesse"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 730,
+  "clean_word_count": 1486,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de physique. Aujourd'hui, nous allons faire le point avec précision sur la notion de vecteur vitesse, et tout particulièrement sur le vecteur vitesse instantanée, afin de bien aborder tout le chapitre de mécanique en classe de terminale.\n\nPour construire cette notion solidement, appuyons-nous sur deux prérequis que tu as déjà rencontrés en seconde et en première. En physique, tu sais calculer une vitesse moyenne en divisant une distance parcourue d par la durée delta t du parcours. En mathématiques, en première, tu as appris la notion de nombre dérivé d'une fonction, défini comme la limite d'un taux d'accroissement lorsque l'écart de la variable tend vers zéro. Nous allons voir aujourd'hui que ces deux idées se rejoignent magnifiquement !\n\nPartons d'une situation concrète très simple avant de poser les définitions générales. Imaginons un système modélisé par un point qui se déplace en ligne droite le long d'un axe gradué, l'axe O x. Traçons à droite cet axe horizontal O x muni de son origine O. À une date t, le mobile occupe une certaine position sur cet axe. Un très court instant plus tard, à la date t plus delta t, il s'est déplacé et se trouve à une nouvelle position, séparée de la première par une petite distance petit d.\n\nComment estimer la vitesse du mobile à la date t ? Comme tu l'as vu en seconde et en première, la vitesse à la date t est quasiment égale à la vitesse moyenne calculée entre la date t et la date t plus delta t, c'est-à-dire la distance petit d divisée par la durée delta t. Remplaçons maintenant cette distance petit d par les abscisses repérées sur notre axe O x : la position finale est x de t plus delta t, et la position initiale est x de t. Notre rapport s'écrit donc x de t plus delta t moins x de t, le tout divisé par delta t.\n\nObservons maintenant sur notre axe ce qui se passe lorsque nous rendons l'intervalle de temps delta t de plus en plus petit, jusqu'à le faire tendre vers 0. Plus la durée delta t rétrécit, plus les deux points se rapprochent l'un de l'autre, et plus cette vitesse moyenne s'approche fidèlement de la véritable vitesse instantanée, c'est-à-dire la vitesse exacte à la date t. Elle lui devient rigoureusement égale lorsque la limite est atteinte : la vitesse à la date t est la limite, lorsque delta t tend vers 0, du rapport x de t plus delta t moins x de t, divisé par delta t.\n\nReconnais-tu cette limite ? Par définition mathématique, cette limite n'est rien d'autre que le nombre dérivé de la fonction x à la date t ! Puisque notre mouvement suit ici l'axe O x, nous notons cette vitesse v indice x de t, et elle vaut la dérivée de la fonction x à la date t.\n\nFaisons ici un point très important sur la notation en physique. En mathématiques, tu as l'habitude de noter la dérivée avec un apostrophe prime, c'est-à-dire x prime de t. Mais attention : en physique, on préfère une autre notation, la notation d x sur d t, qui signifie exactement la dérivée de la fonction x par rapport au temps t. Pourquoi les physiciens utilisent-ils cette notation différente ? Tout simplement parce que, lorsque tu poursuis l'étude de la physique, une grandeur peut dépendre de plusieurs variables différentes, comme le temps, la position ou la température. Écrire d x sur d t permet de préciser sans la moindre ambiguïté que l'on dérive la fonction x par rapport à la variable temps t. Il va donc falloir t'habituer rapidement à cette écriture !\n\nÉtendons maintenant ce résultat à un objet qui se déplace dans un plan à deux dimensions, muni d'un repère d'axes O x et O y. Traçons à droite ce repère cartésien de centre O avec son axe horizontal O x et son axe vertical O y, ainsi qu'un point M repérant notre système à la date t. Dans ce plan, le vecteur vitesse v de t possède deux coordonnées, que l'on appelle aussi deux composantes : sa composante horizontale v indice x de t, qui vaut d x sur d t, et sa composante verticale v indice y de t, qui vaut bien sûr d y sur d t.\n\nRelions maintenant le vecteur vitesse au vecteur position. À la date t, le point M a pour coordonnées x de t et y de t. Traçons à droite la flèche partant de l'origine O jusqu'au point M : c'est le vecteur position O M de t. Quelles sont les coordonnées de ce vecteur O M de t ? Puisque l'origine O a pour coordonnées 0 et 0, les coordonnées du vecteur O M sont x de t moins 0, soit x de t, et y de t moins 0, soit y de t. Elles sont identiques aux coordonnées du point M ! Par conséquent, nous pouvons formuler la relation vectorielle fondamentale de toute la mécanique : le vecteur vitesse v de t est égal à la dérivée du vecteur position O M de t par rapport au temps, ce que l'on écrit vecteur v de t égale d du vecteur O M sur d t. Retiens cette relation par cœur, elle va t'accompagner dans tous tes exercices de mécanique !\n\nAppliquons tout de suite cette définition sur un exemple concret complet. Imaginons un système modélisé par un point M qui décrit une trajectoire courbe dans notre plan de repère O x et O y. Dessinons à droite cette trajectoire parabolique et écrivons à gauche les deux équations horaires de sa position en fonction du temps t : premièrement, x de t égale 339 fois t ; deuxièmement, y de t est donnée par l'équation du second degré moins 4 virgule 9 fois t au carré plus 5 virgule 57 fois t plus 2. Notre objectif est de déterminer les deux coordonnées, ou composantes, du vecteur vitesse v de t.\n\nPour trouver ces deux composantes, il suffit de dériver chaque coordonnée de la position par rapport au temps t. Commençons par la composante horizontale v indice x de t, égale à x prime de t, que nous notons en physique d x sur d t. Nous dérivons 339 fois t par rapport à t. Comme la dérivée de t par rapport à t vaut 1, nous obtenons simplement v indice x de t égale 339 ! Cette composante est constante au cours du temps.\n\nCalculons maintenant la composante verticale v indice y de t, égale à y prime de t, soit d y sur d t. Nous dérivons terme par terme l'expression moins 4 virgule 9 fois t au carré plus 5 virgule 57 fois t plus 2. Pour le premier terme, la dérivée de t au carré par rapport à t est 2 fois t : nous obtenons donc moins 4 virgule 9 fois 2 fois t, ce qui donne moins 9 virgule 8 fois t. Pour le deuxième terme, 5 virgule 57 fois t dérivé par rapport à t donne 5 virgule 57. Enfin, pour le dernier terme, le nombre 2 est une constante qui ne dépend pas du temps : sa dérivée par rapport au temps vaut donc 0 ! Nous obtenons ainsi v indice y de t égale moins 9 virgule 8 fois t plus 5 virgule 57. Voilà exactement les deux coordonnées du vecteur vitesse telles qu'on peut te les demander dans un exercice de mécanique !\n\nPrenons un instant pour repérer deux erreurs fréquentes classiques en devoir. Premièrement, face à la notation d x sur d t, on pourrait croire qu'il s'agit d'une fraction ordinaire dans laquelle on pourrait barrer la lettre d en haut et en bas pour simplifier en x sur t, mais en réalité d x sur d t est un symbole indissociable qui désigne la dérivée de la fonction x par rapport au temps t, jamais un quotient à simplifier ! Deuxièmement, lorsqu'on dérive une expression comme moins 4 virgule 9 fois t au carré plus 5 virgule 57 fois t plus 2, on pourrait croire que la constante plus 2 reste présente dans la vitesse ou oublier de multiplier moins 4 virgule 9 par 2, mais en réalité la dérivée de toute constante vaut 0 et la dérivée de t au carré vaut bien 2 fois t.\n\nPour conclure ce cours, retenons l'essentiel pour réussir en mécanique. Le vecteur vitesse instantanée v de t est la dérivée par rapport au temps du vecteur position O M de t. En coordonnées dans le plan, cela signifie que v indice x de t vaut d x sur d t et v indice y de t vaut d y sur d t. En maîtrisant ce réflexe de dérivation terme par terme, tu es parfaitement armé pour étudier tous les mouvements en terminale !",
+  "created_at": "2026-12-13T18:58:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:15:10+00:00",
+  "certification_notes": "Certified Wave 3: full teacher pedagogy preserved (1486w vs 730w raw, limit -> dx/dt -> vecteur O M -> full derivation of 339t and -4.9t^2+5.57t+2), 0 phonetic/LaTeX/Markdown/unspaced-cluster/noise leaks, 8 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definitions, explicit erreur_frequente."
+}

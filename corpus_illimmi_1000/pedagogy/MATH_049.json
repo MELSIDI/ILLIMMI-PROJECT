@@ -4,25 +4,122 @@
   "subject": "Mathématiques",
   "level": "Seconde",
   "domain": "Fonctions",
-  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Exemple guidé et calcul détaillé : Fonctions affines et droites du plan en pratique (Fonctions, Seconde).",
+  "pedagogical_target": "Comprendre la définition d'une fonction linéaire, calculer des images et des antécédents, et tracer sa représentation graphique dans un repère orthogonal O I J.",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
   "youtube_video_id": "bPPwSeY-Siw",
   "youtube_url": "https://www.youtube.com/watch?v=bPPwSeY-Siw",
   "youtube_channel": "Ecoles Au Senegal",
   "youtube_video_title": "Course - Second L - Mathematics: Affine function / Proportionality / Line of the plane / M. Kâ",
-  "raw_word_count": 886,
-  "clean_word_count": 880,
-  "narration_pedagogique": "Bonjour chers élèves. Alors, nous sommes au 3e chapitre fonction affine, proportionnalité, droite du plan. Alors, nous allons voir d'abord les fonctions affines. Alors, nous verrons fonction linéaire. Qu'est-ce qu'une fonction? Allez, on donne la définition.\n\nAlors, une fonction linéaire on va dire une fonction linéaire une fonction linéaire est toute expression c'est toute expression c'est toute expression de la forme de la forme f de x égal ax avec avec deux points f de x l'image l'image de de x par par f x on l'appelle antécédent l'anté l'antécédent l'antécédent par f? Et le A A est appelé coefficient. A est le coefficient de de la fonction. Et A est appelé coeff coefficient. Exemple, donnons un exemple. C'est un coefficient non nul, hein, je dirais entre parenthèses là, A est différent de est différent de zéro.\n\nAlors, exemple. Soit soit f de x égale 2x. Alors là, on a une application, on a une fonction une fonction linéaire? F de x égale 2x est une fonction linéaire. On peut vous demander de calculer les images, calculer les images des images de zéro -1 et 1. F Bien, deuxièmement, on vous demande de calculer calcul les antécédents calcul des antécédents de de 4 de 2 et de 0.\n\nRésolution. Alors, calcul d'images. Petit 1, je veux calculer les images, calcul d'images. Image image de? De zéro d'abord. Image de zéro.\n\nAlors, à chaque fois que vous avez une fonction linéaire, je veux calculer l'image, l'image d'un réel cela revient à remplacer le X par ce réel là dans dans l'expression de de la fonction linéaire. Alors donc, je veux calculer l'image de 0. Je calcule F de F de 0. De 0 de 0 égal 2 facteur de 0 qui me donne égal 0. Donc on dit que l'image de 0 est est égale à à 0. Je veux calculer l'image de l'image de 0 par F de 0.\n\nJe veux calculer l'image de -1, image de -1. Image de -1. Calcule F de -1. Je remplace X par -1. J'aurai 2 facteur de -1 qui est égale à 2 moins 2. Donc je dis l'image de l'image de -1 par F est -2.\n\nDeuxièmement, calcul d'antécédent calcul calcul d'antécédent antécédent Allez, pour antécédent de de 4 par exemple, on vous demande de calculer l'antécédent de 4. Alors pour trouver l'antécédent de 4 quand on parle d'antécédent, c'est X? C'est la valeur de X. Pour trouver la valeur de X, on résout l'équation F de X est égale à est égale à 4. Donc mets f de x égal égal 4. Je remplace f de x par son expression.\n\n4 x égal à 4 sur 2. Donc, x est égal à 2. Voilà. Donc, x égal 2, je dirai que l'antécédent l'antécédent de de 4 est 2. L'antécédent de 4 par f est 2. Alors, si on veut calculer l'antécédent l'antécédent de 2 là aussi, je résous l'équation f de x égal 2.\n\nJ'aurai 2 x égal 2. Et bien, x égal 2 sur 2. X égal 1. On dira que l'antécédent l'antécédent de de 2 par f est la valeur 1. Deuxièmement, représentation graphique d'une fonction d'une fonction linéaire. Alors, la RG d'une fonction linéaire ce n'est rien d'autre qu'une droite.\n\nC'est une droite qui passe par l'origine du repère et par un point de coordonnées 1 a. A est le coefficient de l'appli de l'application. On sait que une fonction linéaire s'écrit sous la forme de f de x est égal à ax. Alors, la représentation graphique d'une fonction linéaire d'une fonction linéaire est une droite est une droite est une qui passe qui passe par le centre ou bien qui passe par l'origine, qui passe par l'origine qui passe par l'origine du repère qui passe par l'origine du repère et par le point par le point de coordonnées 1 A. Alors, exemple. Soit O I soit O I J un repère orthogonal.\n\nSoit O I J un repère ortho ortho orthogonal. Alors représente représente graphiquement la fonction représente graphiquement la fonction f de x égal 2 x. Résolution. Alors, pour représenter cette fonction, qu'est-ce qu'il faut? On avait dit que c'est une droite, ça donne une droite. Donc la droite D d'équation y est égale à 2 x, on peut nommer cette quoi, cette droite là comme ça.\n\nVoilà ceci et donc c'est une droite qui passe par qui passera par l'origine du du repère, c'est-à-dire x égal 0, y égal 0 et le point un autre point de coordonnées 1 A et le A ici c'est 2. 1 2, le repère orthogonal est là, J. Alors, on avait dit tout à l'heure que la représentation d'une d'une fonction linéaire donne une droite qui passe par l'origine du repère, passe par l'origine du repère et par le point 1 A. 1 A, donc ce qui veut F F est égal à 2x, donc il passera par le point B de coordonnées 1 2. Voilà. 1 c'est l'abscisse.\n\nCe sont l'abscisse et 2 c'est l'ordonnée. Alors et donc on aura ces points là. Voilà. Donc ici vous aurez la RG est là. Vous avez cette droite là. Voilà, là c'est la droite D d'équation y égal 2x. Voilà, voici la représentation graphique d'une application d'une fonction linéaire. Sénégal.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Fonctions linéaires, calcul d'images et d'antécédents, et représentation graphique",
+    "level": "Seconde",
+    "domain": "Fonctions",
+    "duration_target": 538,
+    "concepts_cles": [
+      "Fonction linéaire",
+      "Coefficient directeur",
+      "Image d'un réel",
+      "Antécédent d'un réel",
+      "Repère orthogonal O I J",
+      "Représentation graphique d'une droite passant par l'origine"
+    ],
+    "ton": "pédagogique, clair, progressif et bienveillant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Proportionnalité, fonctions linéaires et droites du plan",
+        "summary": "Situer les fonctions linéaires au cœur du chapitre reliant proportionnalité, fonctions affines et droites du plan à l'aide d'un schéma d'ouverture.",
+        "support_visuel_suggere": "draw arrow + draw 2drep",
+        "concepts_cles": [
+          "Proportionnalité",
+          "Fonction linéaire",
+          "Droite du plan"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : La machine qui double chaque nombre",
+        "summary": "Observer concrètement la correspondance qui associe chaque nombre à son double avant toute formule générale.",
+        "support_visuel_suggere": "draw arrow + step_solution",
+        "concepts_cles": [
+          "Correspondance numérique",
+          "Double d'un nombre",
+          "Cas particulier"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Définition formelle d'une fonction linéaire",
+        "summary": "Énoncer rigoureusement l'expression f(x) = a x avec a non nul et définir les termes d'image, d'antécédent et de coefficient.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Expression algébrique",
+          "Image",
+          "Antécédent",
+          "Coefficient non nul"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Méthode guidée : Calcul d'images et d'antécédents pour f(x) = 2x",
+        "summary": "Résoudre étape par étape les calculs d'images de 0, -1 et 1 puis la recherche d'antécédents de 4, 2 et 0 par équation.",
+        "support_visuel_suggere": "draw arrow + step_solution",
+        "concepts_cles": [
+          "Substitution de x",
+          "Résolution d'équation",
+          "Image et antécédent"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Représentation graphique dans le repère orthogonal O I J",
+        "summary": "Tracer la droite d d'équation y = 2x passant par l'origine O(0 ; 0) et par le point B(1 ; 2) dans un repère orthogonal O I J.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + draw line",
+        "concepts_cles": [
+          "Repère orthogonal O I J",
+          "Origine du repère",
+          "Point de coordonnées 1 et a",
+          "Droite d'équation y = 2x"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Ne pas confondre image et antécédent",
+        "summary": "Démonter la confusion classique entre calcul d'image et recherche d'antécédent, ainsi que l'inversion entre abscisse et ordonnée sur le repère.",
+        "support_visuel_suggere": "draw 2drep + mouse move",
+        "concepts_cles": [
+          "Confusion image-antécédent",
+          "Abscisse et ordonnée"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les réflexes à retenir",
+        "summary": "Récapituler les trois automatismes clés sur la fonction linéaire : expression, calculs algébriques et tracé rapide de la droite.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Méthode de calcul",
+          "Tracé d'une fonction linéaire",
+          "Proportionnalité graphique"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:38+00:00"
+  "raw_word_count": 886,
+  "clean_word_count": 1290,
+  "narration_pedagogique": "Bonjour chers élèves et bienvenue dans ce cours consacré au chapitre sur les fonctions affines, la proportionnalité et les droites du plan. Pour bien démarrer ce grand thème, nous allons d'abord étudier un cas fondamental que l'on rencontre partout en mathématiques et en sciences : la fonction linéaire. Observons ensemble sur le tableau le lien direct entre une situation de proportionnalité, une formule algébrique simple et une droite tracée dans le plan.\n\nAvant d'énoncer la définition formelle, partons d'un exemple tout à fait concret. Imagine une petite machine mathématique qui, à chaque nombre qu'on lui donne en entrée, répond en le multipliant par 2. Traçons sur le tableau une flèche de transformation pour suivre ce procédé pas à pas. Si on entre le nombre 0, la machine renvoie 0. Si on entre le nombre 1, elle renvoie 2. Si on entre le nombre 2, elle renvoie 4. Et si on entre le nombre moins 1, elle renvoie moins 2. À chaque fois, le nombre obtenu en sortie est exactement proportionnel au nombre choisi au départ, avec un coefficient multiplicateur égal à 2. C'est ce mécanisme très régulier que nous notons f de x égale 2 x.\n\nNous sommes maintenant prêts à poser la définition rigoureuse. Une fonction linéaire est toute fonction dont l'expression est de la forme f de x égale a fois x, où a est un nombre réel donné. Dans cette écriture, chaque élément porte un nom précis qu'il faut connaître sur le bout des doigts. Le nombre f de x s'appelle l'image de x par la fonction f. Le nombre de départ x s'appelle l'antécédent de f de x par la fonction f. Enfin, le nombre a est appelé le coefficient de la fonction linéaire. Précisons bien ici que nous travaillons avec un coefficient non nul, c'est-à-dire que a est différent de zéro.\n\nPassons tout de suite à la pratique avec un exercice complet sur notre fonction linéaire f de x égale 2 x. Voici les deux questions classiques que l'on peut te poser en contrôle. Premièrement, calculer les images des nombres 0, moins 1 et 1 par la fonction f. Deuxièmement, calculer les antécédents des nombres 4, 2 et 0 par cette même fonction f.\n\nAttaquons la première partie : le calcul d'images. Retiens cette règle d'or : à chaque fois que tu disposes d'une fonction linéaire et que tu veux calculer l'image d'un réel, cela revient simplement à remplacer la lettre x par ce réel dans l'expression de la fonction. Regardons sur le tableau chaque calcul étape par étape. Commençons par l'image de 0. Nous calculons f de 0, qui est égal à 2 facteur de 0, c'est-à-dire 2 multiplié par 0, ce qui donne 0. On conclut donc que l'image de 0 par f est égale à 0. Calculons ensuite l'image de moins 1. Nous remplaçons x par moins 1 dans l'expression, ce qui donne f de moins 1 égale 2 facteur de moins 1, donc moins 2. L'image de moins 1 par f est ainsi égale à moins 2. Enfin, pour terminer la première question, calculons l'image de 1 : f de 1 égale 2 facteur de 1, ce qui donne 2. L'image de 1 par f est donc 2.\n\nPassons à la deuxième partie : le calcul d'antécédents. Ici, changeons bien de point de vue ! Quand on parle d'antécédent, on cherche la valeur de x, c'est-à-dire le nombre de départ. Pour trouver l'antécédent de 4 par f, il faut donc résoudre l'équation f de x égale 4. Écrivons cette résolution au tableau : je remplace f de x par son expression 2 x, ce qui donne 2 x égale 4. Pour isoler x, on divise par 2, donc x égale 4 sur 2, ce qui nous donne x égale 2. On dira donc que l'antécédent de 4 par f est 2. Appliquons exactement la même démarche pour trouver l'antécédent de 2. Nous résolvons l'équation f de x égale 2, autrement dit 2 x égale 2. Cela nous donne x égale 2 sur 2, donc x égale 1. L'antécédent de 2 par f est la valeur 1. Et pour l'antécédent de 0, nous résolvons 2 x égale 0, ce qui donne x égale 0 sur 2, soit x égale 0. L'antécédent de 0 par f est donc 0.\n\nAbordons maintenant un deuxième grand volet : la représentation graphique d'une fonction linéaire. Quelle forme obtient-on lorsqu'on dessine une fonction linéaire dans un repère ? La propriété est remarquable : la représentation graphique d'une fonction linéaire f de x égale a fois x n'est rien d'autre qu'une droite qui passe par l'origine du repère et par le point de coordonnées 1 et a, où a est le coefficient de la fonction. Puisque deux points suffisent pour tracer une droite, connaître l'origine et ce point particulier suffit amplement !\n\nMettons cette propriété en œuvre sur un exemple précis. Soit O I J un repère orthogonal. On demande de représenter graphiquement notre fonction f de x égale 2 x. Pour représenter cette fonction, nous savons que sa courbe est une droite, que nous allons nommer la droite d d'équation y égale 2 x. Traçons à droite un repère orthogonal O I J avec son axe horizontal des abscisses et son axe vertical des ordonnées. Plaçons d'abord l'origine O du repère, dont les coordonnées sont x égale 0 et y égale 0 : notre droite passe forcément par ce point. Cherchons maintenant un second point grâce à la règle du point de coordonnées 1 et a. Ici, le coefficient a vaut 2. La droite passe donc par le point B de coordonnées 1 et 2, où 1 est l'abscisse, lue sur l'axe horizontal, et 2 est l'ordonnée, lue sur l'axe vertical. Plaçons précisément ce point B dans le repère O I J en avançant d'une unité vers la droite et en montant de deux unités vers le haut. Relions ensuite l'origine O et le point B à la règle pour tracer la droite d d'équation y égale 2 x. Observons sur le graphique cette droite parfaitement alignée : voilà la représentation graphique de notre fonction linéaire.\n\nAvant de conclure, arrêtons-nous sur deux erreurs très fréquentes en devoir pour que tu les évites à coup sûr. Première erreur : on pourrait croire que pour calculer l'antécédent de 4 par la fonction f de x égale 2 x, il suffit de remplacer x par 4 et de calculer 2 fois 4 égale 8. Mais en réalité, faire cela calcule l'image de 4, pas son antécédent ! Pour trouver un antécédent, il ne faut jamais remplacer x : il faut poser et résoudre l'équation f de x égale 4 pour retrouver x. Deuxième erreur classique, cette fois sur le dessin : regardons notre point B de coordonnées 1 et 2 sur le repère. On pourrait croire que le premier nombre se lit verticalement et le second horizontalement, et placer le point à l'envers. Mais en réalité, dans un couple de coordonnées, le premier nombre est toujours l'abscisse sur l'axe horizontal, et le second est toujours l'ordonnée sur l'axe vertical.\n\nFaisons une courte synthèse des trois réflexes essentiels à garder en tête. Premièrement, une fonction linéaire s'écrit toujours f de x égale a fois x, avec a son coefficient non nul. Deuxièmement, pour calculer une image on remplace x par le nombre donné, tandis que pour trouver un antécédent on résout une équation pour retrouver x. Troisièmement, la représentation graphique d'une fonction linéaire dans un repère orthogonal O I J est toujours une droite passant par l'origine O et par le point de coordonnées 1 et a. Avec ces trois repères bien en place, tu es parfaitement armé pour maîtriser les fonctions linéaires et préparer la suite sur les fonctions affines.",
+  "created_at": "2026-12-13T16:52:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:02:23+00:00",
+  "certification_notes": "Certified Wave 1B: full teacher pedagogy preserved (1290w vs 886w raw), 0 LaTeX/Markdown/operator/branding/YouTube/unspaced-cap leaks, 12 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

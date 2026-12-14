@@ -1,0 +1,106 @@
+{
+  "id": "MATH_069",
+  "title": "Exemple guidé et calcul détaillé : Vecteurs du plan et translation en pratique",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Exprimer géométriquement un vecteur u comme combinaison linéaire de deux vecteurs non colinéaires a et b (u = 3a + 2b) en construisant un chemin continu de vecteurs mis bout à bout de l'origine jusqu'à l'extrémité de u.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "ODZGKdIKewo",
+  "youtube_url": "https://www.youtube.com/watch?v=ODZGKdIKewo",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Expressing a vector as a function of two others - Second",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 315,
+    "concepts_cles": [
+      "Décomposition d'un vecteur",
+      "Combinaison linéaire",
+      "Addition bout à bout",
+      "Alignement géométrique",
+      "Sens d'un vecteur"
+    ],
+    "ton": "clair, visuel et progressif",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Exprimer le vecteur u à l'aide des vecteurs a et b",
+        "summary": "Présenter sur un quadrillage le vecteur u en noir ainsi que les deux vecteurs de référence a en vert et b en orange, et expliquer l'objectif de décomposition.",
+        "support_visuel_suggere": "draw 2drep + draw arrow",
+        "concepts_cles": [
+          "Vecteurs de référence",
+          "Décomposition vectorielle"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Construction concrète du chemin bout à bout pour le vecteur u",
+        "summary": "Partir de l'origine du vecteur u, enchaîner 3 vecteurs a jusqu'à s'aligner avec l'extrémité de u selon la direction de b, puis remonter de 2 vecteurs b pour atteindre exactement l'extrémité de u.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + mouse move",
+        "concepts_cles": [
+          "Chemin bout à bout",
+          "Report de 3 vecteurs a",
+          "Report de 2 vecteurs b"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Formalisation : Combinaison linéaire de deux vecteurs",
+        "summary": "Formaliser que tout chemin continu allant de l'origine à l'extrémité de u traduit une égalité de la forme vecteur u égale k fois vecteur a plus l fois vecteur b, avec prise en compte du sens positif ou négatif.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Combinaison linéaire",
+          "Unicité de la décomposition"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Traduction algébrique de notre chemin et vérification",
+        "summary": "Convertir le chemin géométrique de 3 vecteurs a suivis de 2 vecteurs b en l'égalité finale vecteur u égale 3 vecteur a plus 2 vecteur b, et vérifier qu'un autre ordre de parcours donne le même résultat.",
+        "support_visuel_suggere": "draw 2drep + draw arrow",
+        "concepts_cles": [
+          "Égalité u égale 3 a plus 2 b",
+          "Commutativité du parcours"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "erreur_frequente",
+        "title": "5. Erreurs fréquentes : Même origine ou oubli du sens opposé",
+        "summary": "Démonter deux pièges classiques : placer les vecteurs à la même origine au lieu de les enchaîner bout à bout, et oublier le signe moins lorsqu'on parcourt un vecteur en sens inverse.",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Piège de l'origine commune",
+          "Gestion du signe moins"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "synthese",
+        "title": "6. Synthèse : Le réflexe du chemin vectoriel",
+        "summary": "Récapituler la méthode en trois étapes pour exprimer n'importe quel vecteur en fonction de deux vecteurs non colinéaires.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Méthode du chemin",
+          "Réflexe géométrique"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 318,
+  "clean_word_count": 759,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à exprimer un vecteur en fonction de deux autres vecteurs, uniquement par une méthode géométrique très visuelle. Regardons sur notre tableau quadrillé les trois vecteurs représentés : nous avons un vecteur u tracé en noir, ainsi que deux petits vecteurs de référence, un vecteur a en vert et un vecteur b en orange. Notre objectif est d'exprimer le vecteur u en fonction des vecteurs a et b.\n\nAvant de formaliser le vocabulaire, découvrons concrètement comment construire ce lien sur notre figure. Exprimer le vecteur u en fonction des vecteurs a et b signifie trouver combien de pas du vecteur a et combien de pas du vecteur b il faut enchaîner pour accomplir exactement le même déplacement que le vecteur u. Pour cela, nous allons fabriquer un petit chemin formé de vecteurs a et de vecteurs b mis bout à bout, de façon à partir de l'origine du vecteur u et à arriver exactement à l'extrémité du vecteur u.\n\nPlaçons notre crayon à l'origine du vecteur u et commençons à tracer des vecteurs a bout à bout pour voir où cela nous mène. Traçons d'abord un premier vecteur a en vert, puis à son extrémité un deuxième vecteur a, puis encore un troisième vecteur a. Arrêtons-nous ici et observons bien la figure : pourquoi choisissons-nous de nous arrêter à trois vecteurs a ? Parce que nous remarquons que le bout de notre chemin est maintenant parfaitement aligné avec l'extrémité du vecteur u selon la direction du vecteur b ! Nous allons donc pouvoir remonter en ligne droite vers l'extrémité de u en utilisant des vecteurs b. Toujours bout à bout, partons de l'extrémité de notre troisième flèche verte et traçons en orange un premier vecteur b, puis un deuxième vecteur b. Regarde où nous arrivons : la pointe de cette deuxième flèche orange touche exactement l'extrémité du vecteur u ! Notre chemin de l'origine jusqu'à l'extrémité de u est entièrement construit.\n\nFormalisons maintenant ce que nous venons de réaliser. En géométrie, exprimer un vecteur u en fonction de deux vecteurs non colinéaires a et b consiste à l'écrire comme une combinaison linéaire, c'est-à-dire sous la forme un nombre réel multiplié par le vecteur a, plus ou moins un autre nombre réel multiplié par le vecteur b. Graphiquement, chaque flèche tracée dans le même sens qu'un vecteur de référence compte positivement, et si l'on devait parcourir un vecteur de référence en sens inverse pour rejoindre la cible, on compterait un coefficient négatif. Cette écriture traduit directement l'addition vectorielle bout à bout.\n\nTraduisons maintenant notre chemin concret en écriture mathématique. Pour aller de l'origine du vecteur u à son extrémité, nous avons d'abord enchaîné 3 vecteurs a dans le même sens que a, ce qui s'écrit 3 vecteur a, autrement dit 3 fois le vecteur a. Ensuite, nous avons remonté avec 2 vecteurs b dans le même sens que b, ce qui s'écrit plus 2 vecteur b. Nous obtenons donc immédiatement l'égalité : vecteur u égale 3 vecteur a plus 2 vecteur b. C'est terminé ! Note au passage que si nous avions commencé par tracer les 2 vecteurs b depuis l'origine de u puis les 3 vecteurs a ensuite, nous serions exactement arrivés au même point final, car l'addition de vecteurs ne dépend pas de l'ordre des déplacements.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qu'il faut absolument éviter. Premièrement, on pourrait croire qu'il faut tracer les représentants de a et de b en les faisant tous partir de la même origine que le vecteur u, mais en réalité pour additionner des vecteurs et former un trajet continu jusqu'à l'extrémité de u, il faut impérativement les placer bout à bout, l'origine du suivant venant se coller à l'extrémité du précédent. Deuxièmement, si dans un autre exercice ton chemin devait descendre ou reculer dans le sens contraire du vecteur a ou du vecteur b, on pourrait oublier le signe moins, mais en réalité parcourir un vecteur en sens opposé impose de placer un signe moins devant son coefficient.\n\nEn synthèse, pour exprimer un vecteur u en fonction de deux vecteurs a et b, applique toujours cette démarche en trois temps : pars de l'origine de u, reporte bout à bout le bon nombre de vecteurs a jusqu'à être aligné avec l'extrémité de u selon la direction de b, puis rejoins cette extrémité avec des vecteurs b en veillant au sens de chaque flèche. Tu lis alors directement ton égalité vectorielle ! Bravo pour ton attention et à très bientôt pour la suite.",
+  "created_at": "2026-12-13T18:07:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:49+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (759w vs 318w raw, u=3a+2b tip-to-tail path), 0 phonetic/LaTeX/Markdown/noise leaks, 6 visual anchors, 6-section layer1_plan (1/6 text), concrete construction before formalization, explicit erreur_frequente."
+}

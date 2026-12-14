@@ -1,0 +1,125 @@
+{
+  "id": "MATH_076",
+  "title": "Révision express & Fiche de synthèse : Tout retenir sur Colinéarité de vecteurs et déterminant",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Maîtriser le calcul des coordonnées d'un vecteur à partir des coordonnées de deux points et savoir utiliser le déterminant de deux vecteurs pour démontrer s'ils sont colinéaires ou non.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "EfP6JUWif6s",
+  "youtube_url": "https://www.youtube.com/watch?v=EfP6JUWif6s",
+  "youtube_channel": "Paul Olivier",
+  "youtube_video_title": "Proving that two vectors are collinear ✅ Easy method! 🎯 Second",
+  "layer1_plan": {
+    "subject": "Coordonnées d'un vecteur et déterminant pour démontrer la colinéarité",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 515,
+    "concepts_cles": [
+      "coordonnées d'un vecteur",
+      "vecteurs colinéaires",
+      "même direction",
+      "déterminant de deux vecteurs",
+      "produits croisés",
+      "repère orthonormé"
+    ],
+    "ton": "pédagogique, dynamique, clair et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Deux méthodes clés sur les vecteurs à maîtriser parfaitement",
+        "summary": "Présentation des deux compétences indispensables en géométrie repérée : calculer les coordonnées d'un vecteur à partir de deux points et tester la colinéarité par le déterminant.",
+        "support_visuel_suggere": "draw 2drep + draw arrow",
+        "concepts_cles": [
+          "coordonnées d'un vecteur",
+          "colinéarité",
+          "déterminant"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Signification géométrique et algébrique de la colinéarité",
+        "summary": "Rappel visuel : deux vecteurs u et v sont colinéaires s'il existe un réel k tel que u = k fois v, ce qui signifie géométriquement qu'ils ont la même direction.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "même direction",
+          "norme variable",
+          "sens identique ou opposé",
+          "relation u = k fois v"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret 1 : Tester la colinéarité des vecteurs A B et A C",
+        "summary": "Avec A(1 ; 2), B(3 ; 6) et C(4 ; 8) dans un repère orthonormé, calcul des coordonnées de AB (2 ; 4) et AC (3 ; 6), puis calcul du déterminant 2*6 - 4*3 = 0 prouvant la colinéarité.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + draw line",
+        "concepts_cles": [
+          "vecteur A B",
+          "vecteur A C",
+          "barres verticales du déterminant",
+          "déterminant nul"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Formule des coordonnées et critère du déterminant",
+        "summary": "Énoncé rigoureux des coordonnées du vecteur A B (xB - xA ; yB - yA) et du théorème du déterminant : deux vecteurs sont colinéaires si et seulement si la différence des produits croisés est nulle.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "arrivée moins départ",
+          "déterminant de deux vecteurs",
+          "condition nécessaire et suffisante"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition sur un contre-exemple : Tester les vecteurs A B et A D",
+        "summary": "Avec D(4 ; 7), calcul des coordonnées du vecteur A D (4 - 1 = 3 ; 7 - 2 = 5), calcul du déterminant 2*5 - 4*3 = -2 != 0 et conclusion que AB et AD ne sont pas colinéaires.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + mouse move",
+        "concepts_cles": [
+          "vecteur A D",
+          "déterminant non nul",
+          "directions distinctes"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Inverser arrivée moins départ ou additionner les produits croisés",
+        "summary": "Mise en garde contre les deux fautes d'étourderie classiques : soustraire dans l'ordre A moins B au lieu de B moins A, et additionner les diagonales du déterminant au lieu de les soustraire.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "ordre de soustraction des coordonnées",
+          "signe moins du déterminant"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La fiche réflexe en deux étapes pour réussir au contrôle",
+        "summary": "Récapitulatif complet de la démarche : étape 1 coordonnées des vecteurs, étape 2 déterminant en colonnes entre deux barres et conclusion rigoureuse.",
+        "support_visuel_suggere": "draw path + draw line",
+        "concepts_cles": [
+          "démarche en deux étapes",
+          "vérification graphique",
+          "rédaction attendue"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 911,
+  "clean_word_count": 1287,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours où tu vas réviser et maîtriser deux méthodes absolument incontournables sur les vecteurs : comment calculer les coordonnées d'un vecteur à partir de deux points, et comment démontrer avec certitude si deux vecteurs sont colinéaires grâce au déterminant. Traçons à droite un repère orthonormé dans lequel nous allons placer des points et des vecteurs afin de relier à chaque instant le calcul algébrique à l'image géométrique.\n\nAvant de nous lancer dans les exercices, faisons un rapide rappel visuel sur ce que signifie géométriquement la colinéarité. Traçons deux flèches sur des droites parallèles, représentant deux vecteurs u et v. Deux vecteurs u et v sont colinéaires s'il existe un nombre réel k tel que vecteur u égale k fois vecteur v, ou vecteur v égale k fois vecteur u. Géométriquement, cela signifie très simplement que les deux vecteurs ont la même direction ! Leur longueur, c'est-à-dire leur norme, peut varier, la flèche peut être plus longue ou plus courte, et ils peuvent avoir soit le même sens soit des sens opposés. Retiens donc bien cette image : deux vecteurs colinéaires sont deux vecteurs qui partagent la même direction.\n\nPassons tout de suite à un exercice d'application très classique pour voir comment utiliser la méthode du déterminant pas à pas. Plaçons dans notre repère orthonormé quatre points dont on nous donne les coordonnées : le point A de coordonnées 1 et 2, le point B de coordonnées 3 et 6, le point C de coordonnées 4 et 8, et le point D de coordonnées 4 et 7. Voici la première question : les vecteurs A B et A C sont-ils colinéaires ? Puisque l'énoncé ne nous donne que les coordonnées des points, notre première étape consiste à calculer les coordonnées de chacun des deux vecteurs. Commençons par le vecteur A B : pour son abscisse, on fait l'abscisse du point B moins l'abscisse du point A, soit 3 moins 1, ce qui donne 2 ; pour son ordonnée, on fait l'ordonnée du point B moins l'ordonnée du point A, soit 6 moins 2, ce qui donne 4. En recopiant soigneusement les données de l'énoncé sans étourderie, nous trouvons que le vecteur A B a pour coordonnées 2 et 4. Reproduisons exactement la même méthode pour déterminer les coordonnées du vecteur A C : pour son abscisse, on calcule l'abscisse du point C moins l'abscisse du point A, soit 4 moins 1, ce qui donne 3 ; pour son ordonnée, on calcule l'ordonnée du point C moins l'ordonnée du point A, soit 8 moins 2, ce qui donne 6. Le vecteur A C a donc pour coordonnées 3 et 6. Maintenant que nous connaissons les coordonnées des deux vecteurs, passons à la deuxième étape : le calcul du déterminant des vecteurs A B et A C ! Pour éviter toute erreur, traçons deux grandes barres verticales et recopions à l'intérieur les coordonnées du vecteur A B en première colonne, 2 en haut et 4 en bas, puis les coordonnées du vecteur A C en seconde colonne, 3 en haut et 6 en bas. Traçons deux flèches en croix sur ces quatre nombres pour visualiser les produits croisés : le déterminant se calcule en faisant la différence entre les deux produits des coordonnées croisées ! Ici, cela nous donne 2 multiplié par 6, moins 4 multiplié par 3, soit 12 moins 12, ce qui est égal à zéro ! Nous avons maintenant tout ce qu'il faut pour rédiger une conclusion impeccable : puisque deux vecteurs sont colinéaires si et seulement si leur déterminant est nul, et que le déterminant des vecteurs A B et A C vaut zéro, nous concluons que les vecteurs A B et A C sont colinéaires ! Géométriquement, cela signifie qu'ils ont la même direction, ce que l'on peut d'ailleurs vérifier immédiatement en traçant les flèches dans notre repère : les points A, B et C se retrouvent même alignés.\n\nFormalisons maintenant les deux formules rigoureuses que nous venons d'appliquer. Premièrement, dans un repère du plan, si un point A a pour coordonnées x indice A et y indice A, et un point B a pour coordonnées x indice B et y indice B, alors le vecteur A B a pour abscisse x indice B moins x indice A, et pour ordonnée y indice B moins y indice A : c'est toujours l'extrémité moins l'origine, autrement dit arrivée moins départ. Deuxièmement, si un vecteur u a pour coordonnées x et y, et un vecteur v a pour coordonnées x prime et y prime, leur déterminant est le nombre x multiplié par y prime moins y multiplié par x prime. Le théorème fondamental affirme que deux vecteurs du plan sont colinéaires si et seulement si leur déterminant est égal à zéro.\n\nAppliquons à présent cette méthode sur une deuxième question pour voir ce qui se passe lorsque deux vecteurs ne sont pas colinéaires. Demandons-nous cette fois si les vecteurs A B et A D sont colinéaires. Première étape : nous avons besoin des coordonnées des deux vecteurs. Nous connaissons déjà celles du vecteur A B, qui sont 2 et 4. Calculons celles du vecteur A D à partir de A de coordonnées 1 et 2, et de D de coordonnées 4 et 7 : pour l'abscisse du vecteur A D, nous calculons x indice D moins x indice A, soit 4 moins 1, ce qui donne 3 ; pour son ordonnée, nous calculons y indice D moins y indice A, soit 7 moins 2, ce qui donne 5. Le vecteur A D a donc pour coordonnées 3 et 5. Deuxième étape : passons au calcul du déterminant des vecteurs A B et A D. Plaçons de nouveau les deux colonnes entre deux barres verticales : 2 et 4 pour le vecteur A B à gauche, puis 3 et 5 pour le vecteur A D à droite. Suivons les deux diagonales des produits croisés : nous calculons 2 multiplié par 5, moins 4 multiplié par 3, ce qui donne 10 moins 12, soit moins 2 ! Observons ce résultat : le déterminant des vecteurs A B et A D vaut moins 2, il n'est donc pas nul, il est différent de zéro. Par conséquent, les vecteurs A B et A D ne sont pas colinéaires ! Géométriquement, si nous les traçons dans notre repère, nous voyons bien que ces deux flèches ne suivent pas la même direction.\n\nAvant de conclure, arrêtons-nous sur deux erreurs fréquentes qui font perdre des points faciles en contrôle. Traçons deux flèches d'alerte, l'une sur la formule des coordonnées et l'autre sur le signe moins entre les produits croisés. Premièrement, on pourrait croire que pour calculer les coordonnées du vecteur A B, il faut faire les coordonnées de A moins celles de B dans l'ordre de lecture des lettres ; mais en réalité, la formule est toujours extrémité moins origine, donc B moins A ! Deuxièmement, lors du calcul du déterminant entre les deux barres, on pourrait croire qu'il faut additionner les deux produits croisés ; mais en réalité, le déterminant est toujours la différence entre les deux produits croisés, avec un signe moins obligatoire au milieu.\n\nEn synthèse, retiens cette fiche réflexe en deux étapes pour réussir n'importe quel exercice de colinéarité en repère. Surlignons ce plan d'action au tableau : étape 1, calculer proprement les coordonnées de chaque vecteur en appliquant arrivée moins départ ; étape 2, écrire les deux paires de coordonnées en colonnes entre deux barres verticales, puis calculer la différence des produits croisés. Si le déterminant vaut zéro, les vecteurs sont colinéaires et ont la même direction ; s'il est différent de zéro, les vecteurs ne sont pas colinéaires et ont des directions distinctes.",
+  "created_at": "2026-12-13T18:12:50+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:56:50+00:00",
+  "certification_notes": "Certified Wave 4: full teacher pedagogy preserved (1287w vs 911w raw, A B/A C collinear det=0 vs A B/A D det=-2, YT outro scrubbed), 100% spaced vectors, 12 visual anchors, 7-section layer1_plan (1/7 text), concrete example before formulas, explicit erreur_frequente."
+}

@@ -1,0 +1,119 @@
+{
+  "id": "MATH_063",
+  "title": "Exemple guidé et calcul détaillé : Appliquer la relation de Chasles sur des vecteurs",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Maîtriser la relation de Chasles, la transformation d'une soustraction vectorielle en addition du vecteur opposé, et la méthode de démonstration d'une égalité vectorielle pas à pas.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "vqkWtfsCfOo",
+  "youtube_url": "https://www.youtube.com/watch?v=vqkWtfsCfOo",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "EXERCISE: Apply the Chasles relationship - Second",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 605,
+    "concepts_cles": [
+      "Relation de Chasles",
+      "Vecteur opposé",
+      "Vecteur nul",
+      "Soustraction de vecteurs",
+      "Décomposition d'une somme vectorielle",
+      "Démonstration d'égalité vectorielle"
+    ],
+    "ton": "bienveillant, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : S'entraîner à démontrer des égalités vectorielles",
+        "summary": "Présentation de l'objectif de cette séance d'exercices sur la relation de Chasles avec trois égalités vectorielles de difficulté progressive à démontrer.",
+        "support_visuel_suggere": "draw arrow + draw polygone (présentation visuelle d'un enchaînement de flèches vectorielles dans le plan)",
+        "concepts_cles": [
+          "Calcul vectoriel",
+          "Relation de Chasles"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Vecteur opposé et vecteur nul",
+        "summary": "Rappel géométrique de l'opposé d'un vecteur (même direction, même longueur, sens contraire) et du vecteur nul obtenu par un aller-retour.",
+        "support_visuel_suggere": "draw arrow + draw line (deux flèches opposées B C et C B de sens contraires)",
+        "concepts_cles": [
+          "Vecteur opposé",
+          "Vecteur nul"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Enchaîner deux déplacements dans le plan",
+        "summary": "Visualisation concrète d'un trajet de A vers B puis de B vers C formant le triangle A B C afin de faire émerger naturellement la relation de Chasles avant son énoncé formel.",
+        "support_visuel_suggere": "draw polygone + draw arrow (triangle A B C avec flèches A B, B C et résultante A C)",
+        "concepts_cles": [
+          "Enchaînement de déplacements",
+          "Intuition de Chasles"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Relation de Chasles et règle de soustraction",
+        "summary": "Énoncé rigoureux de la relation de Chasles (vecteur A B + vecteur B C = vecteur A C) et de la règle de transformation d'un signe moins en vecteur opposé.",
+        "support_visuel_suggere": "text (encadré formel des deux règles clés du calcul vectoriel)",
+        "concepts_cles": [
+          "Relation de Chasles",
+          "Transformation de soustraction en addition"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Résolution pas à pas des trois égalités vectorielles",
+        "summary": "Démonstration complète des trois égalités : A B - C B + C A = 0, B E - A E = B A, et 2 A F + F B = A F + A B en mettant un vecteur A F de côté.",
+        "support_visuel_suggere": "draw arrow + draw path + mouse move (accolades visuelles de regroupement de Chasles et flèches de transformation sur les 3 égalités)",
+        "concepts_cles": [
+          "Transformation en vecteur opposé",
+          "Regroupement de Chasles",
+          "Décomposition de 2 vecteur A F",
+          "Stratégie de démonstration"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Le piège du signe moins dans Chasles",
+        "summary": "Mise en garde explicite contre l'application directe de Chasles avec un signe moins et contre le raisonnement circulaire consistant à supposer l'égalité déjà vraie.",
+        "support_visuel_suggere": "draw line + draw arrow (comparaison visuelle entre soustraction bloquée et addition après inversion des lettres)",
+        "concepts_cles": [
+          "Signe plus obligatoire",
+          "Départ d'un seul membre"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Méthode universelle de démonstration vectorielle",
+        "summary": "Récapitulatif des trois réflexes essentiels pour prouver n'importe quelle égalité vectorielle en classe de seconde.",
+        "support_visuel_suggere": "draw polygone + draw arrow (organigramme récapitulatif en 3 réflexes)",
+        "concepts_cles": [
+          "Stratégie de démonstration",
+          "Réflexes de calcul vectoriel"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 638,
+  "clean_word_count": 1483,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours d'entraînement. Aujourd'hui, tu vas t'exercer pas à pas à utiliser la relation de Chasles pour démontrer trois égalités vectorielles classiques de la classe de seconde, de difficulté progressive.\n\nAvant de nous lancer dans les trois démonstrations, rappelons rapidement deux notions indispensables sur les vecteurs. Premièrement, l'opposé d'un vecteur : le vecteur opposé au vecteur C B est le vecteur B C. Traçons à droite deux flèches parallèles de même longueur mais pointant en sens contraires : aller de B vers C, c'est exactement l'opposé d'aller de C vers B. On écrit donc que moins vecteur C B égale vecteur B C. Deuxièmement, si l'on fait un aller-retour, par exemple vecteur A C plus vecteur C A, on revient exactement à son point de départ A : la somme de deux vecteurs opposés est égale au vecteur nul.\n\nIllustrons maintenant concrètement la relation de Chasles sur un dessin avant de l'énoncer de manière formelle. Dessinons à droite trois points A, B et C du plan, formant un triangle A B C. Imagine que tu te déplaces d'abord du point A jusqu'au point B : ce premier trajet est représenté par la flèche du vecteur A B. Puis, depuis le point B où tu viens d'arriver, tu repars immédiatement jusqu'au point C : ce second trajet est représenté par la flèche du vecteur B C. Quel est le bilan global de tes deux déplacements mis bout à bout ? Tu es parti de A et tu es arrivé en C ! C'est donc exactement équivalent au déplacement direct de A vers C, représenté par la flèche du vecteur A C.\n\nÉnonçons maintenant la règle formelle à connaître parfaitement. Selon la relation de Chasles, pour tous points A, B et C du plan, vecteur A B plus vecteur B C égale vecteur A C. Observe bien les deux conditions absolues pour appliquer cette formule : d'une part, il faut impérativement un signe plus entre les deux vecteurs ; d'autre part, la lettre d'arrivée du premier vecteur doit être exactement la même que la lettre de départ du second vecteur, ici la lettre B, qui joue le rôle de point relais et disparaît dans le résultat. Et si tu rencontres un signe moins devant un vecteur, il suffit d'inverser ses deux lettres pour transformer la soustraction en addition : moins vecteur C B devient plus vecteur B C.\n\nPassons à présent à nos trois égalités vectorielles à démontrer ! À chaque question, tu peux prendre un instant pour réfléchir à la démarche avant de suivre la correction détaillée.\n\nCommençons par la première égalité : il faut montrer que vecteur A B moins vecteur C B plus vecteur C A est égal au vecteur nul. Comment démontrer une égalité comme celle-ci ? Nous allons tout simplement partir de l'expression de gauche, la transformer proprement étape par étape, et vérifier qu'elle nous ramène bien au vecteur nul.\n\nÉcrivons à gauche notre expression de départ : vecteur A B moins vecteur C B plus vecteur C A. Première chose à faire, puisque nous voulons appliquer la relation de Chasles, c'est de nous débarrasser du signe moins devant le vecteur C B ! Nous transformons moins vecteur C B en plus vecteur B C, car ces deux vecteurs sont opposés. Notre expression devient donc : vecteur A B plus vecteur B C plus vecteur C A.\n\nObservons maintenant les deux premiers termes : vecteur A B plus vecteur B C. Traçons une accolade sous ces deux vecteurs au tableau : la lettre B fait le lien bout à bout avec un signe plus ! Nous pouvons donc appliquer directement la relation de Chasles : vecteur A B plus vecteur B C est égal au vecteur A C. Il nous reste alors vecteur A C plus vecteur C A. Regarde ces deux vecteurs : ils sont opposés l'un à l'autre, un aller de A vers C suivi d'un retour de C vers A ! Leur somme donne donc directement, comme annoncé, le vecteur nul. Voilà notre première égalité rigoureusement démontrée !\n\nAttaquons tout de suite la deuxième égalité : nous voulons montrer que vecteur B E moins vecteur A E est égal au vecteur B A.\n\nExactement de la même manière que tout à l'heure, nous partons uniquement du membre de gauche que nous recopions au tableau : vecteur B E moins vecteur A E. Là encore, pour pouvoir appliquer la relation de Chasles, il nous faut absolument un signe plus ! Nous transformons donc moins vecteur A E en plus vecteur E A, en inversant les deux lettres. Cela donne : vecteur B E plus vecteur E A.\n\nRegarde comme cela tombe bien ! Traçons une flèche sous la lettre E qui se répète à la fin du premier vecteur et au début du second : la relation de Chasles s'applique immédiatement ! Vecteur B E plus vecteur E A est égal au vecteur B A. C'est exactement ce qu'il fallait démontrer !\n\nPassons maintenant à la troisième et dernière égalité, qui est un peu plus astucieuse : nous voulons montrer que 2 vecteur A F plus vecteur F B est égal à vecteur A F plus vecteur A B.\n\nAu premier coup d'œil, cette égalité fait peut-être un peu plus peur parce qu'elle paraît plus lourde. Mais observons attentivement les deux membres au tableau : il y a un détail précieux à remarquer tout de suite ! Nous avons du vecteur A F à gauche, et nous voulons aussi du vecteur A F à droite ! C'est un excellent indice.\n\nNous allons donc partir de l'expression de gauche, 2 vecteur A F plus vecteur F B, et nous allons garder un petit vecteur A F de côté, puisque nous savons que nous en aurons besoin pour atterrir sur l'expression de droite. Comment mettre un vecteur A F de côté ? Tout simplement en cassant 2 vecteur A F en vecteur A F plus vecteur A F ! Écrivons à gauche cette décomposition : 2 vecteur A F plus vecteur F B égale vecteur A F plus vecteur A F plus vecteur F B, en recopiant simplement le vecteur F B à la fin.\n\nRegardons ce que nous avons maintenant : grâce au premier terme, nous avons déjà le vecteur A F dont nous avions besoin ! Que nous manque-t-il pour arriver au membre de droite ? Il nous manque uniquement le vecteur A B. Eh bien regarde les deux termes qui restent juste à côté : le deuxième vecteur A F plus le vecteur F B ! Soulignons ces deux vecteurs à droite : la lettre F fait exactement le relais avec un signe plus ! En appliquant la relation de Chasles, vecteur A F plus vecteur F B donne pile le vecteur A B ! Nous obtenons donc vecteur A F plus vecteur A B. Si l'on souhaite l'écrire dans l'autre sens, vecteur A B plus vecteur A F, c'est strictement la même chose puisque l'addition des vecteurs est commutative. Nous avons bien prouvé l'égalité demandée !\n\nRetiens précieusement cette grande technique de démonstration que nous venons d'utiliser sur la troisième question. À chaque fois que tu as une égalité vectorielle à prouver, pars d'un côté pour arriver à l'autre, regarde attentivement ce dont tu as besoin dans le membre d'arrivée, et arrange-toi pour le faire apparaître en premier. Ici, nous avions besoin d'un vecteur A F, nous l'avons fait apparaître en cassant 2 vecteur A F, puis nous avons regardé ce qui restait et la relation de Chasles a conclu le calcul toute seule !\n\nPrenons un instant pour repérer deux erreurs fréquentes qui font chuter beaucoup d'élèves en contrôle. Premièrement, face à une expression comme vecteur B E moins vecteur A E ou vecteur A B moins vecteur B C, on pourrait croire que l'on peut appliquer directement la relation de Chasles malgré le signe moins, mais en réalité la relation de Chasles ne fonctionne jamais avec une soustraction ! Il faut systématiquement transformer d'abord le signe moins en signe plus en inversant les deux lettres du vecteur. Deuxièmement, lorsqu'on demande de démontrer une égalité, on pourrait croire qu'il faut recopier toute l'égalité dès la première ligne, mais en réalité cela revient à supposer vrai ce qu'on cherche justement à prouver : pars toujours d'un seul membre et transforme-le jusqu'à retrouver l'autre.\n\nPour conclure ce cours, retenons trois réflexes simples pour maîtriser la relation de Chasles. Premièrement, dès que tu vois un signe moins devant un vecteur, transforme-le en plus en inversant ses deux lettres. Deuxièmement, repère les lettres relais qui se suivent pour fusionner deux vecteurs grâce à la relation de Chasles. Troisièmement, face à une égalité à démontrer, garde toujours un œil sur le membre d'arrivée pour savoir quel vecteur mettre de côté ou faire apparaître. Avec ces trois réflexes, tu réussiras tous tes exercices de calcul vectoriel !",
+  "created_at": "2026-12-13T18:48:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:00:28+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1483w vs 638w raw, Chasles + 3 vector proofs including 2 A F split), 100% spaced geometry clusters, 12 visual anchors, 7-section layer1_plan (1/7 text), concrete example before rule, explicit erreur_frequente."
+}

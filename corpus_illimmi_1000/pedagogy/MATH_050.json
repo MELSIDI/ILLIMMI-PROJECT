@@ -4,25 +4,119 @@
   "subject": "Mathématiques",
   "level": "Seconde",
   "domain": "Fonctions",
-  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Correction d'exercice classique : Fonctions affines et droites du plan (Entraînement Lycée) (Fonctions, Seconde).",
+  "pedagogical_target": "Savoir déterminer une équation cartésienne d'une droite définie par un point et un vecteur directeur en utilisant la propriété du vecteur directeur de coordonnées moins b et a.",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
   "youtube_video_id": "NosYmlLLFB4",
   "youtube_url": "https://www.youtube.com/watch?v=NosYmlLLFB4",
   "youtube_channel": "Yvan Monka",
   "youtube_video_title": "Determine a Cartesian equation of a straight line (1) - Second",
-  "raw_word_count": 425,
-  "clean_word_count": 423,
-  "narration_pedagogique": "Bonjour. Dans ce cours tu vas apprendre à déterminer l'équation cartésienne d'une droite définie par un point et un de ces vecteurs directeurs et bien. C'est le cas ici on te donne une droite D qui passe par un point A de coordonnées 31 et qui possède un vecteur directeur u de coordonnées. 5 3 et bien rappelons déjà la forme générale d'une équation cartésienne de droite c'est une équation sous la forme AX plus byy plus C é= à 0 A B et C sont. Donc ici les coefficients à déterminer et bien pour cela on va utiliser une propriété qui nous dit que et bien.\n\nSi l'équation s'écrit sous cette forme un des vecteurs directeurs de la droite est le vecteur directeur de coordonné Ba a et bien ça tombe bien puisque on a un vecteur directeur ici le veur u de coordonné 5 3. Donc si j'applique cette propriété ça va vouloir dire que B est. Donc égal à 5 et que A est égal à 3 ba vecteur directeur de la droite 5 3 vecteur directeur de la droite on en déduit. Donc que et bien que B est égal à -5 et que A est égal à 3 autrement dit on peut d' d'ors et déjà écrire que l'équation de la droite cherchée D est de la forme 3x - 5 y plus c est ég à 0 j'ai.\n\nDonc remplacé B par sa valeur a par sa valeur trouvée à l'instant OK et bien il nous manque plus que c pour déterminer l'équation cartésienne de la droite et bien pour déterminer C. On va tout simplement utiliser le fait que le point A de cor 31 appartient à la droite D. Ce qui veut dire que les les coordonnées de a vérifie l'équation de la droite et bien remplaçons les coordonnées de a dans l'équation de la droite et. On va déterminer la valeur de C ce qui nous donne 3 x 3 pour X - 5 x 1 pour y plus c est ég 0 petite équation assez simple à résoudre. Ce qui donne c est ég à 3 x 3 9.\n\nDonc je balance de l'autre côté me donne 9 moins 5 x 1 5 je balance de l'autre côté me donne plus 5 on finit le calcul et on trouve - 4 autrement dit c est ég à 4 on a. Donc l'équation cartésienne de notre droite D qui est 3x - 5y - 4 est égal à 0 voilà cette séquence est terminée.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Détermination d'une équation cartésienne de droite à partir d'un point et d'un vecteur directeur",
+    "level": "Seconde",
+    "domain": "Fonctions",
+    "duration_target": 399,
+    "concepts_cles": [
+      "Équation cartésienne d'une droite",
+      "Vecteur directeur",
+      "Coefficients a, b et c",
+      "Appartenance d'un point à une droite",
+      "Résolution d'équation du premier degré"
+    ],
+    "ton": "pédagogique, dynamique, rigoureux et rassurant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Décrire une droite par son équation cartésienne",
+        "summary": "Expliquer pourquoi connaître un point et une direction suffit pour caractériser de manière unique une droite du plan.",
+        "support_visuel_suggere": "draw 2drep + draw arrow",
+        "concepts_cles": [
+          "Droite du plan",
+          "Point et direction",
+          "Équation cartésienne"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Visualiser la droite d passant par A(3 ; 1) dirigée par u(5 ; 3)",
+        "summary": "Placer le point A(3 ; 1), tracer le vecteur directeur u(5 ; 3) et dessiner la droite d dans un repère avant de poser la formule générale.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + draw line",
+        "concepts_cles": [
+          "Point A de coordonnées 3 et 1",
+          "Vecteur directeur u de coordonnées 5 et 3",
+          "Tracé géométrique"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Définition formelle : Forme a x + b y + c = 0 et vecteur directeur (-b ; a)",
+        "summary": "Rappeler la forme générale d'une équation cartésienne de droite et la propriété fondamentale donnant le vecteur directeur de coordonnées (-b ; a).",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Forme générale a x + b y + c = 0",
+          "Propriété du vecteur directeur (-b ; a)"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Identifier les coefficients a et b grâce au vecteur directeur",
+        "summary": "Appliquer la propriété avec u(5 ; 3) pour obtenir -b = 5 donc b = -5, et a = 3, menant à l'équation partielle 3x - 5y + c = 0.",
+        "support_visuel_suggere": "draw arrow + step_solution",
+        "concepts_cles": [
+          "Identification de a et b",
+          "Changement de signe de b",
+          "Équation partielle"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Calculer le coefficient c grâce au point A(3 ; 1)",
+        "summary": "Substituer les coordonnées de A dans 3x - 5y + c = 0, résoudre l'équation pour trouver c = -4 et conclure sur l'équation 3x - 5y - 4 = 0.",
+        "support_visuel_suggere": "step_solution + draw 2drep",
+        "concepts_cles": [
+          "Appartenance du point A",
+          "Calcul de c",
+          "Vérification de l'équation"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Le piège du signe moins dans (-b ; a)",
+        "summary": "Mettre en garde contre l'oubli du signe moins devant b ou l'inversion des coordonnées lors de l'identification des coefficients.",
+        "support_visuel_suggere": "mouse move + draw arrow",
+        "concepts_cles": [
+          "Piège du signe moins",
+          "Ordre des coordonnées",
+          "Transposition de termes"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La méthode en deux étapes pour l'examen",
+        "summary": "Récapituler les deux étapes clés et rappeler qu'une droite admet une infinité d'équations cartésiennes proportionnelles.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Méthode en deux étapes",
+          "Vérification rapide",
+          "Proportionnalité des équations"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:21+00:00"
+  "raw_word_count": 425,
+  "clean_word_count": 958,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de mathématiques de seconde. Aujourd'hui, tu vas apprendre à déterminer l'équation cartésienne d'une droite définie par un point et l'un de ses vecteurs directeurs. C'est une compétence incontournable en géométrie repérée, car elle permet de traduire n'importe quelle droite du plan, même verticale, par une équation algébrique simple.\n\nAvant de rappeler la théorie générale, visualisons tout de suite la situation concrète sur laquelle nous allons travailler. Traçons à droite un repère cartésien pour y placer nos données. On nous donne une droite d qui passe par un point A de coordonnées 3 et 1, et qui possède un vecteur directeur u de coordonnées 5 et 3. Plaçons d'abord le point A en avançant de 3 unités sur l'axe horizontal et en montant d'une unité sur l'axe vertical. À partir de ce point A, dessinons le vecteur directeur u en nous déplaçant de 5 unités vers la droite et de 3 unités vers le haut. La droite d est l'unique droite qui passe par A et qui suit exactement la direction de cette flèche. Relions le point A dans la direction du vecteur u pour tracer la droite d au tableau. Notre objectif est de trouver l'équation qui relie l'abscisse x et l'ordonnée y de tous les points situés sur cette droite d.\n\nRappelons maintenant le cadre formel qui va nous permettre de trouver cette équation sans hésitation. La forme générale d'une équation cartésienne de droite est une équation qui s'écrit a x plus b y plus c égale 0, où a, b et c sont trois nombres réels à déterminer, avec a et b qui ne sont pas tous les deux nuls. Pour trouver ces coefficients, nous disposons d'une propriété fondamentale du cours : si une droite a une équation cartésienne de la forme a x plus b y plus c égale 0, alors un de ses vecteurs directeurs est le vecteur de coordonnées moins b et a.\n\nAppliquons cette propriété étape par étape à notre exercice. Commençons par la première étape : déterminer les coefficients a et b à l'aide du vecteur directeur. Cela tombe très bien puisque l'énoncé nous donne un vecteur directeur de la droite d, à savoir le vecteur u de coordonnées 5 et 3. Regardons au tableau la correspondance entre les deux couples de coordonnées : d'après la propriété, le vecteur de coordonnées moins b et a est un vecteur directeur de la droite, et le vecteur u de coordonnées 5 et 3 est aussi un vecteur directeur de cette droite. On peut donc choisir directement moins b égale 5 et a égale 3. De moins b égale 5, on déduit immédiatement que b est égal à moins 5, et nous avons a égal à 3. Autrement dit, nous pouvons d'ores et déjà remplacer a et b par leurs valeurs dans la forme générale : l'équation de la droite d cherchée est donc de la forme 3 x moins 5 y plus c égale 0.\n\nPassons à la deuxième étape : il ne nous manque plus que le coefficient c pour obtenir l'équation cartésienne complète de notre droite d. Comment le déterminer ? Nous allons tout simplement utiliser la seconde information de l'énoncé : le point A de coordonnées 3 et 1 appartient à la droite d. En géométrie repérée, cela signifie exactement que les coordonnées du point A vérifient l'équation de la droite d. Remplaçons donc x par 3 et y par 1 dans notre équation partielle 3 x moins 5 y plus c égale 0. Cela nous donne 3 fois 3 moins 5 fois 1 plus c égale 0. Observons cette petite équation du premier degré très simple à résoudre pour isoler c. Calculons chaque terme : 3 fois 3 donne 9, et lorsque l'on passe ce 9 de l'autre côté du signe égal, cela donne moins 9. Ensuite, moins 5 fois 1 donne moins 5, et lorsque l'on passe ce moins 5 de l'autre côté, cela donne plus 5. On obtient ainsi c égale moins 9 plus 5. Finissons le calcul : moins 9 plus 5 égale moins 4. Autrement dit, c est égal à moins 4. Nous avons donc trouvé l'équation cartésienne de notre droite d : c'est 3 x moins 5 y moins 4 égale 0. Vérifions rapidement avec le point A : 3 fois 3 égale 9, moins 5 fois 1 donne 4, et 4 moins 4 fait bien 0. Notre résultat est parfaitement juste !\n\nPrenons un instant pour repérer l'erreur la plus fréquente sur ce type d'exercice. Pointons du regard les coordonnées du vecteur directeur u, qui sont 5 et 3. On pourrait croire que les coordonnées du vecteur directeur donnent directement a et b dans l'ordre, ou bien oublier le signe moins devant b et écrire b égale 5 au lieu de moins 5. Mais en réalité, la propriété donne toujours moins b en première position et a en seconde position : il faut donc à la fois penser à inverser les rôles et à prendre l'opposé de la première coordonnée pour obtenir b. Pense aussi, lors du calcul de c, à bien changer les signes quand tu passes les nombres de l'autre côté de l'égalité.\n\nEn synthèse, retiens cette méthode en deux temps pour réussir à coup sûr tes exercices. Premièrement, identifie a et b à partir d'un vecteur directeur u grâce à la règle moins b et a. Deuxièmement, remplace x et y par les coordonnées du point connu pour calculer c, puis fais une vérification mentale rapide. Sache enfin qu'une même droite possède une infinité d'équations cartésiennes, toutes proportionnelles entre elles : celle que nous venons d'établir, 3 x moins 5 y moins 4 égale 0, est l'une des plus simples et des plus propres.",
+  "created_at": "2026-12-13T16:52:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:02:23+00:00",
+  "certification_notes": "Certified Wave 1B: full teacher pedagogy preserved (958w vs 425w raw), 0 LaTeX/Markdown/operator/branding/YouTube/unspaced-cap leaks, 8 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
 }

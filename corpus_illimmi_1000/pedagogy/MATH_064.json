@@ -1,0 +1,119 @@
+{
+  "id": "MATH_064",
+  "title": "Correction d'exercice classique : Construire l'image d'une figure par une translation de vecteur u",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Comprendre la notion de translation définie par un vecteur (direction, sens et longueur), savoir reporter un vecteur à partir de chaque sommet d'une figure, et construire rigoureusement l'image d'un triangle par une translation.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "8Jb9cMOeYSk",
+  "youtube_url": "https://www.youtube.com/watch?v=8Jb9cMOeYSk",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Constructing the image of a figure by a translation - Second",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 518,
+    "concepts_cles": [
+      "Translation",
+      "Vecteur u",
+      "Direction, sens et longueur",
+      "Image d'un point par translation",
+      "Construction sommet par sommet",
+      "Report de vecteur par parallèles"
+    ],
+    "ton": "bienveillant, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Faire glisser un triangle selon un vecteur u",
+        "summary": "Présentation du triangle A B C et du vecteur u au tableau, et annonce de l'objectif : construire l'image complète du triangle par cette translation.",
+        "support_visuel_suggere": "draw polygone + draw arrow (triangle A B C et vecteur u affichés côte à côte dans le plan)",
+        "concepts_cles": [
+          "Translation",
+          "Triangle A B C",
+          "Vecteur u"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Des symétries du collège à la construction point par point",
+        "summary": "Rappel des symétries axiale (pliage) et centrale (demi-tour) vues au collège, et rappel de la stratégie universelle : construire l'image de chaque sommet puis relier.",
+        "support_visuel_suggere": "draw line + draw circle + draw arrow (rappel schématique pliage axial, demi-tour central vs glissement)",
+        "concepts_cles": [
+          "Symétrie axiale et centrale",
+          "Construction sommet par sommet"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Le glissement du triangle A B C sans tourner",
+        "summary": "Visualisation intuitive de la translation comme un glissement rectiligne du triangle A B C guidé par la flèche du vecteur u avant l'énoncé formel.",
+        "support_visuel_suggere": "draw polygone + draw arrow + mouse move (aperçu du glissement rectiligne de A B C dans la direction de u)",
+        "concepts_cles": [
+          "Glissement rectiligne",
+          "Conservation de la figure"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition d'un vecteur et de l'image d'un point par translation",
+        "summary": "Énoncé rigoureux des trois caractéristiques d'un vecteur (direction, sens, longueur), rappel qu'un vecteur n'a pas de position fixe, et définition du point image M prime.",
+        "support_visuel_suggere": "text (définition formelle des 3 caractéristiques d'un vecteur et de l'image par translation)",
+        "concepts_cles": [
+          "Direction, sens et longueur",
+          "Absence de position fixe d'un vecteur"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Construction pas à pas des sommets A prime, B prime et C prime",
+        "summary": "Report successif du vecteur u depuis A, puis B, puis C par parallèles de même sens et même longueur pour placer A prime, B prime et C prime, puis tracé du triangle image.",
+        "support_visuel_suggere": "draw arrow + draw line + draw polygone (trois flèches parallèles A A prime, B B prime, C C prime puis tracé du triangle A prime B prime C prime)",
+        "concepts_cles": [
+          "Report de vecteur sur papier",
+          "Droites parallèles",
+          "Triangle image A prime B prime C prime"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Position fixe du vecteur et inversion de sens",
+        "summary": "Mise en garde explicite contre deux confusions classiques : faire pointer les flèches vers la pointe du vecteur u dessiné, ou confondre direction et sens en reportant à l'envers.",
+        "support_visuel_suggere": "draw arrow + draw line (contraste visuel entre flèches parallèles correctes et flèches convergentes ou inversées erronées)",
+        "concepts_cles": [
+          "Flèches parallèles obligatoires",
+          "Distinction direction et sens"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les trois réflexes pour réussir toute translation",
+        "summary": "Récapitulatif des étapes de construction d'une image par translation et contrôle visuel final de la figure obtenue.",
+        "support_visuel_suggere": "draw polygone + draw arrow (schéma final validé des deux triangles superposables reliés par trois flèches égales)",
+        "concepts_cles": [
+          "Méthode de construction",
+          "Contrôle visuel de la translation"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 449,
+  "clean_word_count": 1269,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de géométrie. Aujourd'hui, tu vas apprendre à construire proprement et sans erreur l'image d'une figure géométrique par une translation.\n\nDessinons à droite notre figure de départ : un triangle A B C, et juste à côté une flèche qui représente un vecteur, que nous appelons le vecteur u. Notre mission dans cet exercice est de tracer l'image du triangle A B C par la translation définie par ce vecteur u.\n\nAvant de démarrer la construction, faisons un rapide détour par ce que tu connais déjà du collège. Au collège, tu as étudié deux transformations géométriques qui s'appellent des symétries : la symétrie axiale, qui correspond concrètement à un pliage le long d'une droite, et la symétrie centrale, qui correspond à effectuer un demi-tour autour d'un point. Et souviens-toi de la méthode que tu utilisais au collège pour construire l'image d'un polygone par une symétrie : on ne cherchait pas à deviner toute la figure d'un seul coup, on construisait point par point les images de chacun des sommets de la figure, puis on reliait ces nouveaux sommets à la règle ! Eh bien bonne nouvelle : pour une translation, nous allons procéder exactement de la même manière !\n\nVisualisons d'abord concrètement ce que fait une translation avant de poser la définition formelle. Contrairement aux symétries, la translation ne plie pas la figure et ne la fait pas tourner : la translation est tout simplement un glissement en ligne droite ! Regarde notre triangle A B C et notre vecteur u sur le tableau : appliquer la translation de vecteur u au triangle A B C, cela revient à faire glisser tout le triangle A B C d'un seul bloc, exactement selon le déplacement indiqué par la flèche du vecteur u, sans jamais le faire pivoter ni le déformer.\n\nPosons maintenant clairement les définitions formelles à connaître en seconde. Un vecteur u est entièrement défini par trois caractéristiques géométriques : une direction, c'est-à-dire l'inclinaison d'une droite, un sens, indiqué par la pointe de la flèche, et une longueur, que l'on appelle aussi sa norme. Et retiens une idée absolument fondamentale : un vecteur n'a pas de position fixe sur la feuille de papier ! Tu peux déplacer et recopier la flèche du vecteur u n'importe où dans le plan : tant que tu gardes la même direction, le même sens et la même longueur, c'est toujours exactement le même vecteur u. Par définition, l'image d'un point M par la translation de vecteur u est le point M prime tel que le vecteur M M prime soit égal au vecteur u.\n\nAppliquons maintenant cette méthode pas à pas pour tracer l'image de notre triangle A B C par la translation de vecteur u. Nous allons construire successivement les images des trois sommets : le point A, puis le point B, puis le point C, et enfin nous relierons les trois points obtenus.\n\nCommençons par construire l'image du point A par la translation de vecteur u. Pour cela, il faut promener notre vecteur u sur la figure et placer l'origine de cette flèche exactement sur le point A que nous voulons translater. Sur un ordinateur, on peut faire glisser directement la flèche, mais sur ta feuille de papier avec tes instruments de géométrie, comment fais-tu ? C'est un petit peu plus minutieux, mais très simple : pour reporter le vecteur u à partir du point A, tu traces d'abord la droite parallèle au vecteur u passant par le point A à l'aide de la règle et de l'équerre, puis tu reportes dans le même sens que le vecteur u exactement la même longueur à l'aide du compas ou de la règle graduée. Traçons à droite cette première flèche partant du point A, parallèle au vecteur u, de même sens et de même longueur : tout au bout de la flèche se trouve l'image du point A, que nous appelons A prime ! Nous avons bien le vecteur A A prime égal au vecteur u.\n\nFaisons exactement la même chose maintenant avec le sommet B. Nous déplaçons à nouveau notre vecteur u pour venir placer son origine sur le point B. Sur le papier, cela signifie tracer la droite parallèle au vecteur u passant par le point B, puis reporter la même longueur dans le même sens. Traçons à droite cette deuxième flèche partant de B : au bout de la flèche, nous plaçons le point B prime, image de B par la translation de vecteur u. Nous avons bien le vecteur B B prime égal au vecteur u.\n\nRecommençons une dernière fois pour le troisième sommet, le point C. Nous plaçons l'origine du vecteur u sur le point C, nous traçons la droite parallèle au vecteur u passant par C, et nous reportons la même longueur dans le même sens. Traçons à droite cette troisième flèche partant de C : au bout de la flèche, nous obtenons le point C prime, image de C par la translation de vecteur u.\n\nRemarquons au passage que nous pouvons laisser notre vecteur u d'origine là où il était sur le côté : comme nous l'avons dit tout à l'heure, un vecteur n'a pas de position imposée sur la feuille, il représente uniquement un déplacement caractérisé par une direction, un sens et une longueur. Regarde d'ailleurs nos trois flèches de construction A A prime, B B prime et C C prime : elles sont toutes parallèles entre elles, orientées dans le même sens et exactement de la même longueur.\n\nIl ne reste plus qu'une dernière étape pour terminer notre figure ! Nous avons nos trois sommets images A prime, B prime et C prime. Traçons à la règle les segments A prime B prime, B prime C prime et C prime A prime pour relier ces trois points : nous obtenons ainsi le triangle A prime B prime C prime, qui est l'image complète du triangle A B C par la translation de vecteur u ! Observe comme les deux triangles ont exactement la même forme, les mêmes dimensions et la même orientation.\n\nPrenons un instant pour repérer deux erreurs fréquentes qui piègent souvent les élèves lors des constructions sur papier. Premièrement, en voyant le vecteur u dessiné à un endroit précis de la feuille, on pourrait croire que le vecteur est collé à cet emplacement et tracer des flèches depuis A, B et C qui pointent toutes vers la pointe de la flèche u, mais en réalité un vecteur n'a aucune position fixe : toutes les flèches de translation doivent être parallèles au vecteur u et de même longueur, jamais convergentes vers un même point ! Deuxièmement, lorsqu'on trace la parallèle passant par un sommet, on pourrait croire qu'il suffit de reporter la bonne longueur de n'importe quel côté, mais en réalité il ne faut jamais confondre direction et sens : si tu reportes la longueur dans le sens contraire de la pointe de u, tu construis la translation de vecteur moins u au lieu du vecteur u !\n\nPour conclure ce cours, retenons trois réflexes infaillibles pour réussir toute construction par translation. Premièrement, décompose toujours la figure en ses sommets clés, ici A, B et C. Deuxièmement, à partir de chaque sommet, reporte soigneusement le vecteur u en vérifiant ses trois caractéristiques : même direction donc droite parallèle, même sens, et même longueur. Troisièmement, relie les points images dans le même ordre et jette un coup d'œil global à ta figure : le triangle A prime B prime C prime doit être le jumeau parfait du triangle A B C, simplement glissé en ligne droite sans rotation !",
+  "created_at": "2026-12-13T18:52:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:00:28+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1269w vs 449w raw, translation of triangle A B C by vecteur u to A prime B prime C prime), 100% spaced geometry clusters, 13 visual anchors, 7-section layer1_plan (1/7 text), concrete intuition before definition, explicit erreur_frequente."
+}

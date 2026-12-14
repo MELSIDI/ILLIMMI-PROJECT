@@ -1,0 +1,126 @@
+{
+  "id": "PHYS_012",
+  "title": "Fiche de synthèse & Formules indispensables : Mouvements, trajectoires et vitesse moyenne",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Savoir calculer les coordonnées et la norme des vecteurs vitesse et accélération par dérivation du vecteur position O M, interpréter la vitesse comme la pente de la tangente et appliquer le théorème de Pythagore.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "DmCgIjbqTJs",
+  "youtube_url": "https://www.youtube.com/watch?v=DmCgIjbqTJs",
+  "youtube_channel": "Spé physique-chimie avec ZOHDI",
+  "youtube_video_title": "Vecteurs vitesse et accélération (Partie 1/5) | Spé Physique-Chimie Terminale - Chapitre 11",
+  "layer1_plan": {
+    "subject": "Vecteurs vitesse et accélération par dérivation du vecteur position O M, tangentes et norme",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 688,
+    "concepts_cles": [
+      "Vecteur position O M",
+      "Dérivation temporelle coordonnée par coordonnée",
+      "Vecteur vitesse et pente de la tangente",
+      "Vecteur accélération et dérivée seconde",
+      "Norme d'un vecteur par le théorème de Pythagore",
+      "Vitesse nulle avec accélération non nulle"
+    ],
+    "ton": "pédagogique, vivant, rigoureux et stimulant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : L'énigme initiale et le saut de motocross acrobatique",
+        "summary": "Poser l'énigme d'une vitesse nulle à un instant donné et présenter le défi du saut de motocross où seule une chronophotographie permet d'accéder à la vitesse.",
+        "support_visuel_suggere": "draw curve + draw arrow",
+        "concepts_cles": [
+          "Chronophotographie",
+          "Problématique du saut de motocross",
+          "Lien position-vitesse-accélération"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret et lecture graphique : x(t) = 3 t² et la pente de la tangente",
+        "summary": "Visualiser concrètement la courbe x(t) = 3 t², tracer la tangente à t = 2 s de pente 12 m/s et comprendre que la vitesse n'est rien d'autre que la pente de la courbe de position.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + draw line",
+        "concepts_cles": [
+          "Courbe x(t) = 3 t²",
+          "Tangente à t = 2 secondes",
+          "Interprétation géométrique de la vitesse"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Formules indispensables : Vecteur O M, dérivation et norme de Pythagore",
+        "summary": "Définir les coordonnées de vecteur O M, vecteur v = d(O M)/dt, vecteur a = d(v)/dt, les dérivées usuelles de a t et a t², les unités et le calcul de norme par Pythagore.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Vecteur position O M",
+          "Coordonnées v indice x, v indice y",
+          "Coordonnées a indice x, a indice y",
+          "Norme par Pythagore"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Exercices guidés : 1D avec x(t) = 5 t² puis 2D avec x(t) = 2 t² et y(t) = 3 t",
+        "summary": "Calculer v indice x à t = 1 s pour x(t) = 5 t² (10 m/s), puis résoudre complètement l'exercice 2D donnant v = 5 m/s et a = 4 m/s² à t = 1 s.",
+        "support_visuel_suggere": "step_solution + draw 2drep + draw arrow",
+        "concepts_cles": [
+          "Dérivation coordonnée par coordonnée",
+          "Application numérique à t = 1 seconde",
+          "Triangle rectangle 3-4-5 de Pythagore"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Vérification express et réponse à l'énigme initiale",
+        "summary": "Corriger le QCM sur v indice x = 4 t (dérivée 4 m/s² et non primitive 2 t²) puis répondre à l'énigme d'ouverture avec la balle lancée vers le haut au sommet.",
+        "support_visuel_suggere": "draw curve + draw arrow + mouse move",
+        "concepts_cles": [
+          "Dérivée versus primitive",
+          "Balle au sommet de sa trajectoire",
+          "Vitesse nulle et accélération g"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Additionner les coordonnées au lieu d'utiliser Pythagore",
+        "summary": "Démonter le piège d'additionner 4 et 3 pour obtenir 7 m/s au lieu de 5 m/s par Pythagore, et celui de confondre dérivée et primitive.",
+        "support_visuel_suggere": "draw polygone + draw arrow + mouse move",
+        "concepts_cles": [
+          "Piège 4 + 3 = 7 au lieu de 5",
+          "Composantes orthogonales",
+          "Confusion dérivée-primitive"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Fiche récapitulative et ouverture vers le repère de Frenet",
+        "summary": "Récapituler les quatre points clés à retenir sur les vecteurs vitesse et accélération et annoncer l'étape suivante sur le mouvement circulaire.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Dérivation en cascade",
+          "Travail coordonnée par coordonnée",
+          "Norme par Pythagore",
+          "Pente de la tangente"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 813,
+  "clean_word_count": 1650,
+  "narration_pedagogique": "Bonjour à toutes et à tous et bienvenue dans ce cours de physique-chimie. Aujourd'hui, nous allons apprendre à calculer les vecteurs vitesse et accélération en dérivant le vecteur position. Pour suivre facilement, il suffit de connaître la dérivée d'une fonction simple et les bases sur les vecteurs vues en mathématiques. Commençons par une petite énigme pour éveiller ton sens physique : un objet dont la vitesse est nulle à un instant donné a-t-il forcément une accélération nulle à cet instant ? Garde bien ta réponse en tête, nous y reviendrons à la fin du cours ! Imaginons maintenant une compétition de motocross acrobatique. Dessinons à droite un motard qui s'élance sur un tremplin pour effectuer un saut spectaculaire au-dessus d'une vallée enneigée. Les organisateurs veulent connaître exactement sa vitesse au sommet de sa trajectoire pour vérifier que son atterrissage restera bien dans la zone de sécurité. Le problème, c'est qu'ils ne disposent d'aucun capteur de vitesse sur la moto : ils ont uniquement une chronophotographie, c'est-à-dire une série de positions successives du motard prises à intervalles de temps réguliers. Alors, comment passer d'une simple suite de positions à une vitesse en mètres par seconde, puis à une accélération pour relier le mouvement aux forces ? C'est tout l'enjeu de ce cours.\n\nAvant d'écrire toutes les formules générales, visualisons concrètement le lien entre position, vitesse et accélération sur un exemple très parlant à une dimension. Imaginons un mobile dont la position au cours du temps suit la loi x de t égale 3 fois t au carré, avec x en mètres et t en secondes. Traçons à droite dans un repère la courbe parabolique représentant x de t en fonction du temps t. Dérivons une première fois par rapport au temps : la vitesse vaut v de t égale 6 t. Dérivons une deuxième fois : son accélération vaut 6 mètres par seconde au carré, une valeur constante ! Maintenant, plaçons-nous à l'instant t égale 2 secondes sur notre graphique et traçons la droite tangente à la courbe de position en ce point. Si nous mesurons la pente de cette tangente, nous trouvons exactement 12 mètres par seconde ! Et combien vaut la vitesse à t égale 2 secondes d'après notre formule ? v de 2 égale 6 fois 2, soit exactement 12 mètres par seconde ! Tu viens de voir concrètement une vérité fondamentale : sur le graphique de la position en fonction du temps, la vitesse n'est rien d'autre que la pente de la tangente à la courbe. Une tangente qui monte très raide traduit une grande vitesse ; une tangente parfaitement horizontale traduit une vitesse nulle à cet instant ! Et de la même manière, la pente de la tangente à la courbe de vitesse v de t donne directement l'accélération.\n\nPosons maintenant notre fiche de formules indispensables de façon tout à fait rigoureuse. À chaque instant t, la position d'un point mobile M dans un repère cartésien d'origine fixe O est repérée par son vecteur position, noté vecteur O M, dont les coordonnées sont x de t et y de t. Faisons un bref rappel de mathématiques très utile : la dérivée d'une fonction mesure sa vitesse de variation, et deux formules reviennent sans cesse en mécanique : la dérivée de a fois t par rapport au temps est égale à a, et la dérivée de a fois t au carré par rapport au temps est égale à 2 a fois t. En physique, le vecteur vitesse v est défini comme la dérivée par rapport au temps du vecteur position O M. En coordonnées, on travaille composante par composante : v indice x est égale à d x sur d t, et v indice y est égale à d y sur d t. Ensuite, le vecteur accélération a est la dérivée par rapport au temps du vecteur vitesse v, c'est donc la dérivée seconde du vecteur position O M : ses coordonnées sont a indice x égale d v indice x sur d t, et a indice y égale d v indice y sur d t. C'est exactement la même dérivation qu'en mathématiques, mais avec des unités physiques précises : la vitesse s'exprime en mètres par seconde, et l'accélération en mètres par seconde au carré. Enfin, comment obtenir la valeur numérique, c'est-à-dire la norme, de chaque vecteur à partir de ses deux coordonnées ? Grâce au théorème de Pythagore ! La valeur de la vitesse vaut racine carrée de v indice x au carré plus v indice y au carré, et la valeur de l'accélération vaut racine carrée de a indice x au carré plus a indice y au carré.\n\nMettons immédiatement ces formules en pratique sur deux exercices progressifs ! Commençons par un premier échauffement rapide à une dimension : un mobile a pour position x de t égale 5 fois t au carré, en mètres. Que vaut sa vitesse v indice x à l'instant t égale 1 seconde ? Prends quelques secondes pour réfléchir mentalement. Appliquons notre formule de dérivation : la dérivée de 5 fois t au carré donne 2 fois 5 t, soit v indice x égale 10 t. En remplaçant t par 1 seconde, nous trouvons v indice x égale 10 fois 1, soit 10 mètres par seconde !\n\nPassons maintenant au vrai défi à deux dimensions. Écrivons les données à gauche du tableau : un point mobile M a pour coordonnées de position x de t égale 2 fois t au carré et y de t égale 3 t, en mètres. On te demande de calculer les coordonnées du vecteur vitesse, les coordonnées du vecteur accélération, puis leurs valeurs respectives à l'instant t égale 1 seconde. Procédons étape par étape. Pour le vecteur vitesse, nous dérivons chaque coordonnée par rapport au temps : la dérivée de 2 fois t au carré donne v indice x égale 4 t, et la dérivée de 3 t donne v indice y égale 3. Pour le vecteur accélération, nous dérivons encore une fois chaque coordonnée de la vitesse : la dérivée de 4 t donne a indice x égale 4, et la dérivée de la constante 3 donne a indice y égale 0. Calculons maintenant les valeurs à l'instant t égale 1 seconde. Pour la vitesse, en remplaçant t par 1, nous avons v indice x égale 4 mètres par seconde et v indice y égale 3 mètres par seconde. Traçons à droite ce petit triangle rectangle de côtés 4 et 3 : d'après le théorème de Pythagore, la valeur de la vitesse est égale à racine carrée de 4 au carré plus 3 au carré, soit racine carrée de 16 plus 9, c'est-à-dire racine carrée de 25, ce qui donne exactement 5 mètres par seconde ! Pour l'accélération, puisque a indice x vaut 4 et a indice y vaut 0, sa valeur vaut racine carrée de 4 au carré plus 0 au carré, soit tout simplement 4 mètres par seconde au carré.\n\nFaisons une vérification express sous forme de question à choix multiples pour ancrer le réflexe de dérivation. Un mobile possède une coordonnée de vitesse v indice x égale 4 t. Que vaut son accélération a indice x ? Proposition A : 4 mètres par seconde au carré, constante. Proposition B : 4 t. Proposition C : 2 fois t au carré. La bonne réponse est la proposition A, 4 mètres par seconde au carré ! En effet, pour passer de la vitesse à l'accélération, on dérive : la dérivée de 4 t est bien 4. La proposition C, 2 fois t au carré, serait une primitive de 4 t, et non sa dérivée !\n\nRevenons maintenant à notre énigme de tout début de cours : un objet dont la vitesse est nulle à un instant donné a-t-il forcément une accélération nulle ? La réponse est non ! Pourquoi ? Parce que l'accélération correspond à la pente de la courbe de vitesse, et non à la valeur de la vitesse elle-même. Dessinons à droite une balle lancée verticalement vers le haut : tout au sommet de sa trajectoire, elle s'arrête une fraction de seconde avant de redescendre, donc sa vitesse est bien nulle à cet instant précis. Pourtant, la gravité continue d'agir sur elle sans interruption : son accélération n'est absolument pas nulle, elle vaut toujours g vers le bas !\n\nAvant de conclure, mettons bien en évidence deux erreurs très fréquentes en évaluation pour que tu ne les commettes jamais. Première erreur, capitale : pour calculer la valeur de la vitesse à partir de deux coordonnées perpendiculaires comme 4 mètres par seconde et 3 mètres par seconde, on pourrait croire qu'il suffit de les additionner pour trouver 4 plus 3 égale 7 mètres par seconde. Mais en réalité, le vecteur vitesse est l'hypoténuse d'un triangle rectangle formé par ses deux composantes : il faut toujours utiliser le théorème de Pythagore, ce qui donne bien 5 mètres par seconde, et surtout pas 7 ! Deuxième piège classique : lorsqu'on passe de la vitesse à l'accélération comme dans notre question sur 4 t, on pourrait croire qu'il faut augmenter la puissance de t et écrire 2 fois t au carré. Mais en réalité, passer de la position à la vitesse puis à l'accélération consiste toujours à dériver, jamais à primitiver !\n\nVoici ce qu'il faut retenir en synthèse pour ta fiche de révision : le vecteur vitesse est la dérivée par rapport au temps du vecteur position O M, et le vecteur accélération est la dérivée par rapport au temps du vecteur vitesse ; on travaille systématiquement coordonnée par coordonnée et on calcule les normes à l'aide du théorème de Pythagore ; enfin, sur un graphique, la vitesse se lit directement comme la pente de la tangente à la courbe de position. Avec ces fondations solides, tu es parfaitement prêt pour la prochaine étape : l'étude du mouvement circulaire et du repère de Frenet.",
+  "created_at": "2026-12-14T10:00:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:39+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1650w vs 813w raw, motocross + x(t)=3t^2 tangent + 1D/2D derivations + Pythagoras 3-4-5 + QCM + apex riddle, M. Zodiv & DY loop purged), 0 phonetic/LaTeX/Markdown/noise leaks, 7 visual anchors, 7-section layer1_plan (1/7 text), concrete curve before formulas, explicit erreur_frequente."
+}

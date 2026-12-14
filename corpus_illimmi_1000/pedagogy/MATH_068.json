@@ -1,0 +1,107 @@
+{
+  "id": "MATH_068",
+  "title": "Méthode pas à pas : Comment résoudre un problème de Vecteurs du plan et translation",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Calculer les coordonnées d'un vecteur AB à partir des coordonnées de ses extrémités A(x_A ; y_A) et B(x_B ; y_B) grâce à la formule (x_B - x_A ; y_B - y_A), en adoptant l'écriture en colonne et en gérant rigoureusement les doubles signes moins.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "wnNzmod2tMM",
+  "youtube_url": "https://www.youtube.com/watch?v=wnNzmod2tMM",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Déterminer les coordonnées d'un vecteur par calcul - Seconde",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 370,
+    "concepts_cles": [
+      "Coordonnées d'un vecteur",
+      "Formule arrivée moins départ",
+      "Écriture en colonne",
+      "Gestion des signes négatifs",
+      "Vérification graphique"
+    ],
+    "ton": "clair, pratique et bienveillant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Calculer les coordonnées d'un vecteur sans graphique",
+        "summary": "Présenter les points A de coordonnées 3 point-virgule moins 4 et B de coordonnées moins 2 point-virgule 1, et poser l'objectif : trouver les coordonnées exactes du vecteur A B par le calcul.",
+        "support_visuel_suggere": "draw 2drep + draw arrow",
+        "concepts_cles": [
+          "Vecteur A B",
+          "Coordonnées dans un repère"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Visualisation concrète du déplacement de A vers B",
+        "summary": "Placer concrètement A et B dans un repère, tracer la flèche du vecteur A B et observer visuellement le décalage de 5 unités vers la gauche et de 5 unités vers le haut avant d'introduire la formule.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + draw circle",
+        "concepts_cles": [
+          "Déplacement horizontal",
+          "Déplacement vertical"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Formule générale et astuce d'écriture en colonne",
+        "summary": "Énoncer la formule des coordonnées du vecteur A B : x indice B moins x indice A en abscisse et y indice B moins y indice A en ordonnée, et recommander l'écriture en colonne ainsi que le réflexe à l'envers (arrivée moins départ).",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Formule x indice B moins x indice A",
+          "Écriture en colonne",
+          "Sens arrivée moins départ"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Calcul pas à pas des coordonnées du vecteur A B",
+        "summary": "Calculer la première coordonnée moins 2 moins 3 égale moins 5, puis la seconde coordonnée 1 moins entre parenthèses moins 4 égale 1 plus 4 égale 5, en isolant bien les deux signes moins consécutifs.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Calcul de l'abscisse",
+          "Double signe moins",
+          "Réduction finale"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "erreur_frequente",
+        "title": "5. Erreurs fréquentes : Inverser A et B ou fusionner les deux signes moins",
+        "summary": "Démonter les deux pièges classiques : calculer A moins B au lieu de B moins A (ce qui donne le vecteur opposé), et oublier le deuxième signe moins lors de la soustraction d'une coordonnée négative.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + mouse move",
+        "concepts_cles": [
+          "Inversion origine et extrémité",
+          "Piège du signe moins devant un négatif"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "synthese",
+        "title": "6. Synthèse : Le réflexe infaillible pour calculer un vecteur",
+        "summary": "Récapituler les trois gestes gagnants : écrire en colonne, faire deuxième point moins premier point, et protéger chaque coordonnée négative par des parenthèses.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Réflexe d'examen",
+          "Vérification rapide"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 285,
+  "clean_word_count": 888,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à déterminer les coordonnées d'un vecteur par le calcul, lorsque tu connais les coordonnées de ses deux extrémités. Dans cet exercice, nous disposons de deux points dans un repère : le point A, de coordonnées 3 point-virgule moins 4, et le point B, de coordonnées moins 2 point-virgule 1. Notre objectif est de calculer avec précision les coordonnées du vecteur A B.\n\nAvant d'écrire la formule officielle, visualisons concrètement ce que nous cherchons sur un schéma. Traçons à droite un repère cartésien gradué. Plaçons le point A à l'abscisse 3 et à l'ordonnée moins 4, puis plaçons le point B à l'abscisse moins 2 et à l'ordonnée 1. Dessinons la flèche du vecteur A B qui part du point A et pointe vers le point B. Regardons le déplacement nécessaire pour aller de A jusqu'à B : sur l'axe horizontal, pour passer de 3 à moins 2, nous reculons de 5 unités vers la gauche, ce qui correspond à moins 5 ; sur l'axe vertical, pour passer de moins 4 à 1, nous montons de 5 unités vers le haut, ce qui correspond à plus 5. Nous savons donc déjà visuellement vers quel résultat tendre : comment l'obtenir systématiquement par le calcul, même avec de grands nombres ou des fractions sans jamais tracer de repère ?\n\nVoici la formule générale qu'il faut connaître par cœur. Si l'on connaît les coordonnées respectives de deux points A et B, à savoir x indice A et y indice A pour le point A, et x indice B et y indice B pour le point B, alors les coordonnées du vecteur A B sont : en abscisse, x indice B moins x indice A, et en ordonnée, y indice B moins y indice A. Avant de l'appliquer, laisse-moi te donner un conseil méthodologique très précieux : prends vraiment l'habitude d'écrire les coordonnées des points et des vecteurs en colonne, l'une en dessous de l'autre ! Même si dans les manuels scolaires elles sont souvent écrites en ligne pour économiser de la place sur la page, je ne peux que te conseiller de les recopier en colonne sur ta feuille. C'est beaucoup plus lisible pour retenir la formule et pour éviter de mélanger les abscisses avec les ordonnées.\n\nPassons maintenant au calcul détaillé des coordonnées de notre vecteur A B. Écrivons au tableau en colonne les coordonnées de A, 3 en haut et moins 4 en bas, puis celles de B, moins 2 en haut et 1 en bas. Pour appliquer correctement la formule, garde bien ce repère en tête : on fait la soustraction à l'envers de l'ordre des lettres du vecteur A B ! On commence toujours par le deuxième point, le point d'arrivée B, et on termine par le premier point, le point de départ A. Traçons deux petites flèches au tableau partant des coordonnées de B vers celles de A pour bien ancrer ce sens de lecture.\n\nCommençons par la première coordonnée, l'abscisse du vecteur A B, qui vaut x indice B moins x indice A. L'abscisse de B vaut moins 2, et l'abscisse de A vaut 3. Nous écrivons donc moins 2 moins 3. Passons maintenant à la deuxième coordonnée, l'ordonnée du vecteur A B, qui vaut y indice B moins y indice A. L'ordonnée de B vaut 1, et l'ordonnée de A vaut moins 4. Attention ici ! Nous écrivons 1 moins entre parenthèses moins 4. Regarde attentivement ce qui se passe : nous avons deux signes moins qui se suivent ! Le premier signe moins est celui de la formule de soustraction, et le second signe moins appartient au nombre moins 4, l'ordonnée du point A. Il ne reste plus qu'à calculer et à réduire chaque ligne : en haut, moins 2 moins 3 donne moins 5 ; en bas, 1 moins moins 4 se transforme en 1 plus 4, ce qui donne 5. Les coordonnées du vecteur A B sont donc moins 5 en abscisse et 5 en ordonnée, en parfait accord avec le déplacement que nous avions observé sur notre repère !\n\nArrêtons-nous un instant sur les deux erreurs les plus fréquentes en évaluation. Premièrement, parce que l'on lit vecteur A B de gauche à droite, on pourrait croire qu'il faut calculer x indice A moins x indice B et y indice A moins y indice B, mais en réalité il faut toujours faire arrivée moins départ, c'est-à-dire B moins A : inverser l'ordre te donnerait les coordonnées 5 et moins 5, qui correspondent au vecteur opposé, le vecteur B A ! Deuxièmement, face à une coordonnée négative comme moins 4, on pourrait croire que le signe moins de la formule suffit et écrire 1 moins 4 égale moins 3, mais en réalité les deux signes moins se cumulent : 1 moins entre parenthèses moins 4 devient 1 plus 4, soit 5.\n\nEn synthèse, pour calculer sans faute les coordonnées d'un vecteur A B, retiens ces trois réflexes simples : écris toujours tes coordonnées en colonne, applique la règle arrivée moins départ avec x indice B moins x indice A en haut et y indice B moins y indice A en bas, et protège systématiquement les coordonnées négatives par des parenthèses. Bravo pour ton attention et à très bientôt pour un nouveau cours !",
+  "created_at": "2026-12-13T17:59:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:13:46+00:00",
+  "certification_notes": "Certified Wave 3: full teacher pedagogy preserved (888w vs 285w raw, vecteur A B coordinates by calculation + column notation + double minus trap), 100% spaced vector/index phonetics, 9 visual anchors, 6-section layer1_plan (1/6 text), concrete visual before formula, explicit erreur_frequente."
+}

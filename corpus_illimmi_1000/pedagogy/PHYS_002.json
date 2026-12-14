@@ -1,0 +1,127 @@
+{
+  "id": "PHYS_002",
+  "title": "Méthode guidée : Comment modéliser et résoudre en Mouvements, trajectoires et vitesse moyenne",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Maîtriser la description vectorielle d'un mouvement (vecteur position O M, vecteur vitesse, vecteur accélération), le repère de Frenet en mouvement circulaire uniforme, et le lien avec les forces par la seconde loi de Newton.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-2",
+  "agent_certified": true,
+  "youtube_video_id": "aCM62SsWzos",
+  "youtube_url": "https://www.youtube.com/watch?v=aCM62SsWzos",
+  "youtube_channel": "Physique Chimie HD",
+  "youtube_video_title": "Mouvements et seconde loi de NEWTON - Spé physique terminale",
+  "layer1_plan": {
+    "subject": "Description vectorielle des mouvements, repère de Frenet et seconde loi de Newton",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 563,
+    "concepts_cles": [
+      "Mouvement rectiligne accéléré et ralenti",
+      "Vecteur position O M",
+      "Vecteur vitesse et dérivation temporelle",
+      "Vecteur accélération",
+      "Mouvement circulaire uniforme et repère de Frenet",
+      "Somme des forces extérieures",
+      "Seconde loi de Newton"
+    ],
+    "ton": "pédagogique, structuré, rigoureux et visuel",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Relier le mouvement d'un mobile aux forces qui s'exercent sur lui",
+        "summary": "Présenter le fil conducteur de la mécanique : partir de la position et de la vitesse d'un objet pour remonter à son accélération et aux forces.",
+        "support_visuel_suggere": "draw arrow + draw path",
+        "concepts_cles": [
+          "Cinématique et dynamique",
+          "Mobile en mouvement",
+          "Forces et accélération"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Comprendre l'accélération sur un mouvement rectiligne",
+        "summary": "Illustrer concrètement une accélération de 5 mètres par seconde au carré en mouvement accéléré, puis une diminution de v indice 1 à v indice 2 en mouvement ralenti.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Accélération positive",
+          "Mètres par seconde au carré",
+          "Mouvement ralenti et accélération négative"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Modélisation cartésienne : Vecteur position O M, vecteur vitesse et vecteur accélération",
+        "summary": "Définir dans un repère O x y le vecteur position O M, le vecteur vitesse comme dérivée temporelle du vecteur position et le vecteur accélération comme dérivée temporelle du vecteur vitesse.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Repère O x y",
+          "Vecteur position O M",
+          "Vecteur vitesse v",
+          "Vecteur accélération a"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Mouvement circulaire uniforme et repère mobile de Frenet",
+        "summary": "Étudier un mobile sur un cercle de centre O et de rayon R dans le repère de Frenet (axe tangent et axe normal) pour montrer que l'accélération est purement radiale.",
+        "support_visuel_suggere": "draw circle + draw arrow + mouse move",
+        "concepts_cles": [
+          "Mouvement circulaire uniforme",
+          "Repère de Frenet",
+          "Axe tangent et axe normal",
+          "Accélération radiale centripète"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Des forces au mouvement : La seconde loi de Newton",
+        "summary": "Additionner plusieurs forces F indice 1, F indice 2 et F indice 3 en une résultante unique et établir l'égalité vectorielle somme des forces égale masse fois vecteur accélération.",
+        "support_visuel_suggere": "draw arrow + step_solution",
+        "concepts_cles": [
+          "Résultante des forces",
+          "Même direction et même sens",
+          "Seconde loi de Newton"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Accélération nulle en mouvement circulaire uniforme",
+        "summary": "Corriger l'idée reçue selon laquelle une vitesse de norme constante implique une accélération nulle sur un cercle, et distinguer direction de la vitesse et direction de la résultante des forces.",
+        "support_visuel_suggere": "draw circle + draw arrow + mouse move",
+        "concepts_cles": [
+          "Changement de direction de la vitesse",
+          "Accélération centripète non nulle",
+          "Confusion vitesse et force"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La chaîne complète de la mécanique",
+        "summary": "Récapituler la progression position, vitesse, accélération, repère de Frenet et seconde loi de Newton pour analyser tout mouvement.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Chaîne cinématique",
+          "Repère adapté à la trajectoire",
+          "Relation forces-accélération"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 652,
+  "clean_word_count": 1351,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de physique mécanique. Aujourd'hui, nous allons construire une vision complète et structurée de la façon dont on modélise un mouvement en physique, depuis les premiers rappels sur les mouvements rectilignes jusqu'au mouvement circulaire et à la célèbre seconde loi de Newton. Tu vas voir comment la position, la vitesse, l'accélération et les forces s'emboîtent avec une logique remarquable.\n\nCommençons concrètement par quelques rappels sur les différents types de mouvements rectilignes pour bien sentir ce que signifie l'accélération. Traçons à droite une droite horizontale représentant la trajectoire d'un mobile qui avance en ligne droite. Lorsque le mobile accélère, sa vitesse augmente au fil du temps. L'accélération mesure précisément de combien la vitesse augmente par unité de temps, autrement dit des mètres par seconde gagnés à chaque seconde : son unité est donc le mètre par seconde au carré. Prenons un exemple très parlant : dire qu'un véhicule possède une accélération de 5 mètres par seconde au carré signifie très concrètement que sa vitesse augmente de 5 mètres par seconde à chaque seconde ! Au bout d'une seconde il gagne 5 mètres par seconde, au bout de deux secondes il gagne 10 mètres par seconde, et ainsi de suite. Regardons maintenant le cas inverse, celui d'un mouvement rectiligne ralenti : on observe cette fois une diminution de la vitesse par unité de temps. Dessinons deux flèches de vitesse successives : pour passer d'une vitesse initiale v indice 1 à une vitesse plus faible v indice 2, on a retiré une certaine valeur de vitesse. Dans ce cas, l'accélération est dirigée en sens contraire du mouvement : sa valeur algébrique est négative.\n\nPassons maintenant à la modélisation vectorielle rigoureuse dans le plan. Pour étudier le mouvement d'un mobile représenté par un point M, on commence par repérer sa position. Traçons à droite un repère cartésien fixe O x y, avec son origine O, son axe horizontal des abscisses x et son axe vertical des ordonnées y. Plaçons notre point mobile M dans ce repère : ses coordonnées sont x en abscisse et y en ordonnée. À partir de l'origine O, dessinons la flèche qui part du point O et arrive au point M : c'est le vecteur position, que l'on note vecteur O M. Ce vecteur position O M possède tout naturellement les mêmes coordonnées que le point M, à savoir x et y.\n\nCherchons ensuite à caractériser la vitesse du mobile. La vitesse correspond à la variation du vecteur position par unité de temps. Sur un intervalle de temps noté delta t, le vecteur vitesse moyenne s'écrit comme la variation du vecteur position delta vecteur O M divisée par la durée delta t. Lorsque cet intervalle de temps delta t devient extrêmement petit, on obtient le vecteur vitesse instantanée v : c'est la dérivée du vecteur position O M par rapport au temps ! Concrètement, dans notre repère O x y, les coordonnées du vecteur vitesse s'obtiennent très simplement en dérivant la coordonnée de position x par rapport au temps pour obtenir v indice x, et en dérivant la coordonnée de position y par rapport au temps pour obtenir v indice y.\n\nDe la même façon, si le vecteur vitesse change au cours du temps, nous déterminons le vecteur accélération du mobile. L'accélération est la variation du vecteur vitesse par unité de temps : sur une durée delta t, c'est la variation delta vecteur v divisée par delta t. Lorsque cet intervalle de temps delta t devient très petit, le vecteur accélération a est la dérivée du vecteur vitesse v par rapport au temps. Ses coordonnées dans le repère O x y sont donc la dérivée de la composante de vitesse v indice x par rapport au temps et la dérivée de la composante de vitesse v indice y par rapport au temps.\n\nIntéressons-nous maintenant à un autre grand classique de la mécanique : le mouvement circulaire. Dessinons à droite un cercle de centre O et de rayon grand R, sur lequel se déplace notre point mobile M. Pour étudier facilement un mouvement sur un cercle, un repère cartésien fixe n'est pas l'outil le plus pratique. Nous allons plutôt utiliser un repère mobile qui accompagne le point M tout au long de sa course : on l'appelle le repère de Frenet. Ce repère mobile est centré directement sur le point mobile M et constitué de deux axes perpendiculaires. Traçons ces deux axes à partir du point M : un premier axe, dirigé par le vecteur unitaire t, qui est tangent à la trajectoire dans le sens du mouvement, et un second axe, dirigé par le vecteur unitaire n, qui est normal à la trajectoire, c'est-à-dire perpendiculaire à la tangente et pointé vers le centre O du cercle.\n\nObservons ce qui se passe dans ce repère de Frenet lorsque le mouvement est circulaire uniforme, c'est-à-dire lorsque la valeur de la vitesse reste constante tout au long du cercle. Dans le repère de Frenet, le vecteur accélération se décompose en deux composantes : une composante tangentielle selon l'axe tangent, égale à la dérivée de la norme de la vitesse par rapport au temps, et une composante normale selon l'axe normal, égale à v au carré divisé par le rayon grand R. Or, puisque le mouvement est uniforme, la valeur de la vitesse est constante, donc sa dérivée par rapport au temps est égale à 0 ! La composante suivant l'axe tangent disparaît totalement. Il ne reste que le terme suivant le vecteur normal n : le vecteur accélération est donc purement radial, dirigé suivant le rayon vers le centre O du cercle ! Traçons cette flèche d'accélération qui pointe directement du mobile M vers le centre O.\n\nRelions enfin toute cette description du mouvement à sa cause physique : les forces ! Imaginons notre objet mobile soumis simultanément à plusieurs forces, par exemple une force vecteur F indice 1, une force vecteur F indice 2 et une force vecteur F indice 3. Traçons ces trois flèches appliquées au mobile au tableau. En mécanique, on peut regrouper cet ensemble de forces en une force unique équivalente, appelée la résultante, qui correspond à la somme vectorielle de toutes les forces appliquées au système. Sous l'action de ces forces, le mouvement du mobile est modifié. Observons côte à côte la flèche de la somme des forces et la flèche du vecteur accélération à un instant donné : on constate expérimentalement qu'elles possèdent toujours exactement la même direction et exactement le même sens ! C'est précisément ce qu'établit la seconde loi de Newton : à tout instant, dans un référentiel galiléen, la somme vectorielle des forces extérieures appliquées au mobile est égale à la masse m du mobile multipliée par son vecteur accélération a.\n\nAvant de conclure, arrêtons-nous sur un piège conceptuel très fréquent en devoir. Regardons de nouveau notre mobile en mouvement circulaire uniforme sur le cercle de centre O. On pourrait croire que, puisque la valeur de la vitesse ne change pas, son accélération est forcément nulle. Mais en réalité, l'accélération mesure la variation du vecteur vitesse, pas seulement de sa valeur ! Sur un cercle, même à vitesse constante, la direction du vecteur vitesse tourne continuellement : le vecteur accélération n'est donc pas nul, il est radial, orienté vers le centre O, ce qui explique qu'une force centripète doit constamment tirer le mobile vers le centre pour le maintenir sur son cercle. De même, retiens bien que la somme des forces a toujours la même direction et le même sens que le vecteur accélération, et non pas nécessairement que le vecteur vitesse !\n\nPour résumer en synthèse, garde en tête cette chaîne logique complète de la mécanique : la position est décrite par le vecteur O M, sa variation par unité de temps donne le vecteur vitesse v, la variation de la vitesse donne le vecteur accélération a, le repère de Frenet simplifie radicalement l'étude des trajectoires circulaires en révélant l'accélération radiale, et la seconde loi de Newton fait le pont entre la cinématique et les forces grâce à la relation somme des forces égale m fois vecteur accélération a.",
+  "created_at": "2026-12-13T17:58:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:04:34+00:00",
+  "certification_notes": "Certified Wave 3: full teacher pedagogy preserved (1351w vs 652w raw, O M / v / a / Frenet / 2nd law of Newton, phonetic units & vectors), 0 phonetic/LaTeX/Markdown/unspaced-cluster/noise leaks, 15 visual anchors, 7-section layer1_plan (1/7 text), concrete example before model, explicit erreur_frequente."
+}

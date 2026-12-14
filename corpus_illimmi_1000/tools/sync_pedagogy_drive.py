@@ -40,6 +40,7 @@ SYNC_STATUS_FILE = DEFAULT_SOURCE_DIR / "pedagogy_drive_sync_status.json"
 
 PEDAGOGY_FILE_PREFIXES = (
     "pedagogy_1000_lora",
+    "pedagogy_layer1_planner_lora",
     "certified_hc_exemplars_lora",
     "illimmi_lora_combined",
     "pedagogy_dataset_manifest",
@@ -213,24 +214,31 @@ def upsert_to_drive(
     file_path: Path,
     parent_id: str,
     existing_remote: Dict[str, str],
-    max_retries: int = 3,
-    timeout: int = 120,
+    max_retries: int = 5,
+    timeout: int = 180,
 ) -> Tuple[str, str]:
-    """Updates an existing Drive file in-place or uploads a new one with retry/backoff."""
+    """
+    Updates an existing Drive file in-place or uploads a new one with retry/backoff.
+    Handles Google Drive API per-minute rate limits (`403 rateLimitExceeded`) with
+    generous cooldowns, and falls back to fresh `upload` + `trash` only if `mutate update`
+    fails on an HTTP/2 transport error.
+    """
     is_update = file_path.name in existing_remote
+    old_fid = existing_remote.get(file_path.name, "")
+    use_replace_fallback = False
+
     for attempt in range(1, max_retries + 1):
         try:
-            if is_update:
-                fid = existing_remote[file_path.name]
+            if is_update and not use_replace_fallback:
                 rc, out, err = run_gdrive_cmd(
                     gdrive_bin,
-                    ["mutate", "update", fid, str(file_path)],
+                    ["mutate", "update", old_fid, str(file_path)],
                     timeout=timeout,
                     disable_http2=True,
                 )
                 if rc != 0:
                     raise RuntimeError(err or out or f"rc={rc}")
-                return fid, "updated"
+                return old_fid, "updated"
 
             rc, out, err = run_gdrive_cmd(
                 gdrive_bin,
@@ -243,14 +251,30 @@ def upsert_to_drive(
             fid = ""
             if "(ID: " in out:
                 fid = out.split("(ID: ")[1].rstrip(")")
+            if is_update and old_fid and fid and fid != old_fid:
+                try:
+                    run_gdrive_cmd(gdrive_bin, ["mutate", "trash", old_fid], timeout=25, disable_http2=True)
+                except Exception:
+                    pass
+                existing_remote[file_path.name] = fid
+                return fid, "replaced"
             existing_remote[file_path.name] = fid
             return fid, "uploaded"
         except Exception as exc:
+            err_lower = str(exc).lower()
+            is_rate_limit = any(k in err_lower for k in ("ratelimit", "rate_limit", "quota exceeded", "403"))
+            is_http2 = "http2" in err_lower or "connection lost" in err_lower
+            if is_update and is_http2 and not is_rate_limit:
+                use_replace_fallback = True
+
             if attempt < max_retries:
-                wait_sec = attempt * 10 if "ratelimit" in str(exc).lower() or "quota" in str(exc).lower() else attempt * 5
+                wait_sec = 25 * attempt if is_rate_limit else 5 * attempt
+                mode_label = "Update" if (is_update and not use_replace_fallback) else "Upload"
+                fallback_note = " (falling back to fresh upload + trash)" if (is_update and is_http2 and not is_rate_limit) else ""
+                short_err = str(exc).splitlines()[0][:200]
                 print(
-                    f"  [WARN] {'Update' if is_update else 'Upload'} {file_path.name} failed "
-                    f"(attempt {attempt}/{max_retries}): {exc}. Retrying in {wait_sec}s...",
+                    f"  [WARN] {mode_label} {file_path.name} failed "
+                    f"(attempt {attempt}/{max_retries}): {short_err}{fallback_note}. Retrying in {wait_sec}s...",
                     flush=True,
                 )
                 time.sleep(wait_sec)
@@ -352,6 +376,7 @@ def sync_datasets(
     only_pedagogy: bool = False,
     progress_file: Optional[Path] = None,
     status_file: Optional[Path] = None,
+    delay_seconds: float = 0.0,
 ) -> Dict[str, Any]:
     """
     Uploads/updates all generated LoRA JSONL + manifest files to Google Drive.
@@ -534,6 +559,8 @@ def sync_datasets(
             last_milestone=new_milestone or (max(milestones_reached) if milestones_reached else None),
             completed=(idx == total_files),
         )
+        if delay_seconds > 0 and idx < total_files:
+            time.sleep(delay_seconds)
 
     result = {
         "ok": True,
@@ -591,6 +618,12 @@ def main() -> None:
         action="store_true",
         help="Upload only the Etape 1 pedagogy/LoRA files (skip legacy certified_gemma_*.jsonl).",
     )
+    parser.add_argument(
+        "--delay",
+        type=float,
+        default=1.0,
+        help="Seconds to pause between Drive file uploads to respect per-minute API quotas (default: 1.0).",
+    )
     args = parser.parse_args()
 
     res = sync_datasets(
@@ -599,6 +632,7 @@ def main() -> None:
         parent_folder_id=args.parent_folder_id,
         dry_run=args.dry_run,
         only_pedagogy=args.only_pedagogy,
+        delay_seconds=max(0.0, args.delay),
     )
     if not res.get("ok"):
         sys.exit(1)

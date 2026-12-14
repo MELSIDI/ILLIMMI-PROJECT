@@ -1,0 +1,124 @@
+{
+  "id": "MATH_065",
+  "title": "Problème type Bac : Vecteurs du plan et translation — Raisonnement en plusieurs étapes",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Comprendre la signification géométrique et algébrique de la colinéarité de deux vecteurs et savoir démontrer, à partir d'une relation vectorielle, que deux vecteurs u et v sont colinéaires en déterminant un réel k tel que vecteur u égale k fois vecteur v.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "FjUbd9Pbhmg",
+  "youtube_url": "https://www.youtube.com/watch?v=FjUbd9Pbhmg",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Prove that two vectors are collinear - Second",
+  "layer1_plan": {
+    "subject": "Démontrer que deux vecteurs sont colinéaires à partir d'une relation vectorielle",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 412,
+    "concepts_cles": [
+      "vecteurs colinéaires",
+      "même direction",
+      "facteur réel k",
+      "relation vectorielle",
+      "manipulation algébrique de vecteurs",
+      "simplification de fraction"
+    ],
+    "ton": "pédagogique, rigoureux, progressif et bienveillant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Comment prouver que deux vecteurs u et v sont colinéaires ?",
+        "summary": "Présentation du problème concret : deux vecteurs u et v vérifient -4u + 3v = v et l'on cherche à démontrer s'ils sont colinéaires.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "relation vectorielle",
+          "problème de colinéarité",
+          "vecteurs u et v"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Les trois caractéristiques d'un vecteur et la règle des équations",
+        "summary": "Rappel rapide sur la direction, le sens et la norme d'un vecteur, ainsi que sur la manipulation d'une égalité vectorielle à la manière d'une équation.",
+        "support_visuel_suggere": "draw arrow + draw path",
+        "concepts_cles": [
+          "direction, sens et norme",
+          "multiplication d'un vecteur par un réel",
+          "transposition de termes"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret géométrique : Deux vecteurs a et b de même direction",
+        "summary": "Observation visuelle de deux vecteurs a et b colinéaires : même direction (représentés parallèlement), mais pas forcément même sens ni même longueur.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "même direction",
+          "sens identique ou opposé",
+          "longueurs différentes"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Critère algébrique de colinéarité a = k fois b",
+        "summary": "Énoncé rigoureux de la colinéarité : existence d'un réel k tel que vecteur a = k fois vecteur b, et rôle de k sur la norme et le sens.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "critère algébrique",
+          "nombre réel k",
+          "rôle du signe de k"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition algébrique : Isoler vecteur u dans -4u + 3v = v",
+        "summary": "Résolution étape par étape : regrouper les vecteurs v, réduire à -4u = -2v, diviser par -4 et simplifier pour obtenir u = (1/2)v et conclure.",
+        "support_visuel_suggere": "draw arrow + draw line + mouse move",
+        "concepts_cles": [
+          "regroupement des termes en v",
+          "réduction algébrique",
+          "division par moins 4",
+          "facteur un demi"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Dire « vecteurs parallèles » ou exiger le même sens",
+        "summary": "Déconstruction de deux pièges classiques : confondre le vocabulaire des droites parallèles et des vecteurs colinéaires, et croire que deux vecteurs colinéaires ont forcément même sens ou même longueur.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "vocabulaire colinéaire vs parallèle",
+          "sens opposé autorisé"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Le réflexe pour démontrer une colinéarité vectorielle",
+        "summary": "Bilan de la méthode en trois étapes : transformer la relation comme une équation, isoler un vecteur en fonction de l'autre et identifier le réel k.",
+        "support_visuel_suggere": "draw arrow + draw path",
+        "concepts_cles": [
+          "méthode d'isolation",
+          "exhibition du réel k",
+          "conclusion rédigée"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 454,
+  "clean_word_count": 1029,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours où tu vas apprendre à démontrer que deux vecteurs sont colinéaires à partir d'une relation vectorielle. Regardons tout de suite l'énoncé de notre problème : on nous donne deux vecteurs u et v qui vérifient la relation suivante, moins 4 fois vecteur u plus 3 fois vecteur v égale vecteur v. Traçons une flèche sous cette égalité : la question est de savoir si ces deux vecteurs u et v sont colinéaires, et surtout de le prouver avec rigueur.\n\nAvant de manipuler cette égalité, rappelons brièvement deux idées fondamentales sur les vecteurs. Dessinons une flèche représentant un vecteur quelconque : un vecteur est caractérisé par sa direction, son sens et sa longueur, que l'on appelle sa norme. Lorsque l'on multiplie un vecteur par un nombre réel, on obtient un nouveau vecteur qui garde la même direction, dont la longueur est multipliée par la valeur absolue de ce nombre, et dont le sens s'inverse si ce nombre est négatif. De plus, les égalités entre vecteurs se manipulent algébriquement exactement comme des équations ordinaires : on peut additionner, soustraire ou regrouper des termes semblables de part et d'autre du signe égale.\n\nCommençons par visualiser concrètement ce que signifie géométriquement le fait que deux vecteurs soient colinéaires. Traçons à droite deux vecteurs, appelons-les vecteur a et vecteur b, posés sur deux droites parallèles. Observons bien ces deux flèches : elles suivent exactement la même direction ! Elles n'ont pas nécessairement le même sens, l'une peut pointer vers le haut à droite et l'autre vers le bas à gauche, et elles n'ont pas nécessairement la même longueur, l'une peut être deux fois plus longue que l'autre. Ce qui compte vraiment, c'est qu'elles partagent exactement la même direction. Sur le dessin, ces deux flèches apparaissent parallèles, mais attention au vocabulaire mathématique : on ne dit pas que deux vecteurs sont parallèles, on dit précisément qu'ils sont colinéaires.\n\nPassons maintenant à la définition formelle et algébrique de la colinéarité. Deux vecteurs non nuls, par exemple vecteur a et vecteur b, sont colinéaires s'il existe un nombre réel k tel que vecteur a égale k fois vecteur b, ou de manière équivalente tel que vecteur b égale k fois vecteur a. Autrement dit, écrire vecteur a égale k fois vecteur b signifie que les deux vecteurs sont égaux au facteur k près : ils ont donc forcément la même direction, et c'est ce nombre réel k qui va agir sur la longueur du vecteur, ainsi que sur son sens lorsque k est un nombre négatif.\n\nAppliquons à présent cette définition pas à pas à notre problème concret pour les vecteurs u et v. Notre objectif est clair : essayer de déterminer s'il existe un nombre réel k tel que vecteur u égale k fois vecteur v, ou bien vecteur v égale k fois vecteur u. Si nous parvenons à exhiber ce nombre k, nous aurons démontré que les vecteurs u et v sont colinéaires. Observons notre relation de départ au tableau : moins 4 fois vecteur u plus 3 fois vecteur v égale vecteur v. Nous remarquons immédiatement qu'il y a du vecteur v à gauche et encore du vecteur v à droite ! L'idéal est donc de regrouper tous les vecteurs v du même côté, exactement comme dans une équation classique. Traçons une flèche courbe pour faire passer le terme plus 3 fois vecteur v du membre de gauche vers le membre de droite en changeant son signe. Nous obtenons ainsi : moins 4 fois vecteur u égale vecteur v moins 3 fois vecteur v. Réduisons maintenant le membre de droite : 1 fois vecteur v moins 3 fois vecteur v nous donne moins 2 fois vecteur v. Notre égalité devient donc : moins 4 fois vecteur u égale moins 2 fois vecteur v. Il ne nous reste plus qu'à isoler complètement le vecteur u pour faire apparaître la forme vecteur u égale k fois vecteur v ! Pour éliminer le coefficient moins 4 placé devant vecteur u, nous divisons les deux membres par moins 4, toujours à la manière d'une équation. Nous obtenons alors : vecteur u égale moins 2 divisé par moins 4 multiplié par vecteur v. Simplifions cette fraction avec soin : par la règle des signes, moins divisé par moins donne plus, donc les deux signes moins disparaissent ; ensuite, la fraction 2 quarts se simplifie par 2 pour donner un demi. Il nous reste donc exactement : vecteur u égale un demi de vecteur v ! Dessinons côte à côte le vecteur v et le vecteur u égal à sa moitié pour visualiser le résultat. Nous venons de prouver qu'il existe un nombre réel k, ici k égale un demi, tel que vecteur u égale k fois vecteur v. Nous pouvons donc conclure sans hésitation que les vecteurs u et v sont colinéaires.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui font perdre des points sur ce chapitre. Traçons à droite deux flèches de même direction mais de sens contraires et de longueurs différentes. Premièrement, on pourrait croire que l'on peut écrire dans sa conclusion que les vecteurs u et v sont parallèles parce qu'ils sont portés par des droites parallèles ; mais en réalité, en géométrie, l'adjectif parallèle s'applique uniquement à des droites, jamais à des vecteurs : pour deux vecteurs, le seul terme rigoureux est colinéaires ! Deuxièmement, on pourrait croire que deux vecteurs colinéaires doivent forcément pointer dans le même sens ou mesurer la même longueur ; mais en réalité, deux vecteurs de sens opposés et de longueurs différentes restent parfaitement colinéaires dès lors qu'il existe un réel k, même négatif ou fractionnaire, reliant l'un à l'autre.\n\nEn synthèse, retenons le réflexe infaillible pour prouver que deux vecteurs sont colinéaires à partir d'une relation vectorielle. Surlignons nos trois étapes clés sur le schéma récapitulatif : d'abord, regrouper les termes portant le même vecteur comme dans une équation ; ensuite, isoler l'un des deux vecteurs en divisant par son coefficient et simplifier la fraction obtenue ; enfin, identifier explicitement le nombre réel k tel que vecteur u égale k fois vecteur v afin de conclure rigoureusement à la colinéarité des deux vecteurs.",
+  "created_at": "2026-12-13T17:47:55+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:57:05+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1029w vs 454w raw, collinearity -4u+3v=v -> u=1/2 v), 0 phonetic/LaTeX/Markdown/noise leaks, 10 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
+}

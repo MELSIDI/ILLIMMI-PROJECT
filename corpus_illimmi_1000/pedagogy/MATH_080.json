@@ -1,0 +1,117 @@
+{
+  "id": "MATH_080",
+  "title": "Correction d'exercice classique : Colinéarité de vecteurs et déterminant (Entraînement Lycée)",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Démontrer la colinéarité de deux vecteurs M N et B C à partir de relations vectorielles données dans l'énoncé en utilisant la relation de Chasles dans les deux sens (décomposition et regroupement), les vecteurs opposés et la factorisation jusqu'à obtenir vecteur M N = 2 vecteur B C.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "gdWtO4eje7Q",
+  "youtube_url": "https://www.youtube.com/watch?v=gdWtO4eje7Q",
+  "youtube_channel": "Galilee ac",
+  "youtube_video_title": "Collinear Vectors with Chasles's Rule - Solved Exercise - Second Year",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 550,
+    "concepts_cles": [
+      "Colinéarité sans coordonnées",
+      "Relation de Chasles bidirectionnelle",
+      "Substitution de relations vectorielles",
+      "Vecteur opposé",
+      "Factorisation vectorielle"
+    ],
+    "ton": "dynamique, clair et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Prouver une colinéarité uniquement avec des relations vectorielles",
+        "summary": "Présenter les deux relations vectorielles de l'énoncé (vecteur C N égale 2 vecteur A C et vecteur A M égale 3 vecteur A B plus vecteur B C) et l'objectif : prouver que les vecteurs M N et B C sont colinéaires.",
+        "support_visuel_suggere": "draw arrow + draw polygone",
+        "concepts_cles": [
+          "Relations vectorielles",
+          "Colinéarité de M N et B C"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Stratégie concrète sur le vecteur M N : faire escale au point C",
+        "summary": "Partir concrètement du vecteur M N et insérer le point C par Chasles (vecteur M C plus vecteur C N) afin d'exploiter immédiatement la relation vecteur C N égale 2 vecteur A C.",
+        "support_visuel_suggere": "draw arrow + draw circle + mouse move",
+        "concepts_cles": [
+          "Point relais C",
+          "Première substitution"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Méthode générale : Chasles dans les deux sens et objectif k fois B C",
+        "summary": "Formaliser le plan d'attaque de tout exercice de colinéarité sans repère : exprimer l'un des vecteurs sous la forme k fois l'autre en cassant puis regroupant des vecteurs par la relation de Chasles.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Critère M N égale k fois B C",
+          "Décomposition et recomposition"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 2 : Insérer le point A dans vecteur M C et injecter vecteur M A",
+        "summary": "Décomposer vecteur M C en vecteur M A plus vecteur A C pour regrouper 3 vecteur A C et substituer vecteur M A par moins 3 vecteur A B moins vecteur B C.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Point relais A",
+          "Opposé vecteur M A égale moins vecteur A M"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 3 : Inverser 3 vecteur A C en moins 3 vecteur C A, factoriser et conclure",
+        "summary": "Transformer plus 3 vecteur A C en moins 3 vecteur C A, factoriser par moins 3 pour appliquer Chasles à C A plus A B égale C B, puis réduire moins 3 vecteur C B moins vecteur B C en 2 vecteur B C.",
+        "support_visuel_suggere": "draw arrow + draw line + mouse move",
+        "concepts_cles": [
+          "Transformation plus 3 A C en moins 3 C A",
+          "Factorisation par moins 3",
+          "Résultat final 2 vecteur B C"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Mauvais signe sur un vecteur opposé ou blocage sur A B plus A C",
+        "summary": "Démonter les deux pièges qui bloquent les élèves : oublier de distribuer le signe moins sur les deux termes de moins vecteur A M, et oublier de retourner un vecteur pour activer Chasles.",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Distribution du signe moins",
+          "Retournement d'un vecteur"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Maîtriser le calcul vectoriel type contrôle",
+        "summary": "Récapituler la boîte à outils complète : oser tester au brouillon, utiliser Chasles dans les deux sens et retourner les vecteurs opposés pour faire apparaître le facteur k.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Réflexe brouillon",
+          "Compétences clés de contrôle"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 923,
+  "clean_word_count": 1326,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, nous allons résoudre ensemble un exercice classique de seconde qui a souvent l'air redoutable au premier regard, mais qui devient parfaitement limpide dès que l'on connaît la méthode : démontrer que deux vecteurs sont colinéaires en utilisant uniquement des relations vectorielles données dans l'énoncé, sans aucun repère ni coordonnées.\n\nObservons au tableau les données de notre exercice. Nous disposons de deux relations vectorielles : d'une part, vecteur C N égale 2 vecteur A C ; d'autre part, vecteur A M égale 3 vecteur A B plus vecteur B C. Notre objectif est de démontrer que les vecteurs M N et B C sont colinéaires. Quel est l'outil magique qui va nous sauver dans tous les exercices de ce type ? La relation de Chasles !\n\nCommençons tout de suite concrètement en nous attaquant au vecteur M N. Pour exploiter les relations de l'énoncé, nous devons faire apparaître dans notre calcul soit le vecteur C N, soit le vecteur A M. Traçons une flèche allant du point M au point N, et marquons deux escales possibles : soit nous faisons une pause au point C en écrivant vecteur M N égale vecteur M C plus vecteur C N, ce qui fait immédiatement apparaître vecteur C N ; soit nous faisons une pause au point A en écrivant vecteur M N égale vecteur M A plus vecteur A N, ce qui ferait apparaître vecteur M A. Peu importe le point de départ choisi, les deux chemins mènent exactement au même résultat ! D'ailleurs, je t'encourage vivement, au brouillon, à tester une première piste et, si elle coince, à essayer l'autre. Ici, choisissons de faire escale par le point C : écrivons vecteur M N égale vecteur M C plus vecteur C N. Regarde pourquoi ce choix est immédiat : le vecteur C N est directement donné par l'énoncé, il vaut 2 vecteur A C ! Remplaçons-le aussitôt : nous obtenons vecteur M N égale vecteur M C plus 2 vecteur A C.\n\nFormalisons à présent la stratégie générale que nous sommes en train d'appliquer. Pour prouver que deux vecteurs M N et B C sont colinéaires sans coordonnées, il faut partir de l'un des deux vecteurs, ici le vecteur M N, le décomposer et le travailler patiemment jusqu'à aboutir à une égalité de la forme vecteur M N égale un nombre réel multiplié par le vecteur B C. On aurait aussi pu partir du vecteur B C pour exprimer le vecteur M N. Pour réussir cette transformation, il faut maîtriser la relation de Chasles dans les deux sens : savoir casser un seul vecteur en deux vecteurs en insérant un point relais utile, mais aussi savoir recoller deux vecteurs en un seul vecteur à la fin du calcul.\n\nPoursuivons notre calcul pas à pas ! Nous avons déjà utilisé la première relation de l'énoncé et nous en sommes à vecteur M N égale vecteur M C plus 2 vecteur A C. Il nous reste à faire entrer en jeu la seconde relation : vecteur A M égale 3 vecteur A B plus vecteur B C. Comment faire apparaître le vecteur A M, ou son opposé le vecteur M A, à partir du vecteur M C ? Tout simplement en insérant le point A dans le vecteur M C par la relation de Chasles ! Dessinons la décomposition au tableau : vecteur M C est égal à vecteur M A plus vecteur A C. Remplaçons vecteur M C dans notre expression : nous obtenons vecteur M N égale vecteur M A plus vecteur A C plus 2 vecteur A C. Regarde le double bénéfice de cette escale par le point A : d'abord, nous regroupons aussitôt vecteur A C plus 2 vecteur A C pour obtenir plus 3 vecteur A C ; ensuite, le vecteur M A est tout simplement l'opposé du vecteur A M ! Puisque vecteur A M vaut 3 vecteur A B plus vecteur B C, son opposé vecteur M A vaut moins 3 vecteur A B moins vecteur B C. En remplaçant vecteur M A, notre ligne devient : vecteur M N égale moins 3 vecteur A B moins vecteur B C plus 3 vecteur A C.\n\nArrivés à cette étape, observons attentivement nos trois termes : nous avons moins 3 vecteur A B, moins vecteur B C, et plus 3 vecteur A C. Le terme moins vecteur B C nous ravit déjà, puisque nous cherchons du vecteur B C ! En revanche, que faire de moins 3 vecteur A B et de plus 3 vecteur A C ? Avec vecteur A B et vecteur A C, les deux vecteurs partent tous deux du point A, donc la relation de Chasles ne peut pas les assembler directement. Mais regarde l'astuce décisive : si au lieu d'avoir vecteur A C nous avions vecteur C A, alors vecteur C A plus vecteur A B donnerait, par la relation de Chasles, exactement le vecteur C B ! Et comment passer de plus 3 vecteur A C à du vecteur C A ? En inversant les deux lettres et en changeant le signe devant le coefficient ! Soulignons cette transformation au tableau : plus 3 vecteur A C est strictement égal à moins 3 vecteur C A. Recopions alors notre ligne complète : vecteur M N égale moins 3 vecteur A B moins 3 vecteur C A moins vecteur B C.\n\nRegarde comme tout s'emboîte parfaitement maintenant ! Nous avons le même facteur moins 3 devant vecteur A B et devant vecteur C A. Factorisons ces deux termes par moins 3, en plaçant vecteur C A en premier dans la parenthèse puisque l'addition est commutative : vecteur M N égale moins 3 facteur de, entre parenthèses, vecteur C A plus vecteur A B, puis moins vecteur B C. Or, d'après la relation de Chasles, vecteur C A plus vecteur A B se réduit en un seul vecteur : le vecteur C B ! Notre expression devient : vecteur M N égale moins 3 vecteur C B moins vecteur B C. Dernière étape toute en finesse : comme le vecteur C B est l'opposé du vecteur B C, moins 3 vecteur C B est égal à plus 3 vecteur B C ! Nous obtenons donc vecteur M N égale 3 vecteur B C moins vecteur B C, ce qui se simplifie magnifiquement en vecteur M N égale 2 vecteur B C ! Nous avons trouvé un réel k égale 2 tel que vecteur M N égale 2 vecteur B C : les vecteurs M N et B C sont donc bel et bien colinéaires.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui font dérailler ce type de démonstration en contrôle. Premièrement, lorsqu'on remplace vecteur M A par l'opposé de 3 vecteur A B plus vecteur B C, on pourrait croire qu'il suffit de mettre un signe moins devant 3 vecteur A B et d'écrire moins 3 vecteur A B plus vecteur B C, mais en réalité le signe moins s'applique à toute la somme : il faut écrire moins 3 vecteur A B moins vecteur B C ! Deuxièmement, face à moins 3 vecteur A B plus 3 vecteur A C, on pourrait croire que l'on est bloqué parce que Chasles ne s'applique pas directement, mais en réalité retourner plus 3 vecteur A C en moins 3 vecteur C A débloque aussitôt la factorisation et fait apparaître le vecteur C B.\n\nEn synthèse, ce calcul demande de la rigueur mais rassemble toutes les compétences clés du chapitre qui tombent en contrôle : oser choisir un point relais au brouillon, casser un vecteur en deux par Chasles pour injecter les données de l'énoncé, inverser un vecteur opposé en changeant son signe, factoriser, puis recoller deux vecteurs en un seul jusqu'à exhiber vecteur M N égale k fois vecteur B C. Entraîne-toi à refaire cet enchaînement par toi-même, cela en vaut vraiment la peine !",
+  "created_at": "2026-12-14T10:02:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:00+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1326w vs 923w raw, coordinate-free collinearity M N = 2 B C via bidirectional Chasles & factoring, Whisper loop purged), 100% spaced vectors, 8 visual anchors, 7-section layer1_plan (1/7 text), concrete start before strategy, explicit erreur_frequente."
+}

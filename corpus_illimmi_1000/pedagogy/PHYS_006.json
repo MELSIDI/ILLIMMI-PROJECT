@@ -1,0 +1,121 @@
+{
+  "id": "PHYS_006",
+  "title": "Équations horaires d'une chute libre verticale sans vitesse initiale",
+  "subject": "Physique-Chimie",
+  "level": "Terminale",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Maîtriser la méthode en trois étapes pour établir les équations horaires d'une chute libre verticale sans vitesse initiale : deuxième loi de Newton pour l'accélération, primitives successives pour la vitesse et la position, et détermination des constantes d'intégration à l'aide des conditions initiales.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "Dbouh_4SY0w",
+  "youtube_url": "https://www.youtube.com/watch?v=Dbouh_4SY0w",
+  "youtube_channel": "e-profs - Physique Chimie",
+  "youtube_video_title": "🎯Équations horaires : Chute libre sans vitesse initiale (Cours de Mécanique)",
+  "layer1_plan": {
+    "subject": "Physique-Chimie",
+    "level": "Terminale",
+    "domain": "Physique - Mécanique",
+    "duration_target": 692,
+    "concepts_cles": [
+      "Chute libre verticale",
+      "Deuxième loi de Newton",
+      "Projection sur un axe vertical O y",
+      "Conditions initiales",
+      "Primitives successives",
+      "Constantes d'intégration",
+      "Équations horaires de vitesse et de position"
+    ],
+    "ton": "dynamique, clair et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Le saut de voltige de Junior depuis une montgolfière",
+        "summary": "Mise en scène concrète d'un cascadeur se laissant tomber sans vitesse initiale depuis une montgolfière immobile à une altitude h au-dessus d'un matelas.",
+        "support_visuel_suggere": "draw circle + draw polygone + draw arrow (schéma de la montgolfière à l'altitude h, du cascadeur au point M indice 0 et du matelas au sol)",
+        "concepts_cles": [
+          "Chute verticale sans vitesse initiale",
+          "Modélisation d'un système"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Deuxième loi de Newton et lien dérivée-primitive",
+        "summary": "Rappel du poids P = m g, de la deuxième loi de Newton et du passage inverse de l'accélération à la vitesse puis à la position par recherche de primitives.",
+        "support_visuel_suggere": "draw arrow + draw line (chaîne cinématique accélération vers vitesse vers position par primitives)",
+        "concepts_cles": [
+          "Deuxième loi de Newton",
+          "Primitives en cinématique"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Mise en place du repère O y et des conditions initiales",
+        "summary": "Choix d'un axe vertical unique O y orienté vers le haut avec l'origine O au sol, et lecture concrète des conditions initiales à t = 0 : y indice 0 = h et v indice 0 y = 0.",
+        "support_visuel_suggere": "draw arrow + draw line (axe vertical O y orienté vers le haut avec origine O au sol, point M indice 0 à l'altitude h et vecteur g vers le bas)",
+        "concepts_cles": [
+          "Axe vertical O y",
+          "Conditions initiales à t = 0"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition de la chute libre et méthode en trois étapes",
+        "summary": "Définition rigoureuse de la chute libre (seul le poids agit) et présentation de la démarche en trois étapes déduites les unes des autres.",
+        "support_visuel_suggere": "text (définition de la chute libre et plan formel des 3 étapes de résolution)",
+        "concepts_cles": [
+          "Chute libre",
+          "Méthode en trois étapes"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Résolution complète : Accélération, vitesse et position",
+        "summary": "Calcul détaillé des trois étapes : a indice y = -g par la deuxième loi de Newton, v indice y(t) = -g t avec c indice 1 = 0, puis y(t) = -1/2 g t² + h avec c indice 2 = h.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + draw arrow (graphe de v indice y(t) = -g t et parabole décroissante y(t) = -1/2 g t² + h partant de h)",
+        "concepts_cles": [
+          "Simplification de la masse m",
+          "Signe négatif de a indice y et v indice y",
+          "Constantes d'intégration c indice 1 et c indice 2",
+          "Équation horaire y(t)"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Orientation de l'axe et constantes d'intégration",
+        "summary": "Démontage des pièges classiques : écrire a indice y = +g alors que l'axe monte et que g descend, oublier le facteur un demi dans la primitive de -g t, ou omettre la constante c indice 2 = h.",
+        "support_visuel_suggere": "draw arrow + draw line (contraste visuel entre axe O y vers le haut et vecteur g vers le bas, et vérification de la dérivée de -1/2 g t²)",
+        "concepts_cles": [
+          "Signe de la projection de g",
+          "Facteur un demi dans la primitive",
+          "Oubli des constantes d'intégration"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Récapitulatif de la méthode universelle",
+        "summary": "Bilan clair des trois étapes qui s'enchaînent de la deuxième loi de Newton jusqu'aux équations horaires complètes du mouvement.",
+        "support_visuel_suggere": "draw polygone + draw arrow (organigramme final en 3 blocs : Newton, primitive 1 + CI, primitive 2 + CI)",
+        "concepts_cles": [
+          "Chaîne accélération-vitesse-position",
+          "Usage des conditions initiales"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 613,
+  "clean_word_count": 1695,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de mécanique. Aujourd'hui, nous allons établir pas à pas les équations horaires du mouvement pour un grand classique du lycée : une chute libre verticale sans vitesse initiale.\n\nPour rendre cette étude bien concrète, imaginons Junior le cascadeur. Junior s'apprête à effectuer un saut de voltige depuis une montgolfière totalement immobile, suspendue à une altitude h au-dessus du sol, où un grand matelas de réception l'attend. Dessinons à droite la montgolfière en hauteur à l'altitude h, le sol en bas avec le matelas, et Junior prêt à s'élancer. À l'instant t égale 0, il se laisse tomber sans vitesse initiale : son vecteur vitesse initiale v indice 0 est donc le vecteur nul.\n\nAvant de nous lancer dans les calculs, rappelons deux prérequis fondamentaux de mécanique. D'une part, la deuxième loi de Newton relie les forces extérieures à l'accélération : dans un référentiel galiléen, la somme des forces extérieures appliquées à un système de masse m est égale à m fois son vecteur accélération a. De plus, le poids d'un objet vaut vecteur P égale m fois vecteur g, où vecteur g est le vecteur intensité de pesanteur dirigé verticalement vers le bas. D'autre part, en cinématique, le vecteur accélération est la dérivée du vecteur vitesse par rapport au temps, et le vecteur vitesse est la dérivée du vecteur position par rapport au temps. Par conséquent, pour remonter de l'accélération vers la vitesse puis vers la position, nous allons faire l'opération inverse de la dérivation : chercher des primitives !\n\nMettons d'abord en place notre repère et nos conditions initiales sur le dessin, avant de démarrer la résolution. Puisque le mouvement de Junior est purement vertical, un seul axe suffit pour le décrire entièrement. Traçons à droite un axe vertical O y orienté vers le haut, en plaçant l'origine O exactement au niveau du sol. Précisons soigneusement les deux conditions initiales à l'instant t égale 0, car elles seront indispensables pour trouver nos constantes d'intégration par la suite. À t égale 0, Junior se trouve au point M indice 0, à la hauteur de la montgolfière : son ordonnée initiale y indice 0 est donc égale à h. Par ailleurs, il se laisse tomber sans vitesse initiale : la coordonnée verticale de sa vitesse initiale, notée v indice 0 y, est donc égale à 0.\n\nPosons maintenant la définition formelle et le plan d'attaque. Un système est en chute libre lorsqu'il n'est soumis qu'à une seule force : son poids, ce qui suppose que l'on néglige les frottements de l'air ainsi que la poussée d'Archimède. Pour établir les équations horaires d'un mouvement, nous procédons toujours en trois étapes qui se déduisent l'une de l'autre : premièrement, on détermine les coordonnées de l'accélération grâce à la deuxième loi de Newton ; deuxièmement, on en déduit les coordonnées de la vitesse par recherche de primitive et utilisation des conditions initiales ; troisièmement, on en déduit les coordonnées de la position par une nouvelle primitive et les conditions initiales.\n\nAppliquons cette méthode rigoureusement, étape par étape, au saut de Junior !\n\nPremière étape : déterminer le vecteur accélération. Définissons proprement notre cadre d'étude : le système étudié est Junior, de masse m, et nous travaillons dans un référentiel terrestre supposé galiléen. Faisons le bilan des forces extérieures : nous négligeons les frottements de l'air et la poussée d'Archimède, il n'y a donc qu'une seule force qui agit sur Junior, son poids, noté vecteur P égale m fois vecteur g. Nous sommes bien dans le cas d'une chute libre.\n\nAppliquons la deuxième loi de Newton : la somme des forces extérieures est égale à m fois le vecteur accélération a. Ici, comme seul le poids agit, nous écrivons vecteur P égale m fois vecteur a, c'est-à-dire m fois vecteur g égale m fois vecteur a. Regarde ce qui se passe : la masse m apparaît des deux côtés et se simplifie immédiatement ! Nous obtenons la relation vectorielle très élégante : le vecteur accélération a est égal au vecteur intensité de pesanteur g. Cela montre au passage que dans une chute libre, l'accélération ne dépend pas de la masse du cascadeur !\n\nProjetons maintenant cette égalité vectorielle sur notre axe vertical O y. Observons bien notre schéma à droite : le vecteur intensité de pesanteur g est dirigé vers le bas, alors que notre axe O y est orienté vers le haut ! Les deux sens sont opposés : la coordonnée de l'accélération suivant l'axe O y vaut donc a indice y égale moins g.\n\nPassons à la deuxième étape : déterminer l'équation horaire de la vitesse v indice y de t. Nous savons que le vecteur accélération est la dérivée du vecteur vitesse par rapport au temps. Donc la coordonnée v indice y de t est une primitive de a indice y, c'est-à-dire une primitive de la constante moins g par rapport au temps t. Quelle est une primitive de la constante moins g ? C'est moins g fois t plus une constante d'intégration que nous appelons c indice 1 ! En effet, si tu dérives moins g fois t plus c indice 1 par rapport au temps t, tu retombes bien sur moins g.\n\nDéterminons maintenant la valeur précise de cette constante c indice 1. L'expression v indice y de t égale moins g fois t plus c indice 1 est valable à toute date t, donc elle est valable en particulier à l'instant initial t égale 0 seconde ! D'une part, d'après nos conditions initiales, à t égale 0, v indice y de 0 est égale à v indice 0 y, qui vaut 0. D'autre part, en remplaçant t par 0 dans notre formule, nous obtenons moins g fois 0 plus c indice 1, ce qui donne tout simplement c indice 1. En égalisant les deux, nous trouvons immédiatement c indice 1 égale 0 ! L'équation horaire de la vitesse est donc v indice y de t égale moins g fois t.\n\nFaisons un petit contrôle physique sur ce résultat : pour tout instant t positif, g et t sont positifs, donc v indice y de t égale moins g fois t est négatif ! Est-ce cohérent ? Totalement ! Junior descend vers le sol, dans le sens opposé à notre axe O y orienté vers le haut : il est donc parfaitement logique que la coordonnée de sa vitesse soit négative.\n\nPassons enfin à la troisième étape : déterminer l'équation horaire de la position y de t. Nous savons que le vecteur vitesse est la dérivée du vecteur position par rapport au temps. Donc la coordonnée y de t est une primitive de v indice y de t, c'est-à-dire une primitive de moins g fois t par rapport au temps t. Quelle est une primitive de moins g fois t ? Souviens-toi qu'une primitive de t est un demi de t au carré ! Donc une primitive de moins g fois t est moins un demi de g fois t au carré, plus une nouvelle constante d'intégration que nous appelons c indice 2. Vérifions mentalement en dérivant : la dérivée de t au carré est 2 fois t ; multipliée par moins un demi de g, les 2 se simplifient et on retombe exactement sur moins g fois t ! Nous écrivons donc : y de t égale moins un demi de g fois t au carré plus c indice 2.\n\nDéterminons la constante c indice 2 grâce à notre condition initiale sur la position à t égale 0 seconde. D'une part, à t égale 0, y de 0 est égale à l'altitude initiale y indice 0, qui vaut h. D'autre part, en remplaçant t par 0 dans notre formule, nous obtenons moins un demi de g fois 0 au carré plus c indice 2, ce qui donne simplement c indice 2. En égalisant les deux, nous obtenons c indice 2 égale h ! L'équation horaire finale de la position de Junior est donc : y de t égale moins un demi de g fois t au carré plus h. Traçons à droite la courbe représentative de y de t en fonction du temps : elle part bien de la hauteur h à l'instant 0 et descend en décrivant un arc de parabole jusqu'au matelas au niveau du sol ! Junior peut maintenant sauter en toute confiance.\n\nArrêtons-nous un instant sur trois erreurs fréquentes très classiques lors des contrôles de mécanique. Premièrement, face à la chute libre, on pourrait croire que l'accélération suivant l'axe vertical vaut toujours plus g, mais en réalité son signe dépend entièrement de l'orientation choisie pour l'axe : ici l'axe O y pointe vers le haut tandis que le vecteur g pointe vers le bas, donc a indice y vaut bien moins g ! Deuxièmement, lorsqu'on cherche une primitive de moins g fois t, on pourrait croire que c'est moins g fois t au carré en oubliant le facteur un demi, mais en réalité la dérivée de moins g fois t au carré vaudrait moins 2 g fois t : le facteur un demi est indispensable pour obtenir moins un demi de g fois t au carré ! Troisièmement, on pourrait croire que l'on peut oublier les constantes d'intégration c indice 1 et c indice 2, mais en réalité ce sont elles qui injectent les conditions initiales : sans c indice 2 égale h, ton équation ferait démarrer Junior au sol au lieu de la montgolfière !\n\nPour conclure ce cours, récapitulons les trois étapes universelles à maîtriser parfaitement pour établir les équations horaires d'un mouvement. Première étape : on applique la deuxième loi de Newton dans un référentiel galiléen pour obtenir les coordonnées du vecteur accélération. Deuxième étape : on obtient les coordonnées du vecteur vitesse comme primitives de celles de l'accélération, et on détermine les constantes d'intégration grâce aux conditions initiales sur la vitesse. Troisième étape : on obtient les coordonnées du vecteur position comme primitives de celles de la vitesse, et on détermine à nouveau les constantes d'intégration grâce aux conditions initiales sur la position. En suivant cette logique pas à pas, tu sauras résoudre n'importe quel problème de chute libre !",
+  "created_at": "2026-12-13T19:02:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:15:10+00:00",
+  "certification_notes": "Certified Wave 3: full teacher pedagogy preserved (1695w vs 613w raw, Junior free-fall balloon jump -> Newton 2nd law -> primitives -gt and -1/2gt^2+h, ASR -1.5 glitch & c2 loop & YProf purged), 0 phonetic/LaTeX/Markdown/unspaced-cluster/noise leaks, 7 visual anchors, 7-section layer1_plan (1/7 text), concrete setup before definition, explicit erreur_frequente."
+}

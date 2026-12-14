@@ -1,0 +1,119 @@
+{
+  "id": "MATH_079",
+  "title": "Exemple guidé et calcul détaillé : Colinéarité de vecteurs et déterminant en pratique",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Déterminer une équation cartésienne de la forme ax + by + c = 0 d'une droite d passant par un point A(3 ; 1) et dirigée par un vecteur directeur u(-1 ; 5) à l'aide de la colinéarité des vecteurs A M et u et de la méthode du déterminant nul (5x + y - 16 = 0).",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "rLxQIbQkPsQ",
+  "youtube_url": "https://www.youtube.com/watch?v=rLxQIbQkPsQ",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Déterminer une équation cartésienne d’une droite avec le déterminant - Seconde",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 505,
+    "concepts_cles": [
+      "Équation cartésienne de droite",
+      "Point et vecteur directeur",
+      "Point quelconque M sur une droite",
+      "Colinéarité des vecteurs A M et u",
+      "Déterminant nul",
+      "Produit en croix"
+    ],
+    "ton": "clair, rigoureux et progressif",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Trouver l'équation cartésienne d'une droite d",
+        "summary": "Présenter les deux données de l'énoncé : le point A de coordonnées 3 point-virgule 1 appartenant à la droite d et son vecteur directeur u de coordonnées moins 1 point-virgule 5.",
+        "support_visuel_suggere": "draw line + draw arrow + draw circle",
+        "concepts_cles": [
+          "Droite d",
+          "Point A et vecteur directeur u"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Schéma géométrique concret : Placer un point quelconque M sur d",
+        "summary": "Dessiner la droite d hors repère avec le point A, le vecteur directeur u et un point quelconque M de coordonnées x point-virgule y, pour observer visuellement que vecteur A M et vecteur u sont toujours colinéaires.",
+        "support_visuel_suggere": "draw line + draw arrow + draw circle + mouse move",
+        "concepts_cles": [
+          "Point quelconque M",
+          "Vecteur A M colinéaire à u"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Formalisation : Équation cartésienne et critère du déterminant nul",
+        "summary": "Rappeler la forme générale a x plus b y plus c égale 0 d'une équation cartésienne, puis énoncer la propriété du déterminant : deux vecteurs sont colinéaires si et seulement si le produit en croix x y prime moins y x prime est nul.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Forme a x plus b y plus c égale 0",
+          "Déterminant en colonnes",
+          "Produit en croix"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Étape 1 : Poser et calculer le déterminant de vecteur A M et vecteur u",
+        "summary": "Exprimer les coordonnées en colonne du vecteur A M (x moins 3 et y moins 1) et celles de u (moins 1 et 5), puis traduire leur colinéarité par le déterminant nul 5 facteur de x moins 3 moins moins 1 facteur de y moins 1 égale 0.",
+        "support_visuel_suggere": "draw line + draw arrow + mouse move",
+        "concepts_cles": [
+          "Coordonnées du vecteur A M",
+          "Écriture du déterminant nul"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étape 2 : Développer, réduire et vérifier l'équation 5 x plus y moins 16 égale 0",
+        "summary": "Développer 5 x moins 15 puis distribuer soigneusement le double signe moins pour obtenir plus y moins 1, réduire en 5 x plus y moins 16 égale 0 et contrôler que A vérifie l'équation.",
+        "support_visuel_suggere": "draw line + draw arrow",
+        "concepts_cles": [
+          "Développement et réduction",
+          "Gestion des signes",
+          "Vérification avec le point A"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Piège du signe sur la seconde diagonale et inversion dans A M",
+        "summary": "Démonter les deux erreurs classiques : oublier le signe moins devant la parenthèse en trouvant plus 1 au lieu de moins 1, et inverser les coordonnées dans le calcul du vecteur A M.",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Piège du triple signe moins",
+          "Ordre arrivée moins départ"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La méthode complète du déterminant en quatre temps",
+        "summary": "Récapituler la démarche systématique pour trouver une équation cartésienne à partir d'un point et d'un vecteur directeur.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Méthode en quatre temps",
+          "Contrôle final"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 899,
+  "clean_word_count": 1212,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à déterminer une équation cartésienne d'une droite lorsque tu connais un de ses points et un de ses vecteurs directeurs, grâce à la méthode très efficace du déterminant. Regardons les deux données de notre exercice : on nous donne une droite d qui passe par un point A de coordonnées 3 point-virgule 1, et qui admet pour vecteur directeur un vecteur u de coordonnées moins 1 point-virgule 5. À partir de ces deux seules informations, nous allons construire une équation cartésienne de la droite d.\n\nAvant de poser le moindre calcul, faisons un petit schéma géométrique au tableau pour bien comprendre l'idée directrice. Nous n'avons même pas besoin de tracer un repère complet : traçons simplement une droite d, plaçons dessus le point A qui appartient à d, et dessinons à côté un vecteur u qui est un vecteur directeur de la droite d, c'est-à-dire une flèche qui possède exactement la même direction que la droite d. Maintenant, plaçons un point M quelconque n'importe où sur la droite d, en notant ses coordonnées x et y, qui deviendront justement les deux variables de notre future équation de droite ! Relions le point A au point M pour tracer le vecteur A M. Observons attentivement notre schéma : que peut-on dire du vecteur A M et du vecteur u ? Comme les points A et M appartiennent tous deux à la droite d, le vecteur A M a nécessairement la même direction que la droite d. Or le vecteur u a lui aussi la même direction que la droite d. Donc le vecteur A M et le vecteur u ont la même direction : ce sont des vecteurs colinéaires ! Remarque bien que cela reste vrai quel que soit l'endroit où tu places le point M sur la droite d : si tu le places de l'autre côté du point A, le vecteur A M change simplement de sens par rapport au vecteur u, mais il garde exactement la même direction, donc il reste colinéaire au vecteur u.\n\nFormalisons maintenant les deux outils mathématiques que nous allons combiner. Premièrement, une équation cartésienne d'une droite dans le plan est une équation de la forme a x plus b y plus c égale 0, où a, b et c sont des nombres réels fixés, et x et y sont les coordonnées variables d'un point de la droite. Deuxièmement, la propriété du déterminant nous affirme que deux vecteurs de coordonnées respectives x et y en colonne, puis x prime et y prime en colonne, sont colinéaires si et seulement si leur déterminant est nul ! Pour calculer ce déterminant, on place les deux colonnes de coordonnées l'une à côté de l'autre entre deux barres verticales, puis on effectue le produit en croix : x multiplié par y prime, moins y multiplié par x prime, égale 0.\n\nAppliquons immédiatement cette méthode à notre droite d ! Un point M de coordonnées x point-virgule y appartient à la droite d si et seulement si le vecteur A M et le vecteur u sont colinéaires, c'est-à-dire si et seulement si le déterminant du vecteur A M et du vecteur u est égal à zéro. Calculons d'abord les coordonnées en colonne du vecteur A M en appliquant arrivée moins départ : en haut, x indice M moins x indice A, soit x moins 3 ; en bas, y indice M moins y indice A, soit y moins 1. Écrivons maintenant notre déterminant nul au tableau entre deux barres verticales : dans la première colonne, x moins 3 en haut et y moins 1 en bas pour le vecteur A M ; dans la seconde colonne, moins 1 en haut et 5 en bas pour le vecteur u ; et le tout égal à zéro.\n\nTraçons deux flèches croisées sur ce tableau de nombres pour exécuter sans erreur le produit en croix. Première diagonale descendante : entre parenthèses x moins 3, multiplié par 5. Puis le signe moins de la formule du déterminant ! Puis la seconde diagonale : entre parenthèses y moins 1, multiplié par moins 1. Nous obtenons ainsi l'équation : 5 multiplié par entre parenthèses x moins 3, moins, moins 1 multiplié par entre parenthèses y moins 1, égale 0. En réalité, nous tenons déjà une équation de notre droite d ! Il ne reste plus qu'à la développer et la réduire pour la mettre proprement sous la forme cartésienne a x plus b y plus c égale 0.\n\nDéveloppons pas à pas avec une grande attention aux signes. Pour le premier terme, distribuons 5 sur x moins 3 : 5 fois x donne 5 x, et 5 fois moins 3 donne moins 15. Passons au second terme : nous avons moins, puis moins 1 multiplié par entre parenthèses y moins 1. Regardons d'abord le produit moins 1 fois entre parenthèses y moins 1 : cela donne moins y plus 1. Mais avec le signe moins de la soustraction juste devant, chaque signe s'inverse ! Moins moins y devient plus y, et attention, ce n'est pas plus 1, mais avec le signe moins devant cela devient moins 1 ! Une autre façon encore plus directe de le voir est que moins moins 1 vaut plus 1, et plus 1 multiplié par y moins 1 donne directement plus y moins 1. Écrivons donc la ligne développée : 5 x moins 15 plus y moins 1 égale 0. Réduisons enfin les deux nombres constants, moins 15 moins 1 égale moins 16, et rangeons les termes dans l'ordre x, puis y, puis constante : nous obtenons 5 x plus y moins 16 égale 0 ! Faisons une vérification éclair avec le point A de coordonnées 3 point-virgule 1 : 5 fois 3 donne 15, plus 1 donne 16, moins 16 donne bien zéro ! Notre équation cartésienne est totalement validée.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui font perdre des points en contrôle. Premièrement, au moment de développer moins, moins 1 multiplié par entre parenthèses y moins 1, on pourrait croire que moins 1 fois moins 1 suffit pour écrire plus 1 et obtenir moins 15 plus 1 égale moins 14, mais en réalité il y a un troisième signe moins, celui de la soustraction du déterminant : cela donne bien plus y moins 1, et donc moins 15 moins 1 égale moins 16 ! Deuxièmement, lorsqu'on écrit les coordonnées du vecteur A M, on pourrait croire qu'il faut écrire 3 moins x et 1 moins y, mais en réalité on soustrait toujours les coordonnées du point de départ A à celles du point d'arrivée M, soit x moins 3 et y moins 1.\n\nEn synthèse, pour trouver une équation cartésienne de droite par la méthode du déterminant, suis toujours ces quatre étapes : introduis un point quelconque M de coordonnées x point-virgule y sur la droite, écris la colinéarité des vecteurs A M et u par un déterminant nul en colonnes, calcule le produit en croix en protégeant tous les signes négatifs par des parenthèses, puis réduis sous la forme a x plus b y plus c égale 0 et vérifie avec les coordonnées du point A. Bravo pour ton travail et à très bientôt pour la suite !",
+  "created_at": "2026-12-14T10:06:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:01+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1212w vs 899w raw, Cartesian line via det(A M, u)=0 -> 5x+y-16=0 verified on A(3;1)), 100% spaced vectors, 10 visual anchors, 7-section layer1_plan (1/7 text), concrete diagram before formalization, explicit erreur_frequente."
+}

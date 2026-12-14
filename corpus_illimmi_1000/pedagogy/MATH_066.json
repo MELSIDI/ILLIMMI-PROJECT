@@ -1,0 +1,118 @@
+{
+  "id": "MATH_066",
+  "title": "Révision express & Fiche de synthèse : Tout retenir sur Vecteurs du plan et translation",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Appliquer rigoureusement la relation de Chasles pour simplifier des sommes et différences vectorielles (enchaînement direct, commutativité de l'addition, apparition du vecteur nul, transformation d'une soustraction en addition via le vecteur opposé) et reconnaître les expressions non simplifiables.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "fbVrdYiY0qc",
+  "youtube_url": "https://www.youtube.com/watch?v=fbVrdYiY0qc",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Appliquer la relation de Chasles - Seconde",
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 515,
+    "concepts_cles": [
+      "Relation de Chasles",
+      "Addition vectorielle",
+      "Commutativité des vecteurs",
+      "Vecteur nul",
+      "Vecteur opposé",
+      "Soustraction de vecteurs",
+      "Expression irréductible"
+    ],
+    "ton": "clair, vivant et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Réduire des expressions vectorielles avec la relation de Chasles",
+        "summary": "Présenter les quatre expressions vectorielles à simplifier et introduire Michel Chasles ainsi que l'utilité géométrique de la relation qui porte son nom.",
+        "support_visuel_suggere": "draw arrow + draw polygone",
+        "concepts_cles": [
+          "Simplification vectorielle",
+          "Relation de Chasles"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret : Enchaîner deux déplacements de A vers M puis de M vers N",
+        "summary": "Tracer concrètement deux flèches bout à bout du point A au point M puis du point M au point N pour constater que le trajet direct est le vecteur A N.",
+        "support_visuel_suggere": "draw arrow + draw circle + mouse move",
+        "concepts_cles": [
+          "Enchaînement de déplacements",
+          "Lettre relais M"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Énoncé formel de la relation de Chasles et repère visuel",
+        "summary": "Formaliser que pour tous points A, B et C du plan, vecteur A B plus vecteur B C égale vecteur A C, en mettant en évidence la lettre identique de part et d'autre du signe plus.",
+        "support_visuel_suggere": "draw arrow + draw polygone",
+        "concepts_cles": [
+          "Relation de Chasles",
+          "Points A, B et C"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Exemples 2 et 3 : Permuter deux vecteurs et découvrir le vecteur nul",
+        "summary": "Permuter vecteur M P plus vecteur A M en vecteur A M plus vecteur M P pour obtenir vecteur A P, puis réduire vecteur M N plus vecteur N M en vecteur M M qui représente le vecteur nul.",
+        "support_visuel_suggere": "draw arrow + draw circle",
+        "concepts_cles": [
+          "Commutativité de la somme",
+          "Vecteur nul versus nombre zéro"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Exemple 4 : Transformer une soustraction en addition",
+        "summary": "Transformer vecteur K N moins vecteur O N en vecteur K N plus vecteur N O grâce au vecteur opposé, puis appliquer la relation de Chasles pour obtenir vecteur K O.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Soustraction vectorielle",
+          "Vecteur opposé"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Contre-exemple 5 et erreurs fréquentes : Quand Chasles ne s'applique pas",
+        "summary": "Analyser vecteur A B plus vecteur A C pour montrer pourquoi ni la permutation ni le passage à l'opposé ne permettent d'appliquer Chasles, et rappeler la distinction entre vecteur nul et nombre zéro.",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Limites de la relation de Chasles",
+          "Piège du signe moins devant un vecteur"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les réflexes clés pour simplifier une somme vectorielle",
+        "summary": "Récapituler les quatre réflexes d'examen : repérer la lettre commune autour du plus, permuter si besoin, convertir toute soustraction en addition, et identifier le vecteur nul.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Méthode de réduction vectorielle",
+          "Vérification finale"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 767,
+  "clean_word_count": 1234,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à appliquer la relation de Chasles pour simplifier des écritures vectorielles. Regardons au tableau les quatre expressions vectorielles que nous allons réduire ensemble, suivies d'un cinquième cas très instructif qui nous montrera les limites de la méthode. Petite anecdote culturelle en passant : cette relation porte le nom du mathématicien français Michel Chasles, même si historiquement il ne l'a pas découverte le premier, mais l'a rendue célèbre en la plaçant au cœur de la géométrie moderne.\n\nAvant d'énoncer la formule générale, commençons tout de suite par notre premier exemple concret : simplifier vecteur A M plus vecteur M N. Traçons à droite trois points A, M et N sur le tableau. Dessinons une première flèche qui part du point A pour arriver au point M : c'est le vecteur A M. Puis, depuis ce point M, dessinons une seconde flèche qui repart du point M pour arriver au point N : c'est le vecteur M N. Regarde le chemin parcouru : partir de A, faire une escale en M, puis repartir de M pour atteindre N revient exactement au déplacement direct de A vers N ! Traçons en couleur cette flèche directe allant de A vers N : c'est le vecteur A N. Observe maintenant l'écriture algébrique correspondante : dans vecteur A M plus vecteur M N, nous avons exactement la même lettre M juste avant et juste après le signe plus. En faisant se rejoindre ces deux lettres M, il ne reste que les extrémités A et N, donc le résultat est directement le vecteur A N.\n\nNous pouvons maintenant formuler rigoureusement la relation de Chasles. Pour tous points A, B et C du plan, vecteur A B plus vecteur B C est égal au vecteur A C. Dessinons ce triangle de trois vecteurs sur notre tableau : la flèche du vecteur A B suivie de la flèche du vecteur B C se referme exactement sur la flèche du vecteur A C. Retiens ce repère visuel infaillible : la relation de Chasles fonctionne dès que tu as une addition entre deux vecteurs et que la lettre d'arrivée du premier vecteur est exactement la même que la lettre de départ du second vecteur, juste côte à côte autour du signe plus.\n\nPassons maintenant au deuxième exemple : simplifier vecteur M P plus vecteur A M. Observons attentivement les deux lettres situées de part et d'autre du signe plus : à gauche du plus nous avons P, et à droite du plus nous avons A. Elles sont différentes, donc la relation de Chasles ne s'applique pas directement sous cette forme ! Mais ne t'arrête pas trop vite : remarque que la lettre M apparaît bien à la fin du second vecteur et au début du premier. Or, dans une addition de vecteurs, exactement comme dans une addition de nombres, on a tout à fait le droit d'échanger la place des deux termes ! Traçons deux flèches courbes pour permuter nos deux vecteurs : vecteur M P plus vecteur A M devient vecteur A M plus vecteur M P. Maintenant, regarde autour du symbole plus : nos deux lettres M sont parfaitement côte à côte ! Il ne reste plus qu'à appliquer la relation de Chasles en conservant les deux extrémités A et P, et nous obtenons le vecteur A P.\n\nExaminons le troisième exemple : simplifier vecteur M N plus vecteur N M. Ici, aucun obstacle : autour du signe plus, nous avons directement les deux lettres N côte à côte ! La relation de Chasles s'applique donc immédiatement : en gardant les extrémités, nous obtenons le vecteur M M. Mais attention, ne t'arrête surtout pas à cette écriture ! Interprétons géométriquement ce que représente le vecteur M M : plaçons un point M sur le tableau et essayons de tracer une flèche qui part du point M pour arriver au même point M. Ce déplacement ne bouge pas d'un millimètre : il n'a ni longueur, ni direction, ni sens, c'est un vecteur de longueur nulle qui se réduit au point M lui-même. Ce vecteur très spécial s'appelle le vecteur nul ! On l'écrit avec le chiffre zéro surmonté d'une flèche, et il ne faut surtout pas le confondre avec le nombre zéro sans flèche.\n\nAbordons maintenant le quatrième exemple : simplifier vecteur K N moins vecteur O N. Cette fois, il y a une nouveauté importante : nous avons une soustraction et non une addition ! Or la relation de Chasles est définie uniquement pour une addition de vecteurs. Est-ce un problème ? Pas du tout : il nous suffit de transformer cette soustraction en une addition ! Rappelons que l'opposé d'un vecteur s'obtient en échangeant ses deux lettres, c'est-à-dire en inversant le sens de sa flèche. Ainsi, moins vecteur O N est strictement égal à plus vecteur N O. Recopions donc le premier vecteur sans le changer et transformons le second : vecteur K N moins vecteur O N devient vecteur K N plus vecteur N O. Regarde maintenant autour du signe plus : les deux lettres N sont côte à côte ! La relation de Chasles s'applique aussitôt et nous trouvons le vecteur K O.\n\nTerminons avec une remarque essentielle et un cinquième exemple pour bien comprendre les erreurs fréquentes : peut-on toujours appliquer la relation de Chasles à n'importe quelle somme ? Prenons l'expression vecteur A B plus vecteur A C. Plaçons trois points quelconques A, B et C et traçons les deux flèches partant toutes deux du même point A. Regardons autour du signe plus : nous avons B et A, deux lettres différentes, même si la lettre A apparaît bien dans les deux vecteurs. On pourrait croire qu'il suffit d'échanger l'ordre des deux vecteurs, mais en réalité cela donne vecteur A C plus vecteur A B, où l'on retrouve encore deux lettres différentes C et A autour du plus ! Alors on pourrait croire qu'il suffirait de remplacer vecteur A C par son opposé moins vecteur C A pour obtenir moins vecteur C A plus vecteur A B, ce qui place bien les deux lettres A autour du signe plus ; mais en réalité, la présence du signe moins devant le vecteur C A empêche toujours d'appliquer la relation de Chasles, car ce n'est plus la somme de deux vecteurs positifs qui s'enchaînent ! Dans une situation comme celle-ci, à moins que l'énoncé ne donne une propriété particulière sur les points A, B et C, l'expression vecteur A B plus vecteur A C ne peut pas être réduite davantage : elle est déjà simplifiée au maximum. Et souviens-toi aussi de la deuxième erreur classique : ne jamais écrire le simple nombre zéro au lieu du vecteur nul lorsqu'on obtient vecteur M M.\n\nEn synthèse, pour simplifier une expression vectorielle grâce à la relation de Chasles, garde toujours ces quatre réflexes en tête : vérifie d'abord si la même lettre apparaît de part et d'autre d'un signe plus ; si besoin, échange l'ordre des vecteurs dans une addition ; si tu rencontres un signe moins, transforme-le en addition en inversant les deux lettres du vecteur soustrait ; enfin, réduis toujours un vecteur allant d'un point à lui-même en vecteur nul, et sache reconnaître quand une somme comme vecteur A B plus vecteur A C est déjà irréductible. Bravo pour ton attention et à très bientôt pour un prochain cours !",
+  "created_at": "2026-12-13T17:58:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:13:46+00:00",
+  "certification_notes": "Certified Wave 3: full teacher pedagogy preserved (1234w vs 767w raw, Chasles 4 reductions + irreducible A B + A C counter-example), 100% spaced vector letters, 18 visual anchors, 7-section layer1_plan (1/7 text), concrete example before rule, explicit erreur_frequente."
+}

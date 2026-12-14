@@ -1,0 +1,119 @@
+{
+  "id": "PHYS_013",
+  "title": "Troisième loi de Newton ou principe des actions réciproques",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Comprendre et énoncer la troisième loi de Newton (principe des actions réciproques), maîtriser la relation vectorielle entre deux forces réciproques, et l'appliquer pour expliquer des phénomènes de contact et à distance (pomme sur une table, décollage d'une fusée, recul d'un pistolet, gravitation et marées).",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "mqK1v7kldq4",
+  "youtube_url": "https://www.youtube.com/watch?v=mqK1v7kldq4",
+  "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
+  "youtube_video_title": "Newton's 3rd Law or Principle of Reciprocal Actions - PHYSICS - SECOND",
+  "layer1_plan": {
+    "subject": "Physique-Chimie",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 520,
+    "concepts_cles": [
+      "Troisième loi de Newton",
+      "Principe des actions réciproques",
+      "Relation vectorielle de deux forces opposées",
+      "Même direction, sens opposé, même norme",
+      "Actions de contact et actions à distance",
+      "Rôle de la masse dans l'accélération"
+    ],
+    "ton": "clair, vivant et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Pourquoi une fusée décolle-t-elle et un pistolet recule-t-il ?",
+        "summary": "Introduction de la troisième loi de Newton comme outil de la physique pour expliquer et prévoir des phénomènes réels très variés.",
+        "support_visuel_suggere": "draw arrow + draw polygone (illustration d'une interaction mutuelle entre deux objets A et B)",
+        "concepts_cles": [
+          "Modélisation en physique",
+          "Interactions réciproques"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Modéliser une action mécanique par un vecteur force",
+        "summary": "Rappel des caractéristiques d'un vecteur force (direction, sens et norme exprimée en newtons) et de la distinction entre action de contact et action à distance.",
+        "support_visuel_suggere": "draw arrow + draw line (schéma d'un vecteur force caractérisé par sa direction, son sens et sa longueur)",
+        "concepts_cles": [
+          "Vecteur force",
+          "Direction, sens et norme"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Une pomme posée sur une table",
+        "summary": "Observation concrète de la pomme qui appuie vers le bas sur la table et de la force réciproque verticale vers le haut exercée par la table qui l'empêche de passer au travers.",
+        "support_visuel_suggere": "draw circle + draw line + draw arrow (pomme posée sur une table avec les deux flèches verticales opposées de même longueur)",
+        "concepts_cles": [
+          "Action de la pomme sur la table",
+          "Réaction de la table sur la pomme"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Énoncé de la troisième loi de Newton et relation vectorielle",
+        "summary": "Énoncé rigoureux du principe des actions réciproques entre un système A et un système B et écriture de la relation vectorielle traduisant même direction, sens opposés et normes identiques.",
+        "support_visuel_suggere": "text (encadré formel de la troisième loi de Newton et de l'égalité vectorielle)",
+        "concepts_cles": [
+          "Principe des actions réciproques",
+          "Égalité vectorielle de deux forces opposées"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Applications au réel : Fusée, recul, Terre-pomme, marées et sport",
+        "summary": "Explication pas à pas de six phénomènes grâce à la troisième loi de Newton : décollage d'une fusée, recul d'un pistolet, attraction Terre-pomme, marées lunaires, saut à la perche, jet-pack et marche.",
+        "support_visuel_suggere": "draw polygone + draw arrow + draw circle (schémas successifs des couples de forces réciproques sur la fusée, le pistolet, la Terre-pomme et la Terre-Lune)",
+        "concepts_cles": [
+          "Propulsion d'une fusée",
+          "Effet de recul et rôle de la masse",
+          "Interaction gravitationnelle et marées",
+          "Saut à la perche, jet-pack et marche"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Force égale ne signifie pas mouvement égal",
+        "summary": "Démontage des deux idées reçues majeures : croire que l'objet le plus lourd exerce une force plus grande, ou limiter la troisième loi aux objets immobiles en contact.",
+        "support_visuel_suggere": "draw circle + draw arrow (comparaison visuelle des deux forces égales de 1 newton entre la pomme et la Terre malgré la différence énorme de masse)",
+        "concepts_cles": [
+          "Égalité des normes malgré des masses différentes",
+          "Universalité contact, distance, repos et mouvement"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Ce qu'il faut retenir sur les actions réciproques",
+        "summary": "Récapitulatif des trois propriétés des forces réciproques et du domaine de validité universel de la troisième loi de Newton.",
+        "support_visuel_suggere": "draw polygone + draw arrow (fiche visuelle synthétisant même direction, sens opposés, même norme et validité universelle)",
+        "concepts_cles": [
+          "Relation vectorielle",
+          "Domaine de validité universel"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 763,
+  "clean_word_count": 1284,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de physique. Aujourd'hui, nous allons étudier une loi fondamentale de la mécanique : la troisième loi de Newton, que l'on appelle également le principe des actions réciproques. Comme tu le sais, l'objectif de la physique-chimie est d'expliquer et de prévoir le réel à l'aide de modèles : tu vas voir comment cette seule loi explique à la fois pourquoi une pomme tient sur une table, pourquoi une fusée décolle, pourquoi un pistolet recule et même d'où viennent les marées !\n\nAvant de commencer, rappelons un prérequis simple : en mécanique, une action exercée par un objet sur un autre est modélisée par une force, représentée graphiquement par un vecteur force. Ce vecteur possède trois caractéristiques : une direction, un sens indiqué par la pointe de la flèche, et une norme, c'est-à-dire son intensité, mesurée en newtons. De plus, une action mécanique peut être une action de contact ou une action à distance, comme la gravitation.\n\nPartons tout de suite d'un exemple concret du quotidien avant d'énoncer la loi générale. Imaginons une pomme simplement posée sur une table. Dessinons à droite la table horizontale et la pomme posée dessus. Cette pomme appuie sur la table : elle exerce une action sur la table, modélisée par une force verticale dirigée vers le bas. Que fait la table en retour ? La table exerce simultanément une action sur la pomme, modélisée par un vecteur force de même direction, donc verticale, de sens opposé, donc dirigé vers le haut, et de même norme ! Traçons ces deux flèches verticales opposées de même longueur sur notre dessin. Sans cette force réciproque exercée par la table vers le haut, la pomme passerait littéralement au travers de la table : c'est cette force qui la retient !\n\nÉnonçons maintenant de manière rigoureuse la troisième loi de Newton, ou principe des actions réciproques. Lorsqu'un système A exerce une action mécanique sur un système B, alors le système B exerce également une action mécanique sur le système A, qui a la même direction, un sens opposé et la même intensité. Puisque ces deux actions sont modélisées par deux vecteurs forces, nous écrivons la relation mathématique fondamentale suivante : le vecteur force exercée par A sur B est égal à moins le vecteur force exercée par B sur A. Ce signe moins devant l'égalité vectorielle traduit en une seule formule les trois propriétés : même direction, sens opposés et normes identiques !\n\nUtilisons maintenant cette troisième loi de Newton pas à pas pour expliquer toute une série de phénomènes réels fascinants !\n\nPremier exemple en mouvement : une fusée qui décolle. Dessinons à droite une fusée sur son pas de tir. Pour s'arracher du sol, la fusée éjecte violemment des gaz brûlants vers le bas : nous modélisons la force exercée par la fusée sur les gaz par une flèche verticale dirigée vers le bas. D'après la troisième loi de Newton, les gaz exercent en retour une force sur la fusée, de même direction verticale, de sens opposé donc vers le haut, et de même norme ! Traçons cette grande flèche vers le haut sur la fusée : voilà exactement pourquoi la fusée décolle, propulsée vers le ciel par cette force exercée par les gaz vers le haut !\n\nDeuxième exemple : que se passe-t-il lorsqu'on tire un coup de feu avec un pistolet ? Tu le sais sans doute déjà : on observe un effet de recul ! Là encore, la troisième loi de Newton l'explique parfaitement. Au moment du tir, la force exercée par le pistolet sur la balle est dirigée horizontalement vers la gauche. D'après la troisième loi de Newton, la balle exerce simultanément sur le pistolet une force horizontale dirigée vers la droite et de même norme ! C'est cette force qui fait reculer le pistolet.\n\nMais une question très intelligente vient tout de suite à l'esprit : si les deux forces ont exactement la même norme, pourquoi la balle part-elle beaucoup plus vite que le pistolet qui recule ? La réponse vient de la deuxième loi de Newton : pour une même force appliquée, l'accélération d'un système est inversement proportionnelle à sa masse ! Comme la masse de la balle est minuscule comparée à celle du pistolet, l'accélération de la balle est gigantesque, tandis que celle du pistolet reste modérée.\n\nTroisième exemple, encore plus surprenant : il arrive même que l'une des deux forces réciproques ne produise aucun mouvement visible sur l'un des systèmes ! C'est le cas lorsque la masse de l'un des objets est colossale par rapport à l'autre, par exemple entre une pomme qui tombe et la planète Terre. Dessinons à droite la Terre et la petite pomme au-dessus d'elle. La pomme est attirée par la Terre en raison de l'attraction gravitationnelle : la Terre exerce sur la pomme une force vers le bas d'environ 1 newton. D'après le principe des actions réciproques, il existe aussi une force exercée par la pomme sur la Terre, dirigée vers le haut et de même intensité, soit environ 1 newton ! C'est parfois difficile à imaginer parce que nous ne voyons pas la Terre bouger vers la pomme : 1 newton sur une pomme suffit à la faire tomber, mais 1 newton sur la masse gigantesque de la Terre n'a aucun effet mesurable sur son mouvement.\n\nEn revanche, remplaçons maintenant notre petite pomme par la Lune, qui possède une masse immensément plus grande ! Plaçons à droite la Terre et la Lune face à face avec leurs deux flèches d'attraction réciproques de même longueur. La Terre attire la Lune, et réciproquement la Lune attire la Terre avec la même intensité : cette fois, l'effet sur la Terre est bien visible sur les océans, c'est l'origine du phénomène des marées !\n\nTerminons ce tour d'horizon par trois exemples très parlants de la vie courante et du sport qui reposent tous sur cette même loi. Dans le saut à la perche, l'athlète exerce une action sur la perche pour la courber, et la perche exerce en retour une action sur l'athlète qui le propulse au-dessus de la barre. Avec un jet-pack à eau, l'appareil éjecte l'eau vers le bas, et l'eau exerce en retour une force vers le haut sur le jet-pack qui soulève son pilote. Et plus simplement encore, la troisième loi de Newton explique le principe même de la marche : ton pied pousse le sol vers l'arrière, et le sol te pousse en retour vers l'avant !\n\nPrenons un instant pour déjouer deux erreurs fréquentes classiques en devoir. Premièrement, lorsqu'un gros objet interagit avec un petit objet, comme la Terre et une pomme ou un pistolet et une balle, on pourrait croire que l'objet le plus massif exerce une force plus intense que le plus léger, mais en réalité les deux forces réciproques ont toujours rigoureusement la même norme ! Ce n'est pas la force qui change, c'est l'accélération qui dépend de la masse. Deuxièmement, on pourrait croire que la troisième loi de Newton ne s'applique qu'aux objets immobiles en contact direct, mais en réalité elle est universelle : elle est valable aussi bien pour des actions de contact que pour des actions à distance, et que les systèmes soient immobiles ou en mouvement !\n\nPour conclure ce cours, retenons trois points essentiels. Premièrement, énonce clairement le principe des actions réciproques : si A agit sur B, alors B agit sur A. Deuxièmement, retiens la relation vectorielle : le vecteur force de A sur B égale moins le vecteur force de B sur A, ce qui signifie même direction, sens opposés et normes identiques. Troisièmement, souviens-toi que cette loi s'applique partout, au contact comme à distance, au repos comme en mouvement !",
+  "created_at": "2026-12-13T19:50:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:59:08+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1284w vs 763w raw, Newton 3rd law + apple/rocket/gun/Earth-apple/Moon-tides/pole-vault/jetpack/walking), 0 phonetic/LaTeX/Markdown/noise leaks, 8 visual anchors, 7-section layer1_plan (1/7 text), concrete example before law, explicit erreur_frequente."
+}

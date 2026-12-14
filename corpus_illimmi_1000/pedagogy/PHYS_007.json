@@ -1,0 +1,127 @@
+{
+  "id": "PHYS_007",
+  "title": "Mouvements, trajectoires et vitesse moyenne — Cours & Lois fondamentales",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Comprendre comment passer de la vitesse moyenne approchée au vecteur vitesse instantanée exact comme dérivée du vecteur position par rapport au temps, et savoir déterminer ses coordonnées par la méthode graphique de la tangente ou par dérivation des équations horaires.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "YYqPHd0cNuY",
+  "youtube_url": "https://www.youtube.com/watch?v=YYqPHd0cNuY",
+  "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
+  "youtube_video_title": "What is this velocity vector in mechanics? PHYSICS - TERMINALE",
+  "layer1_plan": {
+    "subject": "Le vecteur vitesse comme dérivée du vecteur position : méthode graphique et équations horaires",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 614,
+    "concepts_cles": [
+      "vecteur position O M",
+      "vitesse moyenne",
+      "variation infinitésimale",
+      "vecteur vitesse instantanée",
+      "dérivée par rapport au temps",
+      "coefficient directeur de la tangente",
+      "équations horaires"
+    ],
+    "ton": "pédagogique, rigoureux, concret et progressif",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Passer d'une vitesse approchée à la vitesse exacte à chaque instant",
+        "summary": "Introduction de la limite d'une vitesse moyenne entre t1 et t2 quand l'intervalle de temps tend vers zéro, afin d'obtenir une valeur exacte de la vitesse à chaque date.",
+        "support_visuel_suggere": "draw curve + draw arrow",
+        "concepts_cles": [
+          "vitesse moyenne approchée",
+          "vitesse exacte à une date",
+          "limite vers zéro"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Coordonnées du vecteur position O M et du vecteur vitesse",
+        "summary": "Rappel visuel dans un repère cartésien des coordonnées x(t) et y(t) du vecteur position O M et des coordonnées vx et vy du vecteur vitesse.",
+        "support_visuel_suggere": "draw 2drep + draw arrow",
+        "concepts_cles": [
+          "repère cartésien",
+          "vecteur position O M",
+          "coordonnées du vecteur vitesse"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : De la vitesse moyenne selon y au zoom sur la tangente",
+        "summary": "Construction pas à pas de la vitesse moyenne (y(t2) - y(t1)) / (t2 - t1), passage à la limite quand delta t tend vers zéro, et zoom visuel montrant que la courbe verte se confond avec la tangente rose.",
+        "support_visuel_suggere": "draw 2drep + draw curve + draw line",
+        "concepts_cles": [
+          "taux de variation delta y sur delta t",
+          "variation infinitésimale d y sur d t",
+          "nombre dérivé",
+          "tangente à la courbe"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Définition formelle : Le vecteur vitesse, dérivée du vecteur position O M",
+        "summary": "Énoncé rigoureux du vecteur vitesse instantanée comme dérivée du vecteur position O M par rapport au temps, de coordonnées vx = dx/dt et vy = dy/dt.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "vecteur vitesse instantanée",
+          "dérivée du vecteur position",
+          "notations physiques et mathématiques"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition numérique : Calcul exact à partir des équations horaires",
+        "summary": "Application directe de la dérivation sur y(t) = -4,9 t^2 + 10 t (donnant vy(t) = -9,8 t + 10) et sur x(t) = 17 t (donnant vx = 17 m/s) pour calculer les coordonnées exactes à la date t1.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc + mouse move",
+        "concepts_cles": [
+          "équation horaire y de t",
+          "dérivation polynomiale",
+          "coordonnée horizontale constante",
+          "calcul exact de la vitesse"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Confondre vitesse moyenne et vitesse instantanée",
+        "summary": "Déconstruction du piège classique qui consiste à assimiler la vitesse moyenne sur un intervalle large à la vitesse exacte en un instant, ou à oublier de dériver les deux coordonnées.",
+        "support_visuel_suggere": "draw curve + draw line + draw arrow",
+        "concepts_cles": [
+          "vitesse moyenne vs instantanée",
+          "sécante vs tangente",
+          "deux coordonnées indispensables"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Deux méthodes exactes pour déterminer vx et vy à une date t",
+        "summary": "Récapitulatif structuré des deux méthodes (dérivation des équations horaires ou coefficient directeur de la tangente sur les graphiques de position) et de la définition vectorielle.",
+        "support_visuel_suggere": "draw arrow + draw path",
+        "concepts_cles": [
+          "méthode analytique par dérivation",
+          "méthode graphique par tangente",
+          "bilan vecteur vitesse"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 841,
+  "clean_word_count": 1535,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de mécanique où nous allons étudier le vecteur vitesse pour décrire un mouvement avec une précision mathématique complète. Dessinons au tableau la trajectoire courbe d'un mobile qui passe par un point à une date t indice 1 puis par un autre point à une date t indice 2. Jusqu'ici, tu savais estimer la vitesse à l'aide de la vitesse moyenne calculée entre deux dates très proches, en rapprochant l'intervalle de temps vers zéro. Mais une vitesse moyenne reste une approximation ! L'objectif de ce cours est de découvrir une méthode rigoureuse pour calculer de façon exacte, et non plus approchée, la vitesse d'un point à chaque instant, c'est-à-dire à chaque date précise.\n\nAvant de développer cette méthode, faisons un petit rappel visuel dans un repère cartésien. Traçons un repère à deux axes perpendiculaires, l'axe horizontal des x et l'axe vertical des y, d'origine O. Pour repérer un mobile modélisé par un point M à une date t, nous utilisons le vecteur position, noté vecteur O M de t, qui possède deux coordonnées : sa coordonnée horizontale x de t et sa coordonnée verticale y de t. De la même manière, comme tout vecteur dans un repère cartésien, le vecteur vitesse à la date t indice 1 possède deux coordonnées : sa coordonnée suivant l'axe des x, notée v indice x à la date t indice 1, et sa coordonnée suivant l'axe des y, notée v indice y à la date t indice 1.\n\nAnalysons maintenant un exemple concret en nous concentrant d'abord sur la coordonnée suivant l'axe vertical y. Traçons dans un repère le graphique de l'évolution de y en fonction du temps t, représenté par une courbe verte, et plaçons deux points correspondant aux dates t indice 1 et t indice 2. Entre ces deux positions, le vecteur déplacement relie le point M à la date t indice 1 au point M à la date t indice 2. La coordonnée suivant y de la vitesse moyenne entre les dates t indice 1 et t indice 2 s'écrit donc delta y divisé par delta t, c'est-à-dire y à la date t indice 2 moins y à la date t indice 1, le tout divisé par t indice 2 moins t indice 1. Écrivons maintenant que la date t indice 2 est égale à la date t indice 1 plus un tout petit intervalle de temps noté delta t. Comme nous l'avons rappelé en début de cours, la vitesse exacte à la date t indice 1 est presque égale à cette vitesse moyenne quand l'intervalle delta t devient très petit, et elle lui devient rigoureusement égale lorsque l'on passe à la limite quand delta t tend vers zéro ! On écrit donc que v indice y à la date t indice 1 est la limite, lorsque delta t tend vers zéro, du quotient de la variation de y par delta t. Attention ici aux deux notations utilisées en physique : la lettre grecque majuscule delta correspond à une variation finie entre deux dates séparées, tandis que la lettre minuscule d correspond à une toute petite variation, ce que l'on appelle en physique une variation infinitésimale. Nous pouvons donc écrire que v indice y à la date t indice 1 est égal à d y sur d t à la date t indice 1, c'est-à-dire une variation infinitésimale de y divisée par une variation infinitésimale du temps. Or, cette écriture signifie très exactement la dérivée de la fonction y par rapport au temps, ce que l'on note en mathématiques y prime à la date t indice 1 ! Et rappelle-toi ce que représente le nombre dérivé en t indice 1 sur un graphique : c'est le coefficient directeur de la tangente à la courbe au point d'abscisse t indice 1 ! Regardons visuellement pourquoi : si l'on zoome fortement sur notre courbe verte autour du point correspondant à la date t indice 1, sur un intervalle de temps minuscule la courbe se redresse et se confond avec une droite. Traçons cette droite tangente en rose au point d'abscisse t indice 1 : le rapport d y sur d t est précisément le coefficient directeur de cette tangente rose ! Nous disposons ainsi d'une première méthode exacte : pour connaître la coordonnée verticale de la vitesse à la date t indice 1, il suffit de tracer la tangente à la courbe y de t en ce point et d'en calculer le coefficient directeur.\n\nFormalisons à présent la définition générale du vecteur vitesse dans le plan. Ce que nous venons d'établir pour la coordonnée y fonctionne exactement de la même manière pour la coordonnée horizontale x : la coordonnée v indice x à la date t est égale à d x sur d t, soit x prime de t en notation mathématique, et la coordonnée v indice y à la date t est égale à d y sur d t, soit y prime de t. Comme le vecteur position vecteur O M de t a précisément pour coordonnées x de t et y de t, nous obtenons la définition fondamentale de la mécanique : le vecteur vitesse à la date t est la dérivée du vecteur position vecteur O M par rapport au temps à la date t, ce que l'on note d de vecteur O M sur d t. Rigoureusement, on pourrait l'appeler vecteur vitesse instantanée puisqu'il est défini à chaque instant, mais par souci de simplicité en physique on l'appelle simplement le vecteur vitesse.\n\nDécomposons maintenant une deuxième méthode, tout aussi exacte, qui utilise directement les équations horaires de la position ! Supposons que nous connaissions l'expression mathématique de y en fonction du temps t, par exemple l'équation horaire d'un projectile : y de t égale moins 4 virgule 9 fois t au carré plus 10 fois t. Traçons cette parabole dans notre repère et appliquons nos connaissances de dérivation mathématique. Puisque v indice y est la dérivée de y par rapport au temps, nous dérivons terme à terme l'expression de y par rapport à la variable t : la dérivée de t au carré est 2 fois t, et la dérivée de 10 fois t est 10. Nous obtenons donc : v indice y de t égale moins 4 virgule 9 multiplié par 2 multiplié par t plus 10, ce qui se simplifie immédiatement en moins 9 virgule 8 fois t plus 10. Pour trouver la coordonnée verticale exacte de la vitesse à une date précise t indice 1, par exemple à la date t indice 1 égale 0 virgule 5 seconde, il nous suffit de remplacer t par 0 virgule 5 dans cette formule : moins 9 virgule 8 multiplié par 0 virgule 5 donne moins 4 virgule 9, et moins 4 virgule 9 plus 10 nous donne exactement 5 virgule 1 mètres par seconde ! Nous obtenons ainsi la valeur exacte à la date t indice 1, sans aucune approximation. Faisons exactement la même démarche pour la coordonnée horizontale suivant l'axe des x : si l'équation horaire horizontale est x de t égale 17 fois t, alors en dérivant par rapport au temps, la dérivée de 17 fois t vaut tout simplement 17. La coordonnée horizontale de la vitesse à la date t indice 1 vaut donc exactement 17 mètres par seconde ! En réunissant ces deux résultats, nous connaissons intégralement les coordonnées du vecteur vitesse à la date t indice 1 : v indice x à la date t indice 1 et v indice y à la date t indice 1.\n\nFaisons maintenant attention à une erreur fréquente qui revient souvent dans les exercices de mécanique. Traçons sur notre graphique à la fois la droite sécante reliant deux points éloignés et la droite tangente rose en un seul point. On pourrait croire que la vitesse moyenne calculée entre deux dates séparées t indice 1 et t indice 2 donne directement la vitesse exacte à la date t indice 1 ; mais en réalité, la pente de la droite sécante ne donne qu'une vitesse moyenne approchée ! Seule la pente de la tangente au point d'abscisse t indice 1, ou la dérivée de l'équation horaire évaluée en t indice 1, donne la valeur exacte de la vitesse à cet instant. Pense aussi à toujours calculer les deux coordonnées suivant x et suivant y, jamais une seule.\n\nEn synthèse, retenons l'essentiel de ce cours sur notre schéma bilan. Traçons deux flèches partant du vecteur position vecteur O M vers les deux méthodes de calcul du vecteur vitesse. Tout d'abord, le vecteur vitesse est par définition la dérivée du vecteur position vecteur O M par rapport au temps, avec ses deux coordonnées v indice x et v indice y. Ensuite, pour déterminer exactement ces deux coordonnées à une date t donnée, tu disposes désormais de deux méthodes complémentaires : soit tu dérives directement les équations horaires de position x de t et y de t par rapport au temps puis tu remplaces t par la date demandée ; soit tu t'appuies sur les courbes graphiques de x de t et de y de t et tu calcules le coefficient directeur de la tangente au point correspondant à la date t.",
+  "created_at": "2026-12-13T17:59:48+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T18:13:46+00:00",
+  "certification_notes": "Certified Wave 3: full teacher pedagogy preserved (1535w vs 841w raw, delta y/delta t -> dy/dt tangent + derivation of y(t) and x(t) + vecteur O M), 0 phonetic/LaTeX/Markdown/unspaced-cluster/noise leaks, 9 visual anchors, 7-section layer1_plan (1/7 text), concrete example before definition, explicit erreur_frequente."
+}

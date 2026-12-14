@@ -1,0 +1,124 @@
+{
+  "id": "MATH_067",
+  "title": "Vecteurs du plan et translation — Cours fondamental et définitions",
+  "subject": "Mathématiques",
+  "level": "Seconde",
+  "domain": "Géométrie",
+  "pedagogical_target": "Maîtriser la construction géométrique d'un point défini par une somme de vecteurs en plaçant les vecteurs bout à bout depuis le point origine et en reportant fidèlement direction, sens et longueur.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-4",
+  "agent_certified": true,
+  "youtube_video_id": "nzABUzFM6p8",
+  "youtube_url": "https://www.youtube.com/watch?v=nzABUzFM6p8",
+  "youtube_channel": "Yvan Monka",
+  "youtube_video_title": "Construire un point à partir d'une somme de vecteurs - Seconde",
+  "layer1_plan": {
+    "subject": "Construire un point défini à partir d'une somme de vecteurs",
+    "level": "Seconde",
+    "domain": "Géométrie",
+    "duration_target": 439,
+    "concepts_cles": [
+      "somme de vecteurs",
+      "construction géométrique d'un point",
+      "origine et extrémité d'un vecteur",
+      "vecteurs bout à bout",
+      "report de vecteur",
+      "direction, sens et longueur"
+    ],
+    "ton": "pédagogique, concret, visuel et rigoureux",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Construire le point F tel que vecteur A F = vecteur B A + vecteur B C",
+        "summary": "Présentation du triangle A B C et du défi géométrique : placer précisément le point F vérifiant l'égalité vectorielle AF = BA + BC.",
+        "support_visuel_suggere": "draw polygone + draw arrow",
+        "concepts_cles": [
+          "triangle A B C",
+          "égalité vectorielle",
+          "point à construire"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Un vecteur se déplace librement dans le plan",
+        "summary": "Rappel visuel qu'un vecteur n'a pas de position fixe dans le plan et qu'on peut le reporter depuis n'importe quel point en conservant direction, sens et longueur.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "représentant d'un vecteur",
+          "report parallèle",
+          "conservation de direction, sens et longueur"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Repérer le point de départ A et préparer l'enchaînement",
+        "summary": "Observation de l'origine A du vecteur AF : partir de A pour enchaîner le vecteur BA puis le vecteur BC afin d'atteindre l'extrémité F.",
+        "support_visuel_suggere": "draw polygone + draw arrow + mouse move",
+        "concepts_cles": [
+          "point d'origine A",
+          "extrémité F",
+          "stratégie de départ"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Principe formel : Construction d'une somme de vecteurs bout à bout",
+        "summary": "Énoncé rigoureux de la règle de construction d'une somme de deux vecteurs en les plaçant bout à bout à partir du point d'origine fixé par l'égalité.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "mise bout à bout",
+          "origine du premier vecteur",
+          "extrémité de la somme"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas : Reporter vecteur B A depuis A puis vecteur B C",
+        "summary": "Tracé guidé : reporter le vecteur BA en partant de A, placer le vecteur BC à l'extrémité de cette première flèche, obtenir F, et utiliser parallèles ou carreaux pour la précision.",
+        "support_visuel_suggere": "draw polygone + draw arrow + draw line",
+        "concepts_cles": [
+          "report de vecteur B A",
+          "report de vecteur B C",
+          "position du point F",
+          "précision par parallèles ou carreaux"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreur fréquente : Partir du point B au lieu du point A",
+        "summary": "Mise en garde contre le piège classique qui consiste à démarrer la construction en B parce que la somme commence par BA, ou à croire qu'un vecteur ne peut pas être déplacé.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "erreur de point d'origine",
+          "confusion origine et premier terme"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Les réflexes clés pour placer un point par somme de vecteurs",
+        "summary": "Bilan de la démarche complète : identifier l'origine, reporter les vecteurs bout à bout avec précision, marquer le point d'arrivée et vérifier l'égalité vectorielle.",
+        "support_visuel_suggere": "draw arrow + draw path",
+        "concepts_cles": [
+          "réflexe de construction",
+          "vérification vectorielle",
+          "tracé soigné"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 464,
+  "clean_word_count": 1097,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours où tu vas apprendre à construire géométriquement un point défini à partir d'une somme de vecteurs. Dessinons tout de suite au tableau trois points A, B et C qui forment un triangle A B C. Voici notre défi : nous voulons construire la position exacte d'un point F défini par l'égalité vectorielle suivante, vecteur A F égale vecteur B A plus vecteur B C. Comment trouver précisément l'emplacement du point F sur la figure en respectant cette égalité ? C'est ce que nous allons faire étape par étape.\n\nAvant de tracer le premier trait, rappelons une propriété essentielle des vecteurs qui rend toute construction possible. Traçons deux flèches identiques décalées l'une par rapport à l'autre dans le plan : contrairement à un segment attaché à deux points fixes, un vecteur n'a pas de position fixe dans le plan ! On peut littéralement le prendre et le transporter où l'on veut dans le plan, à condition de conserver exactement sa direction, son sens et sa longueur. C'est ce report libre qui va nous permettre d'enchaîner des vecteurs à partir du point de départ de notre choix.\n\nObservons maintenant concrètement notre égalité, vecteur A F égale vecteur B A plus vecteur B C, sur le triangle A B C. Il y a une information capitale à repérer immédiatement : regarde le membre de gauche, le vecteur A F. Quelle est l'origine du vecteur A F ? C'est le point A ! Cela veut dire que lorsque nous allons construire le vecteur A F, nous devrons impérativement partir du point A. Plaçons notre curseur exactement sur le sommet A du triangle A B C. Puisque le vecteur A F est égal à la somme vecteur B A plus vecteur B C, l'idée est toute simple : en partant du point A, nous allons construire la somme vecteur B A plus vecteur B C. Et une fois arrivés au tout bout de cet enchaînement de flèches, qu'allons-nous obtenir ? Nous tomberons exactement sur l'extrémité de notre vecteur A F, c'est-à-dire précisément sur le point F que nous cherchons !\n\nPosons formellement la règle de construction d'une somme de vecteurs. Pour construire la somme de deux vecteurs, on les place toujours bout à bout : on reporte le premier vecteur à partir du point d'origine choisi, puis on reporte le second vecteur en faisant coïncider son origine avec l'extrémité de la première flèche. Le vecteur somme relie alors directement le point de départ initial à l'extrémité finale de la seconde flèche. Ainsi, lorsque l'on cherche un point F tel que vecteur A F soit égal à une somme de vecteurs, le point d'arrivée de la chaîne tracée depuis A est obligatoirement le point F.\n\nDécomposons maintenant la construction pas à pas sur notre triangle A B C. Première étape : plaçons-nous au point A, origine du vecteur A F. Nous devons commencer par tracer le vecteur B A en partant de A. Regardons d'abord où se trouve le vecteur B A sur le triangle : c'est la flèche qui part du sommet B et arrive au sommet A. Comme un vecteur n'a pas de position fixe dans le plan, nous prenons ce vecteur B A, nous l'emmenons avec nous et nous le reportons exactement à partir du point A. Traçons cette première flèche depuis A, dans le prolongement du segment B A, avec la même direction, le même sens et la même longueur : nous obtenons ainsi un représentant du vecteur B A partant du point A. Deuxième étape : nous devons maintenant ajouter le vecteur B C, en plaçant les deux vecteurs bout à bout. Repérons le vecteur B C sur notre triangle A B C : c'est la flèche qui va du point B vers le point C. De la même manière que tout à l'heure, nous prenons ce vecteur B C et nous le reportons précisément au bout de la flèche précédente, c'est-à-dire à l'extrémité du représentant du vecteur B A que nous venons de dessiner. Traçons cette seconde flèche parallèle au côté B C, de même sens et de même longueur. Bien sûr, à main levée au tableau, le tracé reste approximatif ; sur ta feuille de papier, veille toujours à faire des reports très précis, soit en traçant des droites parallèles à l'équerre et en reportant les longueurs au compas, soit en comptant soigneusement les carreaux si la figure est posée sur un quadrillage. Troisième étape : observons le point d'arrivée au bout de cette seconde flèche ! Ce chemin de flèches représente la somme vecteur B A plus vecteur B C, qui est égale au vecteur A F : nous sommes partis de A et nous arrivons exactement en F. Marquons d'une petite croix ce point d'arrivée : c'est notre point F ! Si l'on souhaite vérifier visuellement, on peut tracer la flèche du vecteur A F allant directement de A vers F, même si ce n'est pas obligatoire puisque la construction du point F est déjà entièrement terminée. Et sur le dessin, on vérifie d'un seul coup d'œil que le vecteur A F est bien égal au vecteur B A plus le vecteur B C.\n\nFaisons maintenant attention à une erreur fréquente qui piège de nombreux élèves en géométrie vectorielle. Traçons une flèche rouge pointant vers le sommet A puis vers le sommet B pour bien comparer. On pourrait croire qu'il faut commencer la construction à partir du point B parce que le premier terme de la somme à droite est le vecteur B A ; mais en réalité, c'est le vecteur A F à gauche de l'égalité qui impose le point de départ ! Comme l'origine du vecteur A F est le point A, toute la somme bout à bout doit impérativement démarrer en A, jamais en B. De même, ne crois jamais que les vecteurs B A et B C sont collés aux côtés du triangle : ce sont des déplacements libres que l'on peut reporter où l'on veut en gardant direction, sens et longueur.\n\nEn synthèse, retenons la méthode en trois réflexes pour construire n'importe quel point défini par une somme de vecteurs. Surlignons ce protocole sur notre figure : d'abord, identifier le point d'origine dans le vecteur contenant le point inconnu, ici le point A pour le vecteur A F ; ensuite, reporter soigneusement les vecteurs de la somme bout à bout à partir de cette origine, en utilisant des parallèles, le compas ou les carreaux ; enfin, placer le point cherché à l'extrémité de la toute dernière flèche et vérifier visuellement l'égalité vectorielle obtenue.",
+  "created_at": "2026-12-13T17:47:55+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:57:05+00:00",
+  "certification_notes": "Certified Wave 2B: full teacher pedagogy preserved (1097w vs 464w raw, point F from vecteur A F = vecteur B A + vecteur B C on triangle A B C), 100% spaced geometry clusters, 13 visual anchors, 7-section layer1_plan (1/7 text), concrete example before rule, explicit erreur_frequente."
+}

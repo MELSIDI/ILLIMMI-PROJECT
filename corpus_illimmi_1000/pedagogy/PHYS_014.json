@@ -1,0 +1,120 @@
+{
+  "id": "PHYS_014",
+  "title": "Projeter facilement un vecteur force sur des axes en mécanique — Cas du plan incliné",
+  "subject": "Physique-Chimie",
+  "level": "Terminale",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Maîtriser le choix judicieux d'un repère adapté au plan incliné, déterminer les coordonnées des forces parallèles ou perpendiculaires aux axes, retrouver l'angle alpha dans le triangle de projection du poids par deux méthodes, et exprimer P indice x et P indice y par trigonométrie sans erreur de signe.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-3",
+  "agent_certified": true,
+  "youtube_video_id": "ysDfX9nt6aU",
+  "youtube_url": "https://www.youtube.com/watch?v=ysDfX9nt6aU",
+  "youtube_channel": "Paul Olivier",
+  "youtube_video_title": "VECTOR PROJECTION ✅ Simple Method | 1st Year | Final Year",
+  "layer1_plan": {
+    "subject": "Physique-Chimie",
+    "level": "Terminale",
+    "domain": "Physique - Mécanique",
+    "duration_target": 708,
+    "concepts_cles": [
+      "Projection orthogonale d'un vecteur force",
+      "Plan incliné d'angle alpha",
+      "Choix optimal des axes O x et O y",
+      "Bilan des forces : poids, réaction normale, frottements",
+      "Repérage de l'angle alpha",
+      "Trigonométrie dans un triangle rectangle",
+      "Signes des composantes P indice x et P indice y"
+    ],
+    "ton": "clair, rassurant et méthodique",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Projeter des vecteurs forces sur un plan incliné",
+        "summary": "Présentation du cas classique du mobile (skieur ou voiture) sur un plan incliné d'un angle alpha, où projeter les forces est indispensable pour appliquer la deuxième loi de Newton.",
+        "support_visuel_suggere": "draw polygone + draw arrow (plan incliné d'angle alpha avec le point matériel et les trois forces P, R et f)",
+        "concepts_cles": [
+          "Plan incliné",
+          "Bilan des forces extérieures"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "prerequis",
+        "title": "2. Prérequis : Somme des angles d'un triangle et trigonométrie",
+        "summary": "Rappel rapide de la somme des angles d'un triangle (180 degrés), de l'angle droit (90 degrés) et des définitions du sinus et du cosinus dans un triangle rectangle.",
+        "support_visuel_suggere": "draw polygone + draw arc (triangle rectangle repérant hypoténuse, côté opposé et côté adjacent à un angle alpha)",
+        "concepts_cles": [
+          "Somme des angles 180 degrés",
+          "Sinus et cosinus"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "exemple_concret",
+        "title": "3. Exemple concret : Les projections immédiates de R et de f",
+        "summary": "Choix malin d'un repère O x parallèle au plan incliné et O y perpendiculaire, montrant concrètement que R et f se projettent instantanément avec une coordonnée nulle.",
+        "support_visuel_suggere": "draw arrow + draw line (repère O x parallèle à la pente, O y perpendiculaire, montrant R porté par O y et f porté par O x)",
+        "concepts_cles": [
+          "Choix malin du repère",
+          "Vecteur parallèle ou perpendiculaire à un axe"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "definition_formelle",
+        "title": "4. Principe général de la projection orthogonale d'un vecteur oblique",
+        "summary": "Définition claire de la décomposition d'un vecteur P non porté par les axes en ses deux composantes orthogonales P indice x et P indice y, avec détermination préalable de leurs signes.",
+        "support_visuel_suggere": "text (méthode formelle en 3 temps : projetés orthogonaux, signes par rapport aux axes, puis longueurs par trigonométrie)",
+        "concepts_cles": [
+          "Projeté orthogonal",
+          "Décomposition en P indice x et P indice y"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Décomposition pas à pas du poids P : Repérer alpha et calculer P indice x, P indice y",
+        "summary": "Détermination des signes négatifs de P indice x et P indice y, repérage de l'angle alpha par deux méthodes (calcul 90 degrés moins alpha et variation limite de la pente), puis calcul complet P indice x = -P sin(alpha) et P indice y = -P cos(alpha).",
+        "support_visuel_suggere": "draw line + draw arrow + draw arc + mouse move (construction du triangle rectangle des projections de P, mise en évidence des angles 90 - alpha et alpha, puis expression des côtés opposé et adjacent)",
+        "concepts_cles": [
+          "Preuve géométrique 90 degrés moins alpha",
+          "Méthode de variation de la pente",
+          "P indice x égale moins P sinus alpha",
+          "P indice y égale moins P cosinus alpha"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Inverser sinus et cosinus ou oublier le signe moins",
+        "summary": "Mise en garde explicite contre deux fautes très courantes : associer machinalement cosinus à l'axe x et sinus à l'axe y, ou oublier les signes négatifs des deux composantes du poids.",
+        "support_visuel_suggere": "draw arrow + draw line (contraste visuel entre le sens des composantes du poids et le sens positif des axes O x et O y)",
+        "concepts_cles": [
+          "Piège du cosinus automatique sur x",
+          "Vérification du signe des composantes"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : La méthode en quatre étapes pour toute projection",
+        "summary": "Récapitulatif universel pour projeter sans stress n'importe quel vecteur force dans tous les exercices de mécanique du lycée.",
+        "support_visuel_suggere": "draw polygone + draw arrow (organigramme final des 4 étapes de projection d'un vecteur force)",
+        "concepts_cles": [
+          "Méthode universelle de projection",
+          "Application à la deuxième loi de Newton"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 1108,
+  "clean_word_count": 1734,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de mécanique. Aujourd'hui, je vais t'expliquer une méthode simple et infaillible pour projeter facilement des vecteurs forces sur des axes. C'est un savoir-faire incontournable dont tu auras constamment besoin dans tes exercices de mécanique, notamment pour appliquer la deuxième loi de Newton !\n\nPrenons un grand classique des contrôles : un mobile qui se déplace sur un plan incliné faisant un angle alpha avec l'horizontale. Ce mobile peut être un skieur sur une piste, une voiture sur une côte ou n'importe quel autre système que nous modélisons simplement par un point. Dessinons à droite ce plan incliné d'un angle alpha et notre point matériel posé sur la pente. Comme souvent en mécanique, tu arrives à l'étape des projections juste après avoir fait le bilan des forces extérieures appliquées au système : le poids, noté vecteur P, toujours vertical et orienté vers le bas ; la réaction normale du support, notée vecteur R, perpendiculaire au plan incliné et orientée vers le haut ; et enfin la réaction tangentielle au support, qui correspond aux forces de frottement, notée petit vecteur f, parallèle au plan incliné et orientée ici vers le haut de la pente.\n\nAvant de projeter nos vecteurs, rappelons deux prérequis géométriques tout simples du collège qui vont tout débloquer. D'une part, la somme des angles d'un triangle vaut toujours 180 degrés, et un angle droit mesure 90 degrés. D'autre part, dans un triangle rectangle, le sinus d'un angle aigu est égal à la longueur du côté opposé divisée par la longueur de l'hypoténuse, et le cosinus d'un angle aigu est égal à la longueur du côté adjacent divisée par la longueur de l'hypoténuse.\n\nUne fois le bilan des forces établi, il faut choisir un système d'axes pour les étudier, qui t'est d'ailleurs très souvent fourni par l'énoncé. Comment choisit-on ces axes intelligemment ? De manière à minimiser le nombre de projections à faire ! C'est exactement pour cela que nous choisissons un axe O x parallèle au plan incliné et orienté vers le haut de la pente, exactement dans le même sens que le vecteur f, et un axe O y perpendiculaire au plan incliné et orienté vers le haut, exactement dans le même sens que le vecteur R ! Traçons à droite ces deux axes perpendiculaires O x et O y.\n\nCommençons par les deux cas concrets les plus faciles : les coordonnées des vecteurs R et f, qui sont déjà portés par nos axes ! Regardons d'abord le vecteur R : il est dirigé exactement selon l'axe O y et dans le même sens que cet axe. Pense toujours à vérifier le sens en premier, car c'est lui qui donne le signe de la coordonnée ! Ici, la coordonnée du vecteur R selon l'axe O y, que l'on note R indice y, est donc égale à plus R, positive, puisqu'il est orienté dans le même sens que O y. Et que vaut sa coordonnée R indice x sur l'axe O x ? Elle est tout simplement nulle, égale à 0, car le vecteur R est perpendiculaire à l'axe O x !\n\nFaisons exactement la même analyse pour le vecteur f. Le vecteur f est parallèle à l'axe O x et dirigé dans le même sens que O x : sa coordonnée f indice x est donc égale à plus f, positive ! Et comme le vecteur f est perpendiculaire à l'axe O y, sa projection sur O y est nulle : f indice y égale 0. Tu vois à quel point ce choix d'axes nous a simplifié la vie : il ne reste plus qu'un seul vecteur à projeter, le vecteur P, parce qu'il n'est porté ni par O x ni par O y !\n\nPosons maintenant la méthode formelle pour projeter n'importe quel vecteur oblique comme le vecteur P : premièrement, on trace le projeté orthogonal de la flèche sur chacun des deux axes pour décomposer le vecteur en ses deux composantes P indice x et P indice y ; deuxièmement, on détermine immédiatement le signe de chaque composante en comparant son sens avec celui des axes ; troisièmement, on repère précisément l'angle alpha dans le triangle rectangle de projection ; quatrièmement, on exprime les longueurs des deux composantes par trigonométrie sans oublier les signes trouvés à l'étape deux.\n\nEntrons maintenant dans le vif du sujet et appliquons cette méthode pas à pas au vecteur poids P !\n\nPremière étape : décomposons le vecteur P sur nos deux axes. Pour cela, traçons à droite en pointillés le projeté orthogonal de l'extrémité de la flèche du vecteur P sur l'axe O x et sur l'axe O y, exactement comme si l'on lisait les coordonnées d'un point dans un repère. Nous faisons ainsi apparaître le segment correspondant à la composante P indice x le long de l'axe O x, et le segment correspondant à la composante P indice y le long de l'axe O y.\n\nDeuxième étape : regardons tout de suite les signes de P indice x et de P indice y avant même de faire le moindre calcul ! Sur notre schéma, la composante sur l'axe O x pointe vers le bas de la pente, c'est-à-dire dans le sens opposé à l'axe O x qui monte ! Donc P indice x sera négative. De même, la composante sur l'axe O y pointe vers le bas perpendiculairement à la pente, dans le sens opposé à l'axe O y qui pointe vers le haut ! Donc P indice y sera également négative. Nos deux coordonnées du poids seront donc toutes les deux négatives !\n\nTroisième étape : c'est souvent le passage qui fait peur aux élèves, mais nous allons le rendre limpide grâce à deux méthodes différentes : où se situe exactement l'angle alpha dans le petit triangle rectangle formé par le vecteur P et ses projections ?\n\nVoici la première méthode, rigoureuse et géométrique. Le vecteur P est toujours parfaitement vertical, donc perpendiculaire au sol horizontal. Observons le grand triangle rectangle formé par le plan incliné, le sol horizontal et la droite verticale portant P : l'angle de la pente avec le sol vaut alpha, et l'angle entre la verticale et le sol vaut 90 degrés. Comme la somme des angles d'un triangle vaut 180 degrés, le troisième angle en haut, entre la pente et le vecteur P, vaut donc 90 degrés moins alpha ! Regardons maintenant l'angle droit entre l'axe O x, qui suit la pente, et la direction de l'axe O y, qui lui est perpendiculaire : cet angle mesure 90 degrés. Puisque la partie comprise entre la pente et P vaut 90 degrés moins alpha, l'angle restant compris entre le vecteur P et sa composante P indice y vaut obligatoirement alpha ! En effet, la somme de ces deux angles complémentaires vaut bien 90 degrés.\n\nVoici une deuxième méthode, très intuitive, pour vérifier en deux secondes que tu ne t'es pas trompé ! Imagine que l'on abaisse progressivement la pente du plan incliné de sorte que l'angle alpha devienne de plus en plus petit, jusqu'à s'approcher de 0 degré. Que devient l'angle entre le vecteur vertical P et la perpendiculaire au plan incliné ? Il rétrécit lui aussi de la même façon jusqu'à s'annuler ! À l'inverse, si l'on augmente l'inclinaison alpha, cet angle entre P et P indice y augmente exactement de la même manière. Cela confirme à cent pour cent que l'angle alpha est bien l'angle compris entre le vecteur P et l'axe O y !\n\nQuatrième étape : passons à la trigonométrie dans notre triangle rectangle de projection ! Regardons bien les trois côtés de ce triangle rectangle par rapport à l'angle alpha que nous venons de placer : l'hypoténuse correspond à la norme du vecteur P, que l'on note simplement P ; le côté adjacent à l'angle alpha correspond à la longueur de la composante P indice y ; et le côté opposé à l'angle alpha correspond à la longueur de la composante P indice x ! Comme nous connaissons l'hypoténuse P et cherchons les côtés opposé et adjacent, nous utilisons le sinus et le cosinus, nous n'avons pas besoin de la tangente.\n\nCalculons P indice x : le sinus de alpha est égal au côté opposé divisé par l'hypoténuse, donc la longueur de la composante selon x vaut P fois sinus de alpha. En ajoutant le signe négatif trouvé à l'étape deux puisque cette composante va en sens inverse de O x, nous obtenons : P indice x égale moins P fois sinus de alpha ! Calculons maintenant P indice y : le cosinus de alpha est égal au côté adjacent divisé par l'hypoténuse, donc la longueur de la composante selon y vaut P fois cosinus de alpha. En ajoutant le signe négatif car cette composante va en sens inverse de O y, nous obtenons : P indice y égale moins P fois cosinus de alpha ! Et voilà : nous connaissons toutes les coordonnées de nos trois vecteurs R, f et P !\n\nPrenons un instant pour déjouer deux erreurs fréquentes redoutables en mécanique. Premièrement, par habitude d'autres exercices où l'angle est mesuré depuis l'axe horizontal, on pourrait croire que la coordonnée selon x utilise toujours un cosinus et celle selon y toujours un sinus, mais en réalité tout dépend de l'endroit où se trouve l'angle alpha ! Ici, sur le plan incliné, P indice x est le côté opposé à alpha donc c'est un sinus, et P indice y est le côté adjacent donc c'est un cosinus ! Deuxièmement, on pourrait croire qu'une fois les formules P sinus de alpha et P cosinus de alpha trouvées le travail est terminé, mais en réalité la trigonométrie ne donne que des longueurs positives : il faut toujours vérifier le sens par rapport à chaque axe pour placer correctement les signes moins !\n\nPour conclure ce cours, retiens ces quatre réflexes simples pour réussir toutes tes projections de vecteurs : premièrement, traite d'abord les vecteurs parallèles ou perpendiculaires aux axes ; deuxièmement, trace les projetés orthogonaux du vecteur oblique et note tout de suite les signes de ses composantes ; troisièmement, repère l'angle alpha avec certitude grâce à 90 degrés moins alpha ou en imaginant la pente s'aplatir ; quatrièmement, applique sinus pour le côté opposé et cosinus pour le côté adjacent en reportant les signes ! Entraîne-toi sur différents sens d'axes et cette méthode deviendra un jeu d'enfant.",
+  "created_at": "2026-12-13T19:54:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T09:59:08+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1734w vs 1108w raw, inclined plane projection O x/O y, R/f/P, 2 methods for alpha, -P sin alpha & -P cos alpha), 0 phonetic/LaTeX/Markdown/noise leaks, 10 visual anchors, 7-section layer1_plan (1/7 text), concrete R&f before general method, explicit erreur_frequente."
+}

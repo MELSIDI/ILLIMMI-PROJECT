@@ -4,25 +4,106 @@
   "subject": "Mathématiques",
   "level": "Seconde",
   "domain": "Fonctions",
-  "pedagogical_target": "Comprendre et maîtriser les notions clés et méthodes de : Fonctions affines et droites du plan — Cours fondamental et définitions (Fonctions, Seconde).",
+  "pedagogical_target": "Déterminer l'expression algébrique f(x) = ax + b d'une fonction affine par lecture graphique : lecture de l'ordonnée à l'origine b sur l'axe vertical, lecture directe du coefficient directeur a pour un pas horizontal, et méthode par proportionnalité sur plusieurs pas lorsque la lecture à un pas n'est pas entière.",
   "language": "fr",
-  "source_type": "youtube_live",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
   "youtube_video_id": "OnnrfqztpTY",
   "youtube_url": "https://www.youtube.com/watch?v=OnnrfqztpTY",
   "youtube_channel": "Yvan Monka",
   "youtube_video_title": "Graphically determine an affine function - Second",
-  "raw_word_count": 957,
-  "clean_word_count": 963,
-  "narration_pedagogique": "Bonjour. Dans ce cours tu vas apprendre à déterminer l'expression d'une fonction affine par lecture graphique bien voilà on a représenté. Ici deux fonctions f et g par leur droite respective et on souhaiterait déterminer l'expression de de ces deux fonctions c'est-à-dire le FX é= quelque chose x al pour une fonction affine bien. On sait déjà que son expression ne s'écrit pas n'importe comment elle est forcément sous la forme FX égal à X plus B et l'objectif et bien va. Finalement être de déterminer les valeurs de a et b dans cette expression. Alors on va tout de suite voir ce que cela signifie concrètement pour la fonction f on va commencer par l'ordonnée à l'origine bien l'ordonnée à l'origine c'est assez facile à lire.\n\nMais il suffit de regarder sur l'axe des ordonnées par quel point le passe la droite et on voit que la droite ver traverse l'axe des ordonnées sur. Le point d'ordonné 3 et bien cela signifie que l'ordonnée à l'origine est ég à 3 on peut d'ors et déjà écrire que FX est ég quelque chose X+ 3. Donc récupéré sur l'axe des ordonné alors pour déterminer le coefficient directeur on a une petite technique qui consiste à partir d'un point de la droite la droite avec laquelle on travaille on fait un pas vers la droite. Donc dans le sensx et.\n\nEnsuite on rejoint notre droite représentative et on va regarder combien d'unités a-ton fait pour rejoindre notre droite représentatif et bien ce nombre d'unités c'est le coefficient directeur de la droite c'est lui qui va donner la direction. Alors dans le cas de la fonction f bien on va partir d'un point la droite et le plus simple et bien c'est peut-être de partir du point qui nous a donné l'ordonnée à l'origine puisque c'est une valeur entière. Donc je pars de ce point là et je vais donc faire un pas dans le sens des X VO et.\n\nEnsuite je vais rejoindre donc ma droite verte et je vais donc descendre et je m'a soit là que je descends. Donc d'une unité mais comme je descends je suis dans le sens inverse de l'axe de l'orientation de l'axe des ordonnées. Donc je fais - une unité - une unité et bien c'est la valeur de notre coefficient directeur que l'on peut remplacer à la place de a c'est la valeur cherchée du coefficient directeur et. Donc FX est ég à -1x plus 3 ou tout Simp FX est é x plus 3 voilà pour la fonction f occuponsnous. Maintenant de la fonction g de la même manière on va commencer par déterminer l'ordonnée à l'origine de la fonction g et. On regarde sur l'xe des ordonnées bien par quelle valeur la droite intercepte on voit ici qu' intercepteax en 3.\n\nCe qui veut dire que GX s'écrit sous la forme quelque chose x - 3 c'est la valeur de notre B déterminons maintenant le coefficient directeur de la droite. Alors on va donc se placer sur un point de la droite là encore il est pratique de se placer sur le point qui nous a donné l'ordonnée à l'origine je vais. Donc faire un pas dans le sens des X et je vais tenter de rejoind Dr pour arriver ici et. Donc de lire la valeur de notre coefficient directe le souciici bien cette valeur n'est pas très facile à lire puisque onarrive pas sur duadrage qui va nous donner une valeur entière du coup la valeur du coefficient directeur ser approch bon c'est une lecture.\n\nMais on doit pvoir faire mux et pour faire mieux bien on va changer un tout petit peu la règle et au lieu de faire un pas vers la droite bien on va tenter d'en faire deux parfois trois suivant suivant l'exemple qui est traité. Donc je vais commencer par faire deux pas vers la droite regardez si ça marche voilà. Donc là deux pas vers la droite et à partir de cette extrémité et bien je vais rejoindre ma droite représentative de G et je vais voir si cette fois-ci il est un peu plus facile de compter voilà. Donc deux pas vers la droite je remonte et tiens j'arrive justement ici sur l'axe des abscisses ce qui va fortement me faciliter la lecture puisque là j'ai fait 1 2 TR pas vers le haut.\n\nDonc trois pas dans le sens de lecture sur l'axe des ordonnées. Mais attention cela ne signifie pas que le coefficient directeur est de 3 puisqu'on avait dit qu'il allit faire un pas pour obtenir le coefficient directeur. Mais c'est pas grave j'ai fait donc deux pas dans le sens DX et j'ai obtenu pour rejoindre ma droite trois pas dans le sens des FX ou des y X Y moi. Ce que je voudrais c'est savoir combien de pas je fais sur l'axe des ordonnées sachant que j'ai fait un pas sur l'axe des abscisses et bien là. On a construit un petit tableau de proportionnalité si j'ai fait de pas dans le sens des X je fais TR pas dans le sens des y.\n\nDonc si je fais un pas dans le sens de X qui la moitié et bien je ferai 1 virgule 5 pas dans le sens de y c'était la valeur que tout à l'heure. On avait du mal à lire et bien en réalité ça correspondait à 1 virgule 5 et bien voilà un pas dans le sens x DX me donne 1 virgule 5 pas dans le s de l'axe des ordonnées j'obtiens. Donc mon coefficient directeur qui est égal à 1 virgule 5 et. Donc l'expression de G qui est donc GX égal 1 virgule 5x - 3 voilà cette séquence est termin.",
-  "quality_checks": {
-    "no_raw_latex": true,
-    "no_markdown": true,
-    "no_creator_branding": true,
-    "no_youtube_noise": true,
-    "min_word_count_ok": true,
-    "has_paragraphs": true,
-    "passed": true,
-    "score": 1.0
+  "layer1_plan": {
+    "subject": "Mathématiques",
+    "level": "Seconde",
+    "domain": "Fonctions",
+    "duration_target": 530,
+    "concepts_cles": [
+      "Lecture graphique",
+      "Fonction affine a x plus b",
+      "Ordonnée à l'origine",
+      "Coefficient directeur",
+      "Méthode de l'escalier",
+      "Tableau de proportionnalité"
+    ],
+    "ton": "clair, méthodique et encourageant",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Lire l'expression d'une fonction affine sur un graphique",
+        "summary": "Observer deux droites tracées dans un repère quadrillé, représentant les fonctions f et g, et poser l'objectif : retrouver leurs formules algébriques uniquement par lecture graphique.",
+        "support_visuel_suggere": "draw 2drep + draw 2dfunc",
+        "concepts_cles": [
+          "Représentation graphique",
+          "Droite représentative"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Exemple concret sur la droite verte de la fonction f",
+        "summary": "Lire concrètement l'intersection de la droite verte avec l'axe des ordonnées en 3, puis tracer un escalier d'un pas vers la droite et d'une descente d'une unité pour découvrir f de x égale moins x plus 3.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + mouse move",
+        "concepts_cles": [
+          "Intersection avec l'axe des ordonnées",
+          "Pas unitaire horizontal",
+          "Déplacement vertical négatif"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Formalisation : Ordonnée à l'origine b et coefficient directeur a",
+        "summary": "Généraliser la structure f de x égale a x plus b en définissant rigoureusement l'ordonnée à l'origine b et le coefficient directeur a orienté selon le sens des axes.",
+        "support_visuel_suggere": "draw arrow + draw line",
+        "concepts_cles": [
+          "Expression a x plus b",
+          "Ordonnée à l'origine b",
+          "Coefficient directeur a"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Méthode sur plusieurs pas : Déterminer la fonction g par proportionnalité",
+        "summary": "Lire l'ordonnée à l'origine moins 3 de la droite de g, constater qu'un pas horizontal ne tombe pas sur le quadrillage, avancer de 2 pas puis monter de 3 pas jusqu'à l'axe des abscisses, et utiliser un tableau de proportionnalité pour trouver a égale 1 virgule 5.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + draw line",
+        "concepts_cles": [
+          "Nœud du quadrillage",
+          "Déplacement sur plusieurs pas",
+          "Proportionnalité des accroissements"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "erreur_frequente",
+        "title": "5. Erreurs fréquentes : Oublier de diviser ou oublier le signe moins",
+        "summary": "Démonter les deux pièges majeurs de lecture graphique : lire directement 3 au lieu de 3 divisé par 2 après 2 pas horizontaux, et oublier le signe moins quand la droite descend.",
+        "support_visuel_suggere": "draw 2drep + draw arrow + mouse move",
+        "concepts_cles": [
+          "Piège du nombre de pas",
+          "Piège du signe de la pente"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "synthese",
+        "title": "6. Synthèse : Le réflexe complet de lecture graphique",
+        "summary": "Récapituler les deux étapes systématiques pour obtenir l'expression exacte de toute fonction affine à partir de sa droite représentative.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Méthode en deux étapes",
+          "Précision graphique"
+        ]
+      }
+    ]
   },
-  "created_at": "2026-12-13T16:02:30+00:00"
+  "raw_word_count": 957,
+  "clean_word_count": 1273,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours. Aujourd'hui, tu vas apprendre à déterminer l'expression algébrique d'une fonction affine uniquement par lecture graphique. Traçons à droite un repère quadrillé dans lequel sont déjà représentées deux fonctions affines, f et g, par leurs droites respectives : la droite verte représente la fonction f, et la seconde droite représente la fonction g. Notre objectif est de retrouver l'écriture complète de chacune de ces deux fonctions, c'est-à-dire la formule de f de x et celle de g de x.\n\nCommençons tout de suite par un exemple concret en nous intéressant à la droite verte de la fonction f. Pour décrypter une droite dans un repère, il existe deux repères visuels très simples. Tout d'abord, regardons l'axe vertical, l'axe des ordonnées, et suivons-le des yeux pour repérer exactement le point où la droite verte le traverse. Plaçons un point bien visible à cette intersection : la droite verte coupe l'axe des ordonnées exactement au point d'ordonnée 3. Ce nombre 3 nous donne déjà la deuxième partie de la formule de f : nous savons d'ores et déjà que f de x s'écrit quelque chose multiplié par x, plus 3. Il ne nous reste plus qu'à trouver le nombre qui multiplie x. Pour cela, utilisons une petite technique très visuelle en partant d'un point de la droite dont les coordonnées sont entières : le plus pratique ici est précisément le point que nous venons de repérer sur l'axe des ordonnées, de coordonnées 0 point-virgule 3. Depuis ce point, traçons une première flèche d'un pas d'une unité vers la droite, dans le sens positif de l'axe des abscisses. Ensuite, depuis l'extrémité de cette flèche, traçons une deuxième flèche verticale pour rejoindre notre droite verte. Observons le mouvement que nous venons d'effectuer : pour retomber sur la droite verte, nous devons descendre d'une unité. Comme nous descendons, nous allons dans le sens contraire de l'orientation de l'axe des ordonnées : ce déplacement vaut donc moins 1 unité. Ce nombre moins 1 est précisément le nombre qui multiplie x ! Nous obtenons ainsi f de x égale moins 1 x plus 3, que l'on écrit encore plus simplement f de x égale moins x plus 3.\n\nFormalisons maintenant ce que nous venons de découvrir sur cet exemple concret. Lorsqu'une fonction est affine, son expression ne s'écrit pas n'importe comment : elle est toujours de la forme f de x égale a x plus b. Déterminer l'expression d'une fonction affine revient donc systématiquement à trouver les deux nombres a et b. Le nombre b s'appelle l'ordonnée à l'origine : il se lit directement à l'endroit où la droite coupe l'axe des ordonnées. Le nombre a s'appelle le coefficient directeur de la droite : c'est lui qui fixe la direction et l'inclinaison de la droite. Graphiquement, le coefficient directeur a est le nombre d'unités parcourues verticalement pour rejoindre la droite lorsqu'on part d'un point de cette droite et qu'on avance d'un pas d'une unité vers la droite dans le sens de l'axe des abscisses. Si l'on monte, a est positif ; si l'on descend, a est négatif.\n\nOccupons-nous maintenant de la fonction g, dont la droite réserve une petite difficulté très instructive. De la même manière que pour f, commençons par lire son ordonnée à l'origine b. Regardons le long de l'axe des ordonnées par quelle valeur passe la droite représentative de g : nous voyons qu'elle intercepte l'axe vertical exactement en moins 3. Plaçons ce point de coordonnées 0 point-virgule moins 3 sur le graphique. Cela signifie que b est égal à moins 3, et donc que g de x s'écrit sous la forme quelque chose multiplié par x, moins 3. Cherchons maintenant le coefficient directeur a de cette droite. Plaçons-nous encore une fois sur le point qui nous a donné l'ordonnée à l'origine, puis traçons une flèche d'un pas vers la droite dans le sens des x, et essayons de remonter verticalement jusqu'à la droite de g. Regarde attentivement où nous arrivons : le souci ici est que le point atteint sur la droite ne tombe pas sur un nœud du quadrillage ! Nous ne lisons pas une valeur entière nette, ce qui nous donnerait seulement une valeur approchée, alors que nous pouvons obtenir une valeur exacte.\n\nComment faire mieux ? Nous allons adapter très légèrement notre règle : au lieu d'avancer d'un seul pas vers la droite, essayons d'avancer de deux pas, ou parfois de trois pas selon l'exercice, jusqu'à retomber pile sur un croisement du quadrillage. Essayons ici avec deux pas vers la droite depuis le point de coordonnées 0 point-virgule moins 3. Traçons cette flèche horizontale de 2 unités vers la droite, puis remontons verticalement jusqu'à la droite de g. Regarde où nous arrivons : nous tombons exactement sur l'axe des abscisses, au point d'abscisse 2 ! Cela rend le comptage limpide : nous venons de monter de 1, 2, 3 pas vers le haut, dans le sens positif de l'axe des ordonnées. Mais pour trouver le coefficient directeur a, rappelons que nous voulons le déplacement vertical pour un seul pas vers la droite, et non pour deux pas. Dessinons alors un petit tableau de proportionnalité au tableau : sur la première ligne, les déplacements en x sur l'axe des abscisses ; sur la seconde ligne, les déplacements en y sur l'axe des ordonnées. Lorsque j'avance de 2 pas dans le sens des x, je monte de 3 pas dans le sens des y. Moi, je cherche combien de pas je fais sur l'axe des ordonnées lorsque j'avance de 1 pas sur l'axe des abscisses. Comme 1 est la moitié de 2, le déplacement vertical correspondant est la moitié de 3, c'est-à-dire 3 divisé par 2, ce qui donne exactement 1 virgule 5 pas vers le haut ! C'était précisément cette valeur que nous avions du mal à lire tout à l'heure entre deux carreaux : en réalité, elle correspondait exactement à 1 virgule 5. Un pas dans le sens des x me donne donc 1 virgule 5 pas dans le sens de l'axe des ordonnées. Le coefficient directeur de g est égal à 1 virgule 5, et l'expression complète de la fonction est g de x égale 1 virgule 5 x moins 3.\n\nPrenons un instant pour identifier deux erreurs fréquentes qu'il faut absolument éviter. Premièrement, après avoir avancé de 2 pas vers la droite puis monté de 3 pas vers le haut sur la droite de g, on pourrait croire que le coefficient directeur est égal à 3, mais en réalité 3 correspond au déplacement pour deux pas horizontaux : il faut impérativement diviser par le nombre de pas horizontaux pour revenir à un seul pas, ce qui donne 3 divisé par 2, soit 1 virgule 5. Deuxièmement, sur une droite qui descend comme celle de f, on pourrait croire que descendre d'une unité donne un coefficient directeur égal à 1, mais en réalité aller vers le bas s'oppose à l'orientation de l'axe des ordonnées : il ne faut jamais oublier le signe moins.\n\nEn synthèse, pour lire graphiquement l'expression a x plus b d'une fonction affine, procède toujours en deux temps. D'abord, lis l'ordonnée à l'origine b à l'intersection de la droite avec l'axe vertical. Ensuite, pars d'un point du quadrillage situé sur la droite pour lire le coefficient directeur a : si avancer d'un seul pas tombe sur un nœud exact, lis directement le déplacement vertical avec son signe ; sinon, avance de deux ou trois pas jusqu'à un nœud précis et utilise la proportionnalité pour diviser le déplacement vertical par le déplacement horizontal. Bravo pour ton attention et à très vite pour la suite !",
+  "created_at": "2026-12-13T16:53:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-13T17:07:53+00:00",
+  "certification_notes": "Certified Wave 1A: full teacher pedagogy preserved (1273w vs 957w raw, both f(x)=-x+3 and g(x)=1,5x-3 via proportionality table), 0 phonetic/LaTeX/Markdown/noise leaks, 16 visual anchors, 6-section layer1_plan (1/6 text), concrete example before definition, explicit erreur_frequente."
 }

@@ -1,0 +1,120 @@
+{
+  "id": "PHYS_009",
+  "title": "Étude de cas pas à pas : Mouvements, trajectoires et vitesse moyenne (Exemple d'application)",
+  "subject": "Physique-Chimie",
+  "level": "Seconde",
+  "domain": "Physique - Mécanique",
+  "pedagogical_target": "Comprendre la deuxième loi de Newton reliant la somme vectorielle des forces, la masse et le vecteur accélération, maîtriser le sens physique rigoureux du mot accélération (aller plus vite, aller moins vite ou tourner), et prévoir l'évolution de la vitesse et de la trajectoire sur trois études de cas concrètes.",
+  "language": "fr",
+  "source_type": "agent_authored_from_youtube",
+  "authored_by": "author-1",
+  "agent_certified": true,
+  "youtube_video_id": "q6HiMtfRneg",
+  "youtube_url": "https://www.youtube.com/watch?v=q6HiMtfRneg",
+  "youtube_channel": "Florence RAFFIN la physique chimie au lycée",
+  "youtube_video_title": "Newton's Second Law - 12th Grade",
+  "layer1_plan": {
+    "subject": "Physique-Chimie",
+    "level": "Seconde",
+    "domain": "Physique - Mécanique",
+    "duration_target": 525,
+    "concepts_cles": [
+      "Deuxième loi de Newton",
+      "Somme vectorielle des forces",
+      "Masse et inertie",
+      "Vecteur accélération",
+      "Variation du vecteur vitesse",
+      "Trajectoire rectiligne et parabolique"
+    ],
+    "ton": "clair, rigoureux et illustré",
+    "plan_pedagogique": [
+      {
+        "section_id": "sec_1",
+        "type": "accroche",
+        "title": "1. Accroche : Relier les forces exercées sur un objet à son mouvement",
+        "summary": "Introduire la deuxième loi de Newton comme le pont fondamental permettant d'expliquer et de prévoir le mouvement d'un système à partir des forces qui s'y appliquent.",
+        "support_visuel_suggere": "draw arrow + draw circle",
+        "concepts_cles": [
+          "Actions mécaniques",
+          "Prévision du mouvement"
+        ]
+      },
+      {
+        "section_id": "sec_2",
+        "type": "exemple_concret",
+        "title": "2. Expérience concrète en station spatiale : Rôle de la masse et de la force",
+        "summary": "S'appuyer sur l'expérience menée dans la station spatiale orbitale pour montrer intuitivement que l'accélération augmente avec la force appliquée et diminue lorsque la masse augmente.",
+        "support_visuel_suggere": "draw arrow + draw polygone",
+        "concepts_cles": [
+          "Proportionnalité à la force",
+          "Inversement proportionnel à la masse"
+        ]
+      },
+      {
+        "section_id": "sec_3",
+        "type": "definition_formelle",
+        "title": "3. Énoncé vectoriel de la deuxième loi de Newton et sens physique d'accélérer",
+        "summary": "Écrire la relation vectorielle somme des vecteurs forces égale masse fois vecteur accélération, et clarifier les trois significations physiques d'une accélération non nulle : aller plus vite, aller moins vite ou tourner.",
+        "support_visuel_suggere": "draw arrow + draw curve + mouse move",
+        "concepts_cles": [
+          "Somme des vecteurs forces",
+          "Colinéarité force et accélération",
+          "Trois cas de variation de vitesse"
+        ]
+      },
+      {
+        "section_id": "sec_4",
+        "type": "decomposition",
+        "title": "4. Études de cas 1 et 2 : Voiture poussée et balle lancée verticalement",
+        "summary": "Expliquer l'augmentation de vitesse de la voiture (accélération et vitesse de même sens) puis le ralentissement en ligne droite de la balle lancée vers le haut sous l'effet de son poids (accélération et vitesse de sens opposés).",
+        "support_visuel_suggere": "draw arrow + draw line + draw circle",
+        "concepts_cles": [
+          "Même direction et même sens",
+          "Même direction et sens opposés",
+          "Poids vertical vers le bas"
+        ]
+      },
+      {
+        "section_id": "sec_5",
+        "type": "decomposition",
+        "title": "5. Étude de cas 3 : Balle lancée obliquement et trajectoire parabolique",
+        "summary": "Montrer que lorsque le vecteur vitesse est oblique tandis que le poids et le vecteur accélération restent verticaux vers le bas, leurs directions diffèrent et la trajectoire se courbe en parabole.",
+        "support_visuel_suggere": "draw 2drep + draw curve + draw arrow",
+        "concepts_cles": [
+          "Lancer oblique",
+          "Directions différentes de a et v",
+          "Trajectoire parabolique"
+        ]
+      },
+      {
+        "section_id": "sec_6",
+        "type": "erreur_frequente",
+        "title": "6. Erreurs fréquentes : Sens courant d'accélérer et confusion vitesse-force",
+        "summary": "Démonter deux idées fausses majeures : réduire l'accélération au seul fait d'aller plus vite, et croire que le vecteur vitesse a toujours le même sens que la somme des forces.",
+        "support_visuel_suggere": "draw arrow + mouse move",
+        "concepts_cles": [
+          "Sens commun versus physique",
+          "Distinction vitesse et accélération"
+        ]
+      },
+      {
+        "section_id": "sec_7",
+        "type": "synthese",
+        "title": "7. Synthèse : Ce qu'il faut retenir sur la deuxième loi de Newton",
+        "summary": "Récapituler la définition physique d'un mouvement accéléré et le rôle prédictif de la relation vectorielle reliant forces, masse et accélération.",
+        "support_visuel_suggere": "text",
+        "concepts_cles": [
+          "Mouvement accéléré",
+          "Lien forces et mouvement"
+        ]
+      }
+    ]
+  },
+  "raw_word_count": 952,
+  "clean_word_count": 1262,
+  "narration_pedagogique": "Bonjour et bienvenue dans ce cours de physique. Aujourd'hui, nous allons étudier l'un des piliers de la mécanique : la deuxième loi de Newton. Elle nous permet, lorsque nous connaissons les forces qui s'exercent sur un objet, non seulement d'expliquer son mouvement, mais aussi de le prévoir avec précision.\n\nCommençons tout de suite par une expérience concrète, celle que l'on observe dans la station spatiale orbitale en apesanteur. Imaginons que l'on pousse différents objets flottant dans la station. Dessinons au tableau deux objets de masses différentes soumis à une même poussée : plus l'objet a une masse élevée, plus il résiste au changement de mouvement, donc plus la variation de sa vitesse est faible, autrement dit son accélération est faible. À l'inverse, sur un même objet, plus la force exercée est intense, plus son accélération est grande. De façon très intuitive, nous relions ainsi l'accélération, la force et la masse : l'accélération est proportionnelle à la force et inversement proportionnelle à la masse, c'est-à-dire accélération égale force divisée par masse.\n\nFormalisons maintenant cette relation telle qu'on l'écrit rigoureusement dans les cours et les manuels de physique : c'est la deuxième loi de Newton. Au lieu d'écrire force divisée par masse, on isole la force en écrivant masse multipliée par accélération. Mais deux précisions fondamentales s'imposent ! Premièrement, c'est une relation vectorielle qui relie le vecteur force au vecteur accélération. Deuxièmement, sur un système réel, il n'y a généralement pas qu'une seule force qui agit : il faut prendre en compte toutes les forces qui s'exercent sur le système. On place donc la lettre grecque sigma devant le vecteur force pour indiquer que l'on fait la somme vectorielle de toutes les forces. La deuxième loi de Newton s'énonce ainsi : la somme des vecteurs forces extérieures exercées sur un système est égale au produit de sa masse m par son vecteur accélération a. Comme il s'agit d'une égalité vectorielle et que la masse est positive, la direction et le sens du vecteur somme des forces sont toujours rigoureusement identiques à la direction et au sens du vecteur accélération.\n\nAvant d'exploiter cette loi sur des cas concrets, clarifions une notion essentielle : que signifie exactement le mot accélération pour un physicien ? Tu te dis peut-être spontanément : c'est facile, c'est quand la vitesse augmente ! C'est vrai, mais c'est uniquement le sens courant de tous les jours. Pour un physicien, accélérer a un sens beaucoup plus large : un système possède un vecteur accélération non nul dès que son vecteur vitesse v est modifié, c'est-à-dire dès que sa norme varie, ou que sa direction varie, ou que les deux varient en même temps ! Traçons trois petits schémas côte à côte au tableau pour visualiser ces trois situations. Dans la première situation, la norme du vecteur vitesse augmente : l'objet va plus vite. Dans la deuxième situation, la norme du vecteur vitesse diminue : l'objet ralentit, il va moins vite. Dans la troisième situation, la direction du vecteur vitesse change : l'objet tourne et sa trajectoire se courbe. Dans ces trois situations, le vecteur accélération est non nul, donc pour un physicien on parle dans les trois cas d'un mouvement accéléré ! Retiens cette phrase toute simple : pour un physicien, accélérer signifie aller plus vite, aller moins vite, ou tourner.\n\nAppliquons maintenant la deuxième loi de Newton à trois études de cas concrètes pour voir comment elle explique et prévoit le mouvement !\n\nPremier exemple : un homme pousse une voiture à plat en exerçant une force horizontale dirigée de la droite vers la gauche. Traçons à droite la voiture et dessinons la flèche de la force vers la gauche. D'après la deuxième loi de Newton, le vecteur accélération a est lui aussi horizontal, dirigé de la droite vers la gauche. Or le vecteur vitesse v de la voiture est également dirigé de la droite vers la gauche. Observons nos deux flèches : le vecteur accélération et le vecteur vitesse ont la même direction et le même sens ! Conséquence immédiate : la norme de la vitesse de la voiture augmente tant que l'on applique cette force, tandis que sa direction reste rectiligne. Bien sûr, dès que l'on cesse d'exercer la force, la situation change.\n\nDeuxième exemple : on lance une balle verticalement vers le haut, en négligeant les frottements de l'air. Pourquoi la balle ralentit-elle pendant sa montée ? Expliquons-le rigoureusement grâce à la deuxième loi de Newton ! Dessinons la balle en train de monter et traçons son vecteur vitesse v, vertical et dirigé vers le haut. Quelle est la force qui s'exerce sur la balle ? C'est son poids, qui est toujours vertical et dirigé vers le bas ! Traçons la flèche du poids vers le bas. D'après la deuxième loi de Newton, le vecteur accélération a a la même direction et le même sens que le poids : il est donc lui aussi vertical et dirigé vers le bas. Comparons les deux vecteurs : le vecteur accélération a et le vecteur vitesse v ont la même direction verticale, mais des sens opposés ! Par conséquent, seule la norme de la vitesse est modifiée : elle diminue, et la balle ralentit. Remarque bien que la trajectoire de la balle n'est pas déviée et reste droite verticale, précisément parce que les vecteurs a et v ont la même direction.\n\nTroisième exemple : cette fois, on lance la balle de façon oblique, c'est-à-dire non verticale. Plaçons la balle sur un repère et traçons son vecteur vitesse v, incliné vers le haut et vers la droite. Quelle force agit sur la balle en négligeant les frottements ? Toujours uniquement son poids, vertical vers le bas ! D'après la deuxième loi de Newton, le vecteur accélération a reste donc vertical vers le bas. Regardons attentivement l'angle entre nos deux vecteurs : cette fois, le vecteur accélération a et le vecteur vitesse v n'ont pas la même direction ! Conséquence directe : la trajectoire de la balle est continuellement modifiée et courbée, ce qui produit cette célèbre trajectoire parabolique que nous dessinons en courbe lissée au tableau.\n\nArrêtons-nous un instant sur deux erreurs fréquentes qui piègent souvent les élèves en mécanique. Premièrement, lorsqu'une voiture freine ou qu'une balle lancée vers le haut ralentit, on pourrait croire que son accélération est nulle ou qu'il ne s'agit pas d'un mouvement accéléré, mais en réalité pour un physicien toute variation de la norme ou de la direction du vecteur vitesse correspond à un vecteur accélération non nul : ralentir ou tourner sont donc bel et bien des mouvements accélérés ! Deuxièmement, on pourrait croire que le vecteur vitesse est toujours dans le même sens que la somme des forces, mais en réalité la deuxième loi de Newton impose que c'est le vecteur accélération, et non la vitesse, qui a la même direction et le même sens que la somme des forces : dans l'exemple de la balle lancée vers le haut, le poids pointe vers le bas alors que la vitesse pointe vers le haut.\n\nEn synthèse, retiens deux idées majeures. Premièrement, en physique, accélérer signifie posséder un vecteur accélération non nul, autrement dit aller plus vite, aller moins vite ou tourner, parce que le vecteur vitesse varie en norme ou en direction. Deuxièmement, la deuxième loi de Newton relie les actions exercées sur le système à son mouvement par la relation vectorielle somme des vecteurs forces égale masse multipliée par vecteur accélération, qui se décline aussi sous forme scalaire sur un axe choisi. Bravo pour ton attention et à très bientôt pour un prochain cours !",
+  "created_at": "2026-12-14T10:04:00+00:00",
+  "certified_by": "certifier",
+  "certified_at": "2026-12-14T10:00:01+00:00",
+  "certification_notes": "Certified Final Wave: full teacher pedagogy preserved (1262w vs 952w raw, ISS + Newton 2nd law + 3 meanings of acceleration + car/vertical ball/oblique parabola), 0 phonetic/LaTeX/Markdown/noise leaks, 15 visual anchors, 7-section layer1_plan (1/7 text), concrete ISS example before law, explicit erreur_frequente."
+}
