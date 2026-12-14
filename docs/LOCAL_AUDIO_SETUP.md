@@ -79,7 +79,7 @@ brew install ffmpeg
 ### A. Télécharger le binaire Piper
 
 1. Rendez-vous sur la page officielle des releases Piper :
-   👉 **https://github.com/rhasspy/piper/releases**
+   **https://github.com/rhasspy/piper/releases**
 2. Téléchargez l'archive correspondant à votre architecture :
    - **Windows x64** : `piper_windows_amd64.zip`
    - **Linux x86_64** : `piper_linux_x86_64.tar.gz`
@@ -102,11 +102,11 @@ New-Item -ItemType Directory -Force "services\audio_service\speaker\piper\model"
 
 Téléchargez les 2 fichiers suivants depuis Hugging Face :
 1. **Modèle ONNX (~63 Mo)** :
-   👉 [https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx](https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx)
+   [https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx](https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx)
    *Placer sous :* `services/audio_service/speaker/piper/model/fr_FR-siwis-medium.onnx`
 
 2. **Fichier JSON de configuration (~5 Ko)** :
-   👉 [https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json](https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json)
+   [https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json](https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json)
    *Placer sous :* `services/audio_service/speaker/piper/model/fr_FR-siwis-medium.onnx.json`
 
 *(Optionnel - Modèles alternatifs supportés : `fr_FR-tom-medium` pour une voix masculine, `fr_FR-upmc-medium`).*
@@ -117,19 +117,22 @@ Téléchargez les 2 fichiers suivants depuis Hugging Face :
 
 ### A. Télécharger le binaire `whisper-cli`
 
-1. Rendez-vous sur la page officielle des releases whisper.cpp :
-   👉 **https://github.com/ggerganov/whisper.cpp/releases**
-2. Téléchargez :
-   - **Windows x64** : `whisper-bin-x64.zip` (ou la version CUDA `whisper-cublas-bin-x64.zip` si vous possédez une carte NVIDIA).
-   - **Linux / macOS** : Vous pouvez compiler directement en 1 minute :
-     ```bash
-     git clone https://github.com/ggerganov/whisper.cpp.git
-     cd whisper.cpp
-     cmake -B build
-     cmake --build build --config Release -j
-     ```
-3. Décompressez les exécutables et DLLs dans :
-   `services/audio_service/speaker/whispercpp/Release/`
+- **Option rapide Windows x64 (recommandée — archive pré-packagée ILLIMMI, lecture/téléchargement seul, ~4,2 Mo)** :
+  Téléchargez **[`whispercpp_win64_bin.zip` sur Google Drive](https://drive.google.com/file/d/1pmrFs-YmT8CEQl1x3w7CwJkRi5egHpIw/view?usp=sharing)** (`SHA-256 : 020cdc5ef3028fd6a02cae1e79f6b459ddbfd4edade30c8072146d5daa2a0b09`) et extrayez-le directement dans `services/audio_service/speaker/`. L'archive contient `whispercpp/Release/whisper-cli.exe` et toutes les DLLs requises.
+
+- **Option officielle (Windows / Linux / macOS)** :
+  1. Rendez-vous sur la page officielle des releases whisper.cpp : **https://github.com/ggerganov/whisper.cpp/releases**
+  2. Téléchargez :
+     - **Windows x64** : `whisper-bin-x64.zip` (ou la version CUDA `whisper-cublas-bin-x64.zip` si vous possédez une carte NVIDIA).
+     - **Linux / macOS** : compilez directement en 1 minute :
+       ```bash
+       git clone https://github.com/ggerganov/whisper.cpp.git
+       cd whisper.cpp
+       cmake -B build
+       cmake --build build --config Release -j
+       ```
+  3. Décompressez les exécutables et DLLs dans :
+     `services/audio_service/speaker/whispercpp/Release/`
 
 *Exécutable requis par le projet :* `whisper-cli.exe` (ou `whisper-cli` sous Linux).
 
@@ -145,7 +148,7 @@ New-Item -ItemType Directory -Force "services\audio_service\speaker\whispercpp\m
 ```
 
 Téléchargez le modèle GGML :
-👉 [https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin)
+[https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin](https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin)
 *Placer sous :* `services/audio_service/speaker/whispercpp/models/ggml-small.bin`
 
 ---
