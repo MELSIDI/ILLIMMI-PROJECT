@@ -44,7 +44,16 @@ class MainContentAreaState extends State<MainContentArea> {
   bool _hasPromptText = false;
   String _selectedModel = 'ILLIMMI 1.5 Flash';
   String _selectedLevel = 'Lycée';
+  int _visualEffort = 1;
   final CorpusService _corpusService = CorpusService();
+
+  String _visualEffortLabel(int effort) {
+    if (effort <= 0) return '0 · Rapide (sans vérif)';
+    if (effort <= 2) return '$effort · Basique';
+    if (effort <= 5) return '$effort · Élevé';
+    if (effort <= 8) return '$effort · Poussé';
+    return '$effort · Extra';
+  }
 
   @override
   void initState() {
@@ -87,6 +96,7 @@ class MainContentAreaState extends State<MainContentArea> {
       baseUrl: _orchestratorBaseUrl,
       token: widget.sessionController.token,
       level: _selectedLevel,
+      visualEffort: _visualEffort,
       onProgress: (status, message) {
         if (mounted) setState(() => _progressStatus = message);
       },
@@ -616,6 +626,75 @@ class MainContentAreaState extends State<MainContentArea> {
                       ],
                     ],
                   ),
+                ),
+              ),
+              // Slider d'effort de correction visuelle (0 = rapide / sans vérif → 10 = Extra)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8.0),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    const Icon(
+                      Icons.auto_fix_high_rounded,
+                      size: 14,
+                      color: AppTheme.chalkDustMuted,
+                    ),
+                    const SizedBox(width: 6),
+                    const Text(
+                      'Effort correction :',
+                      style: TextStyle(
+                        color: AppTheme.chalkDustMuted,
+                        fontSize: 12,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    SizedBox(
+                      width: 190,
+                      child: SliderTheme(
+                        data: SliderTheme.of(context).copyWith(
+                          trackHeight: 3,
+                          thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 6),
+                          overlayShape: const RoundSliderOverlayShape(overlayRadius: 12),
+                          activeTrackColor: AppTheme.chalkGreen,
+                          inactiveTrackColor: Colors.white.withValues(alpha: 0.2),
+                          thumbColor: AppTheme.chalkWhite,
+                        ),
+                        child: Slider(
+                          value: _visualEffort.toDouble(),
+                          min: 0,
+                          max: 10,
+                          divisions: 10,
+                          label: _visualEffortLabel(_visualEffort),
+                          onChanged: (v) => setState(() => _visualEffort = v.round()),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 6),
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+                      decoration: BoxDecoration(
+                        color: _visualEffort == 0
+                            ? AppTheme.chalkBlue.withValues(alpha: 0.22)
+                            : AppTheme.chalkGreen.withValues(alpha: 0.25),
+                        borderRadius: BorderRadius.circular(12),
+                        border: Border.all(
+                          color: _visualEffort == 0
+                              ? AppTheme.chalkBlue.withValues(alpha: 0.7)
+                              : AppTheme.chalkGreen.withValues(alpha: 0.7),
+                          width: 1,
+                        ),
+                      ),
+                      child: Text(
+                        _visualEffortLabel(_visualEffort),
+                        style: const TextStyle(
+                          fontSize: 11,
+                          fontWeight: FontWeight.w600,
+                          color: AppTheme.chalkWhite,
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
               Container(

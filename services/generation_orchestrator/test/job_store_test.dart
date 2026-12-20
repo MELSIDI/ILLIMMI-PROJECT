@@ -225,7 +225,7 @@ void main() {
   );
 
   test(
-    'startJob() échoue après max attempts quand la vérification visuelle détecte continuellement des anomalies sans correction',
+    'startJob() livre le meilleur cours valide sans jamais le rejeter si des anomalies visuelles subsistent après visualEffort passes',
     () async {
       const validVisuals =
           "text id 1 start 1.5s at (88.89, 8) ''[bold]Les Dérivées[/bold]'' ;";
@@ -250,11 +250,43 @@ void main() {
         boardRenderServiceClient: FakeBoardRenderServiceClient(),
       );
 
-      final jobId = jobStore.startJob('Explique-moi les dérivées');
+      final jobId = jobStore.startJob('Explique-moi les dérivées', visualEffort: 2);
       final job = await _waitForCompletion(jobStore, jobId);
 
-      expect(job.status, 'error');
-      expect(job.error, contains('déborde du cadre du tableau'));
+      expect(job.status, 'done');
+      expect(job.script, contains(validVisuals));
+    },
+  );
+
+  test(
+    'startJob() avec visualEffort=0 saute la vérification visuelle et termine immédiatement',
+    () async {
+      const validVisuals =
+          "text id 1 start 1.5s at (88.89, 8) ''[bold]Mode Rapide[/bold]'' ;";
+
+      final jobStore = JobStore(
+        claudeClient: FakeClaudeClient(
+          jsonResponse: _metadataJson,
+          textResponses: [
+            'Bonjour, ceci est le transcript.',
+            validVisuals,
+          ],
+          visualVerificationResponse: {
+            'ok': false,
+            'issueDescription': 'Ne doit jamais être appelé en effort 0',
+            'idgap': 100,
+            'correctedVisualsText': '',
+          },
+        ),
+        audioServiceClient: FakeAudioServiceClient(),
+        boardRenderServiceClient: FakeBoardRenderServiceClient(),
+      );
+
+      final jobId = jobStore.startJob('Explique-moi les dérivées', visualEffort: 0);
+      final job = await _waitForCompletion(jobStore, jobId);
+
+      expect(job.status, 'done');
+      expect(job.script, contains('Mode Rapide'));
     },
   );
 

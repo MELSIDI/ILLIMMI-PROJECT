@@ -11,7 +11,8 @@ import 'package:audio_service/tts/composite_tts_service.dart';
 import 'package:audio_service/tts/openrouter_tts_service.dart';
 import 'package:audio_service/tts/piper_service.dart';
 
-void _loadEnvFile() {
+Map<String, String> _loadEnvMap() {
+  final env = Map<String, String>.from(Platform.environment);
   final candidates = [
     File('.env'),
     File('../../.env'),
@@ -25,13 +26,12 @@ void _loadEnvFile() {
         final idx = trimmed.indexOf('=');
         final key = trimmed.substring(0, idx).trim();
         final value = trimmed.substring(idx + 1).trim().replaceAll(RegExp(r'''^['"]|['"]$'''), '');
-        if (!Platform.environment.containsKey(key)) {
-          Platform.environment[key] = value;
-        }
+        env.putIfAbsent(key, () => value);
       }
       break;
     }
   }
+  return env;
 }
 
 Middleware corsHeaders() => (innerHandler) {
@@ -55,10 +55,12 @@ Middleware corsHeaders() => (innerHandler) {
 };
 
 Future<void> main() async {
-  _loadEnvFile();
+  final env = _loadEnvMap();
   final piper = PiperServices();
-  final hasOpenRouter = (Platform.environment['OPENROUTER_API_KEY'] ?? '').isNotEmpty;
-  final openRouter = hasOpenRouter ? OpenRouterTtsService() : null;
+  final hasRemoteTts =
+      (env['OPENROUTER_API_KEY'] ?? '').isNotEmpty ||
+      (env['TTS_BASE_URL'] ?? '').isNotEmpty;
+  final openRouter = hasRemoteTts ? OpenRouterTtsService() : null;
 
   final ttsEngine = CompositeTtsService(
     localPiper: piper,
@@ -67,8 +69,8 @@ Future<void> main() async {
 
   final aligner = createAligner();
   final publicBaseUrl =
-      Platform.environment['PUBLIC_BASE_URL'] ?? 'http://localhost:8082';
-  final port = int.parse(Platform.environment['PORT'] ?? '8082');
+      env['PUBLIC_BASE_URL'] ?? 'http://localhost:8082';
+  final port = int.parse(env['PORT'] ?? '8082');
 
   final router = Router()
     ..post('/narrate', createNarrateHandler(

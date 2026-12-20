@@ -41,7 +41,12 @@ class GenerationClient {
 
   GenerationClient({this.baseUrl = 'http://localhost:8080'});
 
-  Future<String> startGeneration(String prompt, {String? token, String? level}) async {
+  Future<String> startGeneration(
+    String prompt, {
+    String? token,
+    String? level,
+    int? visualEffort,
+  }) async {
     final response = await http.post(
       Uri.parse('$baseUrl/courses/generate'),
       headers: {
@@ -51,6 +56,7 @@ class GenerationClient {
       body: jsonEncode({
         'prompt': prompt,
         if (level != null && level.isNotEmpty) 'level': level,
+        'visualEffort': ?visualEffort,
       }),
     );
     if (response.statusCode != 202) {

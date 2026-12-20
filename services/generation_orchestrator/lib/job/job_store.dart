@@ -13,6 +13,8 @@ import '../pipeline/layer1_audio.dart';
 import '../pipeline/layer2_visual_verifier.dart';
 import '../pipeline/layer2_visuals.dart';
 import '../pipeline/llm_client.dart';
+import '../pipeline/models.dart';
+import '../pipeline/openai_client.dart';
 import '../pipeline/openrouter_client.dart';
 import '../models/course.dart';
 import 'generation_job.dart';
@@ -20,8 +22,6 @@ import 'generation_job.dart';
 /// Registre en mémoire des jobs de génération + boucle d'orchestration
 /// pure 2-Couches : Layer 1 (Audio / Voix) → Layer 2 (Visuals / Tableau) → validation.
 class JobStore {
-  static const int _maxAttempts = 3;
-
   final Map<String, GenerationJob> _jobs = {};
   int _nextId = 1;
 
@@ -32,6 +32,10 @@ class JobStore {
 
   static LlmClient _resolveDefaultClient() {
     final provider = Platform.environment['LLM_PROVIDER']?.toLowerCase();
+
+    if (provider == 'openai' || provider == 'colab' || provider == 'qwen') {
+      return OpenAiClient();
+    }
 
     if (provider == 'openrouter') {
       return OpenRouterClient();
@@ -67,13 +71,23 @@ class JobStore {
   /// [userId]/[authToken] sont renseignés uniquement si `courses_routes.dart`
   /// a pu vérifier un token Bearer valide — sinon le job tourne en mode
   /// invité exactement comme avant (pas de persistance d'historique).
+  ///
+  /// [visualEffort] contrôle le nombre maximal de passes de correction visuelle
+  /// (`0` = aucune vérification visuelle, mode rapide ; `1..10` = nombre de passes).
+  /// Même si des défauts visuels subsistent après les passes demandées, le cours
+  /// n'est jamais rejeté : la meilleure version compilée est livrée à l'utilisateur.
   String startJob(
     String prompt, {
     String? level,
     String? language,
+    int? visualEffort,
     String? userId,
     String? authToken,
   }) {
+    final defaultEffort =
+        int.tryParse(Platform.environment['DEFAULT_VISUAL_EFFORT'] ?? '') ?? 1;
+    final effectiveEffort = (visualEffort ?? defaultEffort).clamp(0, 10);
+
     final job = GenerationJob(
       id: 'job_${_nextId++}',
       message: 'Génération de la narration et de l\'audio...',
@@ -83,8 +97,75 @@ class JobStore {
     _jobs[job.id] = job;
     // Fire-and-forget : le job avance en tâche de fond, le statut est
     // consultable via GET /courses/<jobId>/status.
-    _run(job, prompt, level: level, language: language);
+    _run(
+      job,
+      prompt,
+      level: level,
+      language: language,
+      visualEffort: effectiveEffort,
+    );
     return job.id;
+  }
+
+  Future<({Course course, String script, String visualsText, int idGap})>
+      _parseWithSyntaxCorrection({
+    required GenerationJob job,
+    required int courseId,
+    required String prompt,
+    required String? level,
+    required TranscriptResult transcript,
+    required String visualsText,
+    required int idGap,
+  }) async {
+    var currentVisuals = visualsText;
+    var currentIdGap = idGap;
+    var script = assembleCourseScript(
+      courseId: courseId,
+      idGap: currentIdGap,
+      subject: prompt,
+      transcript: transcript,
+      visualsText: currentVisuals,
+    );
+
+    const maxSyntaxRetries = 3;
+    for (var syntaxAttempt = 1; syntaxAttempt <= maxSyntaxRetries; syntaxAttempt++) {
+      try {
+        final course = await HypercourseParser(script).parse();
+        return (
+          course: course,
+          script: script,
+          visualsText: currentVisuals,
+          idGap: currentIdGap,
+        );
+      } catch (syntaxError) {
+        print('[SYNTAX CORRECTION] Tentative $syntaxAttempt/$maxSyntaxRetries : $syntaxError');
+        if (syntaxAttempt == maxSyntaxRetries) {
+          rethrow;
+        }
+        job.status = 'correcting_syntax';
+        job.message =
+            'Correction de la syntaxe DSL (tentative $syntaxAttempt/$maxSyntaxRetries)...';
+
+        final correctedResult = await _layer2.correctSyntax(
+          brokenScript: script,
+          syntaxError: syntaxError.toString(),
+          transcript: transcript,
+          subject: prompt,
+          level: level,
+        );
+
+        currentVisuals = correctedResult.visualsText;
+        currentIdGap = correctedResult.idGap;
+        script = assembleCourseScript(
+          courseId: courseId,
+          idGap: currentIdGap,
+          subject: prompt,
+          transcript: transcript,
+          visualsText: currentVisuals,
+        );
+      }
+    }
+    throw StateError('Boucle de correction syntaxique interrompue de manière inattendue.');
   }
 
   Future<void> _run(
@@ -92,6 +173,7 @@ class JobStore {
     String prompt, {
     String? level,
     String? language,
+    required int visualEffort,
   }) async {
     try {
       job.status = 'narrating';
@@ -102,107 +184,104 @@ class JobStore {
         language: language ?? 'français',
       );
 
-      String? previousAttempt;
-      String? previousError;
-      String? currentVisualsText;
-      int currentIdGap = 100;
+      final courseId = _calculateCourseId(job.userId, job.id);
 
-      for (var attempt = 1; attempt <= _maxAttempts; attempt++) {
-        job.status = attempt == 1 ? 'generating_visuals' : 'correcting_visuals';
-        job.message = attempt == 1
-            ? 'Génération des appuis visuels...'
-            : 'Correction des appuis visuels (tentative $attempt/$_maxAttempts)...';
+      // 1. Génération initiale des appuis visuels (Layer 2) + validation syntaxique
+      job.status = 'generating_visuals';
+      job.message = 'Génération des appuis visuels...';
+      final initialLayer2 = await _layer2.generate(
+        transcript,
+        subject: prompt,
+        level: level,
+      );
 
-        final courseId = _calculateCourseId(job.userId, job.id);
+      var best = await _parseWithSyntaxCorrection(
+        job: job,
+        courseId: courseId,
+        prompt: prompt,
+        level: level,
+        transcript: transcript,
+        visualsText: initialLayer2.visualsText,
+        idGap: initialLayer2.idGap,
+      );
 
-        if (currentVisualsText == null) {
-          final layer2Result = await _layer2.generate(
+      // 2. Boucle de correction visuelle pilotée par visualEffort (0 = désactivée)
+      // On ne rejette JAMAIS un cours compilable après épuisement des passes :
+      // on livre toujours la meilleure version valide.
+      for (var pass = 1; pass <= visualEffort; pass++) {
+        job.status = 'checking_visuals';
+        job.message =
+            'Vérification visuelle du tableau (passe $pass/$visualEffort)...';
+        final verification = await _visualVerifier.verify(
+          course: best.course,
+          script: best.script,
+        );
+
+        if (verification.ok) {
+          print('[VISUAL] Validation réussie à la passe $pass/$visualEffort.');
+          break;
+        }
+
+        print(
+          '[VISUAL] Passe $pass/$visualEffort : ${verification.issueDescription ?? "ajustement demandé"}',
+        );
+
+        final hasDirectFix = verification.correctedVisualsText != null &&
+            verification.correctedVisualsText!.trim().isNotEmpty;
+
+        String candidateVisuals;
+        int candidateIdGap;
+
+        if (hasDirectFix) {
+          candidateVisuals = verification.correctedVisualsText!;
+          candidateIdGap = verification.idGap ?? best.idGap;
+        } else if (pass < visualEffort) {
+          job.status = 'correcting_visuals';
+          job.message =
+              'Correction des appuis visuels (passe $pass/$visualEffort)...';
+          final regenerated = await _layer2.generate(
             transcript,
             subject: prompt,
             level: level,
-            previousAttempt: previousAttempt,
-            previousError: previousError,
+            previousAttempt: best.script,
+            previousError:
+                verification.issueDescription ?? 'Anomalie visuelle détectée',
           );
-          currentVisualsText = layer2Result.visualsText;
-          currentIdGap = layer2Result.idGap;
-        }
-
-        var script = assembleCourseScript(
-          courseId: courseId,
-          idGap: currentIdGap,
-          subject: prompt,
-          transcript: transcript,
-          visualsText: currentVisualsText,
-        );
-
-        Course? course;
-        const maxSyntaxRetries = 3;
-        for (var syntaxAttempt = 1; syntaxAttempt <= maxSyntaxRetries; syntaxAttempt++) {
-          try {
-            course = await HypercourseParser(script).parse();
-            break;
-          } catch (syntaxError) {
-            print('[SYNTAX CORRECTION] Tentative $syntaxAttempt/$maxSyntaxRetries : $syntaxError');
-            if (syntaxAttempt == maxSyntaxRetries) {
-              rethrow;
-            }
-            job.status = 'correcting_syntax';
-            job.message =
-                'Correction de la syntaxe DSL (tentative $syntaxAttempt/$maxSyntaxRetries)...';
-
-            final correctedResult = await _layer2.correctSyntax(
-              brokenScript: script,
-              syntaxError: syntaxError.toString(),
-              transcript: transcript,
-              subject: prompt,
-              level: level,
-            );
-
-            currentVisualsText = correctedResult.visualsText;
-            currentIdGap = correctedResult.idGap;
-            script = assembleCourseScript(
-              courseId: courseId,
-              idGap: currentIdGap,
-              subject: prompt,
-              transcript: transcript,
-              visualsText: currentVisualsText,
-            );
-          }
+          candidateVisuals = regenerated.visualsText;
+          candidateIdGap = regenerated.idGap;
+        } else {
+          // Dernière passe sans correction directe proposée : on garde le meilleur cours valide
+          print(
+            '[VISUAL] Limite de $visualEffort passe(s) atteinte — livraison de la meilleure version valide.',
+          );
+          break;
         }
 
         try {
-          job.status = 'checking_visuals';
-          job.message = 'Vérification visuelle du tableau...';
-          final verification = await _visualVerifier.verify(course: course!, script: script);
-
-          if (!verification.ok) {
-            if (verification.correctedVisualsText != null &&
-                verification.correctedVisualsText!.trim().isNotEmpty) {
-              currentVisualsText = verification.correctedVisualsText;
-              currentIdGap = verification.idGap ?? currentIdGap;
-            } else {
-              currentVisualsText = null;
-            }
-            throw Exception(verification.issueDescription ?? 'Anomalie visuelle détectée');
-          }
-
-          job.status = 'done';
-          job.message = 'Terminé';
-          job.script = script;
-          job.audioUrl = transcript.audioFile;
-          job.duration = transcript.duration;
-
-          // Sauvegarde automatique et inconditionnelle en base de données (SQLite / SQL Server)
-          unawaited(_persistHistory(job, prompt, transcript.subject));
-          return;
-        } catch (e) {
-          if (attempt == _maxAttempts) {
-            throw Exception('Échec de génération après $_maxAttempts tentatives : $e');
-          }
-          previousAttempt = script;
-          previousError = e.toString();
+          best = await _parseWithSyntaxCorrection(
+            job: job,
+            courseId: courseId,
+            prompt: prompt,
+            level: level,
+            transcript: transcript,
+            visualsText: candidateVisuals,
+            idGap: candidateIdGap,
+          );
+        } catch (parseErr) {
+          print(
+            '[VISUAL] Correction passe $pass invalide au parsing ($parseErr) — conservation de la version valide précédente.',
+          );
         }
       }
+
+      job.status = 'done';
+      job.message = 'Terminé';
+      job.script = best.script;
+      job.audioUrl = transcript.audioFile;
+      job.duration = transcript.duration;
+
+      // Sauvegarde automatique et inconditionnelle en base de données (SQLite / SQL Server)
+      unawaited(_persistHistory(job, prompt, transcript.subject));
     } catch (e) {
       job.status = 'error';
       job.message = e.toString();

@@ -16,12 +16,20 @@ Future<GenerationResult> runGenerationInBackground(
   required String baseUrl,
   String? token,
   String? level,
+  int? visualEffort,
   required void Function(String status, String message) onProgress,
 }) async {
   final receivePort = ReceivePort();
   await Isolate.spawn(
     _generationIsolateEntry,
-    (sendPort: receivePort.sendPort, prompt: prompt, baseUrl: baseUrl, token: token, level: level),
+    (
+      sendPort: receivePort.sendPort,
+      prompt: prompt,
+      baseUrl: baseUrl,
+      token: token,
+      level: level,
+      visualEffort: visualEffort,
+    ),
   );
 
   final completer = Completer<GenerationResult>();
@@ -54,11 +62,23 @@ Future<GenerationResult> runGenerationInBackground(
 /// Point d'entrée exécuté dans l'isolate de fond : démarre le job puis poll
 /// son statut, en renvoyant chaque mise à jour à l'isolate UI via [SendPort].
 void _generationIsolateEntry(
-  ({SendPort sendPort, String prompt, String baseUrl, String? token, String? level}) args,
+  ({
+    SendPort sendPort,
+    String prompt,
+    String baseUrl,
+    String? token,
+    String? level,
+    int? visualEffort,
+  }) args,
 ) async {
   final client = GenerationClient(baseUrl: args.baseUrl);
   try {
-    final jobId = await client.startGeneration(args.prompt, token: args.token, level: args.level);
+    final jobId = await client.startGeneration(
+      args.prompt,
+      token: args.token,
+      level: args.level,
+      visualEffort: args.visualEffort,
+    );
 
     while (true) {
       final status = await client.getStatus(jobId);

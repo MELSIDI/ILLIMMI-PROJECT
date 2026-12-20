@@ -36,8 +36,14 @@ class CompositeTtsService implements TtsEngine {
       return await localPiper.tts(text: text, dirName: dirName, fileName: fileName);
     }
 
-    // 2. Mode OpenRouter ou Auto : tentative OpenRouter en priorité
-    print('[TTS] 🎙️ Synthèse vocale via OpenRouter (${openRouter!.model} - voix: ${openRouter!.voice})...');
+    // 2. Mode Colab / Qwen / OpenRouter : tentative TTS distant en priorité
+    final allowFallback =
+        (Platform.environment['TTS_ALLOW_FALLBACK'] ??
+                (provider == 'colab' || provider == 'qwen' ? 'false' : 'true'))
+            .toLowerCase() !=
+        'false';
+
+    print('[TTS] 🎙️ Synthèse vocale distante ($provider -> ${openRouter!.model} - voix: ${openRouter!.voice})...');
     try {
       final result = await openRouter!.tts(
         text: text,
@@ -46,13 +52,17 @@ class CompositeTtsService implements TtsEngine {
       );
 
       if (result != null && result.file != null) {
-        print('[TTS] ✅ Synthèse OpenRouter réussie (${result.duration.toStringAsFixed(2)}s).');
+        print('[TTS] ✅ Synthèse distante réussie (${result.duration.toStringAsFixed(2)}s).');
         return result;
       }
-      throw Exception('Résultat vide reçu d\'OpenRouter TTS.');
+      throw Exception('Résultat vide reçu du moteur TTS distant.');
     } catch (e) {
+      if (!allowFallback) {
+        print('[TTS] ❌ Échec TTS distant ($provider) et fallback Piper désactivé : $e');
+        rethrow;
+      }
       // 3. Bascule automatique (fallback) transparente sur Piper local
-      print('[TTS] ⚠️ Échec de synthèse OpenRouter : $e');
+      print('[TTS] ⚠️ Échec de synthèse distante : $e');
       print('[TTS] 🔄 Bascule automatique vers le moteur local (Piper TTS)...');
       return await localPiper.tts(
         text: text,

@@ -24,6 +24,10 @@ Router createCoursesRouter(JobStore jobStore) {
 
     final level = body['level'] as String?;
     final language = body['language'] as String?;
+    final rawVisualEffort = body['visualEffort'];
+    final int? visualEffort = rawVisualEffort is num
+        ? rawVisualEffort.toInt().clamp(0, 10)
+        : null;
 
     // Auth optionnelle : un token absent, invalide ou expiré ne bloque
     // jamais la génération — on retombe simplement en mode invité.
@@ -44,6 +48,7 @@ Router createCoursesRouter(JobStore jobStore) {
       prompt,
       level: level,
       language: language,
+      visualEffort: visualEffort,
       userId: userId,
       authToken: token,
     );

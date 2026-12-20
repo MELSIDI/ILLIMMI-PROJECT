@@ -8,7 +8,8 @@ import 'package:user_service/db/database.dart';
 import 'package:user_service/routes/auth_routes.dart';
 import 'package:user_service/routes/history_routes.dart';
 
-void _loadEnvFile() {
+Map<String, String> _loadEnvMap() {
+  final env = Map<String, String>.from(Platform.environment);
   final candidates = [
     File('.env'),
     File('../../.env'),
@@ -22,15 +23,13 @@ void _loadEnvFile() {
         final idx = trimmed.indexOf('=');
         final key = trimmed.substring(0, idx).trim();
         final value = trimmed.substring(idx + 1).trim().replaceAll(RegExp(r'''^['"]|['"]$'''), '');
-        if (!Platform.environment.containsKey(key)) {
-          Platform.environment[key] = value;
-        }
+        env.putIfAbsent(key, () => value);
       }
       break;
     }
   }
-  // Défaut sécurisé de secours si non spécifié
-  Platform.environment.putIfAbsent('AUTH_JWT_SECRET', () => 'illimmi_jwt_secret_dev_2026_super_secure');
+  env.putIfAbsent('AUTH_JWT_SECRET', () => 'illimmi_jwt_secret_dev_2026_super_secure');
+  return env;
 }
 
 Middleware corsHeaders() => (innerHandler) {
@@ -52,9 +51,9 @@ Middleware corsHeaders() => (innerHandler) {
 };
 
 Future<void> main() async {
-  _loadEnvFile();
-  final database = AppDatabase.open(Platform.environment['DB_PATH']);
-  final port = int.parse(Platform.environment['PORT'] ?? '8081');
+  final env = _loadEnvMap();
+  final database = AppDatabase.open(env['DB_PATH']);
+  final port = int.parse(env['PORT'] ?? '8081');
 
   final router = Router()
     ..mount('/', createAuthRouter(database).call)

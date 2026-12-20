@@ -43,7 +43,16 @@ if (Get-Command gcloud -ErrorAction SilentlyContinue) {
     }
 }
 
-if ($env:LLM_PROVIDER -eq 'openrouter' -and $env:OPENROUTER_API_KEY) {
+if ($env:LLM_PROVIDER -in @('colab', 'qwen', 'openai') -and $env:OPENAI_BASE_URL) {
+    $qModel = if ($env:OPENAI_MODEL) { $env:OPENAI_MODEL } else { "qwen4:35b-a3b-q4_K_M" }
+    Write-Host "[OK] Mode Colab 100% Qwen LLM actif (Modele: $qModel @ $env:OPENAI_BASE_URL)" -ForegroundColor Green
+    if ($env:TTS_PROVIDER -in @('colab', 'qwen', 'openrouter') -and $env:TTS_BASE_URL) {
+        $qTts = if ($env:TTS_MODEL) { $env:TTS_MODEL } else { "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice" }
+        Write-Host "[OK] Mode Colab Qwen3-TTS actif (Modele: $qTts @ $env:TTS_BASE_URL, Fallback: Piper local)" -ForegroundColor Green
+    } else {
+        Write-Host "[OK] Mode Voix locale actif (Piper TTS)" -ForegroundColor Green
+    }
+} elseif ($env:LLM_PROVIDER -eq 'openrouter' -and $env:OPENROUTER_API_KEY) {
     Write-Host "[OK] Mode OpenRouter LLM actif (Modele: $env:OPENROUTER_MODEL)" -ForegroundColor Green
     if ($env:TTS_PROVIDER -eq 'openrouter') {
         Write-Host "[OK] Mode OpenRouter Voix actif (Modele: $env:OPENROUTER_TTS_MODEL, Voix: $env:OPENROUTER_TTS_VOICE, Fallback: Piper local)" -ForegroundColor Green
@@ -121,7 +130,10 @@ try {
         Write-Host "[...] Attente de 3 secondes le temps que les services s'initialisent..." -ForegroundColor Yellow
         Start-Sleep -Seconds 3
 
-        $llmBanner = if ($env:LLM_PROVIDER -eq 'openrouter' -and $env:OPENROUTER_API_KEY) {
+        $llmBanner = if ($env:LLM_PROVIDER -in @('colab', 'qwen', 'openai') -and $env:OPENAI_BASE_URL) {
+            $qModel = if ($env:OPENAI_MODEL) { $env:OPENAI_MODEL } else { "qwen4:35b-a3b-q4_K_M" }
+            "Colab Qwen: $qModel"
+        } elseif ($env:LLM_PROVIDER -eq 'openrouter' -and $env:OPENROUTER_API_KEY) {
             "OpenRouter: $env:OPENROUTER_MODEL"
         } elseif ($env:LLM_PROVIDER -eq 'gcp' -or ($env:GCP_PROJECT_ID -and $env:GCP_ACCESS_TOKEN -and $env:LLM_PROVIDER -ne 'gemini')) {
             "GCP BigQuery ($env:GCP_PROJECT_ID)"
@@ -132,7 +144,11 @@ try {
             "Local Demo"
         }
 
-        $ttsBanner = if ($env:TTS_PROVIDER -eq 'openrouter' -and $env:OPENROUTER_API_KEY) {
+        $alignBanner = if ($env:ALIGNER_BACKEND -eq 'colab') { " + Whisper GPU Colab" } else { "" }
+        $ttsBanner = if ($env:TTS_PROVIDER -in @('colab', 'qwen', 'openrouter') -and $env:TTS_BASE_URL) {
+            $qTts = if ($env:TTS_MODEL) { $env:TTS_MODEL } else { "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice" }
+            "Colab Qwen3-TTS ($qTts)$alignBanner + Fallback Piper"
+        } elseif ($env:TTS_PROVIDER -eq 'openrouter' -and $env:OPENROUTER_API_KEY) {
             "OpenRouter TTS ($env:OPENROUTER_TTS_MODEL) + Fallback Piper"
         } else {
             "Piper TTS local"
