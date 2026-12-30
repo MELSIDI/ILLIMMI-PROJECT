@@ -4,20 +4,20 @@ import '../basic_elements/draw_element.dart';
 class LineElement extends DrawElement {
   final Offset? from;
   final Offset? to;
-  
+
   // Nouvelles propriétés pour le pointage textuel
   final int? fromTextId;
   final int? toTextId;
   final String? toTextPattern;
-  
+
   LineElement({
-    required super.id, 
-    required super.startTime, 
-    super.duration, 
+    required super.id,
+    required super.startTime,
+    super.duration,
     super.endTime,
-    super.color, 
-    required super.width, 
-    this.from, 
+    super.color,
+    required super.width,
+    this.from,
     this.to,
     this.fromTextId,
     this.toTextId,
@@ -29,11 +29,10 @@ class LineElement extends DrawElement {
       'LineElement doit avoir soit des coordonnées (from/to) soit des références textuelles (fromTextId/toTextId)',
     );
   }
-  
+
   /// Indique si cette ligne utilise des références textuelles
   bool get usesTextReferences => fromTextId != null || toTextId != null;
 }
-
 
 /*import 'package:flutter/material.dart';
 import '../basic_elements/draw_element.dart';

@@ -1,7 +1,7 @@
 // draw_parsers/curve_draw_parser.dart
 import 'draw_parser_interface.dart';
 import '../../models/hyper_element.dart';
-import '../../models/draw_elements/curve_element.dart'; 
+import '../../models/draw_elements/curve_element.dart';
 import '../tokenizer/token_types.dart';
 import '../parsing_utils.dart';
 import 'package:flutter/material.dart';
@@ -21,12 +21,12 @@ class CurveDrawParser implements DrawParser {
     bool smooth = true;
     bool hasArrowAtEnd = false;
     bool? arrowCounterClockwise;
-    
+
     int currentIndex = startIndex + 2;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -60,7 +60,7 @@ class CurveDrawParser implements DrawParser {
       } else if (token.value == 'with') {
         hasArrowAtEnd = true;
         currentIndex++; // skip 'with'
-        
+
         // Check for + or - for arrow direction
         if (currentIndex < tokens.length) {
           if (tokens[currentIndex].value == '+') {
@@ -71,11 +71,12 @@ class CurveDrawParser implements DrawParser {
             currentIndex++;
           }
         }
-        
+
         // Skip 'arrow', 'at', 'end'
-        while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
-          if (tokens[currentIndex].value == 'arrow' || 
-              tokens[currentIndex].value == 'at' || 
+        while (currentIndex < tokens.length &&
+            tokens[currentIndex].value != ';') {
+          if (tokens[currentIndex].value == 'arrow' ||
+              tokens[currentIndex].value == 'at' ||
               tokens[currentIndex].value == 'end') {
             currentIndex++;
           } else if (_isNextCommand(tokens, currentIndex)) {
@@ -88,11 +89,11 @@ class CurveDrawParser implements DrawParser {
         currentIndex++;
       }
     }
-    
+
     if (points.length < 2) {
       throw Exception('Une courbe nécessite au moins 2 points');
     }
-    
+
     return CurveElement(
       id: id,
       startTime: startTime,
@@ -109,10 +110,10 @@ class CurveDrawParser implements DrawParser {
   bool _isNextCommand(List<Token> tokens, int index) {
     if (index >= tokens.length) return false;
     return tokens[index].value == 'start' ||
-           tokens[index].value == 'for' ||
-           tokens[index].value == 'color' ||
-           tokens[index].value == 'width' ||
-           tokens[index].value == 'smooth' ||
-           tokens[index].value == 'bezier';
+        tokens[index].value == 'for' ||
+        tokens[index].value == 'color' ||
+        tokens[index].value == 'width' ||
+        tokens[index].value == 'smooth' ||
+        tokens[index].value == 'bezier';
   }
 }

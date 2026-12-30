@@ -14,16 +14,44 @@ class CircleElementPainter implements ElementPainter {
   bool canPaint(DrawElement element) => element is CircleElement;
 
   @override
-  void paint(Canvas canvas, CoordinateSystem coordinateSystem, DrawElement element, double progress, Paint paint, List<HyperElement> allElements) {
+  void paint(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    DrawElement element,
+    double progress,
+    Paint paint,
+    List<HyperElement> allElements,
+  ) {
     final circleElement = element as CircleElement;
 
-    _drawCircleOutline(canvas, coordinateSystem, circleElement, progress, paint);
+    _drawCircleOutline(
+      canvas,
+      coordinateSystem,
+      circleElement,
+      progress,
+      paint,
+    );
     _fillCircleIfNeeded(canvas, coordinateSystem, circleElement, progress);
-    _drawArrowIfNeeded(canvas, coordinateSystem, circleElement, progress, paint);
+    _drawArrowIfNeeded(
+      canvas,
+      coordinateSystem,
+      circleElement,
+      progress,
+      paint,
+    );
   }
 
-  void _drawCircleOutline(Canvas canvas, CoordinateSystem coordinateSystem, CircleElement element, double progress, Paint paint) {
-    final rect = Rect.fromCircle(center: element.center, radius: element.radius);
+  void _drawCircleOutline(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    CircleElement element,
+    double progress,
+    Paint paint,
+  ) {
+    final rect = Rect.fromCircle(
+      center: element.center,
+      radius: element.radius,
+    );
     final topLeft = coordinateSystem.transformPoint(rect.topLeft);
     final bottomRight = coordinateSystem.transformPoint(rect.bottomRight);
 
@@ -36,7 +64,12 @@ class CircleElementPainter implements ElementPainter {
     );
   }
 
-  void _fillCircleIfNeeded(Canvas canvas, CoordinateSystem coordinateSystem, CircleElement element, double progress) {
+  void _fillCircleIfNeeded(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    CircleElement element,
+    double progress,
+  ) {
     if (element.fillColor != null && progress >= 1.0) {
       final fillPaint = Paint()
         ..color = element.fillColor!
@@ -47,11 +80,18 @@ class CircleElementPainter implements ElementPainter {
     }
   }
 
-  void _drawArrowIfNeeded(Canvas canvas, CoordinateSystem coordinateSystem, CircleElement element, double progress, Paint paint) {
+  void _drawArrowIfNeeded(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    CircleElement element,
+    double progress,
+    Paint paint,
+  ) {
     if (element.arrowAngle != null && progress >= 1.0) {
       final angleRad = (element.arrowAngle! - 90) * (math.pi / 180.0);
-      final pointOnCircle = element.center + Offset.fromDirection(angleRad, element.radius);
-      
+      final pointOnCircle =
+          element.center + Offset.fromDirection(angleRad, element.radius);
+
       double arrowDirection;
       if (element.arrowCounterClockwise == true) {
         arrowDirection = angleRad + math.pi / 2;
@@ -60,8 +100,14 @@ class CircleElementPainter implements ElementPainter {
       } else {
         arrowDirection = angleRad + math.pi / 2;
       }
-      
-      ArrowHeadPainter.draw(canvas, paint, coordinateSystem, pointOnCircle, arrowDirection);
+
+      ArrowHeadPainter.draw(
+        canvas,
+        paint,
+        coordinateSystem,
+        pointOnCircle,
+        arrowDirection,
+      );
     }
   }
 }

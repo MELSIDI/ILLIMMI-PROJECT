@@ -105,7 +105,9 @@ class HypercourseParser {
               if (element.idsToErase.isEmpty) {
                 // Effacement global du tableau : tous les éléments visuels précédents se terminent ici
                 for (final prev in elements.values) {
-                  if (prev is! EraseElement && prev.startTime <= element.startTime && prev.endTime > element.startTime) {
+                  if (prev is! EraseElement &&
+                      prev.startTime <= element.startTime &&
+                      prev.endTime > element.startTime) {
                     prev.endTime = element.startTime;
                   }
                 }

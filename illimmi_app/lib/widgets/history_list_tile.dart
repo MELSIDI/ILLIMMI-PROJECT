@@ -18,7 +18,9 @@ class HistoryListTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final title = (entry.subject?.isNotEmpty ?? false) ? entry.subject! : entry.prompt;
+    final title = (entry.subject?.isNotEmpty ?? false)
+        ? entry.subject!
+        : entry.prompt;
 
     return Padding(
       padding: const EdgeInsets.only(bottom: 4),
@@ -88,7 +90,10 @@ class HistoryListTile extends StatelessWidget {
                       ),
                       iconSize: 16,
                       padding: EdgeInsets.zero,
-                      constraints: const BoxConstraints(minWidth: 40, minHeight: 40),
+                      constraints: const BoxConstraints(
+                        minWidth: 40,
+                        minHeight: 40,
+                      ),
                       onPressed: onDelete,
                     ),
                   ),

@@ -12,7 +12,8 @@ class TokenStorage {
   static final Map<String, String> _memoryFallback = {};
   final FlutterSecureStorage _storage;
 
-  TokenStorage({FlutterSecureStorage? storage}) : _storage = storage ?? const FlutterSecureStorage();
+  TokenStorage({FlutterSecureStorage? storage})
+    : _storage = storage ?? const FlutterSecureStorage();
 
   Future<void> save(String token, String email, [String? role]) async {
     _memoryFallback[_tokenKey] = token;

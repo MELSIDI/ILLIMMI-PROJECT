@@ -108,7 +108,9 @@ class LatexAnimator {
     if (progress < stepPrefixEnd) {
       final subP = stepPrefixEnd > 0 ? progress / stepPrefixEnd : 0.0;
       final progPrefix = generateProgressiveLatex(info.prefix, subP);
-      final phantomFrac = _phantomize('\\${info.command}{${info.numerator}}{${info.denominator}}');
+      final phantomFrac = _phantomize(
+        '\\${info.command}{${info.numerator}}{${info.denominator}}',
+      );
       final phantomSuffix = _phantomize(info.suffix);
       return '$progPrefix $phantomFrac $phantomSuffix'.trim();
     }
@@ -119,14 +121,16 @@ class LatexAnimator {
       final progNum = generateProgressiveLatex(info.numerator, subP);
       final phantomDen = _phantomize(info.denominator);
       final phantomSuffix = _phantomize(info.suffix);
-      return '${info.prefix} \\${info.command}{$progNum}{$phantomDen} $phantomSuffix'.trim();
+      return '${info.prefix} \\${info.command}{$progNum}{$phantomDen} $phantomSuffix'
+          .trim();
     }
 
     // Étape 3 : Traçage de la barre de fraction (stabilisation)
     if (progress < stepBarEnd) {
       final phantomDen = _phantomize(info.denominator);
       final phantomSuffix = _phantomize(info.suffix);
-      return '${info.prefix} \\${info.command}{${info.numerator}}{$phantomDen} $phantomSuffix'.trim();
+      return '${info.prefix} \\${info.command}{${info.numerator}}{$phantomDen} $phantomSuffix'
+          .trim();
     }
 
     // Étape 4 : Écriture du Dénominateur en bas
@@ -134,19 +138,26 @@ class LatexAnimator {
       final subP = (progress - stepBarEnd) / (stepDenEnd - stepBarEnd);
       final progDen = generateProgressiveLatex(info.denominator, subP);
       final phantomSuffix = _phantomize(info.suffix);
-      return '${info.prefix} \\${info.command}{${info.numerator}}{$progDen} $phantomSuffix'.trim();
+      return '${info.prefix} \\${info.command}{${info.numerator}}{$progDen} $phantomSuffix'
+          .trim();
     }
 
     // Étape 5 : Écriture du suffixe éventuel
-    final subP = stepDenEnd < 1.0 ? (progress - stepDenEnd) / (1.0 - stepDenEnd) : 1.0;
+    final subP = stepDenEnd < 1.0
+        ? (progress - stepDenEnd) / (1.0 - stepDenEnd)
+        : 1.0;
     final progSuffix = generateProgressiveLatex(info.suffix, subP);
-    return '${info.prefix} \\${info.command}{${info.numerator}}{${info.denominator}} $progSuffix'.trim();
+    return '${info.prefix} \\${info.command}{${info.numerator}}{${info.denominator}} $progSuffix'
+        .trim();
   }
 
   /// Anime une matrice cellule par cellule
   static String _animateMatrixStructure(_MatrixInfo info, double progress) {
     final wPrefix = calculateWeight(info.prefix);
-    final wCells = info.cells.fold<int>(0, (sum, c) => sum + calculateWeight(c));
+    final wCells = info.cells.fold<int>(
+      0,
+      (sum, c) => sum + calculateWeight(c),
+    );
     final wSuffix = calculateWeight(info.suffix);
     final totalWeight = wPrefix + wCells + wSuffix;
 
@@ -156,12 +167,17 @@ class LatexAnimator {
     if (progress < stepPrefixEnd) {
       final subP = stepPrefixEnd > 0 ? progress / stepPrefixEnd : 0.0;
       final progPrefix = generateProgressiveLatex(info.prefix, subP);
-      final phantomMatrix = _phantomize('\\begin{${info.envType}}${info.matrixBody}\\end{${info.envType}}');
+      final phantomMatrix = _phantomize(
+        '\\begin{${info.envType}}${info.matrixBody}\\end{${info.envType}}',
+      );
       return '$progPrefix $phantomMatrix'.trim();
     }
 
     final cellsProgress = stepCellsEnd > stepPrefixEnd
-        ? ((progress - stepPrefixEnd) / (stepCellsEnd - stepPrefixEnd)).clamp(0.0, 1.0)
+        ? ((progress - stepPrefixEnd) / (stepCellsEnd - stepPrefixEnd)).clamp(
+            0.0,
+            1.0,
+          )
         : 1.0;
 
     final totalCells = info.cells.length;
@@ -187,7 +203,8 @@ class LatexAnimator {
     }
 
     final animatedBody = newRows.join(' \\\\ ');
-    final matrixStr = '\\begin{${info.envType}}\n$animatedBody\n\\end{${info.envType}}';
+    final matrixStr =
+        '\\begin{${info.envType}}\n$animatedBody\n\\end{${info.envType}}';
 
     if (progress >= stepCellsEnd && info.suffix.isNotEmpty) {
       final subP = (progress - stepCellsEnd) / (1.0 - stepCellsEnd);
@@ -221,7 +238,10 @@ class LatexAnimator {
     final cleanTokens = _extractTopLevelTokens(latex);
     if (cleanTokens.isEmpty) return latex;
 
-    final targetTokens = (cleanTokens.length * progress).round().clamp(0, cleanTokens.length);
+    final targetTokens = (cleanTokens.length * progress).round().clamp(
+      0,
+      cleanTokens.length,
+    );
     if (targetTokens == 0) return _phantomize(latex);
     if (targetTokens >= cleanTokens.length) return latex;
 
@@ -286,7 +306,9 @@ class LatexAnimator {
 
   /// Recherche d'une matrice
   static _MatrixInfo? _findMatrix(String s) {
-    final regex = RegExp(r'\\begin\{(pmatrix|bmatrix|matrix|vmatrix|Bmatrix)\}([\s\S]*?)\\end\{\1\}');
+    final regex = RegExp(
+      r'\\begin\{(pmatrix|bmatrix|matrix|vmatrix|Bmatrix)\}([\s\S]*?)\\end\{\1\}',
+    );
     final match = regex.firstMatch(s);
     if (match == null) return null;
 
@@ -296,7 +318,9 @@ class LatexAnimator {
     final suffix = s.substring(match.end).trim();
 
     final rows = matrixBody.split(RegExp(r'\\\\'));
-    final parsedRows = rows.map((r) => r.split('&').map((c) => c.trim()).toList()).toList();
+    final parsedRows = rows
+        .map((r) => r.split('&').map((c) => c.trim()).toList())
+        .toList();
     final cells = <String>[];
     for (final row in parsedRows) {
       for (final cell in row) {
@@ -419,9 +443,5 @@ class _SqrtInfo {
   final String inside;
   final String suffix;
 
-  _SqrtInfo({
-    required this.prefix,
-    required this.inside,
-    required this.suffix,
-  });
+  _SqrtInfo({required this.prefix, required this.inside, required this.suffix});
 }

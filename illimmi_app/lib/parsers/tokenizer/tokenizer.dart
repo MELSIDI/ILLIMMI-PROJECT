@@ -5,7 +5,7 @@ class Tokenizer {
   final String script;
   int _position = 0;
   String _currentChar = '';
-  
+
   Tokenizer(this.script) {
     if (script.isNotEmpty) {
       _currentChar = script[0];
@@ -14,7 +14,7 @@ class Tokenizer {
 
   List<Token> tokenize() {
     List<Token> tokens = [];
-    
+
     while (_currentChar.isNotEmpty) {
       if (_isWhitespace(_currentChar)) {
         tokens.add(Token(TokenType.WHITESPACE, _skipWhitespace(), _position));
@@ -27,7 +27,9 @@ class Tokenizer {
       } else if (_isDigit(_currentChar)) {
         // Regarder si c'est un nombre ou un identifiant comme "2drep"
         if (_isStartOfIdentifier()) {
-          tokens.add(Token(TokenType.IDENTIFIER, _parseIdentifier(), _position));
+          tokens.add(
+            Token(TokenType.IDENTIFIER, _parseIdentifier(), _position),
+          );
         } else {
           tokens.add(Token(TokenType.NUMBER, _parseNumber(), _position));
         }
@@ -46,7 +48,7 @@ class Tokenizer {
         _advance();
       }
     }
-    
+
     tokens.add(Token(TokenType.EOF, '', _position));
     return tokens;
   }
@@ -55,39 +57,43 @@ class Tokenizer {
   // mais PAS "0s", "2s", "10ms" etc. (unités de temps)
   bool _isStartOfIdentifier() {
     if (!_isDigit(_currentChar)) return false;
-    
+
     // Regarder en avant pour voir si après les chiffres il y a des lettres
     int lookahead = _position;
-    
+
     // Collecter les chiffres et le point décimal
-    while (lookahead < script.length && 
-           (_isDigit(script[lookahead]) || script[lookahead] == '.')) {
+    while (lookahead < script.length &&
+        (_isDigit(script[lookahead]) || script[lookahead] == '.')) {
       lookahead++;
     }
-    
+
     // Si on trouve une lettre après les chiffres
     if (lookahead < script.length && _isAlpha(script[lookahead])) {
       String nextChar = script[lookahead];
-      
+
       // Si c'est une unité de temps (s, ms, min, h), ce n'est PAS un identifiant
       if (nextChar == 's' || nextChar == 'm' || nextChar == 'h') {
         // Vérifier si c'est "ms" (milliseconde)
-        if (nextChar == 'm' && lookahead + 1 < script.length && script[lookahead + 1] == 's') {
+        if (nextChar == 'm' &&
+            lookahead + 1 < script.length &&
+            script[lookahead + 1] == 's') {
           return false; // C'est un nombre avec unité "ms"
         }
         // Vérifier si c'est "min" (minute)
-        if (nextChar == 'm' && lookahead + 2 < script.length && 
-            script[lookahead + 1] == 'i' && script[lookahead + 2] == 'n') {
+        if (nextChar == 'm' &&
+            lookahead + 2 < script.length &&
+            script[lookahead + 1] == 'i' &&
+            script[lookahead + 2] == 'n') {
           return false; // C'est un nombre avec unité "min"
         }
         // Pour "s" ou "h" seuls
         return false; // C'est un nombre avec unité
       }
-      
+
       // Sinon, c'est un vrai identifiant comme "2drep", "2dfunc"
       return true;
     }
-    
+
     return false;
   }
 
@@ -111,29 +117,29 @@ class Tokenizer {
 
   String _parseNumber() {
     String numStr = '';
-    
+
     if (_currentChar == '-' || _currentChar == '+') {
       numStr += _currentChar;
       _advance();
     }
-    
+
     while (_isDigit(_currentChar) || _currentChar == '.') {
       numStr += _currentChar;
       _advance();
     }
-    
+
     return numStr;
   }
 
   String _parseString() {
     String result = '';
     _advance(); // Skip opening quote
-    
+
     while (_currentChar != '"' && _currentChar.isNotEmpty) {
       result += _currentChar;
       _advance();
     }
-    
+
     _advance(); // Skip closing quote
     return result;
   }
@@ -141,15 +147,17 @@ class Tokenizer {
   String _parseLatexString() {
     String result = '';
     _advance(); // Skip first quote
-    
+
     if (_currentChar == "'") {
       _advance(); // Skip second quote
     } else {
       throw Exception("Attendu '' pour une chaîne LaTeX");
     }
-    
+
     while (true) {
-      if (_currentChar == "'" && _position + 1 < script.length && script[_position + 1] == "'") {
+      if (_currentChar == "'" &&
+          _position + 1 < script.length &&
+          script[_position + 1] == "'") {
         _advance();
         _advance();
         break;
@@ -158,7 +166,7 @@ class Tokenizer {
       result += _currentChar;
       _advance();
     }
-    
+
     return result;
   }
 
@@ -182,8 +190,10 @@ class Tokenizer {
     }
   }
 
-  bool _isWhitespace(String char) => char == ' ' || char == '\t' || char == '\n' || char == '\r';
+  bool _isWhitespace(String char) =>
+      char == ' ' || char == '\t' || char == '\n' || char == '\r';
   bool _isDigit(String char) => char.isNotEmpty && '0123456789'.contains(char);
-  bool _isAlpha(String char) => char.isNotEmpty && RegExp(r'[a-zA-Z]').hasMatch(char);
+  bool _isAlpha(String char) =>
+      char.isNotEmpty && RegExp(r'[a-zA-Z]').hasMatch(char);
   bool _isAlphaNumeric(String char) => _isAlpha(char) || _isDigit(char);
 }

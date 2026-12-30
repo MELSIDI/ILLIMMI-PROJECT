@@ -2,7 +2,7 @@
 import 'dart:math' as math;
 import 'draw_parser_interface.dart';
 import '../../models/hyper_element.dart';
-import '../../models/draw_elements/arc_element.dart'; 
+import '../../models/draw_elements/arc_element.dart';
 import '../tokenizer/token_types.dart';
 import '../parsing_utils.dart';
 import 'package:flutter/material.dart';
@@ -25,12 +25,12 @@ class ArcDrawParser implements DrawParser {
     double endAngle = 0;
     bool hasArrowAtEnd = false;
     bool? arrowCounterClockwise;
-    
+
     int currentIndex = startIndex + 2;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -58,7 +58,8 @@ class ArcDrawParser implements DrawParser {
         startAngle = _parseAngleValue(angleStr);
         currentIndex += 2; // Skip 'from' + angle
         // Skip 'deg' si c'est un token séparé
-        if (currentIndex < tokens.length && tokens[currentIndex].value == 'deg') {
+        if (currentIndex < tokens.length &&
+            tokens[currentIndex].value == 'deg') {
           currentIndex++;
         }
       } else if (token.value == 'to') {
@@ -67,13 +68,14 @@ class ArcDrawParser implements DrawParser {
         endAngle = _parseAngleValue(angleStr);
         currentIndex += 2; // Skip 'to' + angle
         // Skip 'deg' si c'est un token séparé
-        if (currentIndex < tokens.length && tokens[currentIndex].value == 'deg') {
+        if (currentIndex < tokens.length &&
+            tokens[currentIndex].value == 'deg') {
           currentIndex++;
         }
       } else if (token.value == 'with') {
         hasArrowAtEnd = true;
         currentIndex++;
-        
+
         // Check for + or - for arrow direction
         if (currentIndex < tokens.length) {
           if (tokens[currentIndex].value == '+') {
@@ -84,11 +86,12 @@ class ArcDrawParser implements DrawParser {
             currentIndex++;
           }
         }
-        
+
         // Skip 'arrow', 'at', 'end'
-        while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
-          if (tokens[currentIndex].value == 'arrow' || 
-              tokens[currentIndex].value == 'at' || 
+        while (currentIndex < tokens.length &&
+            tokens[currentIndex].value != ';') {
+          if (tokens[currentIndex].value == 'arrow' ||
+              tokens[currentIndex].value == 'at' ||
               tokens[currentIndex].value == 'end') {
             currentIndex++;
           } else if (_isNextCommand(tokens, currentIndex)) {
@@ -101,11 +104,11 @@ class ArcDrawParser implements DrawParser {
         currentIndex++;
       }
     }
-    
+
     // Convertir en radians
     double sweepAngle = (endAngle - startAngle) * math.pi / 180;
     startAngle = startAngle * math.pi / 180;
-    
+
     return ArcElement(
       id: id,
       startTime: startTime,
@@ -133,13 +136,13 @@ class ArcDrawParser implements DrawParser {
   bool _isNextCommand(List<Token> tokens, int index) {
     if (index >= tokens.length) return false;
     return tokens[index].value == 'start' ||
-           tokens[index].value == 'for' ||
-           tokens[index].value == 'color' ||
-           tokens[index].value == 'fillcolor' ||
-           tokens[index].value == 'width' ||
-           tokens[index].value == 'radius' ||
-           tokens[index].value == 'at' ||
-           tokens[index].value == 'from' ||
-           tokens[index].value == 'to';
+        tokens[index].value == 'for' ||
+        tokens[index].value == 'color' ||
+        tokens[index].value == 'fillcolor' ||
+        tokens[index].value == 'width' ||
+        tokens[index].value == 'radius' ||
+        tokens[index].value == 'at' ||
+        tokens[index].value == 'from' ||
+        tokens[index].value == 'to';
   }
 }

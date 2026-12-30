@@ -156,7 +156,8 @@ class FamilyForest {
     List<HyperElement> dynamicResults,
     List<HyperElement> staticResults,
   ) {
-    _queryRecursive(root, time, dynamicResults, staticResults);
+    final seenIds = <int>{};
+    _queryRecursive(root, time, dynamicResults, staticResults, seenIds);
   }
 
   void _queryRecursive(
@@ -164,6 +165,7 @@ class FamilyForest {
     double time,
     List<HyperElement> dynamicResults,
     List<HyperElement> staticResults,
+    Set<int> seenIds,
   ) {
     // Si le temps demandé est hors de ce segment, on arrête de chercher ici
     if (time < node.start || time > node.end) return;
@@ -172,6 +174,7 @@ class FamilyForest {
     for (var e in node.elements) {
       // On vérifie s'il est vivant à cet instant (important pour les Erase)
       if (time >= e.startTime && time <= e.endTime) {
+        if (!seenIds.add(e.id)) continue;
         // Logique d'animation (dynamic) vs affichage simple (static)
         if (time <= e.startTime + e.duration) {
           dynamicResults.add(e);
@@ -183,8 +186,20 @@ class FamilyForest {
 
     // On continue la recherche dans les enfants
     if (node.hasChildren) {
-      _queryRecursive(node.left!, time, dynamicResults, staticResults);
-      _queryRecursive(node.right!, time, dynamicResults, staticResults);
+      _queryRecursive(
+        node.left!,
+        time,
+        dynamicResults,
+        staticResults,
+        seenIds,
+      );
+      _queryRecursive(
+        node.right!,
+        time,
+        dynamicResults,
+        staticResults,
+        seenIds,
+      );
     }
   }
 }

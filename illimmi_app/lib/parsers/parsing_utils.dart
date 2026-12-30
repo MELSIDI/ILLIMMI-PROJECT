@@ -5,7 +5,8 @@ import 'tokenizer/token_types.dart';
 class ParsingUtils {
   static int parseId(List<Token> tokens, int startIndex) {
     if (startIndex + 1 < tokens.length &&
-        (tokens[startIndex].value == 'id' || tokens[startIndex].value == 'idgap') &&
+        (tokens[startIndex].value == 'id' ||
+            tokens[startIndex].value == 'idgap') &&
         tokens[startIndex + 1].type == TokenType.NUMBER) {
       return int.parse(tokens[startIndex + 1].value);
     }
@@ -18,7 +19,9 @@ class ParsingUtils {
         tokens[startIndex + 2].value == 's') {
       return double.parse(tokens[startIndex + 1].value);
     }
-    throw Exception('Temps attendu à la position ${tokens[startIndex].position}');
+    throw Exception(
+      'Temps attendu à la position ${tokens[startIndex].position}',
+    );
   }
 
   static String parseAudioPath(List<Token> tokens, int startIndex) {
@@ -27,7 +30,9 @@ class ParsingUtils {
         tokens[startIndex + 1].type == TokenType.STRING) {
       return tokens[startIndex + 1].value;
     }
-    throw Exception('Chemin audio attendu à la position ${tokens[startIndex].position}');
+    throw Exception(
+      'Chemin audio attendu à la position ${tokens[startIndex].position}',
+    );
   }
 
   static String parseColor(List<Token> tokens, int startIndex) {
@@ -41,10 +46,11 @@ class ParsingUtils {
         tokens[startIndex + 7].value == ',' &&
         tokens[startIndex + 8].type == TokenType.NUMBER &&
         tokens[startIndex + 9].value == ')') {
-      
       return '${tokens[startIndex + 2].value},${tokens[startIndex + 4].value},${tokens[startIndex + 6].value},${tokens[startIndex + 8].value}';
     }
-    throw Exception('Couleur attendue à la position ${tokens[startIndex].position}');
+    throw Exception(
+      'Couleur attendue à la position ${tokens[startIndex].position}',
+    );
   }
 
   static Color? parseColorString(String? colorStr) {
@@ -68,24 +74,27 @@ class ParsingUtils {
         tokens[startIndex + 2].value == ',' &&
         tokens[startIndex + 3].type == TokenType.NUMBER &&
         tokens[startIndex + 4].value == ')') {
-      
       return Offset(
         double.parse(tokens[startIndex + 1].value),
         double.parse(tokens[startIndex + 3].value),
       );
     }
-    throw Exception('Point attendu à la position ${tokens[startIndex].position}');
+    throw Exception(
+      'Point attendu à la position ${tokens[startIndex].position}',
+    );
   }
 
   static List<Offset> parsePointList(List<Token> tokens, int startIndex) {
     List<Offset> points = [];
     int currentIndex = startIndex;
-    
+
     if (currentIndex >= tokens.length || tokens[currentIndex].value != '[') {
-      throw Exception('Liste de points attendue à la position ${tokens[startIndex].position}');
+      throw Exception(
+        'Liste de points attendue à la position ${tokens[startIndex].position}',
+      );
     }
     currentIndex++;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ']') {
       if (tokens[currentIndex].value == '(') {
         points.add(parsePoint(tokens, currentIndex));
@@ -96,7 +105,7 @@ class ParsingUtils {
         currentIndex++;
       }
     }
-    
+
     return points;
   }
 
@@ -107,12 +116,13 @@ class ParsingUtils {
         tokens[startIndex + 2].value == ',' &&
         tokens[startIndex + 3].type == TokenType.NUMBER &&
         tokens[startIndex + 4].value == ']') {
-      
       return [
         double.parse(tokens[startIndex + 1].value),
         double.parse(tokens[startIndex + 3].value),
       ];
     }
-    throw Exception('Plage attendue à la position ${tokens[startIndex].position}');
+    throw Exception(
+      'Plage attendue à la position ${tokens[startIndex].position}',
+    );
   }
 }

@@ -55,7 +55,9 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
       _error = null;
     });
     try {
-      final courses = await widget.corpusService.getCorpusCourses(forceRefresh: force);
+      final courses = await widget.corpusService.getCorpusCourses(
+        forceRefresh: force,
+      );
       if (mounted) {
         setState(() {
           _allCourses = courses;
@@ -143,7 +145,11 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
               width: 1.2,
             ),
           ),
-          child: const Icon(Icons.science_rounded, color: AppTheme.chalkCyan, size: 24),
+          child: const Icon(
+            Icons.science_rounded,
+            color: AppTheme.chalkCyan,
+            size: 24,
+          ),
         ),
         const SizedBox(width: 14),
         Expanded(
@@ -165,7 +171,10 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
                     ),
                   ),
                   Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 8,
+                      vertical: 3,
+                    ),
                     decoration: BoxDecoration(
                       color: AppTheme.chalkGreen.withValues(alpha: 0.2),
                       borderRadius: BorderRadius.circular(12),
@@ -189,10 +198,7 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
               const SizedBox(height: 2),
               const Text(
                 'Parcours, inspection et lecture synchrone des cours certifiés du Lycée',
-                style: TextStyle(
-                  color: AppTheme.chalkDustMuted,
-                  fontSize: 12,
-                ),
+                style: TextStyle(color: AppTheme.chalkDustMuted, fontSize: 12),
               ),
             ],
           ),
@@ -213,9 +219,15 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
 
   Widget _buildStatsBanner(BuildContext context) {
     final count = _allCourses.length;
-    final totalSeconds = _allCourses.fold<double>(0.0, (acc, c) => acc + c.durationSeconds);
+    final totalSeconds = _allCourses.fold<double>(
+      0.0,
+      (acc, c) => acc + c.durationSeconds,
+    );
     final totalWords = _allCourses.fold<int>(0, (acc, c) => acc + c.wordCount);
-    final totalScenes = _allCourses.fold<int>(0, (acc, c) => acc + c.renderedScenes);
+    final totalScenes = _allCourses.fold<int>(
+      0,
+      (acc, c) => acc + c.renderedScenes,
+    );
 
     final mins = (totalSeconds / 60).round();
 
@@ -316,18 +328,33 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
       controller: _searchController,
       style: const TextStyle(color: AppTheme.chalkWhite, fontSize: 13),
       decoration: InputDecoration(
-        hintText: 'Rechercher par ID (ex: MATH_001), titre, domaine ou mot-clé...',
-        hintStyle: const TextStyle(color: AppTheme.chalkDustMuted, fontSize: 13),
-        prefixIcon: const Icon(Icons.search_rounded, color: AppTheme.chalkDust, size: 20),
+        hintText:
+            'Rechercher par ID (ex: MATH_001), titre, domaine ou mot-clé...',
+        hintStyle: const TextStyle(
+          color: AppTheme.chalkDustMuted,
+          fontSize: 13,
+        ),
+        prefixIcon: const Icon(
+          Icons.search_rounded,
+          color: AppTheme.chalkDust,
+          size: 20,
+        ),
         suffixIcon: _searchController.text.isNotEmpty
             ? IconButton(
-                icon: const Icon(Icons.clear_rounded, color: AppTheme.chalkDust, size: 18),
+                icon: const Icon(
+                  Icons.clear_rounded,
+                  color: AppTheme.chalkDust,
+                  size: 18,
+                ),
                 onPressed: () => _searchController.clear(),
               )
             : null,
         filled: true,
         fillColor: Colors.black.withValues(alpha: 0.2),
-        contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+        contentPadding: const EdgeInsets.symmetric(
+          horizontal: 16,
+          vertical: 10,
+        ),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(16),
           borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.25)),
@@ -365,7 +392,11 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Icon(Icons.folder_open_rounded, size: 48, color: Colors.white.withValues(alpha: 0.3)),
+            Icon(
+              Icons.folder_open_rounded,
+              size: 48,
+              color: Colors.white.withValues(alpha: 0.3),
+            ),
             const SizedBox(height: 12),
             const Text(
               'Aucun cours trouvé dans le corpus.',
@@ -404,7 +435,10 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
           Row(
             children: [
               Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 4,
+                ),
                 decoration: BoxDecoration(
                   color: AppTheme.chalkCyan.withValues(alpha: 0.2),
                   borderRadius: BorderRadius.circular(10),
@@ -452,7 +486,11 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    const Icon(Icons.star_rounded, color: AppTheme.chalkYellow, size: 14),
+                    const Icon(
+                      Icons.star_rounded,
+                      color: AppTheme.chalkYellow,
+                      size: 14,
+                    ),
                     const SizedBox(width: 4),
                     Text(
                       'Score: ${course.worldModelScore.toStringAsFixed(1)} / 10',
@@ -488,11 +526,27 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
                 runSpacing: 6,
                 crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
-                  _buildBadge(Icons.timer_outlined, course.formattedDuration, AppTheme.chalkCyan),
-                  _buildBadge(Icons.notes_rounded, '${course.wordCount} mots', AppTheme.chalkDust),
-                  _buildBadge(Icons.dashboard_rounded, '${course.renderedScenes} scènes', AppTheme.chalkGreen),
+                  _buildBadge(
+                    Icons.timer_outlined,
+                    course.formattedDuration,
+                    AppTheme.chalkCyan,
+                  ),
+                  _buildBadge(
+                    Icons.notes_rounded,
+                    '${course.wordCount} mots',
+                    AppTheme.chalkDust,
+                  ),
+                  _buildBadge(
+                    Icons.dashboard_rounded,
+                    '${course.renderedScenes} scènes',
+                    AppTheme.chalkGreen,
+                  ),
                   if (course.hasAudio)
-                    _buildBadge(Icons.volume_up_rounded, 'Audio PCM', AppTheme.chalkPurple),
+                    _buildBadge(
+                      Icons.volume_up_rounded,
+                      'Audio PCM',
+                      AppTheme.chalkPurple,
+                    ),
                 ],
               ),
               Row(
@@ -504,9 +558,16 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
                     label: const Text('Inspecter'),
                     style: OutlinedButton.styleFrom(
                       foregroundColor: AppTheme.chalkDust,
-                      side: BorderSide(color: Colors.white.withValues(alpha: 0.3)),
-                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-                      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                      side: BorderSide(
+                        color: Colors.white.withValues(alpha: 0.3),
+                      ),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 12,
+                        vertical: 8,
+                      ),
                     ),
                   ),
                   const SizedBox(width: 8),
@@ -520,8 +581,13 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
                     style: FilledButton.styleFrom(
                       backgroundColor: AppTheme.chalkGreen,
                       foregroundColor: AppTheme.chalkboardGreenDeep,
-                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 14,
+                        vertical: 8,
+                      ),
                     ),
                   ),
                 ],
@@ -560,7 +626,10 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
           Row(
             children: [
               IconButton(
-                icon: const Icon(Icons.arrow_back_rounded, color: AppTheme.chalkWhite),
+                icon: const Icon(
+                  Icons.arrow_back_rounded,
+                  color: AppTheme.chalkWhite,
+                ),
                 tooltip: 'Retour à la liste des cours',
                 onPressed: () => setState(() => _inspectingCourse = null),
               ),
@@ -621,8 +690,14 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
             child: TabBarView(
               children: [
                 _buildScenesGalleryTab(course),
-                _buildFileTextTab(course.metadataPath, 'metadata.json introuvable'),
-                _buildFileTextTab(course.narrationPath, 'narration.txt introuvable'),
+                _buildFileTextTab(
+                  course.metadataPath,
+                  'metadata.json introuvable',
+                ),
+                _buildFileTextTab(
+                  course.narrationPath,
+                  'narration.txt introuvable',
+                ),
                 _buildFileTextTab(course.hcPath, 'course.hc introuvable'),
               ],
             ),
@@ -680,7 +755,10 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
                 left: 0,
                 right: 0,
                 child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 4,
+                  ),
                   color: Colors.black.withValues(alpha: 0.7),
                   child: Text(
                     fileName,
@@ -702,7 +780,10 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
   Widget _buildFileTextTab(String? filePath, String missingMsg) {
     if (filePath == null || !File(filePath).existsSync()) {
       return Center(
-        child: Text(missingMsg, style: const TextStyle(color: AppTheme.chalkDustMuted)),
+        child: Text(
+          missingMsg,
+          style: const TextStyle(color: AppTheme.chalkDustMuted),
+        ),
       );
     }
 
@@ -710,7 +791,9 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
       future: File(filePath).readAsString(),
       builder: (context, snapshot) {
         if (!snapshot.hasData) {
-          return const Center(child: CircularProgressIndicator(color: AppTheme.chalkCyan));
+          return const Center(
+            child: CircularProgressIndicator(color: AppTheme.chalkCyan),
+          );
         }
         return Container(
           padding: const EdgeInsets.all(12),
@@ -736,4 +819,3 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
     );
   }
 }
-

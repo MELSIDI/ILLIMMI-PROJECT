@@ -6,11 +6,11 @@ abstract class DrawElement extends HyperElement {
   final Color? color;
   final double width;
   DrawElement({
-    required super.id, 
+    required super.id,
     required super.startTime,
     super.duration,
     super.endTime,
-    this.color, 
+    this.color,
     this.width = 2.5,
   });
 }

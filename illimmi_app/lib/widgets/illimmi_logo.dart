@@ -34,10 +34,7 @@ class IllimmiChalkLogo extends StatelessWidget {
     );
 
     if (borderRadius != null) {
-      imageWidget = ClipRRect(
-        borderRadius: borderRadius!,
-        child: imageWidget,
-      );
+      imageWidget = ClipRRect(borderRadius: borderRadius!, child: imageWidget);
     }
 
     return imageWidget;
@@ -49,11 +46,7 @@ class IllimmiChalkIcon extends StatelessWidget {
   final double size;
   final Color? tint;
 
-  const IllimmiChalkIcon({
-    super.key,
-    this.size = 20,
-    this.tint,
-  });
+  const IllimmiChalkIcon({super.key, this.size = 20, this.tint});
 
   @override
   Widget build(BuildContext context) {
@@ -102,7 +95,10 @@ class _ChalkStickVectorPainter extends CustomPainter {
         canvas.rotate(angle);
         canvas.translate(-center.dx, -center.dy);
       }
-      final rrect = RRect.fromRectAndRadius(rect, Radius.circular(stickThick * 0.3));
+      final rrect = RRect.fromRectAndRadius(
+        rect,
+        Radius.circular(stickThick * 0.3),
+      );
       // Ombre
       canvas.drawRRect(rrect.shift(const Offset(1, 1.5)), shadowPaint);
       // Corps
@@ -124,7 +120,9 @@ class _ChalkStickVectorPainter extends CustomPainter {
     final mX = w * 0.68;
     final mWidth = w * 0.26;
     drawChalkStick(Rect.fromLTWH(mX, h * 0.08, stickThick, h * 0.82));
-    drawChalkStick(Rect.fromLTWH(mX + mWidth - stickThick, h * 0.08, stickThick, h * 0.82));
+    drawChalkStick(
+      Rect.fromLTWH(mX + mWidth - stickThick, h * 0.08, stickThick, h * 0.82),
+    );
 
     // Oblique gauche M
     final diag1Center = Offset(mX + mWidth * 0.28, h * 0.38);

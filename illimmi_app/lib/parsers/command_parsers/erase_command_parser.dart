@@ -1,6 +1,6 @@
 // command_parsers/erase_command_parser.dart
 import 'command_parser_interface.dart';
-import '../../models/basic_elements/erase_element.dart'; 
+import '../../models/basic_elements/erase_element.dart';
 import '../../models/hyper_element.dart';
 //import '../tokenizer/tokenizer.dart';
 import '../tokenizer/token_types.dart';
@@ -16,12 +16,12 @@ class EraseCommandParser implements CommandParser {
     double startTime = 0;
     double duration = 0;
     List<int> idsToErase = [];
-    
+
     int currentIndex = startIndex + 2;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -35,7 +35,7 @@ class EraseCommandParser implements CommandParser {
         currentIndex++;
       }
     }
-    
+
     return EraseElement(
       id: id,
       startTime: startTime,
@@ -47,12 +47,12 @@ class EraseCommandParser implements CommandParser {
   List<int> _parseIdList(List<Token> tokens, int startIndex) {
     List<int> ids = [];
     int currentIndex = startIndex;
-    
+
     if (tokens[currentIndex].value != '[') {
       throw Exception('Liste d\'IDs attendue');
     }
     currentIndex++;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ']') {
       if (tokens[currentIndex].type == TokenType.NUMBER) {
         ids.add(int.parse(tokens[currentIndex].value));
@@ -63,7 +63,7 @@ class EraseCommandParser implements CommandParser {
         currentIndex++;
       }
     }
-    
+
     return ids;
   }
 }

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../services/corpus_service.dart';
 import '../state/session_controller.dart';
 import '../theme/app_theme.dart';
 import '../widgets/chalkboard_frame.dart';
@@ -24,6 +25,7 @@ class _AppShellState extends State<AppShell> {
   final _contentKey = GlobalKey<MainContentAreaState>();
   final _sidebarKey = GlobalKey<SidebarState>();
   final _courseActive = ValueNotifier<bool>(false);
+  final _corpusService = CorpusService();
 
   @override
   void dispose() {
@@ -56,15 +58,19 @@ class _AppShellState extends State<AppShell> {
                 key: _contentKey,
                 sessionController: widget.sessionController,
                 courseActive: _courseActive,
+                corpusService: _corpusService,
               ),
               Positioned.fill(
                 child: Sidebar(
                   key: _sidebarKey,
                   sessionController: widget.sessionController,
                   onNewCourse: () => _contentKey.currentState?.newCourse(),
-                  onSelectHistory: (entry) => _contentKey.currentState?.loadFromHistory(entry),
-                  onSelectCorpusCourse: (course) => _contentKey.currentState?.loadCorpusCourse(course),
+                  onSelectHistory: (entry) =>
+                      _contentKey.currentState?.loadFromHistory(entry),
+                  onSelectCorpusCourse: (course) =>
+                      _contentKey.currentState?.loadCorpusCourse(course),
                   courseActive: _courseActive,
+                  corpusService: _corpusService,
                 ),
               ),
             ],
@@ -74,4 +80,3 @@ class _AppShellState extends State<AppShell> {
     );
   }
 }
-

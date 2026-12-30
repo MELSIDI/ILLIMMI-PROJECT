@@ -28,7 +28,8 @@ class HistoryEntry {
     id: json['id'] as String,
     prompt: json['prompt'] as String,
     subject: json['subject'] as String?,
-    createdAt: DateTime.tryParse(json['createdAt'] as String? ?? '') ?? DateTime.now(),
+    createdAt:
+        DateTime.tryParse(json['createdAt'] as String? ?? '') ?? DateTime.now(),
     result: GenerationResult(
       script: json['script'] as String,
       audioUrl: json['audioUrl'] as String,
@@ -49,12 +50,15 @@ class HistoryClient {
         ? Uri.parse('$baseUrl/history')
         : Uri.parse('$baseUrl/history?guest=true');
 
-    final response = await http.get(
-      uri,
-      headers: {
-        if (token != null && token.isNotEmpty) 'Authorization': 'Bearer $token',
-      },
-    ).timeout(const Duration(seconds: 8));
+    final response = await http
+        .get(
+          uri,
+          headers: {
+            if (token != null && token.isNotEmpty)
+              'Authorization': 'Bearer $token',
+          },
+        )
+        .timeout(const Duration(seconds: 8));
 
     if (response.statusCode != 200) {
       throw Exception(
@@ -63,18 +67,25 @@ class HistoryClient {
     }
 
     final list = jsonDecode(response.body) as List;
-    return list.map((e) => HistoryEntry.fromJson(e as Map<String, dynamic>)).toList();
+    return list
+        .map((e) => HistoryEntry.fromJson(e as Map<String, dynamic>))
+        .toList();
   }
 
   Future<void> deleteHistory(String id, [String? token]) async {
-    final response = await http.delete(
-      Uri.parse('$baseUrl/history/$id'),
-      headers: {
-        if (token != null && token.isNotEmpty) 'Authorization': 'Bearer $token',
-      },
-    ).timeout(const Duration(seconds: 8));
+    final response = await http
+        .delete(
+          Uri.parse('$baseUrl/history/$id'),
+          headers: {
+            if (token != null && token.isNotEmpty)
+              'Authorization': 'Bearer $token',
+          },
+        )
+        .timeout(const Duration(seconds: 8));
     if (response.statusCode != 200) {
-      throw Exception('Échec de suppression (${response.statusCode}): ${response.body}');
+      throw Exception(
+        'Échec de suppression (${response.statusCode}): ${response.body}',
+      );
     }
   }
 }

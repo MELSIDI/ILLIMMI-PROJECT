@@ -22,6 +22,7 @@ class Sidebar extends StatefulWidget {
   final void Function(HistoryEntry entry) onSelectHistory;
   final ValueListenable<bool> courseActive;
   final void Function(CorpusCourse course)? onSelectCorpusCourse;
+  final CorpusService? corpusService;
 
   const Sidebar({
     super.key,
@@ -30,6 +31,7 @@ class Sidebar extends StatefulWidget {
     required this.onSelectHistory,
     required this.courseActive,
     this.onSelectCorpusCourse,
+    this.corpusService,
   });
 
   @override
@@ -40,7 +42,8 @@ class SidebarState extends State<Sidebar> {
   static const _duration = Duration(milliseconds: 250);
 
   bool _menuOpen = false;
-  final CorpusService _corpusService = CorpusService();
+  late final CorpusService _corpusService =
+      widget.corpusService ?? CorpusService();
 
   bool get isMenuOpen => _menuOpen;
 
@@ -76,9 +79,7 @@ class SidebarState extends State<Sidebar> {
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
               onTap: _closeMenu,
-              child: ColoredBox(
-                color: Colors.black.withValues(alpha: 0.25),
-              ),
+              child: ColoredBox(color: Colors.black.withValues(alpha: 0.25)),
             ),
           ),
         Positioned(
@@ -112,7 +113,9 @@ class SidebarState extends State<Sidebar> {
                               key: const ValueKey('sidebar-drawer'),
                               child: _buildMenuCard(context),
                             )
-                          : const SizedBox.shrink(key: ValueKey('sidebar-empty')),
+                          : const SizedBox.shrink(
+                              key: ValueKey('sidebar-empty'),
+                            ),
                     ),
                   ),
                 ],
@@ -151,6 +154,7 @@ class SidebarState extends State<Sidebar> {
 
   /// Bouton [← Retour] style ardoise/craie pour quitter le cours sans superposition
   Widget _buildBackButton(BuildContext context) {
+    final isMobile = MediaQuery.sizeOf(context).width < 600;
     return Tooltip(
       message: 'Quitter le cours et retourner à l\'accueil',
       child: Material(
@@ -163,7 +167,10 @@ class SidebarState extends State<Sidebar> {
             widget.onNewCourse();
           },
           child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+            padding: EdgeInsets.symmetric(
+              horizontal: isMobile ? 10 : 14,
+              vertical: 8,
+            ),
             decoration: BoxDecoration(
               color: Colors.black.withValues(alpha: 0.35),
               borderRadius: BorderRadius.circular(24),
@@ -179,24 +186,26 @@ class SidebarState extends State<Sidebar> {
                 ),
               ],
             ),
-            child: const Row(
+            child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(
+                const Icon(
                   Icons.arrow_back_rounded,
                   color: AppTheme.chalkWhite,
                   size: 18,
                 ),
-                SizedBox(width: 6),
-                Text(
-                  'Retour',
-                  style: TextStyle(
-                    color: AppTheme.chalkWhite,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 14,
-                    letterSpacing: 0.3,
+                if (!isMobile) ...[
+                  const SizedBox(width: 6),
+                  const Text(
+                    'Retour',
+                    style: TextStyle(
+                      color: AppTheme.chalkWhite,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 14,
+                      letterSpacing: 0.3,
+                    ),
                   ),
-                ),
+                ],
               ],
             ),
           ),
@@ -207,6 +216,7 @@ class SidebarState extends State<Sidebar> {
 
   /// Bouton Logo "ILLIMMI" style pilule ardoise avec icône de craie et menu déroulant
   Widget _buildLogoButton(BuildContext context) {
+    final isMobile = MediaQuery.sizeOf(context).width < 600;
     return Tooltip(
       message: 'Historique des cours et menu',
       child: Material(
@@ -216,7 +226,10 @@ class SidebarState extends State<Sidebar> {
           borderRadius: BorderRadius.circular(24),
           onTap: _toggleMenu,
           child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+            padding: EdgeInsets.symmetric(
+              horizontal: isMobile ? 10 : 14,
+              vertical: 8,
+            ),
             decoration: BoxDecoration(
               color: Colors.black.withValues(alpha: 0.35),
               borderRadius: BorderRadius.circular(24),
@@ -236,17 +249,19 @@ class SidebarState extends State<Sidebar> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 IllimmiChalkIcon(size: 18),
-                const SizedBox(width: 10),
-                const Text(
-                  'ILLIMMI',
-                  style: TextStyle(
-                    color: AppTheme.chalkWhite,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 15,
-                    letterSpacing: 0.5,
+                if (!isMobile) ...[
+                  const SizedBox(width: 10),
+                  const Text(
+                    'ILLIMMI',
+                    style: TextStyle(
+                      color: AppTheme.chalkWhite,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 15,
+                      letterSpacing: 0.5,
+                    ),
                   ),
-                ),
-                const SizedBox(width: 8),
+                ],
+                SizedBox(width: isMobile ? 6 : 8),
                 AnimatedRotation(
                   duration: _duration,
                   turns: _menuOpen ? 0.5 : 0,
@@ -315,7 +330,10 @@ class SidebarState extends State<Sidebar> {
                   widget.onNewCourse();
                 },
                 child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 10,
+                  ),
                   decoration: BoxDecoration(
                     color: Colors.white.withValues(alpha: 0.08),
                     borderRadius: BorderRadius.circular(24),
@@ -354,7 +372,10 @@ class SidebarState extends State<Sidebar> {
                   borderRadius: BorderRadius.circular(24),
                   onTap: () => _openCorpusExplorer(context),
                   child: Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 10,
+                    ),
                     decoration: BoxDecoration(
                       color: AppTheme.chalkCyan.withValues(alpha: 0.12),
                       borderRadius: BorderRadius.circular(24),
@@ -478,8 +499,13 @@ class SidebarState extends State<Sidebar> {
     );
   }
 
-  Future<void> _confirmDeleteHistory(BuildContext context, HistoryEntry entry) async {
-    final title = (entry.subject?.isNotEmpty ?? false) ? entry.subject! : entry.prompt;
+  Future<void> _confirmDeleteHistory(
+    BuildContext context,
+    HistoryEntry entry,
+  ) async {
+    final title = (entry.subject?.isNotEmpty ?? false)
+        ? entry.subject!
+        : entry.prompt;
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
@@ -563,7 +589,10 @@ class SidebarState extends State<Sidebar> {
                   if (widget.sessionController.isDev) ...[
                     const SizedBox(width: 4),
                     Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 5,
+                        vertical: 1,
+                      ),
                       decoration: BoxDecoration(
                         color: AppTheme.chalkGreen.withValues(alpha: 0.2),
                         borderRadius: BorderRadius.circular(6),
@@ -585,7 +614,11 @@ class SidebarState extends State<Sidebar> {
                 ],
               ),
               trailing: IconButton(
-                icon: const Icon(Icons.logout_rounded, size: 18, color: AppTheme.chalkDust),
+                icon: const Icon(
+                  Icons.logout_rounded,
+                  size: 18,
+                  color: AppTheme.chalkDust,
+                ),
                 tooltip: 'Se déconnecter',
                 onPressed: widget.sessionController.logout,
               ),
@@ -603,7 +636,11 @@ class SidebarState extends State<Sidebar> {
               color: AppTheme.chalkBlue.withValues(alpha: 0.15),
               shape: BoxShape.circle,
             ),
-            child: const Icon(Icons.login_rounded, color: AppTheme.chalkBlue, size: 18),
+            child: const Icon(
+              Icons.login_rounded,
+              color: AppTheme.chalkBlue,
+              size: 18,
+            ),
           ),
           title: const Text(
             'Se connecter',
@@ -627,4 +664,3 @@ class SidebarState extends State<Sidebar> {
     );
   }
 }
-

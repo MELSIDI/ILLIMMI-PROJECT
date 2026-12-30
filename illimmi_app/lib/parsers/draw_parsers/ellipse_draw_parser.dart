@@ -2,11 +2,10 @@
 //import 'dart:math' as math;
 import 'draw_parser_interface.dart';
 import '../../models/hyper_element.dart';
-import '../../models/draw_elements/ellipse_element.dart'; 
+import '../../models/draw_elements/ellipse_element.dart';
 import '../tokenizer/token_types.dart';
 import '../parsing_utils.dart';
 import 'package:flutter/material.dart';
-
 
 class EllipseDrawParser implements DrawParser {
   @override
@@ -26,12 +25,12 @@ class EllipseDrawParser implements DrawParser {
     Offset center = const Offset(0, 0);
     double? arrowAngle;
     bool? arrowCounterClockwise;
-    
+
     int currentIndex = startIndex + 2;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -61,7 +60,7 @@ class EllipseDrawParser implements DrawParser {
         currentIndex += 4;
       } else if (token.value == 'with') {
         currentIndex++; // skip 'with'
-        
+
         // Check for + or - for arrow direction
         if (currentIndex < tokens.length) {
           if (tokens[currentIndex].value == '+') {
@@ -72,19 +71,22 @@ class EllipseDrawParser implements DrawParser {
             currentIndex++;
           }
         }
-        
+
         // Skip 'arrow', 'on', puis parse l'angle
-        while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
-          if (tokens[currentIndex].value == 'arrow' || tokens[currentIndex].value == 'on') {
+        while (currentIndex < tokens.length &&
+            tokens[currentIndex].value != ';') {
+          if (tokens[currentIndex].value == 'arrow' ||
+              tokens[currentIndex].value == 'on') {
             currentIndex++;
-          } else if (tokens[currentIndex].type == TokenType.NUMBER || 
-                     tokens[currentIndex].type == TokenType.IDENTIFIER) {
+          } else if (tokens[currentIndex].type == TokenType.NUMBER ||
+              tokens[currentIndex].type == TokenType.IDENTIFIER) {
             // Peut être "120" ou "120deg"
             String angleStr = tokens[currentIndex].value;
             arrowAngle = _parseAngleValue(angleStr);
             currentIndex++;
             // Skip 'deg' si c'est un token séparé
-            if (currentIndex < tokens.length && tokens[currentIndex].value == 'deg') {
+            if (currentIndex < tokens.length &&
+                tokens[currentIndex].value == 'deg') {
               currentIndex++;
             }
             break;
@@ -98,7 +100,7 @@ class EllipseDrawParser implements DrawParser {
         currentIndex++;
       }
     }
-    
+
     return EllipseElement(
       id: id,
       startTime: startTime,
@@ -126,13 +128,13 @@ class EllipseDrawParser implements DrawParser {
   bool _isNextCommand(List<Token> tokens, int index) {
     if (index >= tokens.length) return false;
     return tokens[index].value == 'start' ||
-           tokens[index].value == 'for' ||
-           tokens[index].value == 'color' ||
-           tokens[index].value == 'fillcolor' ||
-           tokens[index].value == 'width' ||
-           tokens[index].value == 'radiusX' ||
-           tokens[index].value == 'radiusY' ||
-           tokens[index].value == 'rotation' ||
-           tokens[index].value == 'at';
+        tokens[index].value == 'for' ||
+        tokens[index].value == 'color' ||
+        tokens[index].value == 'fillcolor' ||
+        tokens[index].value == 'width' ||
+        tokens[index].value == 'radiusX' ||
+        tokens[index].value == 'radiusY' ||
+        tokens[index].value == 'rotation' ||
+        tokens[index].value == 'at';
   }
 }

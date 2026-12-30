@@ -93,7 +93,10 @@ class GenerationProgressView extends StatelessWidget {
                 duration: const Duration(milliseconds: 300),
                 child: Container(
                   key: ValueKey(statusText),
-                  padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 18,
+                    vertical: 8,
+                  ),
                   decoration: BoxDecoration(
                     color: Colors.black.withValues(alpha: 0.4),
                     borderRadius: BorderRadius.circular(24),
@@ -149,7 +152,9 @@ class GenerationProgressView extends StatelessWidget {
                 child: LinearProgressIndicator(
                   value: progress > 0 ? progress : null,
                   backgroundColor: Colors.white.withValues(alpha: 0.12),
-                  valueColor: const AlwaysStoppedAnimation<Color>(AppTheme.chalkCyan),
+                  valueColor: const AlwaysStoppedAnimation<Color>(
+                    AppTheme.chalkCyan,
+                  ),
                 ),
               ),
             ),

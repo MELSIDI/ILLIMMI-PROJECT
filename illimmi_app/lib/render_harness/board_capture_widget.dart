@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../board_painter/board_layout_metrics.dart';
 import '../board_painter/board_painter.dart';
 import '../board_writter/latex_widget.dart';
 import '../models/basic_elements/mouse_event_element.dart';
@@ -28,48 +29,40 @@ Widget buildCaptureWidget({
   Color? defaultDrawColor,
 }) {
   final effectiveTheme = theme;
-  final effectiveDrawColor = defaultDrawColor ?? effectiveTheme.defaultDrawColor;
+  final effectiveDrawColor =
+      defaultDrawColor ?? effectiveTheme.defaultDrawColor;
 
-  const aspectRatio = 16.0 / 9.0;
-  const referenceWidth = 100.0 * aspectRatio;
-  const referenceHeight = 100.0;
-
-  final scaleX = renderWidth / referenceWidth;
-  final scaleY = renderHeight / referenceHeight;
-  final uniformScale = scaleX < scaleY ? scaleX : scaleY;
-  final offsetX = (renderWidth - referenceWidth * uniformScale) / 2;
-  final offsetY = (renderHeight - referenceHeight * uniformScale) / 2;
-  final scaledFontSize = (uniformScale * 3.333).clamp(9.0, 72.0);
-  final cursorSize = (24.0 * (uniformScale / 7.2)).clamp(12.0, 48.0);
-  final cursorHalf = cursorSize / 2;
+  final metrics = BoardLayoutMetrics.fromDimensions(renderWidth, renderHeight);
 
   final textWidgets = elements.whereType<TextElement>().map((element) {
-    final x = element.position.dx * uniformScale + offsetX;
-    final y = element.position.dy * uniformScale + offsetY;
+    final pos = metrics.projectPoint(element.position);
     return Positioned(
-      left: x,
-      top: y,
+      left: pos.dx,
+      top: pos.dy,
       child: LatexWidget(
         content: element.content,
-        fontSize: scaledFontSize,
+        fontSize: metrics.scaledFontSize,
         color: effectiveDrawColor,
         progress: 1.0,
       ),
     );
   });
 
-  final mouseWidgets = elements.whereType<MouseEvent>().where((e) => e.points.isNotEmpty).map((
-    element,
-  ) {
-    final position = element.points.last;
-    final x = position.dx * uniformScale + offsetX;
-    final y = position.dy * uniformScale + offsetY;
-    return Positioned(
-      left: x - cursorHalf,
-      top: y - cursorHalf,
-      child: Icon(Icons.circle, color: Colors.redAccent, size: cursorSize),
-    );
-  });
+  final mouseWidgets = elements
+      .whereType<MouseEvent>()
+      .where((e) => e.points.isNotEmpty)
+      .map((element) {
+        final pos = metrics.projectPoint(element.points.last);
+        return Positioned(
+          left: pos.dx - metrics.cursorHalf,
+          top: pos.dy - metrics.cursorHalf,
+          child: Icon(
+            Icons.circle,
+            color: Colors.redAccent,
+            size: metrics.cursorSize,
+          ),
+        );
+      });
 
   return MaterialApp(
     debugShowCheckedModeBanner: false,

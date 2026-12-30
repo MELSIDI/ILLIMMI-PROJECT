@@ -17,17 +17,17 @@ class MouseCommandParser implements CommandParser {
     if (tokens[startIndex + 1].value != 'move') {
       throw Exception('Commande mouse non supportée');
     }
-    
+
     int id = ParsingUtils.parseId(tokens, startIndex + 2);
     double startTime = 0;
     double duration = 0;
     List<Offset> points = [];
-    
+
     int currentIndex = startIndex + 3;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -41,7 +41,7 @@ class MouseCommandParser implements CommandParser {
         currentIndex++;
       }
     }
-    
+
     return MouseEvent(
       id: id,
       startTime: startTime,

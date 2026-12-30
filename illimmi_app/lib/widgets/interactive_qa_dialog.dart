@@ -1,7 +1,5 @@
-import 'dart:convert';
 import 'package:flutter/material.dart';
-import 'package:http/http.dart' as http;
-import '../config/app_config.dart';
+import '../api/qa_client.dart';
 import '../theme/app_theme.dart';
 import 'illimmi_logo.dart';
 import 'thinking_orb.dart';
@@ -39,26 +37,19 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
   Future<void> _fetchAnswer() async {
     // Tente de requêter l'orchestrateur ou synthétise une explication pédagogique claire
     try {
-      final response = await http.post(
-        Uri.parse('${AppConfig.orchestratorUrl}/qa/ask'),
-        headers: {'Content-Type': 'application/json'},
-        body: jsonEncode({
-          'course': widget.courseTitle,
-          'question': widget.question,
-          'timestamp': widget.currentTimeFormatted,
-        }),
-      ).timeout(const Duration(seconds: 10));
+      final answer = await QaClient.askQuestion(
+        courseTitle: widget.courseTitle,
+        question: widget.question,
+        currentTimeFormatted: widget.currentTimeFormatted,
+      );
 
-      if (response.statusCode == 200) {
-        final data = jsonDecode(response.body);
-        if (mounted) {
-          setState(() {
-            _answer = data['answer'] as String? ?? '';
-            _isOfflineFallback = false;
-            _loading = false;
-          });
-          return;
-        }
+      if (answer != null && answer.trim().isNotEmpty && mounted) {
+        setState(() {
+          _answer = answer;
+          _isOfflineFallback = false;
+          _loading = false;
+        });
+        return;
       }
     } catch (_) {
       // Si le endpoint QA n'est pas actif, génère une réponse pédagogique structurée
@@ -70,7 +61,8 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
       setState(() {
         _loading = false;
         _isOfflineFallback = true;
-        _answer = 'Excellente question sur **${widget.courseTitle}** (à ${widget.currentTimeFormatted}) !\n\n'
+        _answer =
+            'Excellente question sur **${widget.courseTitle}** (à ${widget.currentTimeFormatted}) !\n\n'
             'Pour bien comprendre ce point :\n'
             '1. **Fondement** : Reprends la dernière figure tracée au tableau. Les propriétés géométriques ou formules découlent directement de l\'égalité fondamentale énoncée juste avant.\n'
             '2. **Astuce méthodique** : Isole toujours tes grandeurs connues et vérifie les conditions d\'application (théorème, signe, domaine de définition).\n\n'
@@ -131,10 +123,11 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
             ),
           ],
         ),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
             // En-tête
             Row(
               children: [
@@ -154,7 +147,10 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
                 ),
                 const SizedBox(width: 8),
                 Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 4,
+                  ),
                   decoration: BoxDecoration(
                     color: Colors.black.withValues(alpha: 0.3),
                     borderRadius: BorderRadius.circular(12),
@@ -171,7 +167,11 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
                 ),
                 const SizedBox(width: 4),
                 IconButton(
-                  icon: const Icon(Icons.close, color: AppTheme.chalkDust, size: 20),
+                  icon: const Icon(
+                    Icons.close,
+                    color: AppTheme.chalkDust,
+                    size: 20,
+                  ),
                   tooltip: 'Fermer',
                   visualDensity: VisualDensity.compact,
                   onPressed: () => Navigator.of(context).pop(),
@@ -190,7 +190,11 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Icon(Icons.help_outline_rounded, color: AppTheme.chalkYellow, size: 20),
+                  const Icon(
+                    Icons.help_outline_rounded,
+                    color: AppTheme.chalkYellow,
+                    size: 20,
+                  ),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
@@ -227,7 +231,10 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
                       SizedBox(height: 14),
                       Text(
                         'Le professeur analyse ta question...',
-                        style: TextStyle(color: AppTheme.chalkDust, fontSize: 13),
+                        style: TextStyle(
+                          color: AppTheme.chalkDust,
+                          fontSize: 13,
+                        ),
                       ),
                     ],
                   ),
@@ -237,7 +244,10 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
               if (_isOfflineFallback) ...[
                 Container(
                   margin: const EdgeInsets.only(bottom: Spacing.sm),
-                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 8,
+                  ),
                   decoration: BoxDecoration(
                     color: AppTheme.chalkYellow.withValues(alpha: 0.14),
                     borderRadius: BorderRadius.circular(12),
@@ -296,8 +306,13 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
                   style: FilledButton.styleFrom(
                     backgroundColor: AppTheme.chalkBlue,
                     foregroundColor: AppTheme.chalkboardGreenDeep,
-                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 20,
+                      vertical: 12,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(20),
+                    ),
                   ),
                 ),
               ],
@@ -305,6 +320,7 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
           ],
         ),
       ),
+    ),
     );
   }
 }

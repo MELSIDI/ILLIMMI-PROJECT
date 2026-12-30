@@ -26,11 +26,13 @@ const _orchestratorBaseUrl = AppConfig.orchestratorUrl;
 class MainContentArea extends StatefulWidget {
   final SessionController sessionController;
   final ValueNotifier<bool> courseActive;
+  final CorpusService? corpusService;
 
   const MainContentArea({
     super.key,
     required this.sessionController,
     required this.courseActive,
+    this.corpusService,
   });
 
   @override
@@ -47,7 +49,8 @@ class MainContentAreaState extends State<MainContentArea> {
   String _selectedModel = 'ILLIMMI 1.5 Flash';
   String _selectedLevel = 'Lycée';
   int _visualEffort = 1;
-  final CorpusService _corpusService = CorpusService();
+  late final CorpusService _corpusService =
+      widget.corpusService ?? CorpusService();
 
   String _visualEffortLabel(int effort) {
     if (effort <= 0) return '0 · Rapide (sans vérif)';
@@ -87,7 +90,12 @@ class MainContentAreaState extends State<MainContentArea> {
       p.join(Directory.current.path, 'illimmi_app', 'courses', fileName),
       p.join(Directory.current.path, '..', 'courses', fileName),
       p.join(Directory.current.path, '..', 'illimmi_app', 'courses', fileName),
-      p.join(Directory.current.path, 'corpus_illimmi_1000', 'exemplars', fileName),
+      p.join(
+        Directory.current.path,
+        'corpus_illimmi_1000',
+        'exemplars',
+        fileName,
+      ),
     ];
     for (final candidate in candidates) {
       final file = File(candidate);
@@ -95,7 +103,9 @@ class MainContentAreaState extends State<MainContentArea> {
         return await file.readAsString();
       }
     }
-    throw Exception('Fichier de script introuvable : $fileName (cherché dans ${candidates.take(2).toList()})');
+    throw Exception(
+      'Fichier de script introuvable : $fileName (cherché dans ${candidates.take(2).toList()})',
+    );
   }
 
   int _generationRequestId = 0;
@@ -139,6 +149,7 @@ class MainContentAreaState extends State<MainContentArea> {
   }
 
   void _startExample(String fileName) {
+    _generationRequestId++;
     widget.courseActive.value = true;
     setState(() {
       _retry = () => _loadExample(fileName);
@@ -159,6 +170,7 @@ class MainContentAreaState extends State<MainContentArea> {
   }
 
   void loadFromHistory(HistoryEntry entry) {
+    _generationRequestId++;
     widget.courseActive.value = true;
     setState(() {
       _retry = null;
@@ -169,6 +181,7 @@ class MainContentAreaState extends State<MainContentArea> {
 
   /// Charge et lance la lecture synchrone d'un cours issu du corpus ILLIMMI (Dev/AI)
   void loadCorpusCourse(CorpusCourse item) {
+    _generationRequestId++;
     widget.courseActive.value = true;
     setState(() {
       _retry = () => _corpusService.loadCourse(item);
@@ -188,6 +201,7 @@ class MainContentAreaState extends State<MainContentArea> {
   }
 
   void newCourse() {
+    _generationRequestId++;
     widget.courseActive.value = false;
     setState(() {
       _courseFuture = null;
@@ -298,7 +312,10 @@ class MainContentAreaState extends State<MainContentArea> {
                 children: [
                   Icon(Icons.bolt, color: AppTheme.chalkYellow, size: 18),
                   SizedBox(width: 8),
-                  Text('ILLIMMI 1.5 Flash (Rapide)', style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13)),
+                  Text(
+                    'ILLIMMI 1.5 Flash (Rapide)',
+                    style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13),
+                  ),
                 ],
               ),
             ),
@@ -308,7 +325,10 @@ class MainContentAreaState extends State<MainContentArea> {
                 children: [
                   Icon(Icons.psychology, color: AppTheme.chalkCyan, size: 18),
                   SizedBox(width: 8),
-                  Text('ILLIMMI 2.5 Pro (Raisonnement)', style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13)),
+                  Text(
+                    'ILLIMMI 2.5 Pro (Raisonnement)',
+                    style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13),
+                  ),
                 ],
               ),
             ),
@@ -316,9 +336,16 @@ class MainContentAreaState extends State<MainContentArea> {
               value: 'ILLIMMI Audio-First',
               child: Row(
                 children: [
-                  Icon(Icons.record_voice_over, color: AppTheme.chalkPink, size: 18),
+                  Icon(
+                    Icons.record_voice_over,
+                    color: AppTheme.chalkPink,
+                    size: 18,
+                  ),
                   SizedBox(width: 8),
-                  Text('ILLIMMI Audio-First (Piper TTS)', style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13)),
+                  Text(
+                    'ILLIMMI Audio-First (Piper TTS)',
+                    style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13),
+                  ),
                 ],
               ),
             ),
@@ -388,7 +415,11 @@ class MainContentAreaState extends State<MainContentArea> {
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    const Icon(Icons.science_rounded, color: AppTheme.chalkCyan, size: 16),
+                    const Icon(
+                      Icons.science_rounded,
+                      color: AppTheme.chalkCyan,
+                      size: 16,
+                    ),
                     if (!isMobile) ...[
                       const SizedBox(width: 6),
                       const Text(
@@ -433,10 +464,7 @@ class MainContentAreaState extends State<MainContentArea> {
             children: [
               Center(child: modelSelector),
               if (widget.sessionController.isDev)
-                Positioned(
-                  right: 0,
-                  child: corpusBadge,
-                ),
+                Positioned(right: 0, child: corpusBadge),
             ],
           ),
         );
@@ -501,7 +529,8 @@ class MainContentAreaState extends State<MainContentArea> {
             icon: Icons.square_foot_rounded,
             iconColor: AppTheme.chalkBlue,
             title: 'Construire avec des vecteurs',
-            description: 'Construire les points E, F et G à partir d\'égalités vectorielles',
+            description:
+                'Construire les points E, F et G à partir d\'égalités vectorielles',
             onTap: () => _startExample('vecteurs.hc'),
           ),
           _SuggestionData(
@@ -515,9 +544,11 @@ class MainContentAreaState extends State<MainContentArea> {
             icon: Icons.show_chart_rounded,
             iconColor: AppTheme.chalkPink,
             title: 'Calcul Différentiel',
-            description: 'Explique-moi les dérivées, tangentes et variations de fonctions',
+            description:
+                'Explique-moi les dérivées, tangentes et variations de fonctions',
             onTap: () {
-              _promptController.text = 'Explique-moi les dérivées et le calcul différentiel';
+              _promptController.text =
+                  'Explique-moi les dérivées et le calcul différentiel';
               _startGeneration();
             },
           ),
@@ -525,9 +556,11 @@ class MainContentAreaState extends State<MainContentArea> {
             icon: Icons.science_rounded,
             iconColor: AppTheme.chalkGreen,
             title: 'Physique & Cinématique',
-            description: 'Comprendre la vitesse, l\'accélération et les lois du mouvement',
+            description:
+                'Comprendre la vitesse, l\'accélération et les lois du mouvement',
             onTap: () {
-              _promptController.text = 'Explique-moi la cinématique et les lois du mouvement';
+              _promptController.text =
+                  'Explique-moi la cinématique et les lois du mouvement';
               _startGeneration();
             },
           ),
@@ -541,16 +574,20 @@ class MainContentAreaState extends State<MainContentArea> {
             childAspectRatio: 2.2,
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
-            children: suggestions.map((item) => _buildSuggestionCard(context, item)).toList(),
+            children: suggestions
+                .map((item) => _buildSuggestionCard(context, item))
+                .toList(),
           );
         }
 
         return Column(
           children: suggestions
-              .map((item) => Padding(
-                    padding: const EdgeInsets.only(bottom: Spacing.md),
-                    child: _buildSuggestionCard(context, item),
-                  ))
+              .map(
+                (item) => Padding(
+                  padding: const EdgeInsets.only(bottom: Spacing.md),
+                  child: _buildSuggestionCard(context, item),
+                ),
+              )
               .toList(),
         );
       },
@@ -652,7 +689,11 @@ class MainContentAreaState extends State<MainContentArea> {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Icon(Icons.school, size: 14, color: AppTheme.chalkDustMuted),
+                      const Icon(
+                        Icons.school,
+                        size: 14,
+                        color: AppTheme.chalkDustMuted,
+                      ),
                       const SizedBox(width: 6),
                       const Text(
                         'Niveau :',
@@ -663,7 +704,12 @@ class MainContentAreaState extends State<MainContentArea> {
                         ),
                       ),
                       const SizedBox(width: 8),
-                      for (final lvl in ['Collège', 'Lycée', 'Supérieur', 'Tout public']) ...[
+                      for (final lvl in [
+                        'Collège',
+                        'Lycée',
+                        'Supérieur',
+                        'Tout public',
+                      ]) ...[
                         Padding(
                           padding: const EdgeInsets.only(right: 6),
                           child: InkWell(
@@ -671,7 +717,10 @@ class MainContentAreaState extends State<MainContentArea> {
                             onTap: () => setState(() => _selectedLevel = lvl),
                             child: AnimatedContainer(
                               duration: const Duration(milliseconds: 200),
-                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 4,
+                              ),
                               decoration: BoxDecoration(
                                 color: _selectedLevel == lvl
                                     ? AppTheme.chalkGreen.withValues(alpha: 0.3)
@@ -688,8 +737,12 @@ class MainContentAreaState extends State<MainContentArea> {
                                 lvl,
                                 style: TextStyle(
                                   fontSize: 11,
-                                  fontWeight: _selectedLevel == lvl ? FontWeight.w600 : FontWeight.normal,
-                                  color: _selectedLevel == lvl ? AppTheme.chalkWhite : AppTheme.chalkDust,
+                                  fontWeight: _selectedLevel == lvl
+                                      ? FontWeight.w600
+                                      : FontWeight.normal,
+                                  color: _selectedLevel == lvl
+                                      ? AppTheme.chalkWhite
+                                      : AppTheme.chalkDust,
                                 ),
                               ),
                             ),
@@ -729,16 +782,27 @@ class MainContentAreaState extends State<MainContentArea> {
                               ),
                               const SizedBox(width: 8),
                               Container(
-                                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 10,
+                                  vertical: 3,
+                                ),
                                 decoration: BoxDecoration(
                                   color: _visualEffort == 0
-                                      ? AppTheme.chalkBlue.withValues(alpha: 0.22)
-                                      : AppTheme.chalkGreen.withValues(alpha: 0.25),
+                                      ? AppTheme.chalkBlue.withValues(
+                                          alpha: 0.22,
+                                        )
+                                      : AppTheme.chalkGreen.withValues(
+                                          alpha: 0.25,
+                                        ),
                                   borderRadius: BorderRadius.circular(12),
                                   border: Border.all(
                                     color: _visualEffort == 0
-                                        ? AppTheme.chalkBlue.withValues(alpha: 0.7)
-                                        : AppTheme.chalkGreen.withValues(alpha: 0.7),
+                                        ? AppTheme.chalkBlue.withValues(
+                                            alpha: 0.7,
+                                          )
+                                        : AppTheme.chalkGreen.withValues(
+                                            alpha: 0.7,
+                                          ),
                                     width: 1,
                                   ),
                                 ),
@@ -756,10 +820,16 @@ class MainContentAreaState extends State<MainContentArea> {
                           SliderTheme(
                             data: SliderTheme.of(context).copyWith(
                               trackHeight: 3,
-                              thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 6),
-                              overlayShape: const RoundSliderOverlayShape(overlayRadius: 12),
+                              thumbShape: const RoundSliderThumbShape(
+                                enabledThumbRadius: 6,
+                              ),
+                              overlayShape: const RoundSliderOverlayShape(
+                                overlayRadius: 12,
+                              ),
                               activeTrackColor: AppTheme.chalkGreen,
-                              inactiveTrackColor: Colors.white.withValues(alpha: 0.2),
+                              inactiveTrackColor: Colors.white.withValues(
+                                alpha: 0.2,
+                              ),
                               thumbColor: AppTheme.chalkWhite,
                             ),
                             child: Slider(
@@ -768,7 +838,8 @@ class MainContentAreaState extends State<MainContentArea> {
                               max: 10,
                               divisions: 10,
                               label: _visualEffortLabel(_visualEffort),
-                              onChanged: (v) => setState(() => _visualEffort = v.round()),
+                              onChanged: (v) =>
+                                  setState(() => _visualEffort = v.round()),
                             ),
                           ),
                         ],
@@ -795,10 +866,16 @@ class MainContentAreaState extends State<MainContentArea> {
                             child: SliderTheme(
                               data: SliderTheme.of(context).copyWith(
                                 trackHeight: 3,
-                                thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 6),
-                                overlayShape: const RoundSliderOverlayShape(overlayRadius: 12),
+                                thumbShape: const RoundSliderThumbShape(
+                                  enabledThumbRadius: 6,
+                                ),
+                                overlayShape: const RoundSliderOverlayShape(
+                                  overlayRadius: 12,
+                                ),
                                 activeTrackColor: AppTheme.chalkGreen,
-                                inactiveTrackColor: Colors.white.withValues(alpha: 0.2),
+                                inactiveTrackColor: Colors.white.withValues(
+                                  alpha: 0.2,
+                                ),
                                 thumbColor: AppTheme.chalkWhite,
                               ),
                               child: Slider(
@@ -807,13 +884,17 @@ class MainContentAreaState extends State<MainContentArea> {
                                 max: 10,
                                 divisions: 10,
                                 label: _visualEffortLabel(_visualEffort),
-                                onChanged: (v) => setState(() => _visualEffort = v.round()),
+                                onChanged: (v) =>
+                                    setState(() => _visualEffort = v.round()),
                               ),
                             ),
                           ),
                           const SizedBox(width: 6),
                           Container(
-                            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 10,
+                              vertical: 3,
+                            ),
                             decoration: BoxDecoration(
                               color: _visualEffort == 0
                                   ? AppTheme.chalkBlue.withValues(alpha: 0.22)
@@ -822,7 +903,9 @@ class MainContentAreaState extends State<MainContentArea> {
                               border: Border.all(
                                 color: _visualEffort == 0
                                     ? AppTheme.chalkBlue.withValues(alpha: 0.7)
-                                    : AppTheme.chalkGreen.withValues(alpha: 0.7),
+                                    : AppTheme.chalkGreen.withValues(
+                                        alpha: 0.7,
+                                      ),
                                 width: 1,
                               ),
                             ),
@@ -854,7 +937,10 @@ class MainContentAreaState extends State<MainContentArea> {
                     ),
                   ],
                 ),
-                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 6,
+                ),
                 child: Row(
                   children: [
                     // Logo Craie ILLIMMI à gauche
@@ -891,9 +977,16 @@ class MainContentAreaState extends State<MainContentArea> {
                       const SizedBox(width: 4),
                       IconButton(
                         tooltip: 'Effacer',
-                        icon: const Icon(Icons.close, size: 18, color: AppTheme.chalkDustMuted),
+                        icon: const Icon(
+                          Icons.close,
+                          size: 18,
+                          color: AppTheme.chalkDustMuted,
+                        ),
                         padding: EdgeInsets.zero,
-                        constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
+                        constraints: const BoxConstraints(
+                          minWidth: 32,
+                          minHeight: 32,
+                        ),
                         onPressed: () => _promptController.clear(),
                       ),
                     ],
@@ -909,8 +1002,12 @@ class MainContentAreaState extends State<MainContentArea> {
                           height: 40,
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
-                            gradient: _hasPromptText ? AppTheme.chalkGradient : null,
-                            color: _hasPromptText ? null : Colors.white.withValues(alpha: 0.15),
+                            gradient: _hasPromptText
+                                ? AppTheme.chalkGradient
+                                : null,
+                            color: _hasPromptText
+                                ? null
+                                : Colors.white.withValues(alpha: 0.15),
                             border: Border.all(
                               color: Colors.white.withValues(alpha: 0.4),
                               width: 1,
@@ -918,7 +1015,9 @@ class MainContentAreaState extends State<MainContentArea> {
                           ),
                           child: Icon(
                             Icons.arrow_upward_rounded,
-                            color: _hasPromptText ? Colors.black87 : AppTheme.chalkWhite,
+                            color: _hasPromptText
+                                ? Colors.black87
+                                : AppTheme.chalkWhite,
                             size: 20,
                           ),
                         ),
@@ -931,10 +1030,7 @@ class MainContentAreaState extends State<MainContentArea> {
               const Text(
                 'ILLIMMI peut générer des cours avec visuels interactifs et synthèse vocale.',
                 textAlign: TextAlign.center,
-                style: TextStyle(
-                  fontSize: 11,
-                  color: AppTheme.chalkDustMuted,
-                ),
+                style: TextStyle(fontSize: 11, color: AppTheme.chalkDustMuted),
               ),
             ],
           ),
@@ -961,7 +1057,11 @@ class MainContentAreaState extends State<MainContentArea> {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              const Icon(Icons.error_outline_rounded, size: 56, color: AppTheme.chalkPink),
+              const Icon(
+                Icons.error_outline_rounded,
+                size: 56,
+                color: AppTheme.chalkPink,
+              ),
               const SizedBox(height: 16),
               const Text(
                 'Erreur de génération',
@@ -982,25 +1082,39 @@ class MainContentAreaState extends State<MainContentArea> {
                 child: SelectableText(
                   error,
                   textAlign: TextAlign.center,
-                  style: const TextStyle(color: AppTheme.chalkPink, fontSize: 13, height: 1.4),
+                  style: const TextStyle(
+                    color: AppTheme.chalkPink,
+                    fontSize: 13,
+                    height: 1.4,
+                  ),
                 ),
               ),
               const SizedBox(height: 20),
               if (_retry != null)
                 FilledButton.icon(
-                  onPressed: () => setState(() => _courseFuture = _retry?.call()),
+                  onPressed: () =>
+                      setState(() => _courseFuture = _retry?.call()),
                   style: FilledButton.styleFrom(
                     backgroundColor: AppTheme.chalkBlue,
                     foregroundColor: AppTheme.chalkboardGreenDeep,
-                    padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 24,
+                      vertical: 12,
+                    ),
                   ),
                   icon: const Icon(Icons.refresh_rounded),
-                  label: const Text('Réessayer', style: TextStyle(fontWeight: FontWeight.bold)),
+                  label: const Text(
+                    'Réessayer',
+                    style: TextStyle(fontWeight: FontWeight.bold),
+                  ),
                 ),
               const SizedBox(height: 10),
               TextButton(
                 onPressed: newCourse,
-                child: const Text('Nouveau cours', style: TextStyle(color: AppTheme.chalkWhite)),
+                child: const Text(
+                  'Nouveau cours',
+                  style: TextStyle(color: AppTheme.chalkWhite),
+                ),
               ),
             ],
           ),
@@ -1025,4 +1139,3 @@ class _SuggestionData {
     required this.onTap,
   });
 }
-

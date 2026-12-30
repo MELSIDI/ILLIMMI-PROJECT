@@ -27,11 +27,12 @@ class GenerationResult {
     required this.duration,
   });
 
-  factory GenerationResult.fromJson(Map<String, dynamic> json) => GenerationResult(
-    script: json['script'] as String,
-    audioUrl: json['audioUrl'] as String,
-    duration: (json['duration'] as num).toDouble(),
-  );
+  factory GenerationResult.fromJson(Map<String, dynamic> json) =>
+      GenerationResult(
+        script: json['script'] as String,
+        audioUrl: json['audioUrl'] as String,
+        duration: (json['duration'] as num).toDouble(),
+      );
 }
 
 /// Client HTTP vers le microservice `generation-orchestrator`, qui orchestre
@@ -73,29 +74,31 @@ class GenerationClient {
   Future<JobStatus> getStatus(String jobId, {String? token}) async {
     final response = await http.get(
       Uri.parse('$baseUrl/courses/$jobId/status'),
-      headers: {
-        if (token != null) 'Authorization': 'Bearer $token',
-      },
+      headers: {if (token != null) 'Authorization': 'Bearer $token'},
     );
     if (response.statusCode != 200) {
       throw Exception(
         'Échec de la récupération du statut (${response.statusCode}): ${response.body}',
       );
     }
-    return JobStatus.fromJson(jsonDecode(response.body) as Map<String, dynamic>);
+    return JobStatus.fromJson(
+      jsonDecode(response.body) as Map<String, dynamic>,
+    );
   }
 
   Future<GenerationResult> getResult(String jobId, {String? token}) async {
     final response = await http.get(
       Uri.parse('$baseUrl/courses/$jobId'),
-      headers: {
-        if (token != null) 'Authorization': 'Bearer $token',
-      },
+      headers: {if (token != null) 'Authorization': 'Bearer $token'},
     );
     if (response.statusCode != 200) {
       final body = jsonDecode(response.body) as Map<String, dynamic>;
-      throw Exception(body['error'] as String? ?? 'Erreur inconnue de génération.');
+      throw Exception(
+        body['error'] as String? ?? 'Erreur inconnue de génération.',
+      );
     }
-    return GenerationResult.fromJson(jsonDecode(response.body) as Map<String, dynamic>);
+    return GenerationResult.fromJson(
+      jsonDecode(response.body) as Map<String, dynamic>,
+    );
   }
 }

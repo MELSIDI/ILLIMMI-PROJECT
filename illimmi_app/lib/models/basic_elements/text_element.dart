@@ -5,11 +5,11 @@ class TextElement extends HyperElement {
   final String content;
   final Offset position;
   TextElement({
-    required super.id, 
-    required super.startTime, 
+    required super.id,
+    required super.startTime,
     super.duration,
-    super.endTime,  
-    required this.content, 
-    required this.position
+    super.endTime,
+    required this.content,
+    required this.position,
   });
 }

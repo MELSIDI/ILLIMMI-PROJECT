@@ -6,7 +6,9 @@ import 'package:illimmi_app/board_writter/latex_widget.dart';
 void main() {
   group('MathZoneAnalyzer & SmartMathClipper', () {
     test('Analyzes fraction with prefix correctly', () {
-      final zone = MathZoneAnalyzer.buildZone(r'x_G = \dfrac{a x_A + b x_B}{a+b}');
+      final zone = MathZoneAnalyzer.buildZone(
+        r'x_G = \dfrac{a x_A + b x_B}{a+b}',
+      );
       expect(zone, isA<CompositeSequenceZone>());
 
       final clipper = SmartMathClipper(rootZone: zone, progress: 0.5);
@@ -15,7 +17,9 @@ void main() {
     });
 
     test('Analyzes matrix correctly', () {
-      final zone = MathZoneAnalyzer.buildZone(r'A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}');
+      final zone = MathZoneAnalyzer.buildZone(
+        r'A = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}',
+      );
       expect(zone, isA<CompositeSequenceZone>());
 
       final clipper = SmartMathClipper(rootZone: zone, progress: 0.7);
@@ -34,7 +38,9 @@ void main() {
   });
 
   group('LatexWidget Rendering with SmartMathClipper', () {
-    testWidgets('Renders fraction smoothly at various progress intervals', (tester) async {
+    testWidgets('Renders fraction smoothly at various progress intervals', (
+      tester,
+    ) async {
       for (final p in [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]) {
         await tester.pumpWidget(
           MaterialApp(
@@ -50,13 +56,16 @@ void main() {
       }
     });
 
-    testWidgets('Renders matrix smoothly at various progress intervals', (tester) async {
+    testWidgets('Renders matrix smoothly at various progress intervals', (
+      tester,
+    ) async {
       for (final p in [0.0, 0.25, 0.5, 0.75, 1.0]) {
         await tester.pumpWidget(
           MaterialApp(
             home: Scaffold(
               body: AdvancedTextWidget(
-                content: r'$$M = \begin{pmatrix} \frac{1}{2} & \frac{\sqrt{3}}{2} \\ -\frac{\sqrt{3}}{2} & \frac{1}{2} \end{pmatrix}$$',
+                content:
+                    r'$$M = \begin{pmatrix} \frac{1}{2} & \frac{\sqrt{3}}{2} \\ -\frac{\sqrt{3}}{2} & \frac{1}{2} \end{pmatrix}$$',
                 progress: p,
               ),
             ),

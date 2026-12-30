@@ -4,20 +4,20 @@ import '../theme/app_theme.dart';
 
 /// Les 9 états canoniques de Thinking Orb (Jakub Antalik / MIT).
 enum ThinkingOrbState {
-  working,    // Particules sur orbites inclinées (Orbits)
-  searching,  // Méridien de scan balayant un globe en pointillés (Globe)
-  solving,    // Bandes cubiques se désorganisant puis se résolvant (Rubik)
-  listening,  // Ondulation fluide se propageant dans les anneaux (Wave)
+  working, // Particules sur orbites inclinées (Orbits)
+  searching, // Méridien de scan balayant un globe en pointillés (Globe)
+  solving, // Bandes cubiques se désorganisant puis se résolvant (Rubik)
+  listening, // Ondulation fluide se propageant dans les anneaux (Wave)
   connecting, // Constellation connectant des nœuds et envoyant des paquets (Web)
-  weaving,    // Trois brins tressés s'enroulant autour d'une sphère (Braid)
-  composing,  // Écharpe multi-bandes ondulante (Ribbon)
-  breathing,  // Anneau respirant en déformation continue (Ring)
-  shaping,    // Morphing géométrique continu : cercle → triangle → carré (Morph)
+  weaving, // Trois brins tressés s'enroulant autour d'une sphère (Braid)
+  composing, // Écharpe multi-bandes ondulante (Ribbon)
+  breathing, // Anneau respirant en déformation continue (Ring)
+  shaping, // Morphing géométrique continu : cercle → triangle → carré (Morph)
 }
 
 /// Style de couleur pour l'ardoise ou fond clair/foncé
 enum OrbColorStyle {
-  chalk,      // Tons craie élégants (craie blanche, cyan & bleue pastel sur fond ardoise)
+  chalk, // Tons craie élégants (craie blanche, cyan & bleue pastel sur fond ardoise)
   monochrome, // Noir & blanc pur avec profondeur z-sort (style officiel thinking-orbs)
 }
 
@@ -66,10 +66,7 @@ class OrbFrame {
   final List<Dot> dots;
   final List<OrbLine> lines;
 
-  const OrbFrame({
-    required this.dots,
-    required this.lines,
-  });
+  const OrbFrame({required this.dots, required this.lines});
 }
 
 // -----------------------------------------------------------------------------
@@ -131,18 +128,24 @@ List<double> Function(double x, double y, double z) _makeProj(
   };
 }
 
-OrbFrame _finalizeFrame(List<Dot> dots, List<OrbLine> lines, [double rMin = 0.35]) {
+OrbFrame _finalizeFrame(
+  List<Dot> dots,
+  List<OrbLine> lines, [
+  double rMin = 0.35,
+]) {
   final visible = <Dot>[];
   for (final d in dots) {
     if (d.a < 0.02) continue;
-    visible.add(Dot(
-      x: d.x,
-      y: d.y,
-      z: d.z,
-      r: math.max(rMin, d.r),
-      white: d.white,
-      a: d.a,
-    ));
+    visible.add(
+      Dot(
+        x: d.x,
+        y: d.y,
+        z: d.z,
+        r: math.max(rMin, d.r),
+        white: d.white,
+        a: d.a,
+      ),
+    );
   }
   visible.sort((a, b) => a.z.compareTo(b.z));
   return OrbFrame(
@@ -198,14 +201,16 @@ OrbFrame _frameOrbits(double size, double t, bool isSmall) {
         (uz * math.cos(a) + vz * math.sin(a)) * ro,
       );
       final depth = (p[2] / ro + 1.0) / 2.0;
-      dots.add(Dot(
-        x: p[0],
-        y: p[1],
-        z: p[2],
-        r: 0.9 * rs,
-        white: 0.72,
-        a: 0.5 * (0.4 + 0.6 * depth),
-      ));
+      dots.add(
+        Dot(
+          x: p[0],
+          y: p[1],
+          z: p[2],
+          r: 0.9 * rs,
+          white: 0.72,
+          a: 0.5 * (0.4 + 0.6 * depth),
+        ),
+      );
     }
 
     // Particules actives
@@ -217,14 +222,16 @@ OrbFrame _frameOrbits(double size, double t, bool isSmall) {
         (uz * math.cos(a) + vz * math.sin(a)) * ro,
       );
       final depth = (p[2] / ro + 1.0) / 2.0;
-      dots.add(Dot(
-        x: p[0],
-        y: p[1],
-        z: p[2],
-        r: (1.2 + 1.6 * depth) * rs,
-        white: 0.3 - 0.22 * depth,
-        a: 1.0,
-      ));
+      dots.add(
+        Dot(
+          x: p[0],
+          y: p[1],
+          z: p[2],
+          r: (1.2 + 1.6 * depth) * rs,
+          white: 0.3 - 0.22 * depth,
+          a: 1.0,
+        ),
+      );
     }
   }
   return _finalizeFrame(dots, const []);
@@ -255,14 +262,16 @@ OrbFrame _frameGlobe(double size, double t, bool isSmall) {
       final depth = (p[2] + 1.0) / 2.0;
       final d = _angleDelta(lon + t * spin, scan);
       final boost = math.exp(-(d * d) / 0.18) * math.max(0.0, p[2]);
-      dots.add(Dot(
-        x: p[0],
-        y: p[1],
-        z: p[2],
-        r: (0.6 + 1.7 * depth + 1.0 * boost) * rs,
-        white: 0.62 - 0.54 * depth,
-        a: 0.25 + 0.75 * math.min(1.0, boost + 0.3 * depth),
-      ));
+      dots.add(
+        Dot(
+          x: p[0],
+          y: p[1],
+          z: p[2],
+          r: (0.6 + 1.7 * depth + 1.0 * boost) * rs,
+          white: 0.62 - 0.54 * depth,
+          a: 0.25 + 0.75 * math.min(1.0, boost + 0.3 * depth),
+        ),
+      );
     }
   }
   return _finalizeFrame(dots, const []);
@@ -283,22 +292,30 @@ OrbFrame _frameWave(double size, double t, bool isSmall) {
     final lat = -math.pi / 2.0 + (ri / rings) * math.pi;
     final cosLat = math.cos(lat);
     final sinLat = math.sin(lat);
-    final w = 0.62 * math.sin(t * 2.1 - ri * 0.52) + 0.38 * math.sin(t * 1.27 + ri * 0.83);
+    final w =
+        0.62 * math.sin(t * 2.1 - ri * 0.52) +
+        0.38 * math.sin(t * 1.27 + ri * 0.83);
     final rr = r * (0.88 + 0.105 * w);
     final lonCount = math.max(1, (cosLat.abs() * lonDensity).round());
     for (int lj = 0; lj < lonCount; lj++) {
       final lon = (lj / lonCount) * 2.0 * math.pi;
-      final p = pt(cosLat * math.cos(lon) * rr, sinLat * rr, cosLat * math.sin(lon) * rr);
+      final p = pt(
+        cosLat * math.cos(lon) * rr,
+        sinLat * rr,
+        cosLat * math.sin(lon) * rr,
+      );
       final depth = (p[2] / r + 1.0) / 2.0;
       final crest = math.max(0.0, w);
-      dots.add(Dot(
-        x: p[0],
-        y: p[1],
-        z: p[2],
-        r: (0.6 + 1.7 * depth) * (1.0 + 0.4 * crest) * rs,
-        white: 0.66 - 0.56 * depth - 0.1 * crest,
-        a: 0.3 + 0.7 * depth,
-      ));
+      dots.add(
+        Dot(
+          x: p[0],
+          y: p[1],
+          z: p[2],
+          r: (0.6 + 1.7 * depth) * (1.0 + 0.4 * crest) * rs,
+          white: 0.66 - 0.56 * depth - 0.1 * crest,
+          a: 0.3 + 0.7 * depth,
+        ),
+      );
     }
   }
   return _finalizeFrame(dots, const []);
@@ -317,7 +334,16 @@ OrbFrame _frameBraid(double size, double t, bool isSmall) {
     final d = _fibDir(i, ghostN);
     final p = pt(d[0] * r, d[1] * r, d[2] * r);
     final depth = (p[2] / r + 1.0) / 2.0;
-    dots.add(Dot(x: p[0], y: p[1], z: p[2], r: 0.8 * rs, white: 0.78, a: 0.08 + 0.22 * depth));
+    dots.add(
+      Dot(
+        x: p[0],
+        y: p[1],
+        z: p[2],
+        r: 0.8 * rs,
+        white: 0.78,
+        a: 0.08 + 0.22 * depth,
+      ),
+    );
   }
 
   final strandN = isSmall ? 25 : 52;
@@ -330,18 +356,22 @@ OrbFrame _frameBraid(double size, double t, bool isSmall) {
       final surf = math.sqrt(math.max(0.0, 1.0 - u * u));
       final endFade = math.min(1.0, (1.0 - u.abs()) / 0.1);
       final a = u * math.pi * turns + phase;
-      final weave = 1.0 + 0.075 * math.sin(u * math.pi * turns * 2.0 + phase * 2.0 + t * 0.8);
+      final weave =
+          1.0 +
+          0.075 * math.sin(u * math.pi * turns * 2.0 + phase * 2.0 + t * 0.8);
       final rr = surf * r * weave;
       final p = pt(math.cos(a) * rr, u * r * weave, math.sin(a) * rr);
       final depth = (p[2] / r + 1.0) / 2.0;
-      dots.add(Dot(
-        x: p[0],
-        y: p[1],
-        z: p[2],
-        r: (1.2 + 1.8 * depth) * rs,
-        white: 0.55 - 0.45 * depth,
-        a: endFade * (0.45 + 0.55 * depth),
-      ));
+      dots.add(
+        Dot(
+          x: p[0],
+          y: p[1],
+          z: p[2],
+          r: (1.2 + 1.8 * depth) * rs,
+          white: 0.55 - 0.45 * depth,
+          a: endFade * (0.45 + 0.55 * depth),
+        ),
+      );
     }
   }
   return _finalizeFrame(dots, const []);
@@ -381,15 +411,17 @@ OrbFrame _frameConnecting(double size, double t, bool isSmall) {
       final p1 = pt(nodes[i][0], nodes[i][1], nodes[i][2]);
       final p2 = pt(nodes[j][0], nodes[j][1], nodes[j][2]);
       final depth = ((p1[2] + p2[2]) / 2.0 + 1.0) / 2.0;
-      lines.add(OrbLine(
-        x1: p1[0],
-        y1: p1[1],
-        x2: p2[0],
-        y2: p2[1],
-        white: 0.42,
-        a: (1.0 - dist / thr) * (0.3 + 0.55 * depth),
-        w: math.max(0.6, 0.8 * rs),
-      ));
+      lines.add(
+        OrbLine(
+          x1: p1[0],
+          y1: p1[1],
+          x2: p2[0],
+          y2: p2[1],
+          white: 0.42,
+          a: (1.0 - dist / thr) * (0.3 + 0.55 * depth),
+          w: math.max(0.6, 0.8 * rs),
+        ),
+      );
     }
   }
 
@@ -398,14 +430,16 @@ OrbFrame _frameConnecting(double size, double t, bool isSmall) {
     final p = pt(nodes[i][0], nodes[i][1], nodes[i][2]);
     final depth = (p[2] + 1.0) / 2.0;
     final pulse = 1.0 + 0.25 * math.sin(t * 1.4 + i * 2.7);
-    dots.add(Dot(
-      x: p[0],
-      y: p[1],
-      z: p[2],
-      r: (1.4 + 1.8 * depth) * pulse * rs,
-      white: 0.55 - 0.45 * depth,
-      a: 0.3 + 0.7 * depth,
-    ));
+    dots.add(
+      Dot(
+        x: p[0],
+        y: p[1],
+        z: p[2],
+        r: (1.4 + 1.8 * depth) * pulse * rs,
+        white: 0.55 - 0.45 * depth,
+        a: 0.3 + 0.7 * depth,
+      ),
+    );
   }
   return _finalizeFrame(dots, lines);
 }
@@ -423,7 +457,16 @@ OrbFrame _frameComposing(double size, double t, bool isSmall) {
     final d = _fibDir(i, ghostN);
     final p = pt(d[0] * r, d[1] * r, d[2] * r);
     final depth = (p[2] / r + 1.0) / 2.0;
-    dots.add(Dot(x: p[0], y: p[1], z: p[2], r: 0.8 * rs, white: 0.78, a: 0.1 + 0.2 * depth));
+    dots.add(
+      Dot(
+        x: p[0],
+        y: p[1],
+        z: p[2],
+        r: 0.8 * rs,
+        white: 0.78,
+        a: 0.1 + 0.2 * depth,
+      ),
+    );
   }
 
   final ya = t * 0.24;
@@ -444,7 +487,9 @@ OrbFrame _frameComposing(double size, double t, bool isSmall) {
     final laneOff = (w - (lanes - 1) / 2.0) * 0.075;
     for (int k = 0; k < segs; k++) {
       final a = (k / segs) * 2.0 * math.pi;
-      final wob = 0.16 * math.sin(a * 3.0 - t * 1.7 + w * 0.22) + 0.07 * math.sin(a * 5.0 + t * 1.1);
+      final wob =
+          0.16 * math.sin(a * 3.0 - t * 1.7 + w * 0.22) +
+          0.07 * math.sin(a * 5.0 + t * 1.1);
       final off = laneOff + wob;
       final x = ux * math.cos(a) + vx * math.sin(a) + nx * off;
       final y = uy * math.cos(a) + vy * math.sin(a) + ny * off;
@@ -452,14 +497,16 @@ OrbFrame _frameComposing(double size, double t, bool isSmall) {
       final l = math.sqrt(x * x + y * y + z * z);
       final p = pt((x / l) * r, (y / l) * r, (z / l) * r);
       final depth = (p[2] / r + 1.0) / 2.0;
-      dots.add(Dot(
-        x: p[0],
-        y: p[1],
-        z: p[2],
-        r: (1.1 + 1.7 * depth) * rs,
-        white: 0.52 - 0.44 * depth,
-        a: 0.35 + 0.65 * depth,
-      ));
+      dots.add(
+        Dot(
+          x: p[0],
+          y: p[1],
+          z: p[2],
+          r: (1.1 + 1.7 * depth) * rs,
+          white: 0.52 - 0.44 * depth,
+          a: 0.35 + 0.65 * depth,
+        ),
+      );
     }
   }
   return _finalizeFrame(dots, const []);
@@ -479,18 +526,22 @@ OrbFrame _frameBreathing(double size, double t, bool isSmall) {
     final laneOff = (w - (lanes - 1) / 2.0) * 0.06;
     for (int k = 0; k < segs; k++) {
       final a = (k / segs) * 2.0 * math.pi;
-      final wob = 0.14 * math.sin(a * 3.0 - t * 1.2 + w * 0.15) + 0.08 * math.sin(a * 4.0 + t * 0.8);
+      final wob =
+          0.14 * math.sin(a * 3.0 - t * 1.2 + w * 0.15) +
+          0.08 * math.sin(a * 4.0 + t * 0.8);
       final rr = r * (1.0 + wob) + laneOff * r;
       final px = cx + math.cos(a) * rr;
       final py = cy + math.sin(a) * rr;
-      dots.add(Dot(
-        x: px,
-        y: py,
-        z: math.sin(a * 2.0 + t) * 0.5,
-        r: (1.0 + 0.8 * math.sin(a + t * 2.0)) * rs,
-        white: 0.3 + 0.3 * math.sin(a * 2.0 - t),
-        a: 0.75 + 0.25 * math.sin(a * 3.0 + t),
-      ));
+      dots.add(
+        Dot(
+          x: px,
+          y: py,
+          z: math.sin(a * 2.0 + t) * 0.5,
+          r: (1.0 + 0.8 * math.sin(a + t * 2.0)) * rs,
+          white: 0.3 + 0.3 * math.sin(a * 2.0 - t),
+          a: 0.75 + 0.25 * math.sin(a * 3.0 + t),
+        ),
+      );
     }
   }
   return _finalizeFrame(dots, const []);
@@ -520,14 +571,16 @@ OrbFrame _frameSolving(double size, double t, bool isSmall) {
       final lon = (lj / lonCount) * 2.0 * math.pi + bandTwist;
       final p = pt(cosLat * math.cos(lon), sinLat, cosLat * math.sin(lon));
       final depth = (p[2] + 1.0) / 2.0;
-      dots.add(Dot(
-        x: p[0],
-        y: p[1],
-        z: p[2],
-        r: (0.7 + 1.6 * depth) * rs,
-        white: 0.55 - 0.45 * depth,
-        a: 0.3 + 0.7 * depth,
-      ));
+      dots.add(
+        Dot(
+          x: p[0],
+          y: p[1],
+          z: p[2],
+          r: (0.7 + 1.6 * depth) * rs,
+          white: 0.55 - 0.45 * depth,
+          a: 0.3 + 0.7 * depth,
+        ),
+      );
     }
   }
   return _finalizeFrame(dots, const []);
@@ -576,14 +629,16 @@ OrbFrame _frameShaping(double size, double t, bool isSmall) {
       py = sY + (cY - sY) * smooth;
     }
 
-    dots.add(Dot(
-      x: cx + px,
-      y: cy + py,
-      z: 0.0,
-      r: (1.2 + 0.4 * math.sin(a * 2.0 + t * 2.0)) * rs,
-      white: 0.2 + 0.3 * math.sin(a + t),
-      a: 0.9,
-    ));
+    dots.add(
+      Dot(
+        x: cx + px,
+        y: cy + py,
+        z: 0.0,
+        r: (1.2 + 0.4 * math.sin(a * 2.0 + t * 2.0)) * rs,
+        white: 0.2 + 0.3 * math.sin(a + t),
+        a: 0.9,
+      ),
+    );
   }
   return _finalizeFrame(dots, const []);
 }
@@ -701,10 +756,7 @@ class _ThinkingOrbState extends State<ThinkingOrb>
 
           return CustomPaint(
             size: Size(widget.size, widget.size),
-            painter: _OrbPainter(
-              frame: frame,
-              colorStyle: widget.colorStyle,
-            ),
+            painter: _OrbPainter(frame: frame, colorStyle: widget.colorStyle),
           );
         },
       ),
@@ -716,10 +768,7 @@ class _OrbPainter extends CustomPainter {
   final OrbFrame frame;
   final OrbColorStyle colorStyle;
 
-  _OrbPainter({
-    required this.frame,
-    required this.colorStyle,
-  });
+  _OrbPainter({required this.frame, required this.colorStyle});
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -730,7 +779,9 @@ class _OrbPainter extends CustomPainter {
 
       Color strokeColor;
       if (colorStyle == OrbColorStyle.chalk) {
-        strokeColor = AppTheme.chalkCyan.withValues(alpha: alpha * (1.0 - w * 0.4));
+        strokeColor = AppTheme.chalkCyan.withValues(
+          alpha: alpha * (1.0 - w * 0.4),
+        );
       } else {
         final g = ((1.0 - w) * 255).round();
         strokeColor = Color.fromARGB((alpha * 255).round(), g, g, g);

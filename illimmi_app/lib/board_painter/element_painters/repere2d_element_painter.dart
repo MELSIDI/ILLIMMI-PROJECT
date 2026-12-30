@@ -5,7 +5,7 @@ import '../../models/hyper_element.dart';
 import 'element_painter_interface.dart';
 import '../helpers/arrow_head_painter.dart';
 import '../../models/basic_elements/draw_element.dart';
-import '../../models/draw_elements/repere2d_element.dart'; 
+import '../../models/draw_elements/repere2d_element.dart';
 import '../coordinate_system.dart';
 
 class Repere2DElementPainter implements ElementPainter {
@@ -39,7 +39,13 @@ class Repere2DElementPainter implements ElementPainter {
     // 3. Graduations sur les axes (tirets et labels optionnels)
     if (repereElement.step > 0 && progress >= 0.5) {
       final gradProgress = ((progress - 0.5) * 2).clamp(0.0, 1.0);
-      _drawGraduations(canvas, coordinateSystem, repereElement, gradProgress, paint);
+      _drawGraduations(
+        canvas,
+        coordinateSystem,
+        repereElement,
+        gradProgress,
+        paint,
+      );
     }
   }
 
@@ -98,7 +104,9 @@ class Repere2DElementPainter implements ElementPainter {
     final tickHalf = 0.8; // Demi-longueur du tiret de graduation (1.6u total)
 
     final tickPaint = Paint()
-      ..color = paint.color.withValues(alpha: (paint.color.a * progress).clamp(0.0, 1.0))
+      ..color = paint.color.withValues(
+        alpha: (paint.color.a * progress).clamp(0.0, 1.0),
+      )
       ..strokeWidth = math.max(0.8, paint.strokeWidth * 0.85)
       ..style = PaintingStyle.stroke;
 
@@ -109,12 +117,22 @@ class Repere2DElementPainter implements ElementPainter {
       if (k == 0) continue; // Origine
       final mathX = k * step;
       final canvasX = element.origin.dx + mathX * element.scale;
-      final p1 = coordinateSystem.transformPoint(Offset(canvasX, element.origin.dy - tickHalf));
-      final p2 = coordinateSystem.transformPoint(Offset(canvasX, element.origin.dy + tickHalf));
+      final p1 = coordinateSystem.transformPoint(
+        Offset(canvasX, element.origin.dy - tickHalf),
+      );
+      final p2 = coordinateSystem.transformPoint(
+        Offset(canvasX, element.origin.dy + tickHalf),
+      );
       canvas.drawLine(p1, p2, tickPaint);
 
       if (element.showLabels && progress >= 0.95) {
-        _drawLabel(canvas, coordinateSystem, '$k', Offset(canvasX, element.origin.dy + 1.2), paint.color);
+        _drawLabel(
+          canvas,
+          coordinateSystem,
+          '$k',
+          Offset(canvasX, element.origin.dy + 1.2),
+          paint.color,
+        );
       }
     }
 
@@ -125,12 +143,22 @@ class Repere2DElementPainter implements ElementPainter {
       if (k == 0) continue; // Origine
       final mathY = k * step;
       final canvasY = element.origin.dy - mathY * element.scale;
-      final p1 = coordinateSystem.transformPoint(Offset(element.origin.dx - tickHalf, canvasY));
-      final p2 = coordinateSystem.transformPoint(Offset(element.origin.dx + tickHalf, canvasY));
+      final p1 = coordinateSystem.transformPoint(
+        Offset(element.origin.dx - tickHalf, canvasY),
+      );
+      final p2 = coordinateSystem.transformPoint(
+        Offset(element.origin.dx + tickHalf, canvasY),
+      );
       canvas.drawLine(p1, p2, tickPaint);
 
       if (element.showLabels && progress >= 0.95) {
-        _drawLabel(canvas, coordinateSystem, '$k', Offset(element.origin.dx - 2.0, canvasY - 0.6), paint.color);
+        _drawLabel(
+          canvas,
+          coordinateSystem,
+          '$k',
+          Offset(element.origin.dx - 2.0, canvasY - 0.6),
+          paint.color,
+        );
       }
     }
   }
@@ -150,69 +178,103 @@ class Repere2DElementPainter implements ElementPainter {
         fontWeight: FontWeight.w500,
       ),
     );
-    final tp = TextPainter(
-      text: textSpan,
-      textDirection: TextDirection.ltr,
-    )..layout();
+    final tp = TextPainter(text: textSpan, textDirection: TextDirection.ltr)
+      ..layout();
     final p = coordinateSystem.transformPoint(canvasPos);
     tp.paint(canvas, Offset(p.dx - tp.width / 2, p.dy));
   }
 
-  void _drawXAxisFirst(Canvas canvas, CoordinateSystem coordinateSystem, Repere2DElement element, double progress, Paint paint) {
+  void _drawXAxisFirst(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    Repere2DElement element,
+    double progress,
+    Paint paint,
+  ) {
     // Axe X d'abord (première moitié), puis axe Y (deuxième moitié)
     if (progress > 0) {
       final xProgress = (progress * 2).clamp(0.0, 1.0);
       _drawXAxis(canvas, coordinateSystem, element, xProgress, paint);
     }
-    
+
     if (progress > 0.5) {
       final yProgress = ((progress - 0.5) * 2).clamp(0.0, 1.0);
       _drawYAxis(canvas, coordinateSystem, element, yProgress, paint);
     }
   }
 
-  void _drawYAxisFirst(Canvas canvas, CoordinateSystem coordinateSystem, Repere2DElement element, double progress, Paint paint) {
+  void _drawYAxisFirst(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    Repere2DElement element,
+    double progress,
+    Paint paint,
+  ) {
     // Axe Y d'abord (première moitié), puis axe X (deuxième moitié)
     if (progress > 0) {
       final yProgress = (progress * 2).clamp(0.0, 1.0);
       _drawYAxis(canvas, coordinateSystem, element, yProgress, paint);
     }
-    
+
     if (progress > 0.5) {
       final xProgress = ((progress - 0.5) * 2).clamp(0.0, 1.0);
       _drawXAxis(canvas, coordinateSystem, element, xProgress, paint);
     }
   }
 
-  void _drawXAxis(Canvas canvas, CoordinateSystem coordinateSystem, Repere2DElement element, double progress, Paint paint) {
+  void _drawXAxis(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    Repere2DElement element,
+    double progress,
+    Paint paint,
+  ) {
     final xStart = element.origin.dx + element.xStart * element.scale;
     final xEnd = element.origin.dx + element.xEnd * element.scale;
     final xY = element.origin.dy;
-    
+
     final currentXEnd = xStart + (xEnd - xStart) * progress;
-    
+
     final xP1 = coordinateSystem.transformPoint(Offset(xStart, xY));
     final xP2 = coordinateSystem.transformPoint(Offset(currentXEnd, xY));
     canvas.drawLine(xP1, xP2, paint);
-    
+
     if (progress >= 1.0) {
-      ArrowHeadPainter.draw(canvas, paint, coordinateSystem, Offset(xEnd, xY), 0);
+      ArrowHeadPainter.draw(
+        canvas,
+        paint,
+        coordinateSystem,
+        Offset(xEnd, xY),
+        0,
+      );
     }
   }
 
-  void _drawYAxis(Canvas canvas, CoordinateSystem coordinateSystem, Repere2DElement element, double progress, Paint paint) {
+  void _drawYAxis(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    Repere2DElement element,
+    double progress,
+    Paint paint,
+  ) {
     final yX = element.origin.dx;
     final yStart = element.origin.dy - element.yEnd * element.scale;
     final yEnd = element.origin.dy - element.yStart * element.scale;
-    
+
     final currentYStart = yEnd - (yEnd - yStart) * progress;
-    
+
     final yP1 = coordinateSystem.transformPoint(Offset(yX, yEnd));
     final yP2 = coordinateSystem.transformPoint(Offset(yX, currentYStart));
     canvas.drawLine(yP1, yP2, paint);
-    
+
     if (progress >= 1.0) {
-      ArrowHeadPainter.draw(canvas, paint, coordinateSystem, Offset(yX, yStart), -math.pi / 2);
+      ArrowHeadPainter.draw(
+        canvas,
+        paint,
+        coordinateSystem,
+        Offset(yX, yStart),
+        -math.pi / 2,
+      );
     }
   }
 }

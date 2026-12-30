@@ -80,6 +80,7 @@ flutter:
     - family: PlusJakartaSans
       fonts:
         - asset: assets/fonts/PlusJakartaSans-SemiBold.ttf
+          weight: 600
     - family: Roboto
       fonts:
         - asset: assets/fonts/roboto-regular.ttf
