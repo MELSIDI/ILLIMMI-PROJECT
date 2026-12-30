@@ -3,7 +3,7 @@ import '../../models/hyper_element.dart';
 import 'element_painter_interface.dart';
 import '../helpers/path_animation.dart';
 import '../../models/basic_elements/draw_element.dart';
-import '../../models/draw_elements/polygon_element.dart'; 
+import '../../models/draw_elements/polygon_element.dart';
 import '../coordinate_system.dart';
 import 'package:flutter/material.dart';
 
@@ -12,15 +12,28 @@ class PolygonElementPainter implements ElementPainter {
   bool canPaint(DrawElement element) => element is PolygonElement;
 
   @override
-  void paint(Canvas canvas, CoordinateSystem coordinateSystem, DrawElement element, double progress, Paint paint, List<HyperElement> allElements) {
+  void paint(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    DrawElement element,
+    double progress,
+    Paint paint,
+    List<HyperElement> allElements,
+  ) {
     final polygonElement = element as PolygonElement;
-    
+
     if (polygonElement.points.isEmpty) return;
-    
+
     final path = _createPolygonPath(polygonElement);
     PathAnimation.animatePath(canvas, paint, coordinateSystem, path, progress);
-    
-    _fillPolygonIfNeeded(canvas, coordinateSystem, polygonElement, progress, path);
+
+    _fillPolygonIfNeeded(
+      canvas,
+      coordinateSystem,
+      polygonElement,
+      progress,
+      path,
+    );
   }
 
   Path _createPolygonPath(PolygonElement element) {
@@ -33,12 +46,21 @@ class PolygonElementPainter implements ElementPainter {
     return path;
   }
 
-  void _fillPolygonIfNeeded(Canvas canvas, CoordinateSystem coordinateSystem, PolygonElement element, double progress, Path path) {
+  void _fillPolygonIfNeeded(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    PolygonElement element,
+    double progress,
+    Path path,
+  ) {
     if (element.fillColor != null && progress >= 1.0) {
       final fillPaint = Paint()
         ..color = element.fillColor!
         ..style = PaintingStyle.fill;
-      canvas.drawPath(path.transform(coordinateSystem.matrix.storage), fillPaint);
+      canvas.drawPath(
+        path.transform(coordinateSystem.matrix.storage),
+        fillPaint,
+      );
     }
   }
 }

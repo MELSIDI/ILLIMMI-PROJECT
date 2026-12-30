@@ -200,7 +200,8 @@ HyperElement? hyperElementFromJson(Map<String, dynamic> json) {
 
 double _num(dynamic value) => (value as num).toDouble();
 
-double? _numOrNull(dynamic value) => value == null ? null : (value as num).toDouble();
+double? _numOrNull(dynamic value) =>
+    value == null ? null : (value as num).toDouble();
 
 double _endTime(Map<String, dynamic> json) =>
     json['endTime'] == null ? double.infinity : _num(json['endTime']);

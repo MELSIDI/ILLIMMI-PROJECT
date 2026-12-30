@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'hyper_element.dart';
 import 'id_config.dart';
 
@@ -68,8 +69,9 @@ class Course {
 
   /// La requête "Sac à dos" : Récupère tout ce qui est vivant à l'instant T
   ActiveElement queryAll(double time) {
-    if (_lastQueryTime != null && _lastQueryTime == time)
+    if (_lastQueryTime != null && _lastQueryTime == time) {
       return _lastResult!; // On ne recalcule pas si le temps n'a pas bougé
+    }
     List<HyperElement> staticElements = [];
     List<HyperElement> dynamicElements = [];
 
@@ -113,8 +115,8 @@ class FamilyForest {
     // 2. Condition de stockage idéal : l'élément couvre avec tolerance tout le segment du nœud
     if (coversStart && coversEnd) {
       node.elements.add(element);
-      print(
-        '✅ [${familyName}] ID ${element.id} stocké dans [${node.start}s - ${node.end}s]',
+      debugPrint(
+        '✅ [$familyName] ID ${element.id} stocké dans [${node.start}s - ${node.end}s]',
       );
       return;
     }
@@ -142,8 +144,8 @@ class FamilyForest {
       // on force le stockage ici pour éviter de perdre l'élément.
       if (!node.elements.contains(element)) {
         node.elements.add(element);
-        print(
-          '⚠️ [${familyName}] ID ${element.id} placé par défaut dans feuille [${node.start}s - ${node.end}s]',
+        debugPrint(
+          '⚠️ [$familyName] ID ${element.id} placé par défaut dans feuille [${node.start}s - ${node.end}s]',
         );
       }
     }
@@ -154,7 +156,8 @@ class FamilyForest {
     List<HyperElement> dynamicResults,
     List<HyperElement> staticResults,
   ) {
-    _queryRecursive(root, time, dynamicResults, staticResults);
+    final seenIds = <int>{};
+    _queryRecursive(root, time, dynamicResults, staticResults, seenIds);
   }
 
   void _queryRecursive(
@@ -162,6 +165,7 @@ class FamilyForest {
     double time,
     List<HyperElement> dynamicResults,
     List<HyperElement> staticResults,
+    Set<int> seenIds,
   ) {
     // Si le temps demandé est hors de ce segment, on arrête de chercher ici
     if (time < node.start || time > node.end) return;
@@ -170,6 +174,7 @@ class FamilyForest {
     for (var e in node.elements) {
       // On vérifie s'il est vivant à cet instant (important pour les Erase)
       if (time >= e.startTime && time <= e.endTime) {
+        if (!seenIds.add(e.id)) continue;
         // Logique d'animation (dynamic) vs affichage simple (static)
         if (time <= e.startTime + e.duration) {
           dynamicResults.add(e);
@@ -181,8 +186,20 @@ class FamilyForest {
 
     // On continue la recherche dans les enfants
     if (node.hasChildren) {
-      _queryRecursive(node.left!, time, dynamicResults, staticResults);
-      _queryRecursive(node.right!, time, dynamicResults, staticResults);
+      _queryRecursive(
+        node.left!,
+        time,
+        dynamicResults,
+        staticResults,
+        seenIds,
+      );
+      _queryRecursive(
+        node.right!,
+        time,
+        dynamicResults,
+        staticResults,
+        seenIds,
+      );
     }
   }
 }

@@ -3,7 +3,9 @@ import 'package:illimmi_app/main.dart';
 import 'package:illimmi_app/state/session_controller.dart';
 
 void main() {
-  testWidgets('App renders ILLIMMI Gemini Shell correctly', (WidgetTester tester) async {
+  testWidgets('App renders ILLIMMI Gemini Shell correctly', (
+    WidgetTester tester,
+  ) async {
     await tester.pumpWidget(MyApp(sessionController: SessionController()));
 
     expect(find.text('ILLIMMI'), findsOneWidget);

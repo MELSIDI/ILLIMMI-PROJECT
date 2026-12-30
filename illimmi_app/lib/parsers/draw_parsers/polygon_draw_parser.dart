@@ -1,10 +1,10 @@
 // draw_parsers/polygon_draw_parser.dart
 import 'draw_parser_interface.dart';
 import '../../models/hyper_element.dart';
-import '../../models/draw_elements/polygon_element.dart'; 
+import '../../models/draw_elements/polygon_element.dart';
 import '../tokenizer/token_types.dart';
 import '../parsing_utils.dart';
-import 'package:flutter/material.dart'; 
+import 'package:flutter/material.dart';
 
 class PolygonDrawParser implements DrawParser {
   @override
@@ -19,12 +19,12 @@ class PolygonDrawParser implements DrawParser {
     String? fillColor;
     double width = 2.5;
     List<Offset> points = [];
-    
+
     int currentIndex = startIndex + 2;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -47,7 +47,7 @@ class PolygonDrawParser implements DrawParser {
         currentIndex++;
       }
     }
-    
+
     return PolygonElement(
       id: id,
       startTime: startTime,

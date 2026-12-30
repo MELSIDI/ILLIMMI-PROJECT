@@ -35,6 +35,9 @@ class ArrowHeadPainter {
       ..style = PaintingStyle.stroke
       ..strokeCap = paint.strokeCap;
 
-    canvas.drawPath(arrowPath.transform(coordinateSystem.matrix.storage), arrowPaint);
+    canvas.drawPath(
+      arrowPath.transform(coordinateSystem.matrix.storage),
+      arrowPaint,
+    );
   }
 }

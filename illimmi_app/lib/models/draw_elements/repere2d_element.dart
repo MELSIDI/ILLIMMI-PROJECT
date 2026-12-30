@@ -2,16 +2,16 @@ import 'package:flutter/material.dart';
 import '../basic_elements/draw_element.dart';
 
 class Repere2DElement extends DrawElement {
-  final Offset origin;      // Position du repère sur le canvas
-  final double xStart;      // Borne min de x
-  final double xEnd;        // Borne max de x
-  final double yStart;      // Borne min de y
-  final double yEnd;        // Borne max de y
-  final double scale;       // Échelle : 1 unité math = scale pixels
-  final bool grid;          // Grille cartésienne active
-  final double gridAlpha;   // Opacité relative de la grille (0.0 à 1.0)
-  final double step;        // Pas de graduation et de grille
-  final bool showLabels;    // Affichage des numéros de graduation
+  final Offset origin; // Position du repère sur le canvas
+  final double xStart; // Borne min de x
+  final double xEnd; // Borne max de x
+  final double yStart; // Borne min de y
+  final double yEnd; // Borne max de y
+  final double scale; // Échelle : 1 unité math = scale pixels
+  final bool grid; // Grille cartésienne active
+  final double gridAlpha; // Opacité relative de la grille (0.0 à 1.0)
+  final double step; // Pas de graduation et de grille
+  final bool showLabels; // Affichage des numéros de graduation
 
   Repere2DElement({
     required super.id,

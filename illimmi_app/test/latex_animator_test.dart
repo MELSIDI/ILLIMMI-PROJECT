@@ -5,18 +5,24 @@ void main() {
   group('LatexAnimator Human Order Fraction with Prefix', () {
     const equation = r'x_G = \dfrac{a x_A + b x_B}{a+b}';
 
-    test('Phase 1 (early progress) writes prefix x_G = and phantomizes fraction', () {
-      final res = LatexAnimator.generateProgressiveLatex(equation, 0.15);
-      expect(res, contains('x_G'));
-      expect(res, contains(r'\phantom{'));
-    });
+    test(
+      'Phase 1 (early progress) writes prefix x_G = and phantomizes fraction',
+      () {
+        final res = LatexAnimator.generateProgressiveLatex(equation, 0.15);
+        expect(res, contains('x_G'));
+        expect(res, contains(r'\phantom{'));
+      },
+    );
 
-    test('Phase 2 (middle progress) writes numerator above bar with phantom denominator', () {
-      final res = LatexAnimator.generateProgressiveLatex(equation, 0.50);
-      expect(res, contains('x_G ='));
-      expect(res, contains(r'\dfrac{'));
-      expect(res, contains(r'\phantom{a+b}'));
-    });
+    test(
+      'Phase 2 (middle progress) writes numerator above bar with phantom denominator',
+      () {
+        final res = LatexAnimator.generateProgressiveLatex(equation, 0.50);
+        expect(res, contains('x_G ='));
+        expect(res, contains(r'\dfrac{'));
+        expect(res, contains(r'\phantom{a+b}'));
+      },
+    );
 
     test('Phase 3 (late progress) writes denominator below bar', () {
       final res = LatexAnimator.generateProgressiveLatex(equation, 0.85);

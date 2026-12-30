@@ -14,7 +14,7 @@ class DrawCommandParser implements CommandParser {
   HyperElement parse(List<Token> tokens, int startIndex) {
     // Chercher le sous-type de draw (line, arrow, circle, etc.)
     int currentIndex = startIndex + 1; // Skip 'draw'
-    
+
     while (currentIndex < tokens.length) {
       Token token = tokens[currentIndex];
       if (token.type == TokenType.IDENTIFIER) {
@@ -25,7 +25,7 @@ class DrawCommandParser implements CommandParser {
       }
       currentIndex++;
     }
-    
+
     throw Exception('Type de dessin non reconnu');
   }
 }

@@ -3,9 +3,14 @@ import 'package:flutter/material.dart';
 import '../coordinate_system.dart';
 
 class GridPainter {
-  static void draw(Canvas canvas, CoordinateSystem coordinateSystem, double width, double height) {
+  static void draw(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    double width,
+    double height,
+  ) {
     final gridPaint = Paint()
-      ..color = Colors.grey.withOpacity(0.2)
+      ..color = Colors.grey.withValues(alpha: 0.2)
       ..strokeWidth = 0.5
       ..style = PaintingStyle.stroke;
 
@@ -14,7 +19,13 @@ class GridPainter {
     _drawAxes(canvas, coordinateSystem, width, height);
   }
 
-  static void _drawVerticalLines(Canvas canvas, CoordinateSystem coordinateSystem, double width, double height, Paint paint) {
+  static void _drawVerticalLines(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    double width,
+    double height,
+    Paint paint,
+  ) {
     for (double x = 0; x <= width; x += 10) {
       final p1 = coordinateSystem.transformPoint(Offset(x, 0));
       final p2 = coordinateSystem.transformPoint(Offset(x, height));
@@ -22,7 +33,13 @@ class GridPainter {
     }
   }
 
-  static void _drawHorizontalLines(Canvas canvas, CoordinateSystem coordinateSystem, double width, double height, Paint paint) {
+  static void _drawHorizontalLines(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    double width,
+    double height,
+    Paint paint,
+  ) {
     for (double y = 0; y <= height; y += 10) {
       final p1 = coordinateSystem.transformPoint(Offset(0, y));
       final p2 = coordinateSystem.transformPoint(Offset(width, y));
@@ -30,9 +47,14 @@ class GridPainter {
     }
   }
 
-  static void _drawAxes(Canvas canvas, CoordinateSystem coordinateSystem, double width, double height) {
+  static void _drawAxes(
+    Canvas canvas,
+    CoordinateSystem coordinateSystem,
+    double width,
+    double height,
+  ) {
     final axisPaint = Paint()
-      ..color = Colors.red.withOpacity(0.3)
+      ..color = Colors.red.withValues(alpha: 0.3)
       ..strokeWidth = 1
       ..style = PaintingStyle.stroke;
 

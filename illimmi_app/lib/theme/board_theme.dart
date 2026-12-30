@@ -3,9 +3,9 @@ import 'app_theme.dart';
 
 /// Les thèmes visuels supportés pour le tableau interactif d'ILLIMMI.
 enum BoardThemeType {
-  green,      // Tableau Vert Ardoise d'école (par défaut)
-  dark,       // Tableau Noir Ardoise minéral
-  blue,       // Tableau Bleu Marine / Blueprint
+  green, // Tableau Vert Ardoise d'école (par défaut)
+  dark, // Tableau Noir Ardoise minéral
+  blue, // Tableau Bleu Marine / Blueprint
   whiteboard, // Tableau Blanc Velleda
 }
 
@@ -55,11 +55,7 @@ class BoardTheme {
     type: BoardThemeType.dark,
     label: 'Noir Ardoise',
     backgroundColor: Color(0xFF111413),
-    gradientColors: [
-      Color(0xFF222725),
-      Color(0xFF171A19),
-      Color(0xFF111413),
-    ],
+    gradientColors: [Color(0xFF222725), Color(0xFF171A19), Color(0xFF111413)],
     defaultDrawColor: Color(0xFFF5F7F6),
     smudgeColor: Colors.white,
     hasTexture: true,
@@ -71,11 +67,7 @@ class BoardTheme {
     type: BoardThemeType.blue,
     label: 'Bleu Ardoise',
     backgroundColor: Color(0xFF0C1824),
-    gradientColors: [
-      Color(0xFF182E44),
-      Color(0xFF112233),
-      Color(0xFF0C1824),
-    ],
+    gradientColors: [Color(0xFF182E44), Color(0xFF112233), Color(0xFF0C1824)],
     defaultDrawColor: Color(0xFFEDF5FC),
     smudgeColor: Color(0xFF6CB8F6),
     hasTexture: true,
@@ -87,11 +79,7 @@ class BoardTheme {
     type: BoardThemeType.whiteboard,
     label: 'Tableau Blanc',
     backgroundColor: Color(0xFFF8F9FA),
-    gradientColors: [
-      Color(0xFFFFFFFF),
-      Color(0xFFF8F9FA),
-      Color(0xFFEEF1F4),
-    ],
+    gradientColors: [Color(0xFFFFFFFF), Color(0xFFF8F9FA), Color(0xFFEEF1F4)],
     defaultDrawColor: Color(0xFF1E293B),
     smudgeColor: Colors.black,
     hasTexture: false,
@@ -118,7 +106,9 @@ class BoardTheme {
     final lower = name.toLowerCase().trim();
     if (lower == 'dark' || lower == 'noir' || lower == 'black') return dark;
     if (lower == 'blue' || lower == 'bleu' || lower == 'navy') return blue;
-    if (lower == 'white' || lower == 'whiteboard' || lower == 'blanc') return whiteboard;
+    if (lower == 'white' || lower == 'whiteboard' || lower == 'blanc') {
+      return whiteboard;
+    }
     return green;
   }
 }

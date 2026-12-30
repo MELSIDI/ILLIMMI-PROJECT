@@ -1,6 +1,5 @@
-import 'dart:convert';
 import 'package:flutter/material.dart';
-import 'package:http/http.dart' as http;
+import '../api/qa_client.dart';
 import '../theme/app_theme.dart';
 import 'illimmi_logo.dart';
 import 'thinking_orb.dart';
@@ -26,6 +25,7 @@ class InteractiveQaDialog extends StatefulWidget {
 
 class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
   bool _loading = true;
+  bool _isOfflineFallback = false;
   String _answer = '';
 
   @override
@@ -37,25 +37,19 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
   Future<void> _fetchAnswer() async {
     // Tente de requêter l'orchestrateur ou synthétise une explication pédagogique claire
     try {
-      final response = await http.post(
-        Uri.parse('http://localhost:8080/qa/ask'),
-        headers: {'Content-Type': 'application/json'},
-        body: jsonEncode({
-          'course': widget.courseTitle,
-          'question': widget.question,
-          'timestamp': widget.currentTimeFormatted,
-        }),
-      ).timeout(const Duration(seconds: 4));
+      final answer = await QaClient.askQuestion(
+        courseTitle: widget.courseTitle,
+        question: widget.question,
+        currentTimeFormatted: widget.currentTimeFormatted,
+      );
 
-      if (response.statusCode == 200) {
-        final data = jsonDecode(response.body);
-        if (mounted) {
-          setState(() {
-            _answer = data['answer'] as String? ?? '';
-            _loading = false;
-          });
-          return;
-        }
+      if (answer != null && answer.trim().isNotEmpty && mounted) {
+        setState(() {
+          _answer = answer;
+          _isOfflineFallback = false;
+          _loading = false;
+        });
+        return;
       }
     } catch (_) {
       // Si le endpoint QA n'est pas actif, génère une réponse pédagogique structurée
@@ -66,7 +60,9 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
     if (mounted) {
       setState(() {
         _loading = false;
-        _answer = 'Excellente question sur **${widget.courseTitle}** (à ${widget.currentTimeFormatted}) !\n\n'
+        _isOfflineFallback = true;
+        _answer =
+            'Excellente question sur **${widget.courseTitle}** (à ${widget.currentTimeFormatted}) !\n\n'
             'Pour bien comprendre ce point :\n'
             '1. **Fondement** : Reprends la dernière figure tracée au tableau. Les propriétés géométriques ou formules découlent directement de l\'égalité fondamentale énoncée juste avant.\n'
             '2. **Astuce méthodique** : Isole toujours tes grandeurs connues et vérifie les conditions d\'application (théorème, signe, domaine de définition).\n\n'
@@ -75,14 +71,43 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
     }
   }
 
+  List<TextSpan> _parseBoldSpans(String text) {
+    final spans = <TextSpan>[];
+    final pattern = RegExp(r'\*\*(.+?)\*\*');
+    var currentIndex = 0;
+
+    for (final match in pattern.allMatches(text)) {
+      if (match.start > currentIndex) {
+        spans.add(TextSpan(text: text.substring(currentIndex, match.start)));
+      }
+      spans.add(
+        TextSpan(
+          text: match.group(1),
+          style: const TextStyle(fontWeight: FontWeight.bold),
+        ),
+      );
+      currentIndex = match.end;
+    }
+
+    if (currentIndex < text.length) {
+      spans.add(TextSpan(text: text.substring(currentIndex)));
+    }
+
+    return spans;
+  }
+
   @override
   Widget build(BuildContext context) {
+    final isNarrow = MediaQuery.sizeOf(context).width < 600;
+
     return Dialog(
       backgroundColor: Colors.transparent,
-      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+      insetPadding: isNarrow
+          ? const EdgeInsets.symmetric(horizontal: 12, vertical: 16)
+          : const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
       child: Container(
         constraints: const BoxConstraints(maxWidth: 580),
-        padding: const EdgeInsets.all(Spacing.xl),
+        padding: EdgeInsets.all(isNarrow ? 16 : Spacing.xl),
         decoration: BoxDecoration(
           color: const Color(0xFF142B20).withValues(alpha: 0.98),
           borderRadius: BorderRadius.circular(28),
@@ -98,26 +123,34 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
             ),
           ],
         ),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
+        child: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
             // En-tête
             Row(
               children: [
                 IllimmiChalkIcon(size: 22),
                 const SizedBox(width: 10),
-                const Text(
-                  'Professeur ILLIMMI',
-                  style: TextStyle(
-                    color: AppTheme.chalkWhite,
-                    fontSize: 18,
-                    fontWeight: FontWeight.bold,
+                const Expanded(
+                  child: Text(
+                    'Professeur ILLIMMI',
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: AppTheme.chalkWhite,
+                      fontSize: 18,
+                      fontWeight: FontWeight.bold,
+                    ),
                   ),
                 ),
-                const Spacer(),
+                const SizedBox(width: 8),
                 Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 4,
+                  ),
                   decoration: BoxDecoration(
                     color: Colors.black.withValues(alpha: 0.3),
                     borderRadius: BorderRadius.circular(12),
@@ -131,6 +164,17 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
                       fontWeight: FontWeight.w600,
                     ),
                   ),
+                ),
+                const SizedBox(width: 4),
+                IconButton(
+                  icon: const Icon(
+                    Icons.close,
+                    color: AppTheme.chalkDust,
+                    size: 20,
+                  ),
+                  tooltip: 'Fermer',
+                  visualDensity: VisualDensity.compact,
+                  onPressed: () => Navigator.of(context).pop(),
                 ),
               ],
             ),
@@ -146,7 +190,11 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Icon(Icons.help_outline_rounded, color: AppTheme.chalkYellow, size: 20),
+                  const Icon(
+                    Icons.help_outline_rounded,
+                    color: AppTheme.chalkYellow,
+                    size: 20,
+                  ),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
@@ -183,23 +231,64 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
                       SizedBox(height: 14),
                       Text(
                         'Le professeur analyse ta question...',
-                        style: TextStyle(color: AppTheme.chalkDust, fontSize: 13),
+                        style: TextStyle(
+                          color: AppTheme.chalkDust,
+                          fontSize: 13,
+                        ),
                       ),
                     ],
                   ),
                 ),
               ),
             ] else ...[
+              if (_isOfflineFallback) ...[
+                Container(
+                  margin: const EdgeInsets.only(bottom: Spacing.sm),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 8,
+                  ),
+                  decoration: BoxDecoration(
+                    color: AppTheme.chalkYellow.withValues(alpha: 0.14),
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(
+                      color: AppTheme.chalkYellow.withValues(alpha: 0.45),
+                    ),
+                  ),
+                  child: const Row(
+                    children: [
+                      Icon(
+                        Icons.cloud_off_rounded,
+                        color: AppTheme.chalkYellow,
+                        size: 16,
+                      ),
+                      SizedBox(width: 8),
+                      Expanded(
+                        child: Text(
+                          'Service Q&A hors-ligne — réponse locale indicative',
+                          style: TextStyle(
+                            color: AppTheme.chalkYellow,
+                            fontSize: 12,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
               Container(
                 constraints: const BoxConstraints(maxHeight: 240),
                 child: SingleChildScrollView(
                   physics: const BouncingScrollPhysics(),
-                  child: Text(
-                    _answer,
-                    style: const TextStyle(
-                      color: AppTheme.chalkWhite,
-                      fontSize: 14,
-                      height: 1.45,
+                  child: SelectableText.rich(
+                    TextSpan(
+                      style: const TextStyle(
+                        color: AppTheme.chalkWhite,
+                        fontSize: 14,
+                        height: 1.45,
+                      ),
+                      children: _parseBoldSpans(_answer),
                     ),
                   ),
                 ),
@@ -217,8 +306,13 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
                   style: FilledButton.styleFrom(
                     backgroundColor: AppTheme.chalkBlue,
                     foregroundColor: AppTheme.chalkboardGreenDeep,
-                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 12),
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 20,
+                      vertical: 12,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(20),
+                    ),
                   ),
                 ),
               ],
@@ -226,6 +320,7 @@ class _InteractiveQaDialogState extends State<InteractiveQaDialog> {
           ],
         ),
       ),
+    ),
     );
   }
 }

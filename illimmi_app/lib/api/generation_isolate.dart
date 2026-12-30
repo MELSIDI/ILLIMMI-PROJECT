@@ -20,17 +20,14 @@ Future<GenerationResult> runGenerationInBackground(
   required void Function(String status, String message) onProgress,
 }) async {
   final receivePort = ReceivePort();
-  await Isolate.spawn(
-    _generationIsolateEntry,
-    (
-      sendPort: receivePort.sendPort,
-      prompt: prompt,
-      baseUrl: baseUrl,
-      token: token,
-      level: level,
-      visualEffort: visualEffort,
-    ),
-  );
+  await Isolate.spawn(_generationIsolateEntry, (
+    sendPort: receivePort.sendPort,
+    prompt: prompt,
+    baseUrl: baseUrl,
+    token: token,
+    level: level,
+    visualEffort: visualEffort,
+  ));
 
   final completer = Completer<GenerationResult>();
   late final StreamSubscription subscription;
@@ -69,7 +66,8 @@ void _generationIsolateEntry(
     String? token,
     String? level,
     int? visualEffort,
-  }) args,
+  })
+  args,
 ) async {
   final client = GenerationClient(baseUrl: args.baseUrl);
   try {

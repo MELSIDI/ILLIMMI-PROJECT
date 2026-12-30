@@ -18,14 +18,10 @@ class ChalkboardFrame extends StatelessWidget {
     return Stack(
       children: [
         // 1. Texture de fond ardoise plein écran
-        Positioned.fill(
-          child: ChalkboardBackground(theme: theme),
-        ),
+        Positioned.fill(child: ChalkboardBackground(theme: theme)),
 
         // 2. Contenu principal fluide
-        Positioned.fill(
-          child: child,
-        ),
+        Positioned.fill(child: child),
       ],
     );
   }
@@ -35,15 +31,14 @@ class ChalkboardFrame extends StatelessWidget {
 class ChalkboardBackground extends StatelessWidget {
   final BoardTheme theme;
 
-  const ChalkboardBackground({
-    super.key,
-    this.theme = BoardTheme.green,
-  });
+  const ChalkboardBackground({super.key, this.theme = BoardTheme.green});
 
   @override
   Widget build(BuildContext context) {
     return CustomPaint(
-      painter: theme.hasTexture ? ChalkboardTexturePainter(smudgeColor: theme.smudgeColor) : null,
+      painter: theme.hasTexture
+          ? ChalkboardTexturePainter(smudgeColor: theme.smudgeColor)
+          : null,
       child: Container(
         decoration: BoxDecoration(
           gradient: RadialGradient(
@@ -62,9 +57,7 @@ class ChalkboardBackground extends StatelessWidget {
 class ChalkboardTexturePainter extends CustomPainter {
   final Color smudgeColor;
 
-  const ChalkboardTexturePainter({
-    this.smudgeColor = Colors.white,
-  });
+  const ChalkboardTexturePainter({this.smudgeColor = Colors.white});
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -140,17 +133,16 @@ class ChalkboardTexturePainter extends CustomPainter {
       ..shader = RadialGradient(
         center: Alignment.center,
         radius: 1.0,
-        colors: [
-          Colors.transparent,
-          Colors.black.withValues(alpha: 0.2),
-        ],
+        colors: [Colors.transparent, Colors.black.withValues(alpha: 0.2)],
         stops: const [0.75, 1.0],
       ).createShader(Rect.fromLTWH(0, 0, size.width, size.height));
 
-    canvas.drawRect(Rect.fromLTWH(0, 0, size.width, size.height), vignettePaint);
+    canvas.drawRect(
+      Rect.fromLTWH(0, 0, size.width, size.height),
+      vignettePaint,
+    );
   }
 
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
-

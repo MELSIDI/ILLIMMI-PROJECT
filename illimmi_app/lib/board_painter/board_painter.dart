@@ -1,7 +1,7 @@
 // board_painter.dart
 // board_painter.dart
 import 'package:flutter/material.dart';
-import '../../models/basic_elements/draw_element.dart';
+import '../models/basic_elements/draw_element.dart';
 import '../models/hyper_element.dart';
 import 'coordinate_system.dart';
 import 'element_painters/element_painter_factory.dart';

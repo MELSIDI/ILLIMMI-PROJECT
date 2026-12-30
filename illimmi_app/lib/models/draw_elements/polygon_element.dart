@@ -8,10 +8,10 @@ class PolygonElement extends DrawElement {
     required super.id,
     required super.startTime,
     super.duration,
-    super.endTime, 
-    super.color, 
-    required super.width, 
-    required this.points, 
-    this.fillColor
+    super.endTime,
+    super.color,
+    required super.width,
+    required this.points,
+    this.fillColor,
   });
 }

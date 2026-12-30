@@ -2,10 +2,12 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:path/path.dart' as p;
 
 import '../api/generation_isolate.dart';
 import '../api/history_client.dart';
+import '../config/app_config.dart';
 import '../models/course.dart';
 import '../parsers/hypercourse_parser.dart';
 import '../player/course_player.dart';
@@ -16,7 +18,7 @@ import 'illimmi_logo.dart';
 import '../screens/corpus_explorer_dialog.dart';
 import '../services/corpus_service.dart';
 
-const _orchestratorBaseUrl = 'http://localhost:8080';
+const _orchestratorBaseUrl = AppConfig.orchestratorUrl;
 
 /// Zone de contenu principale sur tableau vert (Chalkboard) :
 /// En-tête avec badge modèle, greeting avec dégradé craie pastel,
@@ -24,11 +26,13 @@ const _orchestratorBaseUrl = 'http://localhost:8080';
 class MainContentArea extends StatefulWidget {
   final SessionController sessionController;
   final ValueNotifier<bool> courseActive;
+  final CorpusService? corpusService;
 
   const MainContentArea({
     super.key,
     required this.sessionController,
     required this.courseActive,
+    this.corpusService,
   });
 
   @override
@@ -45,7 +49,8 @@ class MainContentAreaState extends State<MainContentArea> {
   String _selectedModel = 'ILLIMMI 1.5 Flash';
   String _selectedLevel = 'Lycée';
   int _visualEffort = 1;
-  final CorpusService _corpusService = CorpusService();
+  late final CorpusService _corpusService =
+      widget.corpusService ?? CorpusService();
 
   String _visualEffortLabel(int effort) {
     if (effort <= 0) return '0 · Rapide (sans vérif)';
@@ -73,12 +78,24 @@ class MainContentAreaState extends State<MainContentArea> {
   }
 
   Future<String> _readScriptFile(String fileName) async {
+    for (final assetKey in ['assets/courses/$fileName', 'courses/$fileName']) {
+      try {
+        return await rootBundle.loadString(assetKey);
+      } catch (_) {
+        // Fallback to local filesystem lookup on desktop/dev
+      }
+    }
     final candidates = [
       p.join(Directory.current.path, 'courses', fileName),
       p.join(Directory.current.path, 'illimmi_app', 'courses', fileName),
       p.join(Directory.current.path, '..', 'courses', fileName),
       p.join(Directory.current.path, '..', 'illimmi_app', 'courses', fileName),
-      p.join(Directory.current.path, 'corpus_illimmi_1000', 'exemplars', fileName),
+      p.join(
+        Directory.current.path,
+        'corpus_illimmi_1000',
+        'exemplars',
+        fileName,
+      ),
     ];
     for (final candidate in candidates) {
       final file = File(candidate);
@@ -86,11 +103,16 @@ class MainContentAreaState extends State<MainContentArea> {
         return await file.readAsString();
       }
     }
-    throw Exception('Fichier de script introuvable : $fileName (cherché dans ${candidates.take(2).toList()})');
+    throw Exception(
+      'Fichier de script introuvable : $fileName (cherché dans ${candidates.take(2).toList()})',
+    );
   }
+
+  int _generationRequestId = 0;
 
   /// Génère un cours à partir d'un sujet libre
   Future<Course> _generateFromPrompt(String prompt) async {
+    final requestId = ++_generationRequestId;
     final result = await runGenerationInBackground(
       prompt,
       baseUrl: _orchestratorBaseUrl,
@@ -98,17 +120,36 @@ class MainContentAreaState extends State<MainContentArea> {
       level: _selectedLevel,
       visualEffort: _visualEffort,
       onProgress: (status, message) {
-        if (mounted) setState(() => _progressStatus = message);
+        if (mounted && _generationRequestId == requestId) {
+          setState(() => _progressStatus = message);
+        }
       },
     );
 
+    if (_generationRequestId != requestId) {
+      throw StateError('Génération annulée');
+    }
+
     final course = await HypercourseParser(result.script).parse();
+    if (_generationRequestId != requestId) {
+      throw StateError('Génération annulée');
+    }
     // Rafraîchissement automatique de l'historique (mode connecté et invité)
     unawaited(widget.sessionController.refreshHistory());
     return course;
   }
 
+  void _cancelGeneration() {
+    _generationRequestId++;
+    widget.courseActive.value = false;
+    setState(() {
+      _courseFuture = null;
+      _progressStatus = '';
+    });
+  }
+
   void _startExample(String fileName) {
+    _generationRequestId++;
     widget.courseActive.value = true;
     setState(() {
       _retry = () => _loadExample(fileName);
@@ -129,6 +170,7 @@ class MainContentAreaState extends State<MainContentArea> {
   }
 
   void loadFromHistory(HistoryEntry entry) {
+    _generationRequestId++;
     widget.courseActive.value = true;
     setState(() {
       _retry = null;
@@ -139,6 +181,7 @@ class MainContentAreaState extends State<MainContentArea> {
 
   /// Charge et lance la lecture synchrone d'un cours issu du corpus ILLIMMI (Dev/AI)
   void loadCorpusCourse(CorpusCourse item) {
+    _generationRequestId++;
     widget.courseActive.value = true;
     setState(() {
       _retry = () => _corpusService.loadCourse(item);
@@ -158,6 +201,7 @@ class MainContentAreaState extends State<MainContentArea> {
   }
 
   void newCourse() {
+    _generationRequestId++;
     widget.courseActive.value = false;
     setState(() {
       _courseFuture = null;
@@ -184,7 +228,10 @@ class MainContentAreaState extends State<MainContentArea> {
           return _buildErrorWidget(snapshot.error.toString());
         }
         if (snapshot.connectionState == ConnectionState.waiting) {
-          return GenerationProgressView(message: _progressStatus);
+          return GenerationProgressView(
+            message: _progressStatus,
+            onCancel: _cancelGeneration,
+          );
         }
         if (snapshot.hasData) {
           final course = snapshot.data!;
@@ -244,14 +291,10 @@ class MainContentAreaState extends State<MainContentArea> {
 
   /// En-tête avec sélecteur de modèle style pilule ardoise
   Widget _buildTopHeader(BuildContext context) {
-    return Container(
-      height: 56,
-      padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
-      child: Stack(
-        alignment: Alignment.center,
-        children: [
-          Center(
-            child: PopupMenuButton<String>(
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final isMobile = constraints.maxWidth < 600;
+        final modelSelector = PopupMenuButton<String>(
           tooltip: 'Changer de moteur IA',
           initialValue: _selectedModel,
           color: const Color(0xFF1E2824),
@@ -269,7 +312,10 @@ class MainContentAreaState extends State<MainContentArea> {
                 children: [
                   Icon(Icons.bolt, color: AppTheme.chalkYellow, size: 18),
                   SizedBox(width: 8),
-                  Text('ILLIMMI 1.5 Flash (Rapide)', style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13)),
+                  Text(
+                    'ILLIMMI 1.5 Flash (Rapide)',
+                    style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13),
+                  ),
                 ],
               ),
             ),
@@ -279,7 +325,10 @@ class MainContentAreaState extends State<MainContentArea> {
                 children: [
                   Icon(Icons.psychology, color: AppTheme.chalkCyan, size: 18),
                   SizedBox(width: 8),
-                  Text('ILLIMMI 2.5 Pro (Raisonnement)', style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13)),
+                  Text(
+                    'ILLIMMI 2.5 Pro (Raisonnement)',
+                    style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13),
+                  ),
                 ],
               ),
             ),
@@ -287,15 +336,25 @@ class MainContentAreaState extends State<MainContentArea> {
               value: 'ILLIMMI Audio-First',
               child: Row(
                 children: [
-                  Icon(Icons.record_voice_over, color: AppTheme.chalkPink, size: 18),
+                  Icon(
+                    Icons.record_voice_over,
+                    color: AppTheme.chalkPink,
+                    size: 18,
+                  ),
                   SizedBox(width: 8),
-                  Text('ILLIMMI Audio-First (Piper TTS)', style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13)),
+                  Text(
+                    'ILLIMMI Audio-First (Piper TTS)',
+                    style: TextStyle(color: AppTheme.chalkWhite, fontSize: 13),
+                  ),
                 ],
               ),
             ),
           ],
           child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
+            padding: EdgeInsets.symmetric(
+              horizontal: isMobile ? 10 : 14,
+              vertical: isMobile ? 5 : 6,
+            ),
             decoration: BoxDecoration(
               color: Colors.black.withValues(alpha: 0.25),
               borderRadius: BorderRadius.circular(20),
@@ -307,15 +366,18 @@ class MainContentAreaState extends State<MainContentArea> {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                IllimmiChalkIcon(size: 16),
-                const SizedBox(width: 8),
-                Text(
-                  _selectedModel,
-                  style: const TextStyle(
-                    color: AppTheme.chalkWhite,
-                    fontWeight: FontWeight.w600,
-                    fontSize: 13,
-                    letterSpacing: 0.2,
+                IllimmiChalkIcon(size: isMobile ? 14 : 16),
+                SizedBox(width: isMobile ? 6 : 8),
+                Flexible(
+                  child: Text(
+                    _selectedModel,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      color: AppTheme.chalkWhite,
+                      fontWeight: FontWeight.w600,
+                      fontSize: isMobile ? 12 : 13,
+                      letterSpacing: 0.2,
+                    ),
                   ),
                 ),
                 const SizedBox(width: 4),
@@ -327,48 +389,86 @@ class MainContentAreaState extends State<MainContentArea> {
               ],
             ),
           ),
-        ),
-          ),
-          if (widget.sessionController.isDev)
-            Positioned(
-              right: 0,
-              child: Material(
-                color: Colors.transparent,
-                borderRadius: BorderRadius.circular(20),
-                child: InkWell(
+        );
+
+        final corpusBadge = Material(
+          color: Colors.transparent,
+          borderRadius: BorderRadius.circular(20),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(20),
+            onTap: () => _openCorpusExplorer(context),
+            child: Tooltip(
+              message: 'Laboratoire Corpus (AI)',
+              child: Container(
+                padding: EdgeInsets.symmetric(
+                  horizontal: isMobile ? 10 : 12,
+                  vertical: 6,
+                ),
+                decoration: BoxDecoration(
+                  color: AppTheme.chalkCyan.withValues(alpha: 0.15),
                   borderRadius: BorderRadius.circular(20),
-                  onTap: () => _openCorpusExplorer(context),
-                  child: Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-                    decoration: BoxDecoration(
-                      color: AppTheme.chalkCyan.withValues(alpha: 0.15),
-                      borderRadius: BorderRadius.circular(20),
-                      border: Border.all(
-                        color: AppTheme.chalkCyan.withValues(alpha: 0.5),
-                        width: 1.2,
-                      ),
-                    ),
-                    child: const Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Icon(Icons.science_rounded, color: AppTheme.chalkCyan, size: 16),
-                        SizedBox(width: 6),
-                        Text(
-                          'Laboratoire Corpus (AI)',
-                          style: TextStyle(
-                            color: AppTheme.chalkCyan,
-                            fontSize: 12,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ],
-                    ),
+                  border: Border.all(
+                    color: AppTheme.chalkCyan.withValues(alpha: 0.5),
+                    width: 1.2,
                   ),
+                ),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    const Icon(
+                      Icons.science_rounded,
+                      color: AppTheme.chalkCyan,
+                      size: 16,
+                    ),
+                    if (!isMobile) ...[
+                      const SizedBox(width: 6),
+                      const Text(
+                        'Laboratoire Corpus (AI)',
+                        style: TextStyle(
+                          color: AppTheme.chalkCyan,
+                          fontSize: 12,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    ],
+                  ],
                 ),
               ),
             ),
-        ],
-      ),
+          ),
+        );
+
+        if (isMobile) {
+          return Container(
+            height: 56,
+            padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
+            child: Row(
+              children: [
+                // Espace pour éviter la collision avec le bouton flottant de la Sidebar
+                const SizedBox(width: 56),
+                Expanded(child: Center(child: modelSelector)),
+                if (widget.sessionController.isDev) ...[
+                  const SizedBox(width: 8),
+                  corpusBadge,
+                ],
+              ],
+            ),
+          );
+        }
+
+        return Container(
+          height: 56,
+          padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
+          child: Stack(
+            alignment: Alignment.center,
+            children: [
+              Center(child: modelSelector),
+              if (widget.sessionController.isDev)
+                Positioned(right: 0, child: corpusBadge),
+            ],
+          ),
+        );
+      },
     );
   }
 
@@ -381,37 +481,37 @@ class MainContentAreaState extends State<MainContentArea> {
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             IllimmiChalkLogo(
-              height: 48,
+              height: MediaQuery.sizeOf(context).width < 600 ? 36 : 48,
               borderRadius: BorderRadius.circular(8),
             ),
-            const SizedBox(width: 14),
-            const Text(
+            SizedBox(width: MediaQuery.sizeOf(context).width < 600 ? 10 : 14),
+            Text(
               'Bonjour,',
               style: TextStyle(
-                fontSize: 26,
+                fontSize: MediaQuery.sizeOf(context).width < 600 ? 20 : 26,
                 fontWeight: FontWeight.w500,
                 color: AppTheme.chalkDust,
               ),
             ),
           ],
         ),
-        const SizedBox(height: 10),
-        const Text(
+        SizedBox(height: MediaQuery.sizeOf(context).width < 600 ? 6 : 10),
+        Text(
           'Que veux-tu apprendre aujourd\'hui ?',
           style: TextStyle(
-            fontSize: 38,
+            fontSize: MediaQuery.sizeOf(context).width < 600 ? 26 : 38,
             fontWeight: FontWeight.bold,
             letterSpacing: -0.5,
             height: 1.2,
             color: AppTheme.chalkWhite,
           ),
         ),
-        const SizedBox(height: 12),
-        const Text(
+        SizedBox(height: MediaQuery.sizeOf(context).width < 600 ? 8 : 12),
+        Text(
           'Sélectionne une suggestion ci-dessous ou saisis ton sujet pour générer un cours interactif personnalisé.',
           style: TextStyle(
             color: AppTheme.chalkDust,
-            fontSize: 15,
+            fontSize: MediaQuery.sizeOf(context).width < 600 ? 13.5 : 15,
             height: 1.4,
           ),
         ),
@@ -429,7 +529,8 @@ class MainContentAreaState extends State<MainContentArea> {
             icon: Icons.square_foot_rounded,
             iconColor: AppTheme.chalkBlue,
             title: 'Construire avec des vecteurs',
-            description: 'Construire les points E, F et G à partir d\'égalités vectorielles',
+            description:
+                'Construire les points E, F et G à partir d\'égalités vectorielles',
             onTap: () => _startExample('vecteurs.hc'),
           ),
           _SuggestionData(
@@ -443,9 +544,11 @@ class MainContentAreaState extends State<MainContentArea> {
             icon: Icons.show_chart_rounded,
             iconColor: AppTheme.chalkPink,
             title: 'Calcul Différentiel',
-            description: 'Explique-moi les dérivées, tangentes et variations de fonctions',
+            description:
+                'Explique-moi les dérivées, tangentes et variations de fonctions',
             onTap: () {
-              _promptController.text = 'Explique-moi les dérivées et le calcul différentiel';
+              _promptController.text =
+                  'Explique-moi les dérivées et le calcul différentiel';
               _startGeneration();
             },
           ),
@@ -453,9 +556,11 @@ class MainContentAreaState extends State<MainContentArea> {
             icon: Icons.science_rounded,
             iconColor: AppTheme.chalkGreen,
             title: 'Physique & Cinématique',
-            description: 'Comprendre la vitesse, l\'accélération et les lois du mouvement',
+            description:
+                'Comprendre la vitesse, l\'accélération et les lois du mouvement',
             onTap: () {
-              _promptController.text = 'Explique-moi la cinématique et les lois du mouvement';
+              _promptController.text =
+                  'Explique-moi la cinématique et les lois du mouvement';
               _startGeneration();
             },
           ),
@@ -469,16 +574,20 @@ class MainContentAreaState extends State<MainContentArea> {
             childAspectRatio: 2.2,
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
-            children: suggestions.map((item) => _buildSuggestionCard(context, item)).toList(),
+            children: suggestions
+                .map((item) => _buildSuggestionCard(context, item))
+                .toList(),
           );
         }
 
         return Column(
           children: suggestions
-              .map((item) => Padding(
-                    padding: const EdgeInsets.only(bottom: Spacing.md),
-                    child: _buildSuggestionCard(context, item),
-                  ))
+              .map(
+                (item) => Padding(
+                  padding: const EdgeInsets.only(bottom: Spacing.md),
+                  child: _buildSuggestionCard(context, item),
+                ),
+              )
               .toList(),
         );
       },
@@ -580,7 +689,11 @@ class MainContentAreaState extends State<MainContentArea> {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      const Icon(Icons.school, size: 14, color: AppTheme.chalkDustMuted),
+                      const Icon(
+                        Icons.school,
+                        size: 14,
+                        color: AppTheme.chalkDustMuted,
+                      ),
                       const SizedBox(width: 6),
                       const Text(
                         'Niveau :',
@@ -591,7 +704,12 @@ class MainContentAreaState extends State<MainContentArea> {
                         ),
                       ),
                       const SizedBox(width: 8),
-                      for (final lvl in ['Collège', 'Lycée', 'Supérieur', 'Tout public']) ...[
+                      for (final lvl in [
+                        'Collège',
+                        'Lycée',
+                        'Supérieur',
+                        'Tout public',
+                      ]) ...[
                         Padding(
                           padding: const EdgeInsets.only(right: 6),
                           child: InkWell(
@@ -599,7 +717,10 @@ class MainContentAreaState extends State<MainContentArea> {
                             onTap: () => setState(() => _selectedLevel = lvl),
                             child: AnimatedContainer(
                               duration: const Duration(milliseconds: 200),
-                              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 4,
+                              ),
                               decoration: BoxDecoration(
                                 color: _selectedLevel == lvl
                                     ? AppTheme.chalkGreen.withValues(alpha: 0.3)
@@ -616,8 +737,12 @@ class MainContentAreaState extends State<MainContentArea> {
                                 lvl,
                                 style: TextStyle(
                                   fontSize: 11,
-                                  fontWeight: _selectedLevel == lvl ? FontWeight.w600 : FontWeight.normal,
-                                  color: _selectedLevel == lvl ? AppTheme.chalkWhite : AppTheme.chalkDust,
+                                  fontWeight: _selectedLevel == lvl
+                                      ? FontWeight.w600
+                                      : FontWeight.normal,
+                                  color: _selectedLevel == lvl
+                                      ? AppTheme.chalkWhite
+                                      : AppTheme.chalkDust,
                                 ),
                               ),
                             ),
@@ -631,71 +756,170 @@ class MainContentAreaState extends State<MainContentArea> {
               // Slider d'effort de correction visuelle (0 = rapide / sans vérif → 10 = Extra)
               Padding(
                 padding: const EdgeInsets.only(bottom: 8.0),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    const Icon(
-                      Icons.auto_fix_high_rounded,
-                      size: 14,
-                      color: AppTheme.chalkDustMuted,
-                    ),
-                    const SizedBox(width: 6),
-                    const Text(
-                      'Effort correction :',
-                      style: TextStyle(
-                        color: AppTheme.chalkDustMuted,
-                        fontSize: 12,
-                        fontWeight: FontWeight.w500,
+                child: MediaQuery.sizeOf(context).width < 480
+                    ? Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Row(
+                            children: [
+                              const Icon(
+                                Icons.auto_fix_high_rounded,
+                                size: 14,
+                                color: AppTheme.chalkDustMuted,
+                              ),
+                              const SizedBox(width: 6),
+                              const Expanded(
+                                child: Text(
+                                  'Effort correction :',
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle(
+                                    color: AppTheme.chalkDustMuted,
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w500,
+                                  ),
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 10,
+                                  vertical: 3,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: _visualEffort == 0
+                                      ? AppTheme.chalkBlue.withValues(
+                                          alpha: 0.22,
+                                        )
+                                      : AppTheme.chalkGreen.withValues(
+                                          alpha: 0.25,
+                                        ),
+                                  borderRadius: BorderRadius.circular(12),
+                                  border: Border.all(
+                                    color: _visualEffort == 0
+                                        ? AppTheme.chalkBlue.withValues(
+                                            alpha: 0.7,
+                                          )
+                                        : AppTheme.chalkGreen.withValues(
+                                            alpha: 0.7,
+                                          ),
+                                    width: 1,
+                                  ),
+                                ),
+                                child: Text(
+                                  _visualEffortLabel(_visualEffort),
+                                  style: const TextStyle(
+                                    fontSize: 11,
+                                    fontWeight: FontWeight.w600,
+                                    color: AppTheme.chalkWhite,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                          SliderTheme(
+                            data: SliderTheme.of(context).copyWith(
+                              trackHeight: 3,
+                              thumbShape: const RoundSliderThumbShape(
+                                enabledThumbRadius: 6,
+                              ),
+                              overlayShape: const RoundSliderOverlayShape(
+                                overlayRadius: 12,
+                              ),
+                              activeTrackColor: AppTheme.chalkGreen,
+                              inactiveTrackColor: Colors.white.withValues(
+                                alpha: 0.2,
+                              ),
+                              thumbColor: AppTheme.chalkWhite,
+                            ),
+                            child: Slider(
+                              value: _visualEffort.toDouble(),
+                              min: 0,
+                              max: 10,
+                              divisions: 10,
+                              label: _visualEffortLabel(_visualEffort),
+                              onChanged: (v) =>
+                                  setState(() => _visualEffort = v.round()),
+                            ),
+                          ),
+                        ],
+                      )
+                    : Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          const Icon(
+                            Icons.auto_fix_high_rounded,
+                            size: 14,
+                            color: AppTheme.chalkDustMuted,
+                          ),
+                          const SizedBox(width: 6),
+                          const Text(
+                            'Effort correction :',
+                            style: TextStyle(
+                              color: AppTheme.chalkDustMuted,
+                              fontSize: 12,
+                              fontWeight: FontWeight.w500,
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: SliderTheme(
+                              data: SliderTheme.of(context).copyWith(
+                                trackHeight: 3,
+                                thumbShape: const RoundSliderThumbShape(
+                                  enabledThumbRadius: 6,
+                                ),
+                                overlayShape: const RoundSliderOverlayShape(
+                                  overlayRadius: 12,
+                                ),
+                                activeTrackColor: AppTheme.chalkGreen,
+                                inactiveTrackColor: Colors.white.withValues(
+                                  alpha: 0.2,
+                                ),
+                                thumbColor: AppTheme.chalkWhite,
+                              ),
+                              child: Slider(
+                                value: _visualEffort.toDouble(),
+                                min: 0,
+                                max: 10,
+                                divisions: 10,
+                                label: _visualEffortLabel(_visualEffort),
+                                onChanged: (v) =>
+                                    setState(() => _visualEffort = v.round()),
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 6),
+                          Container(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 10,
+                              vertical: 3,
+                            ),
+                            decoration: BoxDecoration(
+                              color: _visualEffort == 0
+                                  ? AppTheme.chalkBlue.withValues(alpha: 0.22)
+                                  : AppTheme.chalkGreen.withValues(alpha: 0.25),
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(
+                                color: _visualEffort == 0
+                                    ? AppTheme.chalkBlue.withValues(alpha: 0.7)
+                                    : AppTheme.chalkGreen.withValues(
+                                        alpha: 0.7,
+                                      ),
+                                width: 1,
+                              ),
+                            ),
+                            child: Text(
+                              _visualEffortLabel(_visualEffort),
+                              style: const TextStyle(
+                                fontSize: 11,
+                                fontWeight: FontWeight.w600,
+                                color: AppTheme.chalkWhite,
+                              ),
+                            ),
+                          ),
+                        ],
                       ),
-                    ),
-                    const SizedBox(width: 8),
-                    SizedBox(
-                      width: 190,
-                      child: SliderTheme(
-                        data: SliderTheme.of(context).copyWith(
-                          trackHeight: 3,
-                          thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 6),
-                          overlayShape: const RoundSliderOverlayShape(overlayRadius: 12),
-                          activeTrackColor: AppTheme.chalkGreen,
-                          inactiveTrackColor: Colors.white.withValues(alpha: 0.2),
-                          thumbColor: AppTheme.chalkWhite,
-                        ),
-                        child: Slider(
-                          value: _visualEffort.toDouble(),
-                          min: 0,
-                          max: 10,
-                          divisions: 10,
-                          label: _visualEffortLabel(_visualEffort),
-                          onChanged: (v) => setState(() => _visualEffort = v.round()),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 6),
-                    Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-                      decoration: BoxDecoration(
-                        color: _visualEffort == 0
-                            ? AppTheme.chalkBlue.withValues(alpha: 0.22)
-                            : AppTheme.chalkGreen.withValues(alpha: 0.25),
-                        borderRadius: BorderRadius.circular(12),
-                        border: Border.all(
-                          color: _visualEffort == 0
-                              ? AppTheme.chalkBlue.withValues(alpha: 0.7)
-                              : AppTheme.chalkGreen.withValues(alpha: 0.7),
-                          width: 1,
-                        ),
-                      ),
-                      child: Text(
-                        _visualEffortLabel(_visualEffort),
-                        style: const TextStyle(
-                          fontSize: 11,
-                          fontWeight: FontWeight.w600,
-                          color: AppTheme.chalkWhite,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
               ),
               Container(
                 decoration: BoxDecoration(
@@ -713,7 +937,10 @@ class MainContentAreaState extends State<MainContentArea> {
                     ),
                   ],
                 ),
-                padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 16,
+                  vertical: 6,
+                ),
                 child: Row(
                   children: [
                     // Logo Craie ILLIMMI à gauche
@@ -724,6 +951,7 @@ class MainContentAreaState extends State<MainContentArea> {
                     Expanded(
                       child: TextField(
                         controller: _promptController,
+                        textInputAction: TextInputAction.send,
                         style: const TextStyle(
                           color: AppTheme.chalkWhite,
                           fontSize: 15,
@@ -740,9 +968,28 @@ class MainContentAreaState extends State<MainContentArea> {
                           filled: false,
                           contentPadding: EdgeInsets.symmetric(vertical: 10),
                         ),
-                        onSubmitted: (_) => _startGeneration(),
+                        onSubmitted: (_) {
+                          if (_hasPromptText) _startGeneration();
+                        },
                       ),
                     ),
+                    if (_hasPromptText) ...[
+                      const SizedBox(width: 4),
+                      IconButton(
+                        tooltip: 'Effacer',
+                        icon: const Icon(
+                          Icons.close,
+                          size: 18,
+                          color: AppTheme.chalkDustMuted,
+                        ),
+                        padding: EdgeInsets.zero,
+                        constraints: const BoxConstraints(
+                          minWidth: 32,
+                          minHeight: 32,
+                        ),
+                        onPressed: () => _promptController.clear(),
+                      ),
+                    ],
                     const SizedBox(width: 8),
                     // Bouton d'envoi circulaire en craie
                     Material(
@@ -755,8 +1002,12 @@ class MainContentAreaState extends State<MainContentArea> {
                           height: 40,
                           decoration: BoxDecoration(
                             shape: BoxShape.circle,
-                            gradient: _hasPromptText ? AppTheme.chalkGradient : null,
-                            color: _hasPromptText ? null : Colors.white.withValues(alpha: 0.15),
+                            gradient: _hasPromptText
+                                ? AppTheme.chalkGradient
+                                : null,
+                            color: _hasPromptText
+                                ? null
+                                : Colors.white.withValues(alpha: 0.15),
                             border: Border.all(
                               color: Colors.white.withValues(alpha: 0.4),
                               width: 1,
@@ -764,7 +1015,9 @@ class MainContentAreaState extends State<MainContentArea> {
                           ),
                           child: Icon(
                             Icons.arrow_upward_rounded,
-                            color: _hasPromptText ? Colors.black87 : AppTheme.chalkWhite,
+                            color: _hasPromptText
+                                ? Colors.black87
+                                : AppTheme.chalkWhite,
                             size: 20,
                           ),
                         ),
@@ -777,10 +1030,7 @@ class MainContentAreaState extends State<MainContentArea> {
               const Text(
                 'ILLIMMI peut générer des cours avec visuels interactifs et synthèse vocale.',
                 textAlign: TextAlign.center,
-                style: TextStyle(
-                  fontSize: 11,
-                  color: AppTheme.chalkDustMuted,
-                ),
+                style: TextStyle(fontSize: 11, color: AppTheme.chalkDustMuted),
               ),
             ],
           ),
@@ -807,7 +1057,11 @@ class MainContentAreaState extends State<MainContentArea> {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              const Icon(Icons.error_outline_rounded, size: 56, color: AppTheme.chalkPink),
+              const Icon(
+                Icons.error_outline_rounded,
+                size: 56,
+                color: AppTheme.chalkPink,
+              ),
               const SizedBox(height: 16),
               const Text(
                 'Erreur de génération',
@@ -828,25 +1082,39 @@ class MainContentAreaState extends State<MainContentArea> {
                 child: SelectableText(
                   error,
                   textAlign: TextAlign.center,
-                  style: const TextStyle(color: AppTheme.chalkPink, fontSize: 13, height: 1.4),
+                  style: const TextStyle(
+                    color: AppTheme.chalkPink,
+                    fontSize: 13,
+                    height: 1.4,
+                  ),
                 ),
               ),
               const SizedBox(height: 20),
               if (_retry != null)
                 FilledButton.icon(
-                  onPressed: () => setState(() => _courseFuture = _retry?.call()),
+                  onPressed: () =>
+                      setState(() => _courseFuture = _retry?.call()),
                   style: FilledButton.styleFrom(
                     backgroundColor: AppTheme.chalkBlue,
                     foregroundColor: AppTheme.chalkboardGreenDeep,
-                    padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 24,
+                      vertical: 12,
+                    ),
                   ),
                   icon: const Icon(Icons.refresh_rounded),
-                  label: const Text('Réessayer', style: TextStyle(fontWeight: FontWeight.bold)),
+                  label: const Text(
+                    'Réessayer',
+                    style: TextStyle(fontWeight: FontWeight.bold),
+                  ),
                 ),
               const SizedBox(height: 10),
               TextButton(
                 onPressed: newCourse,
-                child: const Text('Nouveau cours', style: TextStyle(color: AppTheme.chalkWhite)),
+                child: const Text(
+                  'Nouveau cours',
+                  style: TextStyle(color: AppTheme.chalkWhite),
+                ),
               ),
             ],
           ),
@@ -871,4 +1139,3 @@ class _SuggestionData {
     required this.onTap,
   });
 }
-

@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
@@ -20,6 +22,7 @@ class Sidebar extends StatefulWidget {
   final void Function(HistoryEntry entry) onSelectHistory;
   final ValueListenable<bool> courseActive;
   final void Function(CorpusCourse course)? onSelectCorpusCourse;
+  final CorpusService? corpusService;
 
   const Sidebar({
     super.key,
@@ -28,17 +31,23 @@ class Sidebar extends StatefulWidget {
     required this.onSelectHistory,
     required this.courseActive,
     this.onSelectCorpusCourse,
+    this.corpusService,
   });
 
   @override
-  State<Sidebar> createState() => _SidebarState();
+  State<Sidebar> createState() => SidebarState();
 }
 
-class _SidebarState extends State<Sidebar> {
+class SidebarState extends State<Sidebar> {
   static const _duration = Duration(milliseconds: 250);
 
   bool _menuOpen = false;
-  final CorpusService _corpusService = CorpusService();
+  late final CorpusService _corpusService =
+      widget.corpusService ?? CorpusService();
+
+  bool get isMenuOpen => _menuOpen;
+
+  void closeMenu() => _closeMenu();
 
   void _toggleMenu() => setState(() => _menuOpen = !_menuOpen);
 
@@ -68,8 +77,9 @@ class _SidebarState extends State<Sidebar> {
         if (_menuOpen)
           Positioned.fill(
             child: GestureDetector(
-              behavior: HitTestBehavior.translucent,
+              behavior: HitTestBehavior.opaque,
               onTap: _closeMenu,
+              child: ColoredBox(color: Colors.black.withValues(alpha: 0.25)),
             ),
           ),
         Positioned(
@@ -84,7 +94,29 @@ class _SidebarState extends State<Sidebar> {
                 children: [
                   _buildTopNavigationGroup(context),
                   Expanded(
-                    child: _menuOpen ? _buildMenuCard(context) : const SizedBox.shrink(),
+                    child: AnimatedSwitcher(
+                      duration: _duration,
+                      switchInCurve: Curves.easeOutCubic,
+                      switchOutCurve: Curves.easeInCubic,
+                      transitionBuilder: (child, animation) => FadeTransition(
+                        opacity: animation,
+                        child: SlideTransition(
+                          position: Tween<Offset>(
+                            begin: const Offset(-0.08, 0),
+                            end: Offset.zero,
+                          ).animate(animation),
+                          child: child,
+                        ),
+                      ),
+                      child: _menuOpen
+                          ? KeyedSubtree(
+                              key: const ValueKey('sidebar-drawer'),
+                              child: _buildMenuCard(context),
+                            )
+                          : const SizedBox.shrink(
+                              key: ValueKey('sidebar-empty'),
+                            ),
+                    ),
                   ),
                 ],
               ),
@@ -122,6 +154,7 @@ class _SidebarState extends State<Sidebar> {
 
   /// Bouton [← Retour] style ardoise/craie pour quitter le cours sans superposition
   Widget _buildBackButton(BuildContext context) {
+    final isMobile = MediaQuery.sizeOf(context).width < 600;
     return Tooltip(
       message: 'Quitter le cours et retourner à l\'accueil',
       child: Material(
@@ -134,7 +167,10 @@ class _SidebarState extends State<Sidebar> {
             widget.onNewCourse();
           },
           child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+            padding: EdgeInsets.symmetric(
+              horizontal: isMobile ? 10 : 14,
+              vertical: 8,
+            ),
             decoration: BoxDecoration(
               color: Colors.black.withValues(alpha: 0.35),
               borderRadius: BorderRadius.circular(24),
@@ -150,24 +186,26 @@ class _SidebarState extends State<Sidebar> {
                 ),
               ],
             ),
-            child: const Row(
+            child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(
+                const Icon(
                   Icons.arrow_back_rounded,
                   color: AppTheme.chalkWhite,
                   size: 18,
                 ),
-                SizedBox(width: 6),
-                Text(
-                  'Retour',
-                  style: TextStyle(
-                    color: AppTheme.chalkWhite,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 14,
-                    letterSpacing: 0.3,
+                if (!isMobile) ...[
+                  const SizedBox(width: 6),
+                  const Text(
+                    'Retour',
+                    style: TextStyle(
+                      color: AppTheme.chalkWhite,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 14,
+                      letterSpacing: 0.3,
+                    ),
                   ),
-                ),
+                ],
               ],
             ),
           ),
@@ -178,6 +216,7 @@ class _SidebarState extends State<Sidebar> {
 
   /// Bouton Logo "ILLIMMI" style pilule ardoise avec icône de craie et menu déroulant
   Widget _buildLogoButton(BuildContext context) {
+    final isMobile = MediaQuery.sizeOf(context).width < 600;
     return Tooltip(
       message: 'Historique des cours et menu',
       child: Material(
@@ -187,7 +226,10 @@ class _SidebarState extends State<Sidebar> {
           borderRadius: BorderRadius.circular(24),
           onTap: _toggleMenu,
           child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+            padding: EdgeInsets.symmetric(
+              horizontal: isMobile ? 10 : 14,
+              vertical: 8,
+            ),
             decoration: BoxDecoration(
               color: Colors.black.withValues(alpha: 0.35),
               borderRadius: BorderRadius.circular(24),
@@ -207,17 +249,19 @@ class _SidebarState extends State<Sidebar> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 IllimmiChalkIcon(size: 18),
-                const SizedBox(width: 10),
-                const Text(
-                  'ILLIMMI',
-                  style: TextStyle(
-                    color: AppTheme.chalkWhite,
-                    fontWeight: FontWeight.bold,
-                    fontSize: 15,
-                    letterSpacing: 0.5,
+                if (!isMobile) ...[
+                  const SizedBox(width: 10),
+                  const Text(
+                    'ILLIMMI',
+                    style: TextStyle(
+                      color: AppTheme.chalkWhite,
+                      fontWeight: FontWeight.bold,
+                      fontSize: 15,
+                      letterSpacing: 0.5,
+                    ),
                   ),
-                ),
-                const SizedBox(width: 8),
+                ],
+                SizedBox(width: isMobile ? 6 : 8),
                 AnimatedRotation(
                   duration: _duration,
                   turns: _menuOpen ? 0.5 : 0,
@@ -237,9 +281,13 @@ class _SidebarState extends State<Sidebar> {
 
   /// Tiroir latéral en ardoise avec logo, bouton + Nouveau cours et liste d'historique
   Widget _buildMenuCard(BuildContext context) {
+    final drawerWidth = math.min(
+      Spacing.sidebarWidth,
+      MediaQuery.sizeOf(context).width * 0.82,
+    );
     return Container(
       margin: const EdgeInsets.only(top: Spacing.sm),
-      width: Spacing.sidebarWidth,
+      width: drawerWidth,
       decoration: BoxDecoration(
         color: const Color(0xFF142B20).withValues(alpha: 0.95),
         borderRadius: BorderRadius.circular(24),
@@ -282,7 +330,10 @@ class _SidebarState extends State<Sidebar> {
                   widget.onNewCourse();
                 },
                 child: Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 10,
+                  ),
                   decoration: BoxDecoration(
                     color: Colors.white.withValues(alpha: 0.08),
                     borderRadius: BorderRadius.circular(24),
@@ -321,7 +372,10 @@ class _SidebarState extends State<Sidebar> {
                   borderRadius: BorderRadius.circular(24),
                   onTap: () => _openCorpusExplorer(context),
                   child: Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 10,
+                    ),
                     decoration: BoxDecoration(
                       color: AppTheme.chalkCyan.withValues(alpha: 0.12),
                       borderRadius: BorderRadius.circular(24),
@@ -420,21 +474,73 @@ class _SidebarState extends State<Sidebar> {
             ),
           );
         }
-        return ListView(
-          physics: const BouncingScrollPhysics(),
-          children: history
-              .map((entry) => HistoryListTile(
-                    entry: entry,
-                    onTap: () {
-                      _closeMenu();
-                      widget.onSelectHistory(entry);
-                    },
-                    onDelete: () => widget.sessionController.deleteHistoryEntry(entry.id),
-                  ))
-              .toList(),
+        return RefreshIndicator(
+          onRefresh: widget.sessionController.refreshHistory,
+          child: ListView.builder(
+            physics: const AlwaysScrollableScrollPhysics(
+              parent: BouncingScrollPhysics(),
+            ),
+            itemCount: history.length,
+            itemBuilder: (context, index) {
+              final entry = history[index];
+              return HistoryListTile(
+                key: ValueKey(entry.id),
+                entry: entry,
+                onTap: () {
+                  _closeMenu();
+                  widget.onSelectHistory(entry);
+                },
+                onDelete: () => _confirmDeleteHistory(context, entry),
+              );
+            },
+          ),
         );
       },
     );
+  }
+
+  Future<void> _confirmDeleteHistory(
+    BuildContext context,
+    HistoryEntry entry,
+  ) async {
+    final title = (entry.subject?.isNotEmpty ?? false)
+        ? entry.subject!
+        : entry.prompt;
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        backgroundColor: AppTheme.chalkboardSurface,
+        title: const Text(
+          'Supprimer ce cours ?',
+          style: TextStyle(color: AppTheme.chalkWhite),
+        ),
+        content: Text(
+          '« $title » sera retiré de votre historique.',
+          style: const TextStyle(color: AppTheme.chalkDustMuted),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(false),
+            child: const Text('Annuler'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(true),
+            style: TextButton.styleFrom(foregroundColor: Colors.redAccent),
+            child: const Text('Supprimer'),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true) return;
+
+    final ok = await widget.sessionController.deleteHistoryEntry(entry.id);
+    if (!ok && context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Impossible de supprimer ce cours pour le moment.'),
+        ),
+      );
+    }
   }
 
   Widget _buildFooter(BuildContext context) {
@@ -457,7 +563,9 @@ class _SidebarState extends State<Sidebar> {
               leading: CircleAvatar(
                 backgroundColor: AppTheme.chalkBlue.withValues(alpha: 0.25),
                 child: Text(
-                  (widget.sessionController.email ?? 'U')[0].toUpperCase(),
+                  (widget.sessionController.email?.isNotEmpty == true)
+                      ? widget.sessionController.email![0].toUpperCase()
+                      : 'U',
                   style: const TextStyle(
                     color: AppTheme.chalkBlue,
                     fontWeight: FontWeight.bold,
@@ -481,7 +589,10 @@ class _SidebarState extends State<Sidebar> {
                   if (widget.sessionController.isDev) ...[
                     const SizedBox(width: 4),
                     Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 1),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 5,
+                        vertical: 1,
+                      ),
                       decoration: BoxDecoration(
                         color: AppTheme.chalkGreen.withValues(alpha: 0.2),
                         borderRadius: BorderRadius.circular(6),
@@ -503,7 +614,11 @@ class _SidebarState extends State<Sidebar> {
                 ],
               ),
               trailing: IconButton(
-                icon: const Icon(Icons.logout_rounded, size: 18, color: AppTheme.chalkDust),
+                icon: const Icon(
+                  Icons.logout_rounded,
+                  size: 18,
+                  color: AppTheme.chalkDust,
+                ),
                 tooltip: 'Se déconnecter',
                 onPressed: widget.sessionController.logout,
               ),
@@ -521,7 +636,11 @@ class _SidebarState extends State<Sidebar> {
               color: AppTheme.chalkBlue.withValues(alpha: 0.15),
               shape: BoxShape.circle,
             ),
-            child: const Icon(Icons.login_rounded, color: AppTheme.chalkBlue, size: 18),
+            child: const Icon(
+              Icons.login_rounded,
+              color: AppTheme.chalkBlue,
+              size: 18,
+            ),
           ),
           title: const Text(
             'Se connecter',
@@ -545,4 +664,3 @@ class _SidebarState extends State<Sidebar> {
     );
   }
 }
-

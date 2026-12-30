@@ -1,0 +1,406 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const features = [
+  {
+    title: "DSL Hypercourse déterministe",
+    accent: "#6CB8F6",
+    badge: "Moteur",
+    description:
+      "Chaque cours est compilé depuis une grammaire structurée et reproductible : zéro dérive visuelle, timing exact et contrôle total sur la progression pédagogique."
+  },
+  {
+    title: "Alignement audio hybride",
+    accent: "#C084FC",
+    badge: "Voix & Sync",
+    description:
+      "Synthèse vocale naturelle couplée à un alignement mot-à-mot haute précision (Piper + Whisper) pour synchroniser chaque tracé avec la narration."
+  },
+  {
+    title: "Rendu LaTeX & Graphiques 2D",
+    accent: "#FA89A4",
+    badge: "Mathématiques",
+    description:
+      "Équations animées trait par trait, repères cartésiens, courbes paramétriques et schémas géométriques rendus en temps réel sur tableau noir."
+  },
+  {
+    title: "Application Mobile Android",
+    accent: "#4ADE80",
+    badge: "Flutter",
+    description:
+      "Lecteur autonome hors-ligne conçu pour les lycéens : lecture fluide, navigation par chapitre et interface épurée optimisée pour l'apprentissage."
+  }
+];
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ILLIMMI — Le tableau blanc intelligent</title>
+    <meta
+      name="description"
+      content="Le tableau blanc intelligent qui enseigne avec voix synchronisée, LaTeX animé et graphiques interactifs."
+    />
+    <link rel="icon" type="image/png" href={`${base}/logo.png`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-deep: #142b20;
+        --bg-surface: #1a3629;
+        --bg-card: rgba(26, 54, 41, 0.78);
+        --text-primary: #f2f6f3;
+        --text-muted: rgba(242, 246, 243, 0.74);
+        --border-chalk: rgba(242, 246, 243, 0.14);
+        --chalk-blue: #6cb8f6;
+        --chalk-purple: #c084fc;
+        --chalk-pink: #fa89a4;
+        --chalk-green: #4ade80;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        background-color: var(--bg-deep);
+        background-image:
+          radial-gradient(circle at 18% 12%, rgba(108, 184, 246, 0.1), transparent 38%),
+          radial-gradient(circle at 82% 24%, rgba(192, 132, 252, 0.1), transparent 40%),
+          radial-gradient(circle at 50% 85%, rgba(74, 222, 128, 0.08), transparent 45%);
+        color: var(--text-primary);
+        line-height: 1.6;
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1, h2, h3 {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        letter-spacing: -0.02em;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 1.5rem;
+      }
+
+      header {
+        padding: 1.5rem 0;
+        border-bottom: 1px solid var(--border-chalk);
+      }
+
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        text-decoration: none;
+        color: var(--text-primary);
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-weight: 800;
+        font-size: 1.2rem;
+      }
+
+      .brand img {
+        width: 36px;
+        height: 36px;
+        object-fit: contain;
+        border-radius: 8px;
+      }
+
+      .nav-link {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-size: 0.95rem;
+        font-weight: 500;
+        transition: color 0.2s ease;
+      }
+
+      .nav-link:hover {
+        color: var(--text-primary);
+      }
+
+      .hero {
+        padding: 5rem 0 4rem;
+        text-align: center;
+      }
+
+      .hero-logo {
+        width: 96px;
+        height: 96px;
+        object-fit: contain;
+        margin: 0 auto 1.75rem;
+        display: block;
+        filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.35));
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.4rem 0.95rem;
+        border-radius: 999px;
+        background: rgba(242, 246, 243, 0.08);
+        border: 1px solid var(--border-chalk);
+        color: var(--chalk-green);
+        font-size: 0.85rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.5rem, 6vw, 4.25rem);
+        font-weight: 800;
+        line-height: 1.08;
+        margin-bottom: 1.25rem;
+      }
+
+      .hero-subtitle {
+        max-width: 680px;
+        margin: 0 auto 2.5rem;
+        font-size: clamp(1.05rem, 2vw, 1.25rem);
+        color: var(--text-muted);
+      }
+
+      .cta-group {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.9rem 1.6rem;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 0.98rem;
+        text-decoration: none;
+        transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: var(--text-primary);
+        color: var(--bg-deep);
+      }
+
+      .btn-primary:hover {
+        background: #ffffff;
+      }
+
+      .btn-secondary {
+        background: var(--bg-surface);
+        color: var(--text-primary);
+        border: 1px solid var(--border-chalk);
+      }
+
+      .btn-secondary:hover {
+        border-color: rgba(242, 246, 243, 0.35);
+      }
+
+      .section {
+        padding: 4rem 0 5rem;
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      .section-header h2 {
+        font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+        margin-bottom: 0.75rem;
+      }
+
+      .section-header p {
+        color: var(--text-muted);
+        max-width: 580px;
+        margin: 0 auto;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .card {
+        background: var(--bg-card);
+        border: 1px solid var(--border-chalk);
+        border-radius: 18px;
+        padding: 1.75rem;
+        transition: transform 0.2s ease, border-color 0.2s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(242, 246, 243, 0.28);
+      }
+
+      .card-badge {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 0.3rem 0.7rem;
+        border-radius: 999px;
+        margin-bottom: 1rem;
+        background: rgba(242, 246, 243, 0.07);
+      }
+
+      .card h3 {
+        font-size: 1.25rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .card p {
+        color: var(--text-muted);
+        font-size: 0.96rem;
+      }
+
+      footer {
+        border-top: 1px solid var(--border-chalk);
+        padding: 2.25rem 0;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .footer-inner a {
+        color: var(--text-primary);
+        text-decoration: none;
+      }
+
+      .footer-inner a:hover {
+        text-decoration: underline;
+      }
+
+      @media (max-width: 640px) {
+        .hero {
+          padding: 3.5rem 0 3rem;
+        }
+        .cta-group {
+          flex-direction: column;
+        }
+        .btn {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a class="brand" href={`${base}/`}>
+          <img src={`${base}/logo.png`} alt="Logo ILLIMMI" />
+          <span>ILLIMMI</span>
+        </a>
+        <a
+          class="nav-link"
+          href="https://github.com/MELSIDI/ILLIMMI-PROJECT"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <img class="hero-logo" src={`${base}/logo.png`} alt="Logo ILLIMMI" />
+          <div class="pill">Open Source · Lycée &amp; Sciences</div>
+          <h1>ILLIMMI</h1>
+          <p class="hero-subtitle">
+            Le tableau blanc intelligent qui enseigne avec voix synchronisée, LaTeX animé et graphiques interactifs
+          </p>
+          <div class="cta-group">
+            <a
+              class="btn btn-primary"
+              href="https://github.com/MELSIDI/ILLIMMI-PROJECT"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Voir sur GitHub
+            </a>
+            <a class="btn btn-secondary" href="#architecture">
+              Découvrir l'architecture
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="architecture" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Une architecture pensée pour la clarté</h2>
+            <p>
+              Quatre briques complémentaires pour transformer un script pédagogique en leçon animée, fluide et hors-ligne.
+            </p>
+          </div>
+
+          <div class="grid">
+            {features.map((feature) => (
+              <article class="card">
+                <span class="card-badge" style={`color: ${feature.accent};`}>
+                  {feature.badge}
+                </span>
+                <h3>{feature.title}</h3>
+                <p>{feature.description}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <span>ILLIMMI — Sous licence MIT</span>
+        <a
+          href="https://github.com/MELSIDI/ILLIMMI-PROJECT"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          github.com/MELSIDI/ILLIMMI-PROJECT
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

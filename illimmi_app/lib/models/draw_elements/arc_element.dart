@@ -7,22 +7,23 @@ class ArcElement extends DrawElement {
   final double startAngle;
   final double sweepAngle;
   final bool hasArrowAtEnd;
-  final bool? arrowCounterClockwise; // true = sens trigo (+), false = sens horaire (-)
+  final bool?
+  arrowCounterClockwise; // true = sens trigo (+), false = sens horaire (-)
   final Color? fillColor;
 
   ArcElement({
-    required super.id, 
-    required super.startTime, 
+    required super.id,
+    required super.startTime,
     super.duration,
     super.endTime,
-    super.color, 
-    required super.width, 
-    required this.center, 
-    required this.radius, 
-    required this.startAngle, 
-    required this.sweepAngle, 
+    super.color,
+    required super.width,
+    required this.center,
+    required this.radius,
+    required this.startAngle,
+    required this.sweepAngle,
     this.hasArrowAtEnd = false,
     this.arrowCounterClockwise,
-    this.fillColor
+    this.fillColor,
   });
 }

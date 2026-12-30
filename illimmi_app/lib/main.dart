@@ -1,14 +1,26 @@
+import 'dart:async';
+import 'dart:ui';
+
 import 'package:flutter/material.dart';
 
 import 'screens/app_shell.dart';
 import 'state/session_controller.dart';
 import 'theme/app_theme.dart';
 
-Future<void> main() async {
+void main() {
   WidgetsFlutterBinding.ensureInitialized();
+
+  FlutterError.onError = (FlutterErrorDetails details) {
+    FlutterError.presentError(details);
+  };
+  PlatformDispatcher.instance.onError = (Object error, StackTrace stack) {
+    debugPrint('Uncaught platform error: $error\n$stack');
+    return true;
+  };
+
   final sessionController = SessionController();
-  await sessionController.restoreSession();
   runApp(MyApp(sessionController: sessionController));
+  unawaited(sessionController.restoreSession());
 }
 
 class MyApp extends StatelessWidget {

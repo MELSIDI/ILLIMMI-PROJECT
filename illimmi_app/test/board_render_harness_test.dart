@@ -15,7 +15,9 @@ const double _renderWidth = 1600;
 const double _renderHeight = 900;
 
 void main() {
-  testWidgets('rend un lot de captures depuis BOARD_RENDER_REQUEST_FILE', (tester) async {
+  testWidgets('rend un lot de captures depuis BOARD_RENDER_REQUEST_FILE', (
+    tester,
+  ) async {
     final requestPath = Platform.environment['BOARD_RENDER_REQUEST_FILE'];
     final outputDir = Platform.environment['BOARD_RENDER_OUTPUT_DIR'];
     if (requestPath == null || outputDir == null) {
@@ -24,7 +26,8 @@ void main() {
     }
 
     final requestJson =
-        jsonDecode(File(requestPath).readAsStringSync()) as Map<String, dynamic>;
+        jsonDecode(File(requestPath).readAsStringSync())
+            as Map<String, dynamic>;
     final points = requestJson['points'] as List;
 
     Directory(outputDir).createSync(recursive: true);
@@ -65,7 +68,8 @@ void main() {
 
       final pngBytes = await tester.runAsync(() async {
         final boundary =
-            boundaryKey.currentContext!.findRenderObject() as RenderRepaintBoundary;
+            boundaryKey.currentContext!.findRenderObject()
+                as RenderRepaintBoundary;
         final image = await boundary.toImage(pixelRatio: 1.0);
         final byteData = await image.toByteData(format: ui.ImageByteFormat.png);
         return byteData!.buffer.asUint8List();

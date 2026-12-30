@@ -1,7 +1,7 @@
 // draw_parsers/circle_draw_parser.dart
 import 'draw_parser_interface.dart';
 import '../../models/hyper_element.dart';
-import '../../models/draw_elements/circle_element.dart'; 
+import '../../models/draw_elements/circle_element.dart';
 import '../tokenizer/token_types.dart';
 import '../parsing_utils.dart';
 import 'package:flutter/material.dart';
@@ -22,12 +22,12 @@ class CircleDrawParser implements DrawParser {
     Offset center = const Offset(0, 0);
     double? arrowAngle;
     bool? arrowCounterClockwise;
-    
+
     int currentIndex = startIndex + 2;
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -51,7 +51,7 @@ class CircleDrawParser implements DrawParser {
         currentIndex += 4;
       } else if (token.value == 'with') {
         currentIndex++; // skip 'with'
-        
+
         // Check for + or - for arrow direction
         if (currentIndex < tokens.length) {
           if (tokens[currentIndex].value == '+') {
@@ -62,19 +62,22 @@ class CircleDrawParser implements DrawParser {
             currentIndex++;
           }
         }
-        
+
         // Skip 'arrow', 'on', puis parse l'angle
-        while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
-          if (tokens[currentIndex].value == 'arrow' || tokens[currentIndex].value == 'on') {
+        while (currentIndex < tokens.length &&
+            tokens[currentIndex].value != ';') {
+          if (tokens[currentIndex].value == 'arrow' ||
+              tokens[currentIndex].value == 'on') {
             currentIndex++;
-          } else if (tokens[currentIndex].type == TokenType.NUMBER || 
-                     tokens[currentIndex].type == TokenType.IDENTIFIER) {
+          } else if (tokens[currentIndex].type == TokenType.NUMBER ||
+              tokens[currentIndex].type == TokenType.IDENTIFIER) {
             // Peut être "45" ou "45deg"
             String angleStr = tokens[currentIndex].value;
             arrowAngle = _parseAngleValue(angleStr);
             currentIndex++;
             // Skip 'deg' si c'est un token séparé
-            if (currentIndex < tokens.length && tokens[currentIndex].value == 'deg') {
+            if (currentIndex < tokens.length &&
+                tokens[currentIndex].value == 'deg') {
               currentIndex++;
             }
             break;
@@ -88,7 +91,7 @@ class CircleDrawParser implements DrawParser {
         currentIndex++;
       }
     }
-    
+
     return CircleElement(
       id: id,
       startTime: startTime,
@@ -114,11 +117,11 @@ class CircleDrawParser implements DrawParser {
   bool _isNextCommand(List<Token> tokens, int index) {
     if (index >= tokens.length) return false;
     return tokens[index].value == 'start' ||
-           tokens[index].value == 'for' ||
-           tokens[index].value == 'color' ||
-           tokens[index].value == 'fillcolor' ||
-           tokens[index].value == 'width' ||
-           tokens[index].value == 'radius' ||
-           tokens[index].value == 'at';
+        tokens[index].value == 'for' ||
+        tokens[index].value == 'color' ||
+        tokens[index].value == 'fillcolor' ||
+        tokens[index].value == 'width' ||
+        tokens[index].value == 'radius' ||
+        tokens[index].value == 'at';
   }
 }

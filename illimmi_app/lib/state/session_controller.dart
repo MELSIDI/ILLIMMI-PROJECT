@@ -16,7 +16,6 @@ class SessionController extends ChangeNotifier {
   String? token;
   String? email;
   String? role;
-  bool _isLocalDevSession = false;
   List<HistoryEntry> history = [];
 
   SessionController({
@@ -27,18 +26,10 @@ class SessionController extends ChangeNotifier {
        _historyClient = historyClient ?? HistoryClient(),
        _tokenStorage = tokenStorage ?? TokenStorage();
 
-  bool get isLoggedIn => token != null || _isLocalDevSession;
+  bool get isLoggedIn => token != null;
 
   /// Vérifie si l'utilisateur actuel a les droits Développeur ou Ingénieur IA
-  bool get isDev =>
-      _isLocalDevSession ||
-      role == 'ai_engineer' ||
-      role == 'dev' ||
-      (email != null &&
-          (email!.endsWith('@illimmi.ai') ||
-              email!.endsWith('@illimmi.dev') ||
-              email!.startsWith('dev@') ||
-              email!.startsWith('ai.engineer@')));
+  bool get isDev => role == 'ai_engineer' || role == 'dev';
 
   /// Initialise la session et charge l'historique des cours sauvegardés.
   Future<void> restoreSession() async {
@@ -66,7 +57,6 @@ class SessionController extends ChangeNotifier {
   }
 
   Future<void> _onAuthSuccess(AuthResult result, String email) async {
-    _isLocalDevSession = false;
     token = result.token;
     this.email = email;
     role = result.role;
@@ -76,7 +66,6 @@ class SessionController extends ChangeNotifier {
   }
 
   Future<void> logout() async {
-    _isLocalDevSession = false;
     token = null;
     email = null;
     role = null;
@@ -85,39 +74,13 @@ class SessionController extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Connexion rapide ou bascule locale vers le rôle Développeur / Ingénieur IA.
-  /// Les identifiants peuvent être fournis via `--dart-define=DEV_LOGIN_EMAIL`
-  /// et `--dart-define=DEV_LOGIN_PASSWORD` (aucun mot de passe codé en dur).
+  /// Connexion vers le rôle Développeur / Ingénieur IA via le backend
   Future<void> loginAsDev({
-    String email = const String.fromEnvironment(
-      'DEV_LOGIN_EMAIL',
-      defaultValue: 'ai.engineer@illimmi.ai',
-    ),
-    String? password,
+    required String email,
+    required String password,
   }) async {
-    final devPassword =
-        password ?? const String.fromEnvironment('DEV_LOGIN_PASSWORD');
-    if (devPassword.isNotEmpty) {
-      try {
-        final result = await _authClient.login(email, devPassword);
-        await _onAuthSuccess(result, email);
-        return;
-      } catch (_) {
-        if (!kDebugMode) rethrow;
-      }
-    } else if (!kDebugMode) {
-      throw StateError(
-        'DEV_LOGIN_PASSWORD must be provided via --dart-define in release mode.',
-      );
-    }
-
-    // Mode secours local strictement limité au debug/test (sans faux jeton JWT/Bearer)
-    _isLocalDevSession = true;
-    token = null;
-    this.email = email;
-    role = 'ai_engineer';
-    notifyListeners();
-    await refreshHistory();
+    final result = await _authClient.login(email, password);
+    await _onAuthSuccess(result, email);
   }
 
   /// Rafraîchit l'historique depuis la base de données.
@@ -131,11 +94,14 @@ class SessionController extends ChangeNotifier {
   }
 
   /// Supprime un cours de l'historique
-  Future<void> deleteHistoryEntry(String id) async {
+  Future<bool> deleteHistoryEntry(String id) async {
     try {
       await _historyClient.deleteHistory(id, token);
       history.removeWhere((e) => e.id == id);
       notifyListeners();
-    } catch (_) {}
+      return true;
+    } catch (_) {
+      return false;
+    }
   }
 }

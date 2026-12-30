@@ -25,23 +25,26 @@ class AdvancedTextWidget extends StatelessWidget {
     if (content.isEmpty) {
       return const SizedBox.shrink();
     }
-    
+
     // 1. Parser TOUT le contenu pour extraire la structure complète
     final fullStructure = _parseContentStructure(content);
-    
+
     // 2. Calculer le poids total d'écriture (texte + maths)
     final totalVisibleLength = _calculateVisibleLength(fullStructure);
-    
+
     // 3. Calculer combien de pas d'écriture afficher selon progress
-    final visibleCharsToShow = (totalVisibleLength * progress).round().clamp(0, totalVisibleLength);
-    
+    final visibleCharsToShow = (totalVisibleLength * progress).round().clamp(
+      0,
+      totalVisibleLength,
+    );
+
     if (visibleCharsToShow <= 0) {
       return const SizedBox.shrink();
     }
-    
+
     // 4. Générer les spans animés progressivement
     final textSpans = _buildSpansWithLimit(fullStructure, visibleCharsToShow);
-    
+
     return Row(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.center,
@@ -83,28 +86,30 @@ class AdvancedTextWidget extends StatelessWidget {
   List<_ContentSegment> _parseContentStructure(String text) {
     List<_ContentSegment> segments = [];
     List<_StyleContext> styleStack = [_StyleContext()];
-    
+
     int i = 0;
     StringBuffer currentText = StringBuffer();
-    
+
     while (i < text.length) {
       // Détecter les balises de style
       if (text[i] == '[') {
         // Sauvegarder le texte accumulé
         if (currentText.isNotEmpty) {
-          segments.add(_ContentSegment(
-            type: _SegmentType.text,
-            content: currentText.toString(),
-            style: styleStack.last,
-          ));
+          segments.add(
+            _ContentSegment(
+              type: _SegmentType.text,
+              content: currentText.toString(),
+              style: styleStack.last,
+            ),
+          );
           currentText.clear();
         }
-        
+
         // Parser la balise
         final tagEnd = text.indexOf(']', i);
         if (tagEnd != -1) {
           final tag = text.substring(i + 1, tagEnd);
-          
+
           if (tag.startsWith('/')) {
             // Balise de fermeture
             if (styleStack.length > 1) {
@@ -122,56 +127,64 @@ class AdvancedTextWidget extends StatelessWidget {
             final font = tag.substring(5);
             styleStack.add(styleStack.last.copyWith(fontFamily: font));
           }
-          
+
           i = tagEnd + 1;
           continue;
         }
       }
-      
+
       // Détecter les formules mathématiques
       if (text[i] == '\$') {
         // Sauvegarder le texte accumulé
         if (currentText.isNotEmpty) {
-          segments.add(_ContentSegment(
-            type: _SegmentType.text,
-            content: currentText.toString(),
-            style: styleStack.last,
-          ));
+          segments.add(
+            _ContentSegment(
+              type: _SegmentType.text,
+              content: currentText.toString(),
+              style: styleStack.last,
+            ),
+          );
           currentText.clear();
         }
-        
+
         // Détecter $$ ou $
         bool isDisplay = i + 1 < text.length && text[i + 1] == '\$';
         String delimiter = isDisplay ? '\$\$' : '\$';
         int mathStart = i + delimiter.length;
         int mathEnd = text.indexOf(delimiter, mathStart);
-        
+
         if (mathEnd != -1) {
           String mathContent = text.substring(mathStart, mathEnd);
-          segments.add(_ContentSegment(
-            type: isDisplay ? _SegmentType.mathDisplay : _SegmentType.mathInline,
-            content: mathContent,
-            style: styleStack.last,
-          ));
+          segments.add(
+            _ContentSegment(
+              type: isDisplay
+                  ? _SegmentType.mathDisplay
+                  : _SegmentType.mathInline,
+              content: mathContent,
+              style: styleStack.last,
+            ),
+          );
           i = mathEnd + delimiter.length;
           continue;
         }
       }
-      
+
       // Caractère normal
       currentText.write(text[i]);
       i++;
     }
-    
+
     // Ajouter le reste du texte
     if (currentText.isNotEmpty) {
-      segments.add(_ContentSegment(
-        type: _SegmentType.text,
-        content: currentText.toString(),
-        style: styleStack.last,
-      ));
+      segments.add(
+        _ContentSegment(
+          type: _SegmentType.text,
+          content: currentText.toString(),
+          style: styleStack.last,
+        ),
+      );
     }
-    
+
     return segments;
   }
 
@@ -190,27 +203,30 @@ class AdvancedTextWidget extends StatelessWidget {
   }
 
   /// Construit les spans en animant progressivement le texte et le LaTeX
-  List<InlineSpan> _buildSpansWithLimit(List<_ContentSegment> segments, int maxVisibleChars) {
+  List<InlineSpan> _buildSpansWithLimit(
+    List<_ContentSegment> segments,
+    int maxVisibleChars,
+  ) {
     List<InlineSpan> spans = [];
     int currentVisibleCount = 0;
-    
+
     for (var segment in segments) {
       if (currentVisibleCount >= maxVisibleChars) break;
-      
+
       final zone = segment.type != _SegmentType.text
           ? MathZoneAnalyzer.buildZone(segment.content)
           : null;
       final int segWeight = segment.type == _SegmentType.text
           ? segment.content.length
           : zone!.weight.round().clamp(3, 300);
-      
+
       if (segment.type == _SegmentType.text) {
         // Texte normal
         int remainingChars = maxVisibleChars - currentVisibleCount;
         String textToShow = segment.content.length <= remainingChars
             ? segment.content
             : segment.content.substring(0, remainingChars);
-        
+
         spans.add(_buildTextSpan(textToShow, segment.style));
         currentVisibleCount += textToShow.length;
       } else {
@@ -218,29 +234,33 @@ class AdvancedTextWidget extends StatelessWidget {
         int remaining = maxVisibleChars - currentVisibleCount;
         if (remaining >= segWeight) {
           // Entièrement écrit
-          spans.add(_buildMathSpan(
-            segment.content,
-            segment.type == _SegmentType.mathDisplay,
-            segment.style,
-            1.0,
-            zone!,
-          ));
+          spans.add(
+            _buildMathSpan(
+              segment.content,
+              segment.type == _SegmentType.mathDisplay,
+              segment.style,
+              1.0,
+              zone!,
+            ),
+          );
           currentVisibleCount += segWeight;
         } else if (remaining > 0) {
           // En cours d'écriture progressive (Numérateur -> Barre -> Dénominateur, Matrices, etc.)
           final localProgress = (remaining / segWeight).clamp(0.001, 1.0);
-          spans.add(_buildMathSpan(
-            segment.content,
-            segment.type == _SegmentType.mathDisplay,
-            segment.style,
-            localProgress,
-            zone!,
-          ));
+          spans.add(
+            _buildMathSpan(
+              segment.content,
+              segment.type == _SegmentType.mathDisplay,
+              segment.style,
+              localProgress,
+              zone!,
+            ),
+          );
           currentVisibleCount += remaining;
         }
       }
     }
-    
+
     return spans;
   }
 
@@ -320,11 +340,7 @@ class AdvancedTextWidget extends StatelessWidget {
 }
 
 /// Type de segment de contenu
-enum _SegmentType {
-  text,
-  mathInline,
-  mathDisplay,
-}
+enum _SegmentType { text, mathInline, mathDisplay }
 
 /// Représente un segment de contenu avec son style
 class _ContentSegment {

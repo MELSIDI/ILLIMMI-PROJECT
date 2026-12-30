@@ -18,12 +18,12 @@ class TextCommandParser implements CommandParser {
     double startTime = 0;
     double duration = 0;
     String content = '';
-    
+
     int currentIndex = startIndex + 2; // Skip 'text' and id
-    
+
     while (currentIndex < tokens.length && tokens[currentIndex].value != ';') {
       Token token = tokens[currentIndex];
-      
+
       if (token.value == 'start') {
         startTime = ParsingUtils.parseTime(tokens, currentIndex);
         currentIndex += 2;
@@ -40,7 +40,7 @@ class TextCommandParser implements CommandParser {
         currentIndex++;
       }
     }
-    
+
     return TextElement(
       id: id,
       startTime: startTime,
