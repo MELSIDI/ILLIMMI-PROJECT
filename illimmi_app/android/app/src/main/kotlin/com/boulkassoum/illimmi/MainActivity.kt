@@ -1,4 +1,4 @@
-package com.example.illimmi_app
+package com.boulkassoum.illimmi
 
 import io.flutter.embedding.android.FlutterActivity
 
