@@ -6,7 +6,7 @@ Le corpus a été conçu pour structurer la matière première pédagogique issu
 
 ## 1. Structure d'une Entrée du Corpus
 
-Chaque cours du corpus est représenté par un objet JSON strict répondant au schéma formel [`schema.json`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/schema.json).
+Chaque cours du corpus est représenté par un objet JSON strict répondant au schéma formel [`schema.json`](./schema.json).
 
 ```json
 {

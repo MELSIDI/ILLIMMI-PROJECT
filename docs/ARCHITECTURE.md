@@ -51,7 +51,7 @@ graph TD
 - **Rôle** : Synthèse vocale de haute qualité et alignement mot-à-mot certifié.
 - **Port** : `8082` (Dart / Process natif Windows).
 - **Moteur TTS** : Piper TTS natif (`speaker/piper/piper.exe` avec modèle vocal `fr_FR-siwis-medium.onnx`) ou OpenRouter TTS (`deepgram/aura-2`).
-- **Alignement** : Algorithme monotonique hybride (`NarrationSttAligner`) mariant `narration.txt` (vérité textuelle, ponctuation) et Whisper STT (vérité temporelle). Produit la chronologie compacte `<base>_words.txt` (`<start>mot<end>`). Voir [AUDIO_ALIGNMENT_TIMELINE.md](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/docs/AUDIO_ALIGNMENT_TIMELINE.md).
+- **Alignement** : Algorithme monotonique hybride (`NarrationSttAligner`) mariant `narration.txt` (vérité textuelle, ponctuation) et Whisper STT (vérité temporelle). Produit la chronologie compacte `<base>_words.txt` (`<start>mot<end>`). Voir [AUDIO_ALIGNMENT_TIMELINE.md](./AUDIO_ALIGNMENT_TIMELINE.md).
 
 ### 2.4 Service de rendu graphique — `services/plot-service`
 - **Rôle** : Génération des graphiques et courbes de fonctions mathématiques interactives.

@@ -23,14 +23,14 @@ Créez un fichier `.env` à la racine du projet ou définissez les variables sui
 
 ```bash
 # Clef API IA principale (Requis)
-GEMINI_API_KEY="AIzaSy..."
+GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
 GEMINI_MODEL="gemini-2.5-flash"   # Optionnel, défaut: gemini-2.5-flash
 
 # Clef facultative si utilisation d'un autre client IA
-ANTHROPIC_API_KEY="sk-ant-..."
+ANTHROPIC_API_KEY="YOUR_ANTHROPIC_API_KEY"
 
 # Secret partage pour la verification JWT inter-services
-AUTH_JWT_SECRET="change_moi_en_production"
+AUTH_JWT_SECRET="YOUR_JWT_SECRET"
 
 # URLs des microservices (Valeurs par defaut locales)
 AUDIO_SERVICE_URL="http://localhost:8082"
@@ -62,7 +62,7 @@ dart run bin/server.dart
 ```powershell
 cd services/user-service
 dart pub get
-$env:AUTH_JWT_SECRET="change_moi_en_production"
+$env:AUTH_JWT_SECRET="YOUR_JWT_SECRET"
 dart run bin/server.dart
 ```
 *Le service écoute sur `http://localhost:8081`.*
@@ -72,8 +72,8 @@ dart run bin/server.dart
 ### Étape 3 : Démarrer la stack Docker (`generation-orchestrator`, `plot-service`, `board-render-service`)
 Depuis la racine du projet :
 ```powershell
-$env:GEMINI_API_KEY="votre_cle_gemini"
-$env:AUTH_JWT_SECRET="change_moi_en_production"
+$env:GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+$env:AUTH_JWT_SECRET="YOUR_JWT_SECRET"
 docker compose up --build
 ```
 

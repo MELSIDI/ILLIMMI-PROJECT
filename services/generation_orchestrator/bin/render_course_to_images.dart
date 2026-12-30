@@ -45,17 +45,28 @@ void main(List<String> args) async {
 
   print('Planned ${batches.length} capture batch(es).');
 
-  // Find illimmi_app root directory
-  // Default assuming services/generation_orchestrator is at <root>/services/generation_orchestrator
-  final currentDir = Directory.current.path;
+  // Find illimmi_app root directory from env var, script location, or cwd.
   var illimmiAppDir = Platform.environment['ILLIMMI_APP_DIR'];
-  if (illimmiAppDir == null) {
-    final candidate = Directory('${Directory.current.parent.parent.path}${Platform.pathSeparator}illimmi_app');
-    if (candidate.existsSync()) {
-      illimmiAppDir = candidate.path;
-    } else {
-      illimmiAppDir = 'C:\\Users\\pc elqods\\Desktop\\ILLIMMI-PROJECT\\illimmi_app';
+  if (illimmiAppDir == null || illimmiAppDir.trim().isEmpty) {
+    final scriptDir = File.fromUri(Platform.script).parent;
+    final candidates = [
+      Directory('${scriptDir.parent.parent.parent.path}${Platform.pathSeparator}illimmi_app'),
+      Directory('${Directory.current.parent.parent.path}${Platform.pathSeparator}illimmi_app'),
+      Directory('${Directory.current.path}${Platform.pathSeparator}illimmi_app'),
+    ];
+    for (final candidate in candidates) {
+      if (candidate.existsSync()) {
+        illimmiAppDir = candidate.path;
+        break;
+      }
     }
+  }
+  if (illimmiAppDir == null || illimmiAppDir.trim().isEmpty || !Directory(illimmiAppDir).existsSync()) {
+    stderr.writeln(
+      'Error: could not locate illimmi_app directory. '
+      'Set the ILLIMMI_APP_DIR environment variable.',
+    );
+    exit(1);
   }
 
   print('Using illimmi_app directory: $illimmiAppDir');

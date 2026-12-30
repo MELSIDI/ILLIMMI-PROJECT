@@ -23,7 +23,10 @@ if (Test-Path $envFile) {
 }
 
 if (-not $env:AUTH_JWT_SECRET) {
-    $env:AUTH_JWT_SECRET = "change_moi_en_production"
+    $secretBytes = New-Object byte[] 32
+    [System.Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($secretBytes)
+    $env:AUTH_JWT_SECRET = [Convert]::ToBase64String($secretBytes)
+    Write-Host "[WARN] AUTH_JWT_SECRET absent : secret ephemere genere pour cette session. Definissez AUTH_JWT_SECRET dans .env pour des sessions persistantes." -ForegroundColor Yellow
 }
 
 # Detection et rafraichissement automatique du token GCP

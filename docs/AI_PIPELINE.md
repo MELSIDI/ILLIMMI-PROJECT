@@ -43,7 +43,7 @@ La génération d'un cours ILLIMMI s'effectue en 2 étapes successives orchestr�
   2. Aligne les timestamps acoustiques de Whisper sur le texte officiel de narration (`NarrationSttAligner`).
   3. Produit la chronologie compacte `<base>_words.txt` (`<start>mot<end>`).
 - **Sortie** : `TranscriptResult` (transcript horodaté, fichier audio `.wav`, et `compactTimeline`).
-- **Documentation détaillée** : voir [AUDIO_ALIGNMENT_TIMELINE.md](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/docs/AUDIO_ALIGNMENT_TIMELINE.md).
+- **Documentation détaillée** : voir [AUDIO_ALIGNMENT_TIMELINE.md](./AUDIO_ALIGNMENT_TIMELINE.md).
 
 ---
 
@@ -92,7 +92,7 @@ Dans le prompt adressé au modèle multimodal (World Model Feedback) :
 
 ## 4. Intégration de l'interface `LlmClient`
 
-Toutes les étapes du pipeline communiquent à travers l'interface abstraite unifiée `LlmClient` ([llm_client.dart](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/generation_orchestrator/lib/pipeline/llm_client.dart)) :
+Toutes les étapes du pipeline communiquent à travers l'interface abstraite unifiée `LlmClient` ([llm_client.dart](../services/generation_orchestrator/lib/pipeline/llm_client.dart)) :
 
 ```dart
 abstract class LlmClient {

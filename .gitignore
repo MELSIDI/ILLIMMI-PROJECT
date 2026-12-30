@@ -2,6 +2,29 @@
 .env
 .env.*
 !.env.example
+!.env.sample
+credentials.json
+token.json
+client_secret*.json
+service-account*.json
+*service_account*.json
+google-services.json
+GoogleService-Info.plist
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+illimmi_app/android/key.properties
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*.secret
+secrets/
+.secrets/
 
 # Flutter & Dart builds
 .dart_tool/

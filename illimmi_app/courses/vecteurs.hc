@@ -1,4 +1,4 @@
-course "Construire un point avec des vecteurs" id 1000 idgap 100 for 171.4s audio "C:\Users\pc elqods\Desktop\ILLIMMI-PROJECT\services\audio_service\speaker\audios\vecteurs\vecteurs.wav" {
+course "Construire un point avec des vecteurs" id 1000 idgap 100 for 171.4s audio "services/audio_service/speaker/audios/vecteurs/vecteurs.wav" {
     # ═══════════════════════════════════════
     # SEGMENT 1 : INTRODUCTION (0.0s - 17.4s)
     # ═══════════════════════════════════════

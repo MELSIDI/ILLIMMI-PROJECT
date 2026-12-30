@@ -34,7 +34,7 @@ class AppDatabase {
     return p.join(current, 'illimmi_users.db');
   }
 
-  factory AppDatabase.open([String? path]) {
+  factory AppDatabase.open([String? path, String? devSeedPassword]) {
     final effectivePath = path ?? resolveDefaultDbPath();
     final parentDir = Directory(p.dirname(effectivePath));
     if (!parentDir.existsSync()) {
@@ -95,16 +95,21 @@ class AppDatabase {
       VALUES ('guest', 'guest@illimmi.local', 'guest_auth_bypass', 'guest', '2026-01-01T00:00:00.000Z');
     ''');
 
-    // Comptes spéciaux pour Développeur et Ingénieur IA
-    final devPassHash = PasswordHasher.hash('illimmi-dev-2026');
-    db.execute('''
-      INSERT OR IGNORE INTO users (id, email, password_hash, role, created_at)
-      VALUES ('user_ai_engineer', 'ai.engineer@illimmi.ai', '$devPassHash', 'ai_engineer', '2026-01-01T00:00:00.000Z');
-    ''');
-    db.execute('''
-      INSERT OR IGNORE INTO users (id, email, password_hash, role, created_at)
-      VALUES ('user_dev', 'dev@illimmi.ai', '$devPassHash', 'dev', '2026-01-01T00:00:00.000Z');
-    ''');
+    // Comptes spéciaux pour Développeur et Ingénieur IA — créés uniquement si
+    // DEV_SEED_PASSWORD est défini (jamais de mot de passe en dur dans le code).
+    final effectiveDevPassword =
+        (devSeedPassword ?? Platform.environment['DEV_SEED_PASSWORD'] ?? '').trim();
+    if (effectiveDevPassword.isNotEmpty) {
+      final devPassHash = PasswordHasher.hash(effectiveDevPassword);
+      db.execute('''
+        INSERT OR IGNORE INTO users (id, email, password_hash, role, created_at)
+        VALUES ('user_ai_engineer', 'ai.engineer@illimmi.ai', ?, 'ai_engineer', '2026-01-01T00:00:00.000Z');
+      ''', [devPassHash]);
+      db.execute('''
+        INSERT OR IGNORE INTO users (id, email, password_hash, role, created_at)
+        VALUES ('user_dev', 'dev@illimmi.ai', ?, 'dev', '2026-01-01T00:00:00.000Z');
+      ''', [devPassHash]);
+    }
 
     final sqlServer = SqlServerClient();
     // Initialisation asynchrone non-bloquante du miroir SQL Server

@@ -27,7 +27,6 @@ Map<String, String> _loadEnvMap() {
       break;
     }
   }
-  env.putIfAbsent('AUTH_JWT_SECRET', () => 'illimmi_jwt_secret_dev_2026_super_secure');
   return env;
 }
 

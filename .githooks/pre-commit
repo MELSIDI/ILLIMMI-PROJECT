@@ -1,0 +1,24 @@
+#!/bin/sh
+# ILLIMMI pre-commit secret & PII scan.
+# Runs scripts/security/scan_secrets.py against staged files only.
+
+set -eu
+
+REPO_ROOT="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+SCANNER="$REPO_ROOT/scripts/security/scan_secrets.py"
+
+if [ ! -f "$SCANNER" ]; then
+    printf '%s\n' "[pre-commit] WARNING: $SCANNER not found; skipping secret scan." >&2
+    exit 0
+fi
+
+if command -v python >/dev/null 2>&1; then
+    PYTHON_BIN="python"
+elif command -v python3 >/dev/null 2>&1; then
+    PYTHON_BIN="python3"
+else
+    printf '%s\n' "[pre-commit] ERROR: python/python3 not found; cannot run secret scan." >&2
+    exit 1
+fi
+
+exec "$PYTHON_BIN" "$SCANNER" --staged

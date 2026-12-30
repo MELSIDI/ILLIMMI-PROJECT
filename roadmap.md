@@ -33,6 +33,26 @@ Utiliser **les vrais professeurs** comme base pédagogique (plutôt que du texte
 
 ## Étape 3 — Notebook Colab 2 : Serveur de démo (LLM LoRA + TTS humain)
 - Préparer un second notebook `.ipynb` pour les tests et la vidéo démonstrative :
-  - [ ] Chargement du **LLM + adaptateur LoRA** depuis Google Drive.
-  - [ ] Benchmark rapide et chargement d'un **TTS français naturel/humain** sur GPU (ex. **Fish Speech**, **Chatterbox** ou **XTTS-v2** sur des phrases de mathématiques).
-  - [ ] Exposition d'une API FastAPI + tunnel HTTPS temporaire (`cloudflared` / `ngrok`) pour que `illimmi_app` appelle directement le modèle fine-tuné et la voix sur Colab pendant la démo.
+  - [x] Pipeline Colab 3-en-1 opérationnel (`colab/illimmi_qwen_colab_server.ipynb` + `colab/illimmi_qwen_gateway.py`) : **Qwen4-35B-A3B** (128k ctx via Ollama) + **Qwen3-TTS (`Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice`, voix verrouillée `aiden`)** + **Whisper GPU (`openai/whisper-large-v3-turbo`)**, exposé via tunnel HTTPS `cloudflared` et relié en direct à `illimmi_app`.
+  - [x] **Validation voix** : `Qwen3-TTS` (`aiden`) validé en conditions réelles (**voix jugée exceptionnelle**, cohérente et naturelle sur tout le cours).
+  - [ ] Chargement de l'**adaptateur LoRA fine-tuné** sur le LLM depuis Google Drive (une fois l'Étape 2 terminée) pour comparaison avant/après.
+
+---
+
+## Problèmes Majeurs Identifiés (Backlog Produit — Tests Live du 20/12/2026)
+
+### 🔴 Problème #1 [IMMÉDIAT — Bloquant Qualité] : Rendu visuel au tableau médiocre avec les modèles distants
+- **Constat** : Contrairement au workflow agentique local Antigravity (qui exploite toute la richesse du DSL HyperCourse et produit des cours exceptionnels), les modèles distants utilisés par `generation_orchestrator` (**Gemini** comme **Qwen4-35B-A3B** brut) génèrent des visuels très pauvres.
+- **Exemple observé en test live** : Sur un cours complet sur les intégrales, le modèle n'a produit qu'**une seule scène**, n'a **tracé aucune figure / courbe**, et n'a affiché que **3 blocs de texte** du début jusqu'à la fin du cours, sans exploiter les primitives graphiques ni la chorégraphie multi-scènes du DSL.
+- **Note voix vs visuel** : La voix `Qwen3-TTS` est déjà au niveau produit (**exceptionnelle**), le maillon faible immédiat est donc **exclusivement la génération visuelle (Layer 2 / tableau)**.
+- **Pistes de résolution à travailler en priorité** :
+  1. **Revoir la méthode de génération visuelle** dans `services/generation_orchestrator` (auditer pourquoi les modèles distants ignorent les primitives graphiques et restent bloqués sur 1 scène / 3 textes : génération one-shot trop lourde vs génération scène par scène guidée par un plan visuel explicite, contraintes de diversité de primitives et de transitions de scènes).
+  2. **Intégrer le visuel dans le fine-tuning** : évaluer combien d'exemples `.hc` visuellement certifiés (au-delà des 45 actuels, potentiellement jusqu'aux 1 000 cours ou un sous-ensemble dense + refonte du pipeline) sont nécessaires pour atteindre en inférence distante la qualité de l'agent local.
+
+### 🟡 Problème #2 [DIFFÉRÉ — Après résolution du #1] : Latence / temps total de génération trop long
+- **Constat** : Générer un cours de **8 à 10 minutes** prend actuellement **20 à 30 minutes** de bout en bout (~2,5 à 3× la durée du cours).
+- **Priorité** : **Non immédiat** — ne pas sacrifier la qualité pour la vitesse tant que le Problème #1 n'est pas résolu. Une fois un rendu visuel de niveau produit atteint (même lentement), attaquer la latence de front.
+- **Postes identifiés à optimiser ultérieurement** :
+  - **TTS (`Qwen3-TTS`)** : synthèse actuellement séquentielle par blocs de ~750 caractères (`~38–45 s/bloc`, RTF ~0.80) → activer `flash-attn`, `torch.compile`, batching/streaming progressif ou inférence multi-worker GPU.
+  - **Alignement (`Whisper GPU`)** : découpage séquentiel en tranches de 90 s (`~22 s/tranche`) → parallélisation / runtime CUDA natif optimisé.
+  - **Boucle de correction visuelle** : déjà contrôlable via le slider **« Effort correction » (`0..10`)** dans `illimmi_app`, à accélérer ensuite (rendu + vérification incrémentale par scène).

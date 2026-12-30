@@ -171,12 +171,12 @@ Grâce à cette précision mot-à-mot :
 
 | Rôle | Fichier source |
 | :--- | :--- |
-| Parser de la narration originale | [`services/audio_service/lib/align/narration_parser.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/audio_service/lib/align/narration_parser.dart) |
-| Parser des tokens STT Whisper | [`services/audio_service/lib/align/stt_parser.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/audio_service/lib/align/stt_parser.dart) |
-| Algorithme d'alignement hybride | [`services/audio_service/lib/align/narration_stt_aligner.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/audio_service/lib/align/narration_stt_aligner.dart) |
-| Sérialiseur / Lecteur compact | [`services/audio_service/lib/align/compact_timeline.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/audio_service/lib/align/compact_timeline.dart) |
-| Route HTTP `/narrate` | [`services/audio_service/lib/routes/narrate_route.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/audio_service/lib/routes/narrate_route.dart) |
-| Client HTTP Orchestrateur | [`services/generation_orchestrator/lib/http/audio_service_client.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/generation_orchestrator/lib/http/audio_service_client.dart) |
-| Générateur visuel Layer 3 | [`services/generation_orchestrator/lib/pipeline/layer3_visuals.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/generation_orchestrator/lib/pipeline/layer3_visuals.dart) |
-| Prompt système Layer 3 | [`services/generation_orchestrator/prompts/layer3_visuals_system.md`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/generation_orchestrator/prompts/layer3_visuals_system.md) |
-| Tests de non-régression | [`services/audio_service/test/narration_stt_aligner_test.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/audio_service/test/narration_stt_aligner_test.dart)<br>[`services/generation_orchestrator/test/layer3_visuals_test.dart`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/services/generation_orchestrator/test/layer3_visuals_test.dart) |
+| Parser de la narration originale | [`services/audio_service/lib/align/narration_parser.dart`](../services/audio_service/lib/align/narration_parser.dart) |
+| Parser des tokens STT Whisper | [`services/audio_service/lib/align/stt_parser.dart`](../services/audio_service/lib/align/stt_parser.dart) |
+| Algorithme d'alignement hybride | [`services/audio_service/lib/align/narration_stt_aligner.dart`](../services/audio_service/lib/align/narration_stt_aligner.dart) |
+| Sérialiseur / Lecteur compact | [`services/audio_service/lib/align/compact_timeline.dart`](../services/audio_service/lib/align/compact_timeline.dart) |
+| Route HTTP `/narrate` | [`services/audio_service/lib/routes/narrate_route.dart`](../services/audio_service/lib/routes/narrate_route.dart) |
+| Client HTTP Orchestrateur | [`services/generation_orchestrator/lib/http/audio_service_client.dart`](../services/generation_orchestrator/lib/http/audio_service_client.dart) |
+| Générateur visuel Layer 3 | [`services/generation_orchestrator/lib/pipeline/layer3_visuals.dart`](../services/generation_orchestrator/lib/pipeline/layer3_visuals.dart) |
+| Prompt système Layer 3 | [`services/generation_orchestrator/prompts/layer3_visuals_system.md`](../services/generation_orchestrator/prompts/layer3_visuals_system.md) |
+| Tests de non-régression | [`services/audio_service/test/narration_stt_aligner_test.dart`](../services/audio_service/test/narration_stt_aligner_test.dart)<br>[`services/generation_orchestrator/test/layer3_visuals_test.dart`](../services/generation_orchestrator/test/layer3_visuals_test.dart) |

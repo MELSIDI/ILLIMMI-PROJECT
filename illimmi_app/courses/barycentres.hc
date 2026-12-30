@@ -1,4 +1,4 @@
-course "Les Barycentres" id 1000 idgap 100 for 390.8s audio "C:\Users\pc elqods\Desktop\ILLIMMI-PROJECT\services\audio_service\speaker\audios\barycentres\barycentres.wav" {
+course "Les Barycentres" id 1000 idgap 100 for 390.8s audio "services/audio_service/speaker/audios/barycentres/barycentres.wav" {
     # ═══════════════════════════════════════
     # SEGMENT 1 : INTRODUCTION
     # ═══════════════════════════════════════

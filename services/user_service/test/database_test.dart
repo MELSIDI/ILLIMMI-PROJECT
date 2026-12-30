@@ -1,16 +1,40 @@
+import 'dart:io';
+
 import 'package:test/test.dart';
 import 'package:user_service/db/database.dart';
 
 void main() {
   group('Dual Database Persistence (SQLite + SQL Server 2025)', () {
+    late Directory tempDir;
     late AppDatabase db;
 
     setUpAll(() {
-      db = AppDatabase.open();
+      tempDir = Directory.systemTemp.createTempSync('illimmi_user_db_test_');
+      final testSeed = 'test_${DateTime.now().microsecondsSinceEpoch}';
+      db = AppDatabase.open('${tempDir.path}${Platform.pathSeparator}test.db', testSeed);
     });
 
     tearDownAll(() {
       db.db.dispose();
+      if (tempDir.existsSync()) {
+        tempDir.deleteSync(recursive: true);
+      }
+    });
+
+    test('Does not seed dev accounts when DEV_SEED_PASSWORD is unset', () {
+      final cleanDir = Directory.systemTemp.createTempSync('illimmi_user_db_clean_');
+      final cleanDb = AppDatabase.open('${cleanDir.path}${Platform.pathSeparator}clean.db', '');
+      try {
+        final aiEngineer = cleanDb.db.select('SELECT * FROM users WHERE email = ?', ['ai.engineer@illimmi.ai']);
+        expect(aiEngineer.isEmpty, isTrue);
+        final dev = cleanDb.db.select('SELECT * FROM users WHERE email = ?', ['dev@illimmi.ai']);
+        expect(dev.isEmpty, isTrue);
+      } finally {
+        cleanDb.close();
+        if (cleanDir.existsSync()) {
+          cleanDir.deleteSync(recursive: true);
+        }
+      }
     });
 
     test('Initializes tables and seeds default guest user', () {

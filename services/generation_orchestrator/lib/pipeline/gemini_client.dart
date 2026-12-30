@@ -23,11 +23,15 @@ class GeminiClient implements LlmClient {
       'https://generativelanguage.googleapis.com/$_apiVersion/models/$model:generateContent';
 
   String get _apiKey {
-    final key = Platform.environment['GEMINI_API_KEY'];
-    if (key != null && key.isNotEmpty) {
-      return key;
+    final key = Platform.environment['GEMINI_API_KEY']?.trim();
+    if (key == null || key.isEmpty) {
+      throw Exception(
+        'GEMINI_API_KEY n\'est pas définie. '
+        'Exporte-la dans ton environnement avant de lancer le service : '
+        'export GEMINI_API_KEY="..."',
+      );
     }
-    return 'AIzaSyDVepes1ZeH7pSvcWBo_ZnGmdYNwCGXBu0';
+    return key;
   }
 
 

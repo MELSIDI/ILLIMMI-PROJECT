@@ -83,7 +83,7 @@ void main() {
       controller.email = 'dev@illimmi.dev';
       expect(controller.isDev, isTrue);
 
-      controller.email = 'student@gmail.com';
+      controller.email = 'student@example.com';
       controller.role = 'user';
       expect(controller.isDev, isFalse);
     });

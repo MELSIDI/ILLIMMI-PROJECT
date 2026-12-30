@@ -88,8 +88,8 @@ Le script vérifie l'environnement, installe les dépendances Dart si nécessair
 1. **Variables d'environnement** (copiez `.env.example` en `.env`) :
 
 ```powershell
-$env:GEMINI_API_KEY="votre_cle_gemini"
-$env:AUTH_JWT_SECRET="change_moi_en_production"
+$env:GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+$env:AUTH_JWT_SECRET="YOUR_JWT_SECRET"
 ```
 
 2. **Services natifs** (`audio_service` et `user_service`) :

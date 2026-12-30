@@ -16,6 +16,7 @@ class SessionController extends ChangeNotifier {
   String? token;
   String? email;
   String? role;
+  bool _isLocalDevSession = false;
   List<HistoryEntry> history = [];
 
   SessionController({
@@ -26,10 +27,11 @@ class SessionController extends ChangeNotifier {
        _historyClient = historyClient ?? HistoryClient(),
        _tokenStorage = tokenStorage ?? TokenStorage();
 
-  bool get isLoggedIn => token != null;
+  bool get isLoggedIn => token != null || _isLocalDevSession;
 
   /// Vérifie si l'utilisateur actuel a les droits Développeur ou Ingénieur IA
   bool get isDev =>
+      _isLocalDevSession ||
       role == 'ai_engineer' ||
       role == 'dev' ||
       (email != null &&
@@ -64,6 +66,7 @@ class SessionController extends ChangeNotifier {
   }
 
   Future<void> _onAuthSuccess(AuthResult result, String email) async {
+    _isLocalDevSession = false;
     token = result.token;
     this.email = email;
     role = result.role;
@@ -73,6 +76,7 @@ class SessionController extends ChangeNotifier {
   }
 
   Future<void> logout() async {
+    _isLocalDevSession = false;
     token = null;
     email = null;
     role = null;
@@ -81,23 +85,39 @@ class SessionController extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Connexion rapide ou bascule locale vers le rôle Développeur / Ingénieur IA
+  /// Connexion rapide ou bascule locale vers le rôle Développeur / Ingénieur IA.
+  /// Les identifiants peuvent être fournis via `--dart-define=DEV_LOGIN_EMAIL`
+  /// et `--dart-define=DEV_LOGIN_PASSWORD` (aucun mot de passe codé en dur).
   Future<void> loginAsDev({
-    String email = 'ai.engineer@illimmi.ai',
-    String password = 'illimmi-dev-2026',
+    String email = const String.fromEnvironment(
+      'DEV_LOGIN_EMAIL',
+      defaultValue: 'ai.engineer@illimmi.ai',
+    ),
+    String? password,
   }) async {
-    try {
-      final result = await _authClient.login(email, password);
-      await _onAuthSuccess(result, email);
-    } catch (_) {
-      // Mode secours direct (ex: backend non démarré en environnement dev local)
-      token = 'local_ai_engineer_session_token';
-      this.email = email;
-      role = 'ai_engineer';
-      await _tokenStorage.save(token!, email, role);
-      notifyListeners();
-      await refreshHistory();
+    final devPassword =
+        password ?? const String.fromEnvironment('DEV_LOGIN_PASSWORD');
+    if (devPassword.isNotEmpty) {
+      try {
+        final result = await _authClient.login(email, devPassword);
+        await _onAuthSuccess(result, email);
+        return;
+      } catch (_) {
+        if (!kDebugMode) rethrow;
+      }
+    } else if (!kDebugMode) {
+      throw StateError(
+        'DEV_LOGIN_PASSWORD must be provided via --dart-define in release mode.',
+      );
     }
+
+    // Mode secours local strictement limité au debug/test (sans faux jeton JWT/Bearer)
+    _isLocalDevSession = true;
+    token = null;
+    this.email = email;
+    role = 'ai_engineer';
+    notifyListeners();
+    await refreshHistory();
   }
 
   /// Rafraîchit l'historique depuis la base de données.

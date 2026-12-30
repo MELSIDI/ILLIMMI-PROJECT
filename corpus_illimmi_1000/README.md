@@ -109,7 +109,7 @@ corpus_illimmi_1000/
 
 ## 4. Les 6 Exemples « Golden » de Référence
 
-Chaque dossier d'exemple dans [`exemplars/`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/exemplars) fournit l'intégralité des 5 artefacts de transformation :
+Chaque dossier d'exemple dans [`exemplars/`](./exemplars) fournit l'intégralité des 5 artefacts de transformation :
 1. `raw_transcript.txt` : Transcription fidèle de la vidéo du professeur.
 2. `metadata_layer1.json` : Sortie structurée de Layer 1 (Planification pédagogique avec les 5 à 7 sections).
 3. `narration_layer2.txt` : Narration parlée fluide pour Piper TTS (verbalisation des gestes, sans LaTeX brut).
@@ -118,18 +118,18 @@ Chaque dossier d'exemple dans [`exemplars/`](file:///c:/Users/pc%20elqods/Deskto
 
 | Dossier | Sujet | Type Pédagogique | Points Forts de l'Alignement |
 | :--- | :--- | :--- | :--- |
-| [`math_derivation_tangente`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/exemplars/math_derivation_tangente) | Nombre dérivé et tangente (1ère) | Cours & Géométrie | Mouvement limite de la sécante vers la tangente, tracé de la parabole, calcul sur $x^2$. |
-| [`math_exercice_bac_suites`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/exemplars/math_exercice_bac_suites) | Suite arithmético-géométrique (Term) | Correction d'exercice Bac | Recherche du point fixe, suite géométrique auxiliaire, justification de limite avec $\|q\| < 1$. |
-| [`physique_mouvement_newton`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/exemplars/physique_mouvement_newton) | 2ème Loi de Newton & Chute libre (Term) | Problème de mécanique | Bilan des forces, simplification de la masse ($m \vec{g} = m \vec{a}$), parabole de trajectoire. |
-| [`physique_titrage_acide_base`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/exemplars/physique_titrage_acide_base) | Titrage acido-basique (Term) | Méthode & Expérience | Courbe de pH en S, méthode géométrique des tangentes parallèles, calcul de $c_A$. |
-| [`francais_analyse_lineaire_poesie`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/exemplars/francais_analyse_lineaire_poesie) | Baudelaire « L'Albatros » (1ère) | Explication linéaire Oral Bac | Découpage en 3 mouvements, formule d'or (Procédé + Citation + Sens), alerte anti-paraphrase. |
-| [`anglais_conditionals_argumentation`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/exemplars/anglais_conditionals_argumentation) | Conditionals & PEEL Method (Term) | Méthode d'écriture B2/C1 | Matrice des conditionnels (1st, 2nd, 3rd), paragraphe PEEL sur l'IA, piège « would in if ». |
+| [`math_derivation_tangente`](./exemplars/math_derivation_tangente) | Nombre dérivé et tangente (1ère) | Cours & Géométrie | Mouvement limite de la sécante vers la tangente, tracé de la parabole, calcul sur $x^2$. |
+| [`math_exercice_bac_suites`](./exemplars/math_exercice_bac_suites) | Suite arithmético-géométrique (Term) | Correction d'exercice Bac | Recherche du point fixe, suite géométrique auxiliaire, justification de limite avec $\|q\| < 1$. |
+| [`physique_mouvement_newton`](./exemplars/physique_mouvement_newton) | 2ème Loi de Newton & Chute libre (Term) | Problème de mécanique | Bilan des forces, simplification de la masse ($m \vec{g} = m \vec{a}$), parabole de trajectoire. |
+| [`physique_titrage_acide_base`](./exemplars/physique_titrage_acide_base) | Titrage acido-basique (Term) | Méthode & Expérience | Courbe de pH en S, méthode géométrique des tangentes parallèles, calcul de $c_A$. |
+| [`francais_analyse_lineaire_poesie`](./exemplars/francais_analyse_lineaire_poesie) | Baudelaire « L'Albatros » (1ère) | Explication linéaire Oral Bac | Découpage en 3 mouvements, formule d'or (Procédé + Citation + Sens), alerte anti-paraphrase. |
+| [`anglais_conditionals_argumentation`](./exemplars/anglais_conditionals_argumentation) | Conditionals & PEEL Method (Term) | Méthode d'écriture B2/C1 | Matrice des conditionnels (1st, 2nd, 3rd), paragraphe PEEL sur l'IA, piège « would in if ». |
 
 ---
 
 ## 5. Mode d'Emploi des Outils Python
 
-Tous les scripts sont situés dans [`tools/`](file:///c:/Users/pc%20elqods/Desktop/ILLIMMI-PROJECT/corpus_illimmi_1000/tools) et s'exécutent avec Python standard (3.10+) :
+Tous les scripts sont situés dans [`tools/`](./tools) et s'exécutent avec Python standard (3.10+) :
 
 ### 1. Régénération / Mise à jour du catalogue
 ```bash
