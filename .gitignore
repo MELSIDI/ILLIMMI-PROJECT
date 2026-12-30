@@ -59,3 +59,7 @@ corpus_illimmi_1000/transcripts/processed/
 __pycache__/
 *.py[cod]
 *$py.class
+
+# Astro website
+website/node_modules/
+website/dist/
