@@ -99,7 +99,7 @@ class CompositeSequenceZone extends MathZone {
 
 /// Zone de texte ou symbole linéaire simple (balayage gauche à droite)
 class LinearSegmentZone extends MathZone {
-  LinearSegmentZone({required double weight}) : super(weight: weight);
+  LinearSegmentZone({required super.weight});
 
   @override
   void addClip(Path path, Size totalSize, Rect relativeBox, double localProgress) {
@@ -322,7 +322,9 @@ class MathZoneAnalyzer {
       if (numEnd != -1) {
         final numerator = afterCmd.substring(1, numEnd);
         int j = numEnd + 1;
-        while (j < afterCmd.length && afterCmd[j] == ' ') j++;
+        while (j < afterCmd.length && afterCmd[j] == ' ') {
+          j++;
+        }
         if (j < afterCmd.length && afterCmd[j] == '{') {
           final denEnd = _findMatchingBrace(afterCmd, j);
           if (denEnd != -1) {

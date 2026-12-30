@@ -92,8 +92,11 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
 
   @override
   Widget build(BuildContext context) {
+    final isNarrow = MediaQuery.sizeOf(context).width < 600;
     return Dialog(
-      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+      insetPadding: isNarrow
+          ? const EdgeInsets.all(8)
+          : const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(28),
         side: BorderSide(
@@ -226,37 +229,40 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
           width: 1,
         ),
       ),
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceAround,
-        children: [
-          _buildStatPill(
-            icon: Icons.check_circle_outline_rounded,
-            color: AppTheme.chalkGreen,
-            label: 'Validés',
-            value: '$count / 1000',
-          ),
-          _buildDivider(),
-          _buildStatPill(
-            icon: Icons.timer_outlined,
-            color: AppTheme.chalkCyan,
-            label: 'Durée Totale',
-            value: '~$mins min',
-          ),
-          _buildDivider(),
-          _buildStatPill(
-            icon: Icons.record_voice_over_outlined,
-            color: AppTheme.chalkYellow,
-            label: 'Mots Whisper',
-            value: '$totalWords',
-          ),
-          _buildDivider(),
-          _buildStatPill(
-            icon: Icons.dashboard_outlined,
-            color: AppTheme.chalkPink,
-            label: 'Planches PNG',
-            value: '$totalScenes scènes',
-          ),
-        ],
+      child: SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.spaceAround,
+          children: [
+            _buildStatPill(
+              icon: Icons.check_circle_outline_rounded,
+              color: AppTheme.chalkGreen,
+              label: 'Validés',
+              value: '$count / 1000',
+            ),
+            _buildDivider(),
+            _buildStatPill(
+              icon: Icons.timer_outlined,
+              color: AppTheme.chalkCyan,
+              label: 'Durée Totale',
+              value: '~$mins min',
+            ),
+            _buildDivider(),
+            _buildStatPill(
+              icon: Icons.record_voice_over_outlined,
+              color: AppTheme.chalkYellow,
+              label: 'Mots Whisper',
+              value: '$totalWords',
+            ),
+            _buildDivider(),
+            _buildStatPill(
+              icon: Icons.dashboard_outlined,
+              color: AppTheme.chalkPink,
+              label: 'Planches PNG',
+              value: '$totalScenes scènes',
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -483,8 +489,8 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
                 crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
                   _buildBadge(Icons.timer_outlined, course.formattedDuration, AppTheme.chalkCyan),
-                  _buildBadge(Icons.notes_rounded, '\ mots', AppTheme.chalkDust),
-                  _buildBadge(Icons.dashboard_rounded, '\ scènes', AppTheme.chalkGreen),
+                  _buildBadge(Icons.notes_rounded, '${course.wordCount} mots', AppTheme.chalkDust),
+                  _buildBadge(Icons.dashboard_rounded, '${course.renderedScenes} scènes', AppTheme.chalkGreen),
                   if (course.hasAudio)
                     _buildBadge(Icons.volume_up_rounded, 'Audio PCM', AppTheme.chalkPurple),
                 ],
@@ -587,6 +593,7 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
           ),
           const SizedBox(height: Spacing.sm),
           TabBar(
+            isScrollable: true,
             indicatorColor: AppTheme.chalkCyan,
             labelColor: AppTheme.chalkCyan,
             unselectedLabelColor: AppTheme.chalkDust,
@@ -663,6 +670,7 @@ class _CorpusExplorerDialogState extends State<CorpusExplorerDialog> {
               Image.file(
                 File(imgPath),
                 fit: BoxFit.cover,
+                cacheWidth: 400,
                 errorBuilder: (context, error, stackTrace) => const Center(
                   child: Icon(Icons.broken_image, color: AppTheme.chalkPink),
                 ),

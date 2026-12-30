@@ -2,15 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'package:http/http.dart' as http;
 import 'dart:convert';
-import 'dart:io';
+import '../../config/app_config.dart';
 import '../../models/basic_elements/plot_element.dart';
-
-/// URL du microservice `plot-service` (voir `services/plot-service/`).
-/// Configurable via la variable d'environnement `PLOT_SERVICE_URL` pour
-/// pointer vers une instance containerisée ; défaut inchangé (local, port
-/// 5000) pour ne rien casser en dev sans config supplémentaire.
-final String plotServiceUrl =
-    Platform.environment['PLOT_SERVICE_URL'] ?? 'http://127.0.0.1:5000';
 
 class PlotWidget extends StatefulWidget {
   final PlotElement element;
@@ -33,7 +26,7 @@ class _PlotWidgetState extends State<PlotWidget> {
   void _generateAndLoadPlot() async {
     try {
       final response = await http.post(
-        Uri.parse('$plotServiceUrl/plot_interactive'),
+        Uri.parse('${AppConfig.plotServiceUrl}/plot_interactive'),
         headers: {'Content-Type': 'application/json'},
         body: jsonEncode({'code': widget.element.code}),
       );
@@ -41,6 +34,21 @@ class _PlotWidgetState extends State<PlotWidget> {
         _controller = WebViewController()
           ..setJavaScriptMode(JavaScriptMode.unrestricted)
           ..setBackgroundColor(const Color(0x00000000))
+          ..setNavigationDelegate(
+            NavigationDelegate(
+              onNavigationRequest: (NavigationRequest request) {
+                final uri = Uri.tryParse(request.url);
+                if (uri == null) return NavigationDecision.prevent;
+                if (request.url == 'about:blank' ||
+                    uri.scheme == 'data' ||
+                    uri.host == 'localhost' ||
+                    uri.host == '127.0.0.1') {
+                  return NavigationDecision.navigate;
+                }
+                return NavigationDecision.prevent;
+              },
+            ),
+          )
           ..loadHtmlString(response.body);
         if(mounted) setState(() => _isLoading = false);
       } else {

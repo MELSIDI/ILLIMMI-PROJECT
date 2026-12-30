@@ -253,7 +253,9 @@ class LatexAnimator {
     final cmdEnd = match.end;
 
     int i = cmdEnd;
-    while (i < s.length && s[i] == ' ') i++;
+    while (i < s.length && s[i] == ' ') {
+      i++;
+    }
     if (i >= s.length || s[i] != '{') return null;
 
     final numEnd = _findMatchingBrace(s, i);
@@ -261,7 +263,9 @@ class LatexAnimator {
     final numerator = s.substring(i + 1, numEnd);
 
     int j = numEnd + 1;
-    while (j < s.length && s[j] == ' ') j++;
+    while (j < s.length && s[j] == ' ') {
+      j++;
+    }
     if (j >= s.length || s[j] != '{') return null;
 
     final denEnd = _findMatchingBrace(s, j);
@@ -316,7 +320,9 @@ class LatexAnimator {
     if (idx == -1) return null;
 
     int i = idx + 5;
-    while (i < s.length && s[i] == ' ') i++;
+    while (i < s.length && s[i] == ' ') {
+      i++;
+    }
     if (i >= s.length || s[i] != '{') return null;
 
     final endBrace = _findMatchingBrace(s, i);

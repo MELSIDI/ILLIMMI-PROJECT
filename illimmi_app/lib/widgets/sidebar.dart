@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
@@ -31,14 +33,18 @@ class Sidebar extends StatefulWidget {
   });
 
   @override
-  State<Sidebar> createState() => _SidebarState();
+  State<Sidebar> createState() => SidebarState();
 }
 
-class _SidebarState extends State<Sidebar> {
+class SidebarState extends State<Sidebar> {
   static const _duration = Duration(milliseconds: 250);
 
   bool _menuOpen = false;
   final CorpusService _corpusService = CorpusService();
+
+  bool get isMenuOpen => _menuOpen;
+
+  void closeMenu() => _closeMenu();
 
   void _toggleMenu() => setState(() => _menuOpen = !_menuOpen);
 
@@ -68,8 +74,11 @@ class _SidebarState extends State<Sidebar> {
         if (_menuOpen)
           Positioned.fill(
             child: GestureDetector(
-              behavior: HitTestBehavior.translucent,
+              behavior: HitTestBehavior.opaque,
               onTap: _closeMenu,
+              child: ColoredBox(
+                color: Colors.black.withValues(alpha: 0.25),
+              ),
             ),
           ),
         Positioned(
@@ -84,7 +93,27 @@ class _SidebarState extends State<Sidebar> {
                 children: [
                   _buildTopNavigationGroup(context),
                   Expanded(
-                    child: _menuOpen ? _buildMenuCard(context) : const SizedBox.shrink(),
+                    child: AnimatedSwitcher(
+                      duration: _duration,
+                      switchInCurve: Curves.easeOutCubic,
+                      switchOutCurve: Curves.easeInCubic,
+                      transitionBuilder: (child, animation) => FadeTransition(
+                        opacity: animation,
+                        child: SlideTransition(
+                          position: Tween<Offset>(
+                            begin: const Offset(-0.08, 0),
+                            end: Offset.zero,
+                          ).animate(animation),
+                          child: child,
+                        ),
+                      ),
+                      child: _menuOpen
+                          ? KeyedSubtree(
+                              key: const ValueKey('sidebar-drawer'),
+                              child: _buildMenuCard(context),
+                            )
+                          : const SizedBox.shrink(key: ValueKey('sidebar-empty')),
+                    ),
                   ),
                 ],
               ),
@@ -237,9 +266,13 @@ class _SidebarState extends State<Sidebar> {
 
   /// Tiroir latéral en ardoise avec logo, bouton + Nouveau cours et liste d'historique
   Widget _buildMenuCard(BuildContext context) {
+    final drawerWidth = math.min(
+      Spacing.sidebarWidth,
+      MediaQuery.sizeOf(context).width * 0.82,
+    );
     return Container(
       margin: const EdgeInsets.only(top: Spacing.sm),
-      width: Spacing.sidebarWidth,
+      width: drawerWidth,
       decoration: BoxDecoration(
         color: const Color(0xFF142B20).withValues(alpha: 0.95),
         borderRadius: BorderRadius.circular(24),
@@ -420,21 +453,68 @@ class _SidebarState extends State<Sidebar> {
             ),
           );
         }
-        return ListView(
-          physics: const BouncingScrollPhysics(),
-          children: history
-              .map((entry) => HistoryListTile(
-                    entry: entry,
-                    onTap: () {
-                      _closeMenu();
-                      widget.onSelectHistory(entry);
-                    },
-                    onDelete: () => widget.sessionController.deleteHistoryEntry(entry.id),
-                  ))
-              .toList(),
+        return RefreshIndicator(
+          onRefresh: widget.sessionController.refreshHistory,
+          child: ListView.builder(
+            physics: const AlwaysScrollableScrollPhysics(
+              parent: BouncingScrollPhysics(),
+            ),
+            itemCount: history.length,
+            itemBuilder: (context, index) {
+              final entry = history[index];
+              return HistoryListTile(
+                key: ValueKey(entry.id),
+                entry: entry,
+                onTap: () {
+                  _closeMenu();
+                  widget.onSelectHistory(entry);
+                },
+                onDelete: () => _confirmDeleteHistory(context, entry),
+              );
+            },
+          ),
         );
       },
     );
+  }
+
+  Future<void> _confirmDeleteHistory(BuildContext context, HistoryEntry entry) async {
+    final title = (entry.subject?.isNotEmpty ?? false) ? entry.subject! : entry.prompt;
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        backgroundColor: AppTheme.chalkboardSurface,
+        title: const Text(
+          'Supprimer ce cours ?',
+          style: TextStyle(color: AppTheme.chalkWhite),
+        ),
+        content: Text(
+          '« $title » sera retiré de votre historique.',
+          style: const TextStyle(color: AppTheme.chalkDustMuted),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(false),
+            child: const Text('Annuler'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.of(dialogContext).pop(true),
+            style: TextButton.styleFrom(foregroundColor: Colors.redAccent),
+            child: const Text('Supprimer'),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true) return;
+
+    final ok = await widget.sessionController.deleteHistoryEntry(entry.id);
+    if (!ok && context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Impossible de supprimer ce cours pour le moment.'),
+        ),
+      );
+    }
   }
 
   Widget _buildFooter(BuildContext context) {
@@ -457,7 +537,9 @@ class _SidebarState extends State<Sidebar> {
               leading: CircleAvatar(
                 backgroundColor: AppTheme.chalkBlue.withValues(alpha: 0.25),
                 child: Text(
-                  (widget.sessionController.email ?? 'U')[0].toUpperCase(),
+                  (widget.sessionController.email?.isNotEmpty == true)
+                      ? widget.sessionController.email![0].toUpperCase()
+                      : 'U',
                   style: const TextStyle(
                     color: AppTheme.chalkBlue,
                     fontWeight: FontWeight.bold,

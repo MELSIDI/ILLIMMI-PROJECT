@@ -616,6 +616,7 @@ class ThinkingOrb extends StatefulWidget {
 class _ThinkingOrbState extends State<ThinkingOrb>
     with SingleTickerProviderStateMixin {
   late final AnimationController _controller;
+  bool _disableAnimations = false;
 
   @override
   void initState() {
@@ -624,20 +625,31 @@ class _ThinkingOrbState extends State<ThinkingOrb>
       vsync: this,
       duration: const Duration(seconds: 10),
     );
-    if (!widget.paused) {
-      _controller.repeat();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final disableAnimations = MediaQuery.disableAnimationsOf(context);
+    if (disableAnimations != _disableAnimations) {
+      _disableAnimations = disableAnimations;
     }
+    _syncAnimationState();
   }
 
   @override
   void didUpdateWidget(ThinkingOrb oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (widget.paused != oldWidget.paused) {
-      if (widget.paused) {
-        _controller.stop();
-      } else {
-        _controller.repeat();
-      }
+      _syncAnimationState();
+    }
+  }
+
+  void _syncAnimationState() {
+    if (widget.paused || _disableAnimations) {
+      _controller.stop();
+    } else if (!_controller.isAnimating) {
+      _controller.repeat();
     }
   }
 

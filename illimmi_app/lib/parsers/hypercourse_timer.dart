@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import '../models/hyper_element.dart';
 
 class HypercourseTimer {
@@ -20,11 +21,11 @@ class HypercourseTimer {
   
   /// Affiche les statistiques d'un cours
   static void printCourseStats(List<HyperElement> elements) {
-    print('📊 === STATISTIQUES DU COURS ===');
-    print('📊 Nombre total d\'éléments: ${elements.length}');
+    debugPrint('📊 === STATISTIQUES DU COURS ===');
+    debugPrint('📊 Nombre total d\'éléments: ${elements.length}');
     
     final duration = calculateTotalDuration(elements, margin: 0);
-    print('📊 Durée calculée: ${duration.toStringAsFixed(2)}s');
+    debugPrint('📊 Durée calculée: ${duration.toStringAsFixed(2)}s');
     
     // Compter par type
     final typeCount = <String, int>{};
@@ -33,22 +34,22 @@ class HypercourseTimer {
       typeCount[type] = (typeCount[type] ?? 0) + 1;
     }
     
-    print('📊 Répartition par type:');
+    debugPrint('📊 Répartition par type:');
     typeCount.forEach((type, count) {
-      print('   - $type: $count');
+      debugPrint('   - $type: $count');
     });
     
     // Trouver les éléments les plus tardifs
     final sortedElements = List<HyperElement>.from(elements)
       ..sort((a, b) => (a.startTime + a.duration).compareTo(b.startTime + b.duration));
     
-    print('📊 5 derniers éléments:');
+    debugPrint('📊 5 derniers éléments:');
     for (var i = elements.length - 5; i < elements.length && i >= 0; i++) {
       final el = sortedElements[i];
       final endTime = el.startTime + el.duration;
-      print('   - ID ${el.id}: ${el.runtimeType} @ ${el.startTime}s (fin: ${endTime}s)');
+      debugPrint('   - ID ${el.id}: ${el.runtimeType} @ ${el.startTime}s (fin: ${endTime}s)');
     }
     
-    print('📊 ================================');
+    debugPrint('📊 ================================');
   }
 }

@@ -58,12 +58,10 @@ class Tokenizer {
     
     // Regarder en avant pour voir si après les chiffres il y a des lettres
     int lookahead = _position;
-    String digits = '';
     
     // Collecter les chiffres et le point décimal
     while (lookahead < script.length && 
            (_isDigit(script[lookahead]) || script[lookahead] == '.')) {
-      digits += script[lookahead];
       lookahead++;
     }
     

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'hyper_element.dart';
 import 'id_config.dart';
 
@@ -68,8 +69,9 @@ class Course {
 
   /// La requête "Sac à dos" : Récupère tout ce qui est vivant à l'instant T
   ActiveElement queryAll(double time) {
-    if (_lastQueryTime != null && _lastQueryTime == time)
+    if (_lastQueryTime != null && _lastQueryTime == time) {
       return _lastResult!; // On ne recalcule pas si le temps n'a pas bougé
+    }
     List<HyperElement> staticElements = [];
     List<HyperElement> dynamicElements = [];
 
@@ -113,8 +115,8 @@ class FamilyForest {
     // 2. Condition de stockage idéal : l'élément couvre avec tolerance tout le segment du nœud
     if (coversStart && coversEnd) {
       node.elements.add(element);
-      print(
-        '✅ [${familyName}] ID ${element.id} stocké dans [${node.start}s - ${node.end}s]',
+      debugPrint(
+        '✅ [$familyName] ID ${element.id} stocké dans [${node.start}s - ${node.end}s]',
       );
       return;
     }
@@ -142,8 +144,8 @@ class FamilyForest {
       // on force le stockage ici pour éviter de perdre l'élément.
       if (!node.elements.contains(element)) {
         node.elements.add(element);
-        print(
-          '⚠️ [${familyName}] ID ${element.id} placé par défaut dans feuille [${node.start}s - ${node.end}s]',
+        debugPrint(
+          '⚠️ [$familyName] ID ${element.id} placé par défaut dans feuille [${node.start}s - ${node.end}s]',
         );
       }
     }

@@ -29,14 +29,7 @@ class SessionController extends ChangeNotifier {
   bool get isLoggedIn => token != null;
 
   /// Vérifie si l'utilisateur actuel a les droits Développeur ou Ingénieur IA
-  bool get isDev =>
-      role == 'ai_engineer' ||
-      role == 'dev' ||
-      (email != null &&
-          (email!.endsWith('@illimmi.ai') ||
-              email!.endsWith('@illimmi.dev') ||
-              email!.startsWith('dev@') ||
-              email!.startsWith('ai.engineer@')));
+  bool get isDev => role == 'ai_engineer' || role == 'dev';
 
   /// Initialise la session et charge l'historique des cours sauvegardés.
   Future<void> restoreSession() async {
@@ -81,23 +74,13 @@ class SessionController extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Connexion rapide ou bascule locale vers le rôle Développeur / Ingénieur IA
+  /// Connexion vers le rôle Développeur / Ingénieur IA via le backend
   Future<void> loginAsDev({
-    String email = 'ai.engineer@illimmi.ai',
-    String password = 'illimmi-dev-2026',
+    required String email,
+    required String password,
   }) async {
-    try {
-      final result = await _authClient.login(email, password);
-      await _onAuthSuccess(result, email);
-    } catch (_) {
-      // Mode secours direct (ex: backend non démarré en environnement dev local)
-      token = 'local_ai_engineer_session_token';
-      this.email = email;
-      role = 'ai_engineer';
-      await _tokenStorage.save(token!, email, role);
-      notifyListeners();
-      await refreshHistory();
-    }
+    final result = await _authClient.login(email, password);
+    await _onAuthSuccess(result, email);
   }
 
   /// Rafraîchit l'historique depuis la base de données.
@@ -111,11 +94,14 @@ class SessionController extends ChangeNotifier {
   }
 
   /// Supprime un cours de l'historique
-  Future<void> deleteHistoryEntry(String id) async {
+  Future<bool> deleteHistoryEntry(String id) async {
     try {
       await _historyClient.deleteHistory(id, token);
       history.removeWhere((e) => e.id == id);
       notifyListeners();
-    } catch (_) {}
+      return true;
+    } catch (_) {
+      return false;
+    }
   }
 }

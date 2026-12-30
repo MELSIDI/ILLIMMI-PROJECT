@@ -43,7 +43,7 @@ class LineElementPainter implements ElementPainter {
 
       // Si les positions ne peuvent pas être résolues, ne rien dessiner
       if (fromPoint == null || toPoint == null) {
-        print(
+        debugPrint(
           '⚠️ Impossible de résoudre les références textuelles pour LineElement ${lineElement.id}',
         );
         return;
@@ -101,7 +101,7 @@ class LineElementPainter implements ElementPainter {
         toText,
         24.0,
       );
-      print(
+      debugPrint(
         '📍 Point de départ intelligent (fromText id=${fromText.id}): $fromPoint',
       );
 
@@ -111,9 +111,9 @@ class LineElementPainter implements ElementPainter {
         lineElement.toTextPattern ?? '',
         24.0,
       );
-      print('📍 Point d\'arrivée (toText id=${toText.id}): $toPoint');
+      debugPrint('📍 Point d\'arrivée (toText id=${toText.id}): $toPoint');
     } else {
-      print('⚠️ Impossible de trouver les TextElement source ou cible');
+      debugPrint('⚠️ Impossible de trouver les TextElement source ou cible');
     }
 
     return {'from': fromPoint, 'to': toPoint};

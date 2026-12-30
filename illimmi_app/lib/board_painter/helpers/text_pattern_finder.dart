@@ -5,6 +5,7 @@ import '../../models/basic_elements/text_element.dart';
 /// Classe utilitaire pour trouver des patterns dans les TextElement
 /// Utilise TextPainter.getBoxesForSelection() pour une précision parfaite
 class TextPatternFinder {
+  // ignore: constant_identifier_names
   static const double PIXEL_TO_REFERENCE = 1/5; // Ratio de conversion
 
   /// Trouve la position exacte d'un pattern dans le texte
@@ -13,7 +14,7 @@ class TextPatternFinder {
     String pattern,
     double fontSize,
   ) {
-    print('🔍 Recherche pattern "$pattern" dans: ${textElement.content}');
+    debugPrint('🔍 Recherche pattern "$pattern" dans: ${textElement.content}');
     
     if (pattern.isEmpty) {
       return _measureTextCenter(textElement, fontSize);
@@ -21,17 +22,17 @@ class TextPatternFinder {
 
     // Nettoyer le contenu des balises de style
     final cleanContent = _removeStyleTags(textElement.content);
-    print('   ➜ Contenu nettoyé: "$cleanContent"');
+    debugPrint('   ➜ Contenu nettoyé: "$cleanContent"');
     
     // Chercher le pattern
     final patternIndex = cleanContent.indexOf(pattern);
     
     if (patternIndex == -1) {
-      print('   ⚠️  Pattern non trouvé');
+      debugPrint('   ⚠️  Pattern non trouvé');
       return _measureTextCenter(textElement, fontSize);
     }
 
-    print('   ➜ Pattern trouvé à l\'index $patternIndex');
+    debugPrint('   ➜ Pattern trouvé à l\'index $patternIndex');
 
     // Mesurer avec TextPainter et getBoxesForSelection
     return _measurePatternWithBoxes(
@@ -49,17 +50,17 @@ class TextPatternFinder {
     TextElement toText,
     double fontSize,
   ) {
-    print('📍 Calcul position de départ intelligente');
+    debugPrint('📍 Calcul position de départ intelligente');
     
     final deltaX = toText.position.dx - fromText.position.dx;
     final deltaY = toText.position.dy - fromText.position.dy;
     
-    print('   Delta: (Δx=$deltaX, Δy=$deltaY)');
+    debugPrint('   Delta: (Δx=$deltaX, Δy=$deltaY)');
     
     // Mesurer les dimensions du texte source
     final textSize = _measureTextSize(fromText.content, fontSize);
     
-    print('   Dimensions: ${textSize.width} × ${textSize.height}');
+    debugPrint('   Dimensions: ${textSize.width} × ${textSize.height}');
     
     double startX, startY;
     
@@ -68,24 +69,24 @@ class TextPatternFinder {
         // → Droite : partir de la fin
         startX = fromText.position.dx + textSize.width * PIXEL_TO_REFERENCE /2;
         startY = fromText.position.dy + textSize.height * PIXEL_TO_REFERENCE * 1.5;
-        print('   → Direction: DROITE');
+        debugPrint('   → Direction: DROITE');
       } else {
         // ← Gauche : partir du début
         startX = fromText.position.dx;
         startY = fromText.position.dy + textSize.height * PIXEL_TO_REFERENCE  / 2;
-        print('   → Direction: GAUCHE');
+        debugPrint('   → Direction: GAUCHE');
       }
     } else {
       if (deltaY > 0) {
         // ↓ Bas
         startX = fromText.position.dx + textSize.width * PIXEL_TO_REFERENCE / 2;
         startY = fromText.position.dy + textSize.height * PIXEL_TO_REFERENCE;
-        print('   → Direction: BAS');
+        debugPrint('   → Direction: BAS');
       } else {
         // ↑ Haut
         startX = fromText.position.dx + textSize.width / 2;
         startY = fromText.position.dy;
-        print('   → Direction: HAUT');
+        debugPrint('   → Direction: HAUT');
       }
     }
     
@@ -121,7 +122,7 @@ class TextPatternFinder {
     final boxes = textPainter.getBoxesForSelection(selection);
     
     if (boxes.isEmpty) {
-      print('   ⚠️  Aucune box trouvée pour le pattern');
+      debugPrint('   ⚠️  Aucune box trouvée pour le pattern');
       return _measureTextCenter(textElement, fontSize);
     }
 
@@ -132,7 +133,7 @@ class TextPatternFinder {
     final patternCenterX = (box.left + box.right) / 2;
     final patternCenterY = (box.top + box.bottom) / 2;
     
-    print('     • Box pattern (pixels): left=${box.left.toStringAsFixed(1)}, '
+    debugPrint('     • Box pattern (pixels): left=${box.left.toStringAsFixed(1)}, '
           'top=${box.top.toStringAsFixed(1)}, '
           'right=${box.right.toStringAsFixed(1)}, '
           'bottom=${box.bottom.toStringAsFixed(1)}');
@@ -141,13 +142,13 @@ class TextPatternFinder {
     final centerXInRef = patternCenterX * PIXEL_TO_REFERENCE;
     final centerYInRef = patternCenterY * PIXEL_TO_REFERENCE;
     
-    print('     • Centre pattern (référence): $centerXInRef, $centerYInRef');
+    debugPrint('     • Centre pattern (référence): $centerXInRef, $centerYInRef');
     
     // Ajouter la position du TextElement
     final finalX = textElement.position.dx + centerXInRef;
     final finalY = textElement.position.dy + centerYInRef;
     
-    print('     • Position finale: ($finalX, $finalY)');
+    debugPrint('     • Position finale: ($finalX, $finalY)');
     
     return Offset(finalX, finalY);
   }
@@ -209,7 +210,7 @@ class TextPatternFinder {
     try {
       return textElements.firstWhere((element) => element.id == id);
     } catch (e) {
-      print('⚠️  TextElement $id non trouvé');
+      debugPrint('⚠️  TextElement $id non trouvé');
       return null;
     }
   }

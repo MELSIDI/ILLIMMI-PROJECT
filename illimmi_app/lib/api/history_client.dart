@@ -1,4 +1,5 @@
 import 'dart:convert';
+import '../config/app_config.dart';
 
 import 'package:http/http.dart' as http;
 
@@ -41,7 +42,7 @@ class HistoryEntry {
 class HistoryClient {
   final String baseUrl;
 
-  HistoryClient({this.baseUrl = 'http://localhost:8081'});
+  HistoryClient({this.baseUrl = AppConfig.userServiceUrl});
 
   Future<List<HistoryEntry>> getHistory([String? token]) async {
     final uri = (token != null && token.isNotEmpty)
@@ -53,7 +54,7 @@ class HistoryClient {
       headers: {
         if (token != null && token.isNotEmpty) 'Authorization': 'Bearer $token',
       },
-    );
+    ).timeout(const Duration(seconds: 8));
 
     if (response.statusCode != 200) {
       throw Exception(
@@ -71,7 +72,7 @@ class HistoryClient {
       headers: {
         if (token != null && token.isNotEmpty) 'Authorization': 'Bearer $token',
       },
-    );
+    ).timeout(const Duration(seconds: 8));
     if (response.statusCode != 200) {
       throw Exception('Échec de suppression (${response.statusCode}): ${response.body}');
     }

@@ -5,7 +5,7 @@ import '../coordinate_system.dart';
 class GridPainter {
   static void draw(Canvas canvas, CoordinateSystem coordinateSystem, double width, double height) {
     final gridPaint = Paint()
-      ..color = Colors.grey.withOpacity(0.2)
+      ..color = Colors.grey.withValues(alpha: 0.2)
       ..strokeWidth = 0.5
       ..style = PaintingStyle.stroke;
 
@@ -32,7 +32,7 @@ class GridPainter {
 
   static void _drawAxes(Canvas canvas, CoordinateSystem coordinateSystem, double width, double height) {
     final axisPaint = Paint()
-      ..color = Colors.red.withOpacity(0.3)
+      ..color = Colors.red.withValues(alpha: 0.3)
       ..strokeWidth = 1
       ..style = PaintingStyle.stroke;
 

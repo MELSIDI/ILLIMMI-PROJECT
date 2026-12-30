@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 
+import '../config/app_config.dart';
+
 class AuthResult {
   final String token;
   final String userId;
@@ -21,7 +23,7 @@ class AuthResult {
 class AuthClient {
   final String baseUrl;
 
-  AuthClient({this.baseUrl = 'http://localhost:8081'});
+  AuthClient({this.baseUrl = AppConfig.userServiceUrl});
 
   Future<AuthResult> signup(String email, String password) =>
       _authRequest('/auth/signup', email, password);
@@ -34,7 +36,7 @@ class AuthClient {
       Uri.parse('$baseUrl$path'),
       headers: {'Content-Type': 'application/json'},
       body: jsonEncode({'email': email, 'password': password}),
-    );
+    ).timeout(const Duration(seconds: 8));
 
     if (response.statusCode != 200 && response.statusCode != 201) {
       final body = jsonDecode(response.body) as Map<String, dynamic>;

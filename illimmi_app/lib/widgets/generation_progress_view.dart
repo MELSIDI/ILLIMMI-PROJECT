@@ -87,47 +87,54 @@ class GenerationProgressView extends StatelessWidget {
             const SizedBox(height: Spacing.xl),
 
             // Pilule d'état avec Thinking Orb miniature inline (20px)
-            AnimatedSwitcher(
-              duration: const Duration(milliseconds: 300),
-              child: Container(
-                key: ValueKey(statusText),
-                padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
-                decoration: BoxDecoration(
-                  color: Colors.black.withValues(alpha: 0.4),
-                  borderRadius: BorderRadius.circular(24),
-                  border: Border.all(
-                    color: Colors.white.withValues(alpha: 0.28),
-                    width: 1.2,
-                  ),
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.black.withValues(alpha: 0.2),
-                      blurRadius: 10,
-                      offset: const Offset(0, 4),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: Spacing.md),
+              child: AnimatedSwitcher(
+                duration: const Duration(milliseconds: 300),
+                child: Container(
+                  key: ValueKey(statusText),
+                  padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
+                  decoration: BoxDecoration(
+                    color: Colors.black.withValues(alpha: 0.4),
+                    borderRadius: BorderRadius.circular(24),
+                    border: Border.all(
+                      color: Colors.white.withValues(alpha: 0.28),
+                      width: 1.2,
                     ),
-                  ],
-                ),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    // Mini Thinking Orb inline remplaçant le spinner classique
-                    ThinkingOrb(
-                      state: orbState,
-                      size: 20,
-                      speed: 1.35,
-                      colorStyle: OrbColorStyle.chalk,
-                    ),
-                    const SizedBox(width: 12),
-                    Text(
-                      statusText,
-                      style: const TextStyle(
-                        color: AppTheme.chalkWhite,
-                        fontWeight: FontWeight.w600,
-                        fontSize: 13.5,
-                        letterSpacing: 0.2,
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.black.withValues(alpha: 0.2),
+                        blurRadius: 10,
+                        offset: const Offset(0, 4),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      // Mini Thinking Orb inline remplaçant le spinner classique
+                      ThinkingOrb(
+                        state: orbState,
+                        size: 20,
+                        speed: 1.35,
+                        colorStyle: OrbColorStyle.chalk,
+                      ),
+                      const SizedBox(width: 12),
+                      Flexible(
+                        child: Text(
+                          statusText,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: AppTheme.chalkWhite,
+                            fontWeight: FontWeight.w600,
+                            fontSize: 13.5,
+                            letterSpacing: 0.2,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ),

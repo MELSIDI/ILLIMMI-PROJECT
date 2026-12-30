@@ -26,8 +26,8 @@ class CoordinateSystem {
     final offsetY = (size.height - refHeight * uniformScale) / 2;
     
     return Matrix4.identity()
-      ..translate(offsetX, offsetY)
-      ..scale(uniformScale, uniformScale);
+      ..translateByDouble(offsetX, offsetY, 0.0, 1.0)
+      ..scaleByDouble(uniformScale, uniformScale, 1.0, 1.0);
   }
 
   Offset transformPoint(Offset point) {

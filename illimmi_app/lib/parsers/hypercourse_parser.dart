@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 // parsers/hypercourse_parser.dart
 import 'package:illimmi_app/models/basic_elements/erase_element.dart';
 import 'package:illimmi_app/models/basic_elements/text_element.dart';
@@ -46,9 +47,9 @@ class HypercourseParser {
       currentIndex++;
     }
 
-    /*print('📋 Elements parsés: ${elements.length}');
+    /*debugPrint('📋 Elements parsés: ${elements.length}');
     for (var el in elements) {
-      print('  - ${el.runtimeType} id=${el.id} start=${el.startTime}s');
+      debugPrint('  - ${el.runtimeType} id=${el.id} start=${el.startTime}s');
     }*/
 
     return course ?? (throw Exception('Bloc course non trouvé'));
@@ -61,7 +62,7 @@ class HypercourseParser {
     double duration = 3600;
     String? audioPath;
     Map<int, HyperElement> elements = {};
-    double Maxduration = 0;
+    double maxDuration = 0;
 
     while (currentIndex < tokens.length && tokens[currentIndex].value != '{') {
       // on recupere le nom du cours, son id, son idGap et sa durée specipier par l'IA
@@ -95,9 +96,9 @@ class HypercourseParser {
 
         if (parser != null) {
           try {
-            print('🔍 Parsing commande: $command à index $currentIndex');
+            debugPrint('🔍 Parsing commande: $command à index $currentIndex');
             final element = parser.parse(tokens, currentIndex);
-            print(
+            debugPrint(
               '✅ Commande parsée: ${element.runtimeType} id=${element.id} start=${element.startTime}s end=${element.endTime}s content=${element is TextElement ? element.content : 'N/A'}',
             );
             if (element is EraseElement) {
@@ -115,12 +116,12 @@ class HypercourseParser {
                 }
               }
             }
-            if (element.startTime + element.duration > Maxduration) {
-              Maxduration = element.startTime + element.duration;
+            if (element.startTime + element.duration > maxDuration) {
+              maxDuration = element.startTime + element.duration;
             }
             elements[element.id] =
                 element; // Stockage dans le registre local du parser
-            print('📊 Éléments dans le cours: ${elements.length}');
+            debugPrint('📊 Éléments dans le cours: ${elements.length}');
 
             // Avancer jusqu'au prochain point-virgule
             while (currentIndex < tokens.length &&
@@ -132,11 +133,11 @@ class HypercourseParser {
               currentIndex++; // Skip ';'
             }
           } catch (e) {
-            print('❌ Erreur parsing commande $command: $e');
+            debugPrint('❌ Erreur parsing commande $command: $e');
             throw Exception('Erreur parsing commande $command: $e');
           }
         } else {
-          print('⚠️ Commande inconnue: $command');
+          debugPrint('⚠️ Commande inconnue: $command');
           // Commande inconnue, avancer jusqu'au prochain ;
           while (currentIndex < tokens.length &&
               tokens[currentIndex].value != ';') {
@@ -153,9 +154,9 @@ class HypercourseParser {
 
     // Calcul de la durée : chaque élément a un timing fixe fourni par l'auteur du script,
     // il n'y a plus de synchronisation/décalage basé sur une synthèse audio quelconque.
-    duration = Maxduration > duration ? Maxduration + 60 : duration + 60;
+    duration = maxDuration > duration ? maxDuration + 60 : duration + 60;
 
-    print('🛠 Création du cours: $courseName avec duration: $duration');
+    debugPrint('🛠 Création du cours: $courseName avec duration: $duration');
     Course course = Course(
       courseName,
       IdConfig(id: id, idGap: idGap, duration: duration, audioPath: audioPath),

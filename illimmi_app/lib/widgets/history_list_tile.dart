@@ -79,16 +79,18 @@ class HistoryListTile extends StatelessWidget {
                   ),
                 ),
                 if (onDelete != null)
-                  IconButton(
-                    icon: Icon(
-                      Icons.close_rounded,
-                      size: 14,
-                      color: Colors.white.withValues(alpha: 0.35),
+                  Tooltip(
+                    message: 'Supprimer',
+                    child: IconButton(
+                      icon: Icon(
+                        Icons.close_rounded,
+                        color: Colors.white.withValues(alpha: 0.35),
+                      ),
+                      iconSize: 16,
+                      padding: EdgeInsets.zero,
+                      constraints: const BoxConstraints(minWidth: 40, minHeight: 40),
+                      onPressed: onDelete,
                     ),
-                    padding: EdgeInsets.zero,
-                    constraints: const BoxConstraints(minWidth: 24, minHeight: 24),
-                    tooltip: 'Supprimer ce cours',
-                    onPressed: onDelete,
                   ),
               ],
             ),

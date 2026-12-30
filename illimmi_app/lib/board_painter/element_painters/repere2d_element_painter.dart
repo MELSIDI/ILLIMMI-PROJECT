@@ -51,11 +51,11 @@ class Repere2DElementPainter implements ElementPainter {
     Paint paint,
   ) {
     final step = element.step > 0 ? element.step : 1.0;
-    final baseOpacity = (paint.color.opacity * element.gridAlpha).clamp(0.05, 1.0);
+    final baseOpacity = (paint.color.a * element.gridAlpha).clamp(0.05, 1.0);
     final currentOpacity = (baseOpacity * progress).clamp(0.0, 1.0);
 
     final gridPaint = Paint()
-      ..color = paint.color.withOpacity(currentOpacity)
+      ..color = paint.color.withValues(alpha: currentOpacity)
       ..strokeWidth = math.max(0.5, paint.strokeWidth * 0.45)
       ..style = PaintingStyle.stroke;
 
@@ -98,7 +98,7 @@ class Repere2DElementPainter implements ElementPainter {
     final tickHalf = 0.8; // Demi-longueur du tiret de graduation (1.6u total)
 
     final tickPaint = Paint()
-      ..color = paint.color.withOpacity((paint.color.opacity * progress).clamp(0.0, 1.0))
+      ..color = paint.color.withValues(alpha: (paint.color.a * progress).clamp(0.0, 1.0))
       ..strokeWidth = math.max(0.8, paint.strokeWidth * 0.85)
       ..style = PaintingStyle.stroke;
 
@@ -145,7 +145,7 @@ class Repere2DElementPainter implements ElementPainter {
     final textSpan = TextSpan(
       text: text,
       style: TextStyle(
-        color: color.withOpacity(0.85),
+        color: color.withValues(alpha: 0.85),
         fontSize: math.max(8.0, coordinateSystem.transformScale(2.2)),
         fontWeight: FontWeight.w500,
       ),

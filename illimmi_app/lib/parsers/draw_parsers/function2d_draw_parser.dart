@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 // draw_parsers/function2d_draw_parser.dart
 import 'draw_parser_interface.dart';
 import '../../models/hyper_element.dart';
@@ -59,7 +60,7 @@ class Function2DDrawParser implements DrawParser {
       throw Exception('2dfunc id $id: manque "y = <expression>"');
     }
     
-    print('✅ 2dfunc parsé: id=$id, repereId=$repereId, expression="$expression"');
+    debugPrint('✅ 2dfunc parsé: id=$id, repereId=$repereId, expression="$expression"');
     
     return Function2DElement(
       id: id,

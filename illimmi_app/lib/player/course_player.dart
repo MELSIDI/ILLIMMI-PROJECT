@@ -73,8 +73,7 @@ class CoursePlayer extends StatefulWidget {
 
 
 class CoursePlayerState extends State<CoursePlayer>
-
-    with SingleTickerProviderStateMixin {
+    with SingleTickerProviderStateMixin, WidgetsBindingObserver {
 
   static const _skipSeconds = 10;
 
@@ -147,16 +146,15 @@ class CoursePlayerState extends State<CoursePlayer>
 
 
   // Vitesse de lecture
-
   double _playbackSpeed = 1.0;
 
-
+  // Plein écran / Paysage
+  bool _isFullscreen = false;
 
   @override
-
   void initState() {
-
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
 
 
 
@@ -208,15 +206,15 @@ class CoursePlayerState extends State<CoursePlayer>
 
 
 
-    print('📊 === DURÉE DU COURS ===');
+    debugPrint('📊 === DURÉE DU COURS ===');
 
-    print('📊 Durée fournie: ${widget.totalDuration}s');
+    debugPrint('📊 Durée fournie: ${widget.totalDuration}s');
 
-    print('📊 Durée calculée: ${maxTime.toStringAsFixed(2)}s');
+    debugPrint('📊 Durée calculée: ${maxTime.toStringAsFixed(2)}s');
 
-    print('📊 Durée utilisée: ${actualDuration.toStringAsFixed(2)}s');
+    debugPrint('📊 Durée utilisée: ${actualDuration.toStringAsFixed(2)}s');
 
-    print('📊 Nombre d\'éléments: inconue');
+    debugPrint('📊 Nombre d\'éléments: inconue');
 
 
 
@@ -369,18 +367,23 @@ class CoursePlayerState extends State<CoursePlayer>
     try {
 
       if (rawPath.startsWith('http://') || rawPath.startsWith('https://')) {
+        final uri = Uri.tryParse(rawPath);
+        if (uri == null || !uri.hasAuthority) return;
 
         await _audioPlayer.play(UrlSource(rawPath));
 
         await _audioPlayer.setVolume(_volume);
 
-        print('🔊 Audio du cours lancé via HTTP: $rawPath');
+        debugPrint('🔊 Audio du cours lancé via HTTP: $rawPath');
 
         return;
 
       }
 
 
+
+      // Rejeter toute tentative de traversée de répertoire dans les chemins locaux
+      if (p.split(rawPath).contains('..')) return;
 
       // Résolution du fichier local
 
@@ -456,7 +459,7 @@ class CoursePlayerState extends State<CoursePlayer>
 
       if (!audioFile.existsSync()) {
 
-        print('⚠️ Fichier audio introuvable pour le cours : $rawPath');
+        debugPrint('⚠️ Fichier audio introuvable pour le cours : $rawPath');
 
         return;
 
@@ -480,11 +483,11 @@ class CoursePlayerState extends State<CoursePlayer>
 
         await _audioPlayer.setVolume(_volume);
 
-        print('🔊 Audio du cours lancé (DeviceFileSource): $nativePath');
+        debugPrint('🔊 Audio du cours lancé (DeviceFileSource): $nativePath');
 
       } catch (deviceErr) {
 
-        print('⚠️ DeviceFileSource échoué ($deviceErr), tentative avec UrlSource file URI...');
+        debugPrint('⚠️ DeviceFileSource échoué ($deviceErr), tentative avec UrlSource file URI...');
 
         final fileUri = audioFile.absolute.uri.toString();
 
@@ -492,13 +495,13 @@ class CoursePlayerState extends State<CoursePlayer>
 
         await _audioPlayer.setVolume(_volume);
 
-        print('🔊 Audio du cours lancé (UrlSource URI): $fileUri');
+        debugPrint('🔊 Audio du cours lancé (UrlSource URI): $fileUri');
 
       }
 
     } catch (e) {
 
-      print('❌ Erreur lecture audio du cours: $e');
+      debugPrint('❌ Erreur lecture audio du cours: $e');
 
     }
 
@@ -849,9 +852,38 @@ class CoursePlayerState extends State<CoursePlayer>
 
 
   @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused ||
+        state == AppLifecycleState.inactive) {
+      if (_isPlaying) {
+        _togglePlayPause();
+      }
+    }
+  }
 
+  void _toggleFullscreen() {
+    setState(() {
+      _isFullscreen = !_isFullscreen;
+    });
+    if (_isFullscreen) {
+      SystemChrome.setPreferredOrientations([
+        DeviceOrientation.landscapeLeft,
+        DeviceOrientation.landscapeRight,
+      ]);
+      SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+    } else {
+      SystemChrome.setPreferredOrientations([]);
+      SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+    }
+  }
+
+  @override
   void dispose() {
-
+    WidgetsBinding.instance.removeObserver(this);
+    if (_isFullscreen) {
+      SystemChrome.setPreferredOrientations([]);
+      SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+    }
     _hideControlsTimer?.cancel();
 
     _questionFocusNode.dispose();
@@ -944,38 +976,28 @@ class CoursePlayerState extends State<CoursePlayer>
 
                     ),
 
-                    child: Stack(
-
-                      fit: StackFit.expand,
-
-                      children: [
-
-                        // Texture d'ardoise d'école dans le tableau 16:9
-
-                        Positioned.fill(
-
-                          child: ChalkboardBackground(theme: _boardTheme),
-
-                        ),
-
-                        // Contenu géométrique et texte du cours
-
-                        Positioned.fill(
-
-                          child: _buildWhiteboardContent(defaultDrawColor),
-
-                        ),
-
-                        // Overlay célébration de fin de cours
-
-                        Positioned.fill(
-
-                          child: _buildCompletionOverlay(),
-
-                        ),
-
-                      ],
-
+                    child: InteractiveViewer(
+                      minScale: 1.0,
+                      maxScale: 4.0,
+                      panEnabled: true,
+                      scaleEnabled: true,
+                      child: Stack(
+                        fit: StackFit.expand,
+                        children: [
+                          // Texture d'ardoise d'école dans le tableau 16:9
+                          Positioned.fill(
+                            child: ChalkboardBackground(theme: _boardTheme),
+                          ),
+                          // Contenu géométrique et texte du cours
+                          Positioned.fill(
+                            child: _buildWhiteboardContent(defaultDrawColor),
+                          ),
+                          // Overlay célébration de fin de cours
+                          Positioned.fill(
+                            child: _buildCompletionOverlay(),
+                          ),
+                        ],
+                      ),
                     ),
 
                   ),
@@ -1113,96 +1135,55 @@ class CoursePlayerState extends State<CoursePlayer>
     return LayoutBuilder(
 
       builder: (context, constraints) {
-
         // Espace réservé à gauche pour les boutons [← Retour] et [ILLIMMI ⌄] de la Sidebar
-
+        final isMobile = constraints.maxWidth < 600;
         final isCompact = constraints.maxWidth < 900;
-
-        final leftReservedWidth = isCompact ? 220.0 : 255.0;
-
-        final rightBalanceWidth = isCompact ? 70.0 : 105.0;
-
-
+        final leftReservedWidth = isMobile ? 48.0 : (isCompact ? 220.0 : 255.0);
+        final rightBalanceWidth = isMobile ? 8.0 : (isCompact ? 70.0 : 105.0);
 
         return Container(
-
           height: 56,
-
-          padding: const EdgeInsets.symmetric(horizontal: 16),
-
+          padding: EdgeInsets.symmetric(horizontal: isMobile ? 8 : 16),
           decoration: BoxDecoration(
-
             gradient: LinearGradient(
-
               begin: Alignment.topCenter,
-
               end: Alignment.bottomCenter,
-
               colors: [
-
                 Colors.black.withValues(alpha: 0.7),
-
                 Colors.transparent,
-
               ],
-
             ),
-
           ),
-
           child: Row(
-
             children: [
-
               // Espace réservé pour éviter toute superposition avec la navigation Sidebar
-
               SizedBox(width: leftReservedWidth),
-
               Expanded(
-
                 child: Text(
-
                   title,
-
                   textAlign: TextAlign.center,
-
                   maxLines: 1,
-
                   overflow: TextOverflow.ellipsis,
-
-                  style: const TextStyle(
-
-                    color: Color(0xFFF2F6F3),
-
-                    fontSize: 18,
-
+                  style: TextStyle(
+                    color: const Color(0xFFF2F6F3),
+                    fontSize: isMobile ? 14 : 18,
                     fontWeight: FontWeight.w600,
-
                     letterSpacing: 0.3,
-
-                    shadows: [
-
+                    shadows: const [
                       Shadow(
-
                         color: Colors.black54,
-
                         blurRadius: 6,
-
                       ),
-
                     ],
-
                   ),
-
                 ),
-
               ),
-
+              SizedBox(width: rightBalanceWidth > 0 && !isMobile ? 0 : 0),
               IconButton(
-
                 icon: const Icon(Icons.restart_alt_rounded, color: Color(0xFFF2F6F3)),
-
                 tooltip: 'Recommencer le cours',
+                visualDensity: isMobile ? VisualDensity.compact : VisualDensity.standard,
+                constraints: isMobile ? const BoxConstraints(minWidth: 36, minHeight: 36) : null,
 
                 onPressed: () {
 
@@ -1949,12 +1930,11 @@ class CoursePlayerState extends State<CoursePlayer>
 
 
     return Center(
-
-      child: Container(
-
-        margin: const EdgeInsets.all(24),
-
-        padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 24),
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Container(
+          margin: const EdgeInsets.all(24),
+          padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 24),
 
         decoration: BoxDecoration(
 
@@ -2083,17 +2063,12 @@ class CoursePlayerState extends State<CoursePlayer>
                 ),
 
               ],
-
             ),
-
           ],
-
         ),
-
+        ),
       ),
-
     );
-
   }
 
 
@@ -2140,139 +2115,141 @@ class CoursePlayerState extends State<CoursePlayer>
 
       ),
 
-      child: Column(
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final isMobile = constraints.maxWidth < 600;
+          final sliderWidget = Expanded(
+            child: SliderTheme(
+              data: SliderTheme.of(context).copyWith(
+                trackHeight: 3,
+                activeTrackColor: const Color(0xFFF2F6F3),
+                inactiveTrackColor: Colors.white.withValues(alpha: 0.25),
+                thumbColor: const Color(0xFFF2F6F3),
+                thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 6),
+                overlayShape: const RoundSliderOverlayShape(overlayRadius: 12),
+              ),
+              child: Slider(
+                min: 0.0,
+                max: total > 0 ? total : 1.0,
+                value: current,
+                onChanged: total > 0 ? (value) => _seekTo(value) : null,
+              ),
+            ),
+          );
 
-        mainAxisSize: MainAxisSize.min,
+          final fullscreenButton = IconButton(
+            icon: Icon(
+              _isFullscreen
+                  ? Icons.fullscreen_exit_rounded
+                  : Icons.fullscreen_rounded,
+              color: const Color(0xFFF2F6F3),
+            ),
+            onPressed: _toggleFullscreen,
+            tooltip: _isFullscreen ? 'Quitter le plein écran' : 'Plein écran',
+          );
 
-        children: [
-
-          // Rangée 1 : contrôles de lecture + slide de progression en blanc
-
-          Row(
-
+          return Column(
+            mainAxisSize: MainAxisSize.min,
             children: [
-
-              IconButton(
-
-                icon: const Icon(Icons.replay_10_rounded, color: Color(0xFFF2F6F3)),
-
-                onPressed: () => _skip(-_skipSeconds),
-
-                tooltip: 'Reculer de 10s',
-
-              ),
-
-              IconButton(
-
-                icon: Icon(
-
-                  _isPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded,
-
-                  color: const Color(0xFFF2F6F3),
-
-                  size: 28,
-
+              if (isMobile) ...[
+                // Mobile Row 1 : timestamps + slider
+                Row(
+                  children: [
+                    Text(
+                      _formatDuration(current),
+                      style: const TextStyle(
+                        color: Color(0xFFF2F6F3),
+                        fontSize: 12,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                    sliderWidget,
+                    Text(
+                      _formatDuration(total),
+                      style: const TextStyle(
+                        color: Color(0xFFF2F6F3),
+                        fontSize: 12,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                  ],
                 ),
-
-                onPressed: _togglePlayPause,
-
-                tooltip: _isPlaying ? 'Pause' : 'Lecture',
-
-              ),
-
-              IconButton(
-
-                icon: const Icon(Icons.forward_10_rounded, color: Color(0xFFF2F6F3)),
-
-                onPressed: () => _skip(_skipSeconds),
-
-                tooltip: 'Avancer de 10s',
-
-              ),
-
-              const SizedBox(width: 8),
-
-              // Slide de progression et timestamps en blanc entre Avancer 10s et Volume
-
-              Text(
-
-                _formatDuration(current),
-
-                style: const TextStyle(
-
-                  color: Color(0xFFF2F6F3),
-
-                  fontSize: 12,
-
-                  fontWeight: FontWeight.w500,
-
+                // Mobile Row 2 : Skip -10s, Play/Pause, Skip +10s, Speed, Fullscreen
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    IconButton(
+                      icon: const Icon(Icons.replay_10_rounded, color: Color(0xFFF2F6F3)),
+                      onPressed: () => _skip(-_skipSeconds),
+                      tooltip: 'Reculer de 10s',
+                    ),
+                    IconButton(
+                      icon: Icon(
+                        _isPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded,
+                        color: const Color(0xFFF2F6F3),
+                        size: 28,
+                      ),
+                      onPressed: _togglePlayPause,
+                      tooltip: _isPlaying ? 'Pause' : 'Lecture',
+                    ),
+                    IconButton(
+                      icon: const Icon(Icons.forward_10_rounded, color: Color(0xFFF2F6F3)),
+                      onPressed: () => _skip(_skipSeconds),
+                      tooltip: 'Avancer de 10s',
+                    ),
+                    _buildSpeedControl(),
+                    fullscreenButton,
+                  ],
                 ),
-
-              ),
-
-              Expanded(
-
-                child: SliderTheme(
-
-                  data: SliderTheme.of(context).copyWith(
-
-                    trackHeight: 3,
-
-                    activeTrackColor: const Color(0xFFF2F6F3),
-
-                    inactiveTrackColor: Colors.white.withValues(alpha: 0.25),
-
-                    thumbColor: const Color(0xFFF2F6F3),
-
-                    thumbShape: const RoundSliderThumbShape(enabledThumbRadius: 6),
-
-                    overlayShape: const RoundSliderOverlayShape(overlayRadius: 12),
-
-                  ),
-
-                  child: Slider(
-
-                    min: 0.0,
-
-                    max: total > 0 ? total : 1.0,
-
-                    value: current,
-
-                    onChanged: total > 0 ? (value) => _seekTo(value) : null,
-
-                  ),
-
+              ] else
+                // Desktop / Tablet Row 1 : contrôles de lecture + slide de progression
+                Row(
+                  children: [
+                    IconButton(
+                      icon: const Icon(Icons.replay_10_rounded, color: Color(0xFFF2F6F3)),
+                      onPressed: () => _skip(-_skipSeconds),
+                      tooltip: 'Reculer de 10s',
+                    ),
+                    IconButton(
+                      icon: Icon(
+                        _isPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded,
+                        color: const Color(0xFFF2F6F3),
+                        size: 28,
+                      ),
+                      onPressed: _togglePlayPause,
+                      tooltip: _isPlaying ? 'Pause' : 'Lecture',
+                    ),
+                    IconButton(
+                      icon: const Icon(Icons.forward_10_rounded, color: Color(0xFFF2F6F3)),
+                      onPressed: () => _skip(_skipSeconds),
+                      tooltip: 'Avancer de 10s',
+                    ),
+                    const SizedBox(width: 8),
+                    Text(
+                      _formatDuration(current),
+                      style: const TextStyle(
+                        color: Color(0xFFF2F6F3),
+                        fontSize: 12,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                    sliderWidget,
+                    Text(
+                      _formatDuration(total),
+                      style: const TextStyle(
+                        color: Color(0xFFF2F6F3),
+                        fontSize: 12,
+                        fontWeight: FontWeight.w500,
+                      ),
+                    ),
+                    const SizedBox(width: 8),
+                    _buildVolumeControl(),
+                    const SizedBox(width: 6),
+                    _buildSpeedControl(),
+                    const SizedBox(width: 4),
+                    fullscreenButton,
+                  ],
                 ),
-
-              ),
-
-              Text(
-
-                _formatDuration(total),
-
-                style: const TextStyle(
-
-                  color: Color(0xFFF2F6F3),
-
-                  fontSize: 12,
-
-                  fontWeight: FontWeight.w500,
-
-                ),
-
-              ),
-
-              const SizedBox(width: 8),
-
-              _buildVolumeControl(),
-
-              const SizedBox(width: 6),
-
-              _buildSpeedControl(),
-
-            ],
-
-          ),
 
           Divider(
 
@@ -2397,21 +2374,15 @@ class CoursePlayerState extends State<CoursePlayer>
                 },
 
                 tooltip: 'Reconnaissance vocale',
-
               ),
-
             ],
-
           ),
-
         ],
-
+      );
+      },
       ),
-
     );
-
   }
-
 }
 
 

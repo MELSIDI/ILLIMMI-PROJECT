@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -23,7 +24,60 @@ void main() {
     });
 
     test('getCorpusCourses retrieves all certified courses (MATH_001 to MATH_005)', () async {
-      final courses = await corpusService.getCorpusCourses(forceRefresh: true);
+      final tempDir = Directory.systemTemp.createTempSync('illimmi_corpus_test_');
+      addTearDown(() => tempDir.deleteSync(recursive: true));
+
+      final catalogDir = Directory(p.join(tempDir.path, 'catalog'))..createSync(recursive: true);
+      final coursesDir = Directory(p.join(tempDir.path, 'courses'))..createSync(recursive: true);
+
+      final fixtureCourses = <String, Map<String, dynamic>>{
+        'MATH_001': {'title': 'Intervalles et encadrements de réels', 'duration': 1077.97, 'words': 3018, 'scenes': 7},
+        'MATH_002': {'title': 'Vecteurs du plan', 'duration': 350.0, 'words': 910, 'scenes': 4},
+        'MATH_003': {'title': 'Équations de droites', 'duration': 420.0, 'words': 1132, 'scenes': 3},
+        'MATH_004': {'title': 'Fonctions affines', 'duration': 580.0, 'words': 1640, 'scenes': 5},
+        'MATH_005': {'title': 'Statistiques descriptives', 'duration': 240.0, 'words': 665, 'scenes': 2},
+      };
+
+      final completedCourses = <String, dynamic>{};
+      final catalogList = <Map<String, dynamic>>[];
+
+      for (final entry in fixtureCourses.entries) {
+        final cid = entry.key;
+        final data = entry.value;
+        completedCourses[cid] = {
+          'title': data['title'],
+          'duration_seconds': data['duration'],
+          'word_count': data['words'],
+          'rendered_scenes': data['scenes'],
+          'status': 'READY',
+        };
+        catalogList.add({
+          'id': cid,
+          'title': data['title'],
+          'subject': 'Mathématiques',
+          'level': 'Seconde',
+          'domain': 'Algèbre',
+        });
+
+        final courseDir = Directory(p.join(coursesDir.path, cid))..createSync(recursive: true);
+        File(p.join(courseDir.path, 'course.hc')).writeAsStringSync('name "${data['title']}"\naudio "narration.wav"\n');
+        File(p.join(courseDir.path, 'narration.wav')).writeAsBytesSync(const [0, 1, 2, 3]);
+        final rendersDir = Directory(p.join(courseDir.path, 'renders'))..createSync(recursive: true);
+        final sceneCount = data['scenes'] as int;
+        for (int i = 1; i <= sceneCount; i++) {
+          File(p.join(rendersDir.path, 'scene_$i.png')).writeAsBytesSync(const [0]);
+        }
+      }
+
+      File(p.join(catalogDir.path, 'progress.json')).writeAsStringSync(
+        jsonEncode({'completed_courses': completedCourses}),
+      );
+      File(p.join(catalogDir.path, 'corpus_1000_full.json')).writeAsStringSync(
+        jsonEncode(catalogList),
+      );
+
+      final isolatedService = CorpusService(corpusDir: tempDir);
+      final courses = await isolatedService.getCorpusCourses(forceRefresh: true);
       expect(courses.length, greaterThanOrEqualTo(5));
 
       final math001 = courses.firstWhere((c) => c.id == 'MATH_001');
@@ -54,8 +108,35 @@ void main() {
     });
 
     test('loadCourse parses course.hc and resolves audio path correctly', () async {
-      final courses = await corpusService.getCorpusCourses();
-      final math001 = courses.firstWhere((c) => c.id == 'MATH_001');
+      final tempDir = Directory.systemTemp.createTempSync('illimmi_load_test_');
+      addTearDown(() => tempDir.deleteSync(recursive: true));
+
+      final courseDir = Directory(p.join(tempDir.path, 'courses', 'MATH_001'))..createSync(recursive: true);
+      final hcFile = File(p.join(courseDir.path, 'course.hc'));
+      final audioFile = File(p.join(courseDir.path, 'narration.wav'));
+      audioFile.writeAsBytesSync(const [0, 1, 2, 3]);
+      hcFile.writeAsStringSync('''
+course "Intervalles et encadrements de réels" id 1 idgap 1000 for 10.0s audio "narration.wav" {
+  text id 10 start 0.5s at (4.0, 7.5) ''[bold]Introduction aux intervalles[/bold]'' ;
+}
+''');
+
+      final math001 = CorpusCourse(
+        id: 'MATH_001',
+        title: 'Intervalles et encadrements de réels',
+        subject: 'Mathématiques',
+        level: 'Seconde',
+        domain: 'Algèbre',
+        durationSeconds: 10.0,
+        wordCount: 3,
+        worldModelScore: 10.0,
+        renderedScenes: 0,
+        status: 'READY',
+        courseDirPath: courseDir.path,
+        hcPath: hcFile.path,
+        audioPath: audioFile.path,
+        scenePngPaths: const [],
+      );
 
       final Course parsed = await corpusService.loadCourse(math001);
       expect(parsed.name, contains('Intervalles et encadrements de réels'));
@@ -78,22 +159,24 @@ void main() {
 
       controller.role = 'user';
       controller.email = 'ai.engineer@illimmi.ai';
-      expect(controller.isDev, isTrue);
+      expect(controller.isDev, isFalse);
 
       controller.email = 'dev@illimmi.dev';
-      expect(controller.isDev, isTrue);
+      expect(controller.isDev, isFalse);
 
       controller.email = 'student@gmail.com';
       controller.role = 'user';
       expect(controller.isDev, isFalse);
     });
 
-    test('loginAsDev sets up dev session with ai_engineer role', () async {
+    test('loginAsDev does not fall back to forged local token when backend is unreachable', () async {
       final controller = SessionController();
-      await controller.loginAsDev();
-      expect(controller.isLoggedIn, isTrue);
-      expect(controller.isDev, isTrue);
-      expect(controller.email, equals('ai.engineer@illimmi.ai'));
+      await expectLater(
+        () => controller.loginAsDev(email: 'ai.engineer@illimmi.ai', password: 'test-password'),
+        throwsException,
+      );
+      expect(controller.isLoggedIn, isFalse);
+      expect(controller.isDev, isFalse);
     });
   });
 
